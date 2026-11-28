@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-28T23:36:59.914582+00:00",
+"updated": "2026-11-28T23:39:12.865169+00:00",
 "errors": [],
 "events": [
 {
@@ -125,7 +125,7 @@
 "id": "YMk41T2V1OXd3Z1RjSVd3oc51752",
 "first": "2026-11-28T17:52:29+00:00",
 "last": "2026-11-28T23:07:20+00:00",
-"updated": "2026-11-28T23:10:09.660126+00:00",
+"updated": "2026-11-28T23:39:12.865169+00:00",
 "headline": "[속보2] LA 맨해튼비치 해상 지진 규모 5.0으로 수정…피해 상황 파악 중",
 "cat": "재난",
 "regions": [
@@ -136,6 +136,7 @@
 "뉴시스",
 "라디오코리아",
 "연합뉴스",
+"연합뉴스TV",
 "파이낸셜뉴스"
 ],
 "updates": [
@@ -179,6 +180,13 @@
 "source": "SBS",
 "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868276&plink=RSSLINK&cooper=RSSREADER",
 "time": "2026-11-28T22:14:49+00:00",
+"stage": "후속"
+},
+{
+"title": "미 LA 인근 해상 규모 5.0 지진…비행기 재이륙 소동",
+"source": "연합뉴스TV",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOQmRFOHg0MURqcjRGa2hHdnNiMVV3MFdJS25IU0h2dVpER1pxd3M0d2ptc21odkV6TUdQX3dhQVNzWXhlZWhVaXlQcXJPcGUxMkV3MGxHVkdCak1GcXVkeF9vSVM3amc?oc=5",
+"time": "2026-11-28T22:22:00+00:00",
 "stage": "후속"
 },
 {
@@ -340,12 +348,13 @@
 "id": "viewAKR202611290006000831526",
 "first": "2026-11-28T15:26:39+00:00",
 "last": "2026-11-28T22:32:00+00:00",
-"updated": "2026-11-28T22:47:23.687389+00:00",
+"updated": "2026-11-28T23:39:12.865169+00:00",
 "headline": "대만 지방선거 야당 '11대10' 신승…타이베이·신베이 수성",
 "cat": "정치",
 "regions": [],
 "sources": [
 "SBS",
+"YTN",
 "뉴스핌",
 "뉴시스",
 "연합뉴스",
@@ -430,6 +439,13 @@
 "stage": "후속"
 },
 {
+"title": "타이완 지방선거, 국민당 가까스로 승리...집권 민진당 '약진'",
+"source": "YTN",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55V3J3MWFrTG40YTd3Y01la0FFb3JYckRoMWhIc0F1LUVOWm9JTTVxUDhHXzltdmM2X3F6STNnRTNKb01WVWJueGROQkgxbmVVNDFjZTJnclE2djc2QVE?oc=5",
+"time": "2026-11-28T22:28:00+00:00",
+"stage": "후속"
+},
+{
 "title": "대만 지방선거 민진당 10곳 승리, 국민당 텃밭 타이중 패배 충격",
 "source": "뉴스핌",
 "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KdWhIRVptdmozdGpDNmE1U3lXMTAtMlRFV2NrUUNnTHpBRGJXVk9ydTZzMkFpWFBRREk5RDlWNU1NNG5laVBSSkNsSUsyZGRvcWtKRVZUWXppaTRq?oc=5",
@@ -443,6 +459,7 @@
 "10곳",
 "11곳",
 "11대10",
+"가까스",
 "개표",
 "격전지",
 "고민",
@@ -478,8 +495,7 @@
 "타이완",
 "타이중",
 "탄력",
-"텃밭",
-"패배"
+"텃밭"
 ]
 },
 {
@@ -1652,11 +1668,11 @@
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "화재": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -1697,7 +1713,7 @@
 },
 "지하철": {
 "n30": 3,
-"base": 1.1,
+"base": 1.0,
 "spike": false
 },
 "사고": {
@@ -1933,16 +1949,16 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.33,
+"지진": 0.3,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.27,
+"폭발": 0.24,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.97,
+"지하철": 0.87,
 "사고": 0.05,
 "실종": 0.05,
 "단수": 0.05,
@@ -2255,9 +2271,9 @@
 "link": "https://www.24h.com.vn/bong-da/video-bong-da-real-madrid-alaves-kich-ban-kho-tin-tren-bernabeu-la-liga-c48a1814904.html"
 },
 {
-"title": "CANLI Real Madrid - Alaves: İkinci yarı başladı, Alaves 1-0 önde",
-"source": "Vietnam.vn",
-"link": "https://www.vietnam.vn/tr/truc-tieptruc-tiep-real-madrid-vs-alaves-hiep-2-bat-dau-alaves-dan-1-0"
+"title": "TRỰC TIẾPTrực tiếp Real Madrid vs Alaves: Hết hiệp 1, Alaves dẫn 1-0",
+"source": "شبكة تواصل الإخبارية",
+"link": "https://twaslnews1.twaslnews.com/8458070/"
 }
 ],
 "new": true
