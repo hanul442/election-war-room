@@ -1,12 +1,12 @@
 {
-"updated": "2026-11-28T23:39:12.865169+00:00",
+"updated": "2026-11-28T23:41:26.145663+00:00",
 "errors": [],
 "events": [
 {
 "id": "wNISX20261129_00038873452223",
 "first": "2026-11-28T22:23:37+00:00",
-"last": "2026-11-28T23:29:55+00:00",
-"updated": "2026-11-28T23:32:28.467752+00:00",
+"last": "2026-11-28T23:40:00+00:00",
+"updated": "2026-11-28T23:41:26.145663+00:00",
 "headline": "경주 양남면 산불…헬기 10대 투입 진화 중",
 "cat": "재난",
 "regions": [
@@ -14,6 +14,7 @@
 ],
 "sources": [
 "SBS",
+"경향신문",
 "뉴시스",
 "연합뉴스"
 ],
@@ -45,10 +46,17 @@
 "link": "https://www.newsis.com/view/NISX20261129_0003887362",
 "time": "2026-11-28T23:29:55+00:00",
 "stage": "2보"
+},
+{
+"title": "경주 야산서 산불, 대응 1단계 발령···진화율 80%",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202611290840001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+"time": "2026-11-28T23:40:00+00:00",
+"stage": "후속"
 }
 ],
-"level": "URGENT",
-"latest": "경주 양남면 산불…헬기 13대 투입, 진화율 70%",
+"level": "BULLETIN",
+"latest": "경주 야산서 산불, 대응 1단계 발령···진화율 80%",
 "tok": [
 "10대",
 "13대",
@@ -61,12 +69,59 @@
 "발령",
 "발생해",
 "산불",
+"야산서",
 "양남면",
 "주민",
 "진화",
 "진화율",
 "투입",
 "헬기"
+]
+},
+{
+"id": "viewAKR202611290046510652335",
+"first": "2026-11-28T23:35:40+00:00",
+"last": "2026-11-28T23:38:19+00:00",
+"updated": "2026-11-28T23:41:26.145663+00:00",
+"headline": "인천 영흥도 야산 화재 큰 불길 잡아…인명피해 없어",
+"cat": "재난",
+"regions": [
+"인천",
+"충북"
+],
+"sources": [
+"뉴시스",
+"연합뉴스"
+],
+"updates": [
+{
+"title": "인천 영흥도 야산 화재 큰 불길 잡아…인명피해 없어(종합)",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261129004651065",
+"time": "2026-11-28T23:35:40+00:00",
+"stage": "종합"
+},
+{
+"title": "청주 자원순환시설서 불…인명피해 없어",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261129_0003887379",
+"time": "2026-11-28T23:38:19+00:00",
+"stage": "후속"
+}
+],
+"level": "URGENT",
+"latest": "청주 자원순환시설서 불…인명피해 없어",
+"tok": [
+"불길",
+"야산",
+"없어",
+"영흥",
+"인명피해",
+"인천",
+"자원순환시설서",
+"잡아",
+"청주",
+"화재"
 ]
 },
 {
@@ -1626,42 +1681,6 @@
 "작렬",
 "터졌다"
 ]
-},
-{
-"id": "NnYmVVc1JuZ19mOU8wNG8oc51739",
-"first": "2026-11-28T17:39:15+00:00",
-"last": "2026-11-28T17:39:15+00:00",
-"updated": "2026-11-28T17:40:04.050659+00:00",
-"headline": "경남도, 거제 남부관광단지 승인 고시...총사업비(민자) 4277억 원 투입",
-"cat": "기타",
-"regions": [
-"경남"
-],
-"sources": [
-"거제저널"
-],
-"updates": [
-{
-"title": "[속보] 경남도, 거제 남부관광단지 승인 고시...총사업비(민자) 4277억 원 투입",
-"source": "거제저널",
-"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIR05IYlk0RVd1dWpuYnFiSGk5NmpOVUpTS1cwM1dNb1FZZVRnZzhGVjduc2tvalo3UEdMakNFNGR2bmplU3lXNjlyLWhUaVFGQjZTaG1sak8zS0EwLVNXM004RnNnYmVVc1JuZ19mOU8wNG8?oc=5",
-"time": "2026-11-28T17:39:15+00:00",
-"stage": "얼럿"
-}
-],
-"level": "URGENT",
-"latest": "경남도, 거제 남부관광단지 승인 고시...총사업비(민자) 4277억 원 투입",
-"tok": [
-"4277억",
-"거제",
-"경남",
-"고시",
-"남부관광단지",
-"민자",
-"승인",
-"총사업비",
-"투입"
-]
 }
 ],
 "sns": {
@@ -1687,8 +1706,8 @@
 "spike": false
 },
 "폭발": {
-"n30": 4,
-"base": 0.3,
+"n30": 1,
+"base": 0.2,
 "spike": false
 },
 "붕괴": {
@@ -1702,7 +1721,7 @@
 "spike": false
 },
 "미사일": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -1713,11 +1732,11 @@
 },
 "지하철": {
 "n30": 3,
-"base": 1.0,
+"base": 0.9,
 "spike": false
 },
 "사고": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -1748,6 +1767,16 @@
 }
 },
 "posts": [
+{
+"text": "대구 본리동보광병원 척추센터 자주가거나 간호사얼굴아는사람 혹은 다사중 다사고 94년생 대구 매천시장 농수산 야채쪽으로 대양청과 일하고있거나 거래처 오래 한사람만 연락주세영 과일아니에요 야채에요 ^^ 모르면서 아는척xx #박제 #변녀 #변남 #대구 #달서구 #남구 #능욕 #네토",
+"handle": "dmqoirnq.bsky.social",
+"name": "..",
+"time": "2026-11-28T23:40:17.945Z",
+"likes": 1,
+"reposts": 0,
+"url": "https://bsky.app/profile/dmqoirnq.bsky.social/post/3n3futkfofs2g",
+"term": "사고"
+},
 {
 "platform": "YouTube",
 "text": "새벽 막차 지하철, 유리에만 보이는 승객… 돌아보면 아무도 없다 #Shorts",
@@ -1949,17 +1978,17 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.3,
+"지진": 0.27,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.24,
+"폭발": 0.22,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.87,
-"사고": 0.05,
+"지하철": 0.78,
+"사고": 0.15,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2271,9 +2300,9 @@
 "link": "https://www.24h.com.vn/bong-da/video-bong-da-real-madrid-alaves-kich-ban-kho-tin-tren-bernabeu-la-liga-c48a1814904.html"
 },
 {
-"title": "TRỰC TIẾPTrực tiếp Real Madrid vs Alaves: Hết hiệp 1, Alaves dẫn 1-0",
-"source": "شبكة تواصل الإخبارية",
-"link": "https://twaslnews1.twaslnews.com/8458070/"
+"title": "CANLI Real Madrid - Alaves: İkinci yarı başladı, Alaves 1-0 önde",
+"source": "Vietnam.vn",
+"link": "https://www.vietnam.vn/tr/truc-tieptruc-tiep-real-madrid-vs-alaves-hiep-2-bat-dau-alaves-dan-1-0"
 }
 ],
 "new": true
