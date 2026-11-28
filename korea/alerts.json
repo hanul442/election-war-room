@@ -1,7 +1,43 @@
 {
-"updated": "2026-11-28T23:01:11.525313+00:00",
+"updated": "2026-11-28T23:03:27.895868+00:00",
 "errors": [],
 "events": [
+{
+"id": "viewAKR202611290100000042259",
+"first": "2026-11-28T22:59:17+00:00",
+"last": "2026-11-28T22:59:17+00:00",
+"updated": "2026-11-28T23:03:27.895868+00:00",
+"headline": "휴일 아침 서울 대치동 아파트 화재…2명 심정지 이송",
+"cat": "재난",
+"regions": [
+"서울"
+],
+"sources": [
+"연합뉴스"
+],
+"updates": [
+{
+"title": "휴일 아침 서울 대치동 아파트 화재…2명 심정지 이송",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261129010000004",
+"time": "2026-11-28T22:59:17+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "휴일 아침 서울 대치동 아파트 화재…2명 심정지 이송",
+"tok": [
+"2명",
+"대치동",
+"서울",
+"심정지",
+"아침",
+"아파트",
+"이송",
+"화재",
+"휴일"
+]
+},
 {
 "id": "RoXzg5a3Z1a0VjQnBxbk4oc52253",
 "first": "2026-11-28T22:53:37+00:00",
@@ -1678,7 +1714,7 @@
 "terms": {
 "지진": {
 "n30": 2,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "화재": {
@@ -1697,8 +1733,8 @@
 "spike": false
 },
 "폭발": {
-"n30": 7,
-"base": 0.5,
+"n30": 5,
+"base": 0.6,
 "spike": true
 },
 "붕괴": {
@@ -1723,7 +1759,7 @@
 },
 "지하철": {
 "n30": 5,
-"base": 1.1,
+"base": 1.2,
 "spike": true
 },
 "사고": {
@@ -1992,30 +2028,30 @@
 "spikes": [
 {
 "term": "폭발",
-"n30": 7,
-"base": 0.5,
+"n30": 5,
+"base": 0.6,
 "spike": true,
-"since": "2026-11-28T23:01:11.525313+00:00"
+"since": "2026-11-28T23:03:27.895868+00:00"
 },
 {
 "term": "지하철",
 "n30": 5,
-"base": 1.1,
+"base": 1.2,
 "spike": true,
-"since": "2026-11-28T23:01:11.525313+00:00"
+"since": "2026-11-28T23:03:27.895868+00:00"
 }
 ],
 "baseline": {
-"지진": 0.45,
+"지진": 0.51,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.56,
+"폭발": 0.6,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 1.25,
+"지하철": 1.43,
 "사고": 0.05,
 "실종": 0.05,
 "단수": 0.05,
@@ -2210,6 +2246,24 @@
 },
 "trends": [
 {
+"term": "la liga",
+"traffic": "200+",
+"time": "2026-11-28T22:00:00+00:00",
+"news": [
+{
+"title": "Preview: Real Madrid vs Alaves - prediction, team news, lineups",
+"source": "Sports Mole",
+"link": "https://www.sportsmole.co.uk/football/real-madrid/race-for-the-la-liga-title/preview/real-madrid-vs-alaves-prediction-team-news-lineups_609921.html"
+},
+{
+"title": "Bellingham sent off as Real Madrid suffers costly loss in Spain, Man United jeered off in England",
+"source": "iNFOnews.ca",
+"link": "https://infonews.ca/news/7996486/bellingham-sent-off-as-real-madrid-suffers-costly-loss-in-spain-man-united-jeered-off-in-england/"
+}
+],
+"new": true
+},
+{
 "term": "реал мадрид – алавес",
 "traffic": "100+",
 "time": "2026-11-28T21:50:00+00:00",
@@ -2367,24 +2421,6 @@
 "title": "양치승 “빚 20억” 오열에 박미희 “난 사채·이자만 250억원” 충격 고백 (‘사당귀’)",
 "source": "매일경제",
 "link": "https://www.mk.co.kr/news/broadcasting-service/12215724"
-}
-],
-"new": true
-},
-{
-"term": "국민연금공단",
-"traffic": "500+",
-"time": "2026-11-28T21:00:00+00:00",
-"news": [
-{
-"title": "국민연금 적립금 석 달 만에 202조 '증발'...수익률 '반 토막'",
-"source": "YTN",
-"link": "https://www.ytn.co.kr/_ln/0103_202611280437508744"
-},
-{
-"title": "\"내 노후자금 어쩌나\" 국민연금 적립금 202조 증발…1866조→1664조(종합)",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261127_0003886800"
 }
 ],
 "new": true
