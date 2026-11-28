@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-28T17:51:05.713857+00:00",
+"updated": "2026-11-28T17:53:17.604121+00:00",
 "errors": [],
 "events": [
 {
@@ -854,7 +854,7 @@
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "화재": {
@@ -904,7 +904,7 @@
 },
 "사고": {
 "n30": 2,
-"base": 1.1,
+"base": 1.2,
 "spike": false
 },
 "실종": {
@@ -1178,11 +1178,11 @@
 "n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-11-28T17:51:05.713857+00:00"
+"since": "2026-11-28T17:53:17.604121+00:00"
 }
 ],
 "baseline": {
-"지진": 0.21,
+"지진": 0.29,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
@@ -1192,7 +1192,7 @@
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 1.23,
+"사고": 1.31,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -1413,6 +1413,60 @@
 },
 "trends": [
 {
+"term": "입스위치 대 애스턴 빌라",
+"traffic": "500+",
+"time": "2026-11-28T16:50:00+00:00",
+"news": [
+{
+"title": "Ipswich Town vs Aston Villa: Premier League preview, team news, stats & head-to-head",
+"source": "BBC",
+"link": "https://www.bbc.com/sport/football/live/cmy49k14lne9t"
+},
+{
+"title": "Premier League predictions & Jones Knows' best bets: Arsenal vs Manchester City and more!",
+"source": "Sky Sports",
+"link": "https://www.skysports.com/football/news/13616076/premier-league-predictions-and-jones-knows-best-bets-nottingham-forest-vs-chelsea-arsenal-vs-manchester-city-and-more"
+}
+],
+"new": true
+},
+{
+"term": "맨체스터 유나이티드 fc",
+"traffic": "100+",
+"time": "2026-11-28T16:50:00+00:00",
+"news": [
+{
+"title": "‘독점·1급 공신력’ 맨유 결국 발동했다! ‘캡틴’ 브루노 페르난데스 끝없는 이적설 속 ‘1년 계약 연장 옵션’...",
+"source": "스포츠경향",
+"link": "https://sports.khan.co.kr/article/202611280606003"
+},
+{
+"title": "'캡틴' 페르난데스, 맨유서 1년 더 뛴다...구단 연장 옵션 행사",
+"source": "이데일리",
+"link": "https://www.edaily.co.kr/News/Read?newsId=01571126645650312&mediaCodeNo=257"
+}
+],
+"new": true
+},
+{
+"term": "프리미어리그 경기",
+"traffic": "100+",
+"time": "2026-11-28T16:50:00+00:00",
+"news": [
+{
+"title": "세메뇨, 복귀 임박",
+"source": "Manchester City FC",
+"link": "https://kr.mancity.com/news/mens/enzo-maresca-arsenal-manchester-city-press-conference-injury-news-63931387"
+},
+{
+"title": "“우리는 아직 그 수준에 도달하지 못했다”…우승도 성에 차지 않는 아르테타, 맨시티의 ‘승점 100’ 기록에 도...",
+"source": "스포츠경향",
+"link": "https://sports.khan.co.kr/article/202611280937003"
+}
+],
+"new": true
+},
+{
 "term": "엘체 대 아틀레티코",
 "traffic": "2000+",
 "time": "2026-11-28T16:40:00+00:00",
@@ -1526,64 +1580,9 @@
 }
 ],
 "new": true
-},
-{
-"term": "쾰른 대 엘버스베르크",
-"traffic": "200+",
-"time": "2026-11-28T14:40:00+00:00",
-"news": [
-{
-"title": "Köln vs Elversberg: German Bundesliga stats & head-to-head",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/crwy47jywz75t"
-},
-{
-"title": "Koln vs Elversberg predictions and betting tips: Koln will edge a lively one",
-"source": "Squawka",
-"link": "https://www.squawka.com/en/news/previews/koln-vs-elversberg-predictions-betting-tips-28-11-26/"
-}
-],
-"new": true
-},
-{
-"term": "man utd đấu với brentford",
-"traffic": "500+",
-"time": "2026-11-28T14:30:00+00:00",
-"news": [
-{
-"title": "Man United 0-2 Brentford: Lacey suýt có siêu phẩm",
-"source": "yeuthethao.net.vn",
-"link": "https://yeuthethao.net.vn/man-united-0-2-brentford-lacey-suyt-co-sieu-pham-d904262.html"
-},
-{
-"title": "MU thảm bại 0-4 tại Old Trafford, nguy cơ xuống hạng hiện rõ",
-"source": "Báo Điện tử An ninh Thủ đô",
-"link": "https://anninhthudo.vn/mu-tham-bai-0-4-tai-old-trafford-nguy-co-xuong-hang-hien-ro-post677345.antd"
-}
-],
-"new": true
-},
-{
-"term": "แมนยู พบ เบรนต์ฟอร์ด",
-"traffic": "500+",
-"time": "2026-11-28T14:20:00+00:00",
-"news": [
-{
-"title": "แมนฯ ยูไนเต็ดยังฟอร์มห่วยไม่เลิก โดนเบรนต์ฟอร์ดบุกยิง 4 ตุงเกม พรีเมียร์ลีก | Khaosod",
-"source": "LINE TODAY",
-"link": "https://today.line.me/th/v3/article/QwkMq0e"
-},
-{
-"title": "ดูบอลสด แมนยู พบ เบรนท์ฟอร์ด ฟุตบอลพรีเมียร์ลีก อังกฤษ คืนนี้ เวลา 22.00 น.",
-"source": "Sanook",
-"link": "https://www.sanook.com/sport/1673990/"
-}
-],
-"new": true
 }
 ],
 "trendSeen": [
-"태국",
 "태안해양경찰서",
 "태양광 발전",
 "택시",
@@ -1681,6 +1680,7 @@
 "풍자",
 "프로게이머",
 "프로포폴",
+"프리미어리그 경기",
 "프리미어리그 순위",
 "프리지아",
 "플라비오 코볼리",
