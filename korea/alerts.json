@@ -1,7 +1,40 @@
 {
-"updated": "2026-11-28T16:25:17.024991+00:00",
+"updated": "2026-11-28T16:27:28.583158+00:00",
 "errors": [],
 "events": [
+{
+"id": "wNISX20261129_00038873231625",
+"first": "2026-11-28T16:25:42+00:00",
+"last": "2026-11-28T16:25:42+00:00",
+"updated": "2026-11-28T16:27:28.583158+00:00",
+"headline": "인천 십리포해수욕장 인근서 산불…대응1단계 발령",
+"cat": "재난",
+"regions": [
+"인천"
+],
+"sources": [
+"뉴시스"
+],
+"updates": [
+{
+"title": "인천 십리포해수욕장 인근서 산불…대응1단계 발령",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261129_0003887323",
+"time": "2026-11-28T16:25:42+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "인천 십리포해수욕장 인근서 산불…대응1단계 발령",
+"tok": [
+"대응1단계",
+"발령",
+"산불",
+"십리포해수욕장",
+"인근서",
+"인천"
+]
+},
 {
 "id": "W1DWXRxWGhFWE9EZVlfZwoc51552",
 "first": "2026-11-28T15:52:28+00:00",
@@ -1828,74 +1861,6 @@
 "철도노조",
 "투쟁"
 ]
-},
-{
-"id": "3dTFlZEFNRUQ3RUFXby1noc51027",
-"first": "2026-11-28T10:27:22+00:00",
-"last": "2026-11-28T10:27:22+00:00",
-"updated": "2026-11-28T11:03:01.045031+00:00",
-"headline": "경북 안동 오르막길서 트럭 정비하던 60대 운전자 차량에 깔려 숨져",
-"cat": "기타",
-"regions": [
-"경북"
-],
-"sources": [
-"SBS",
-"뉴시스",
-"부산일보",
-"연합뉴스"
-],
-"updates": [
-{
-"title": "안동 오르막길서 정비 중 트럭 미끄러져 60대 운전자 깔려 숨져",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261128043700053",
-"time": "2026-11-28T08:37:15+00:00",
-"stage": "후속"
-},
-{
-"title": "안동서 정비하던 덤프트럭 미끄러져 60대 운전자 심정지",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261128_0003887236",
-"time": "2026-11-28T09:37:56+00:00",
-"stage": "후속"
-},
-{
-"title": "오르막길서 트럭 정비하다…60대 운전자 깔려 사망",
-"source": "SBS",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868035&plink=RSSLINK&cooper=RSSREADER",
-"time": "2026-11-28T09:57:16+00:00",
-"stage": "후속"
-},
-{
-"title": "[속보] 경북 안동 오르막길서 트럭 정비하던 60대 운전자 차량에 깔려 숨져",
-"source": "부산일보",
-"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VaW11Q0VteUYtdHY0ZGZPRy0yM3gwQ3lTMjk4RXAwNU1jdWVmSkRHVE01QnNxMzBRekZHOEFHT1ZiRVk5SGFTNlFhTmRsNDZGLV9LdTJ6bF96TmpxWW02enZOYzR3dTFlZEFNRUQ3RUFXby1n?oc=5",
-"time": "2026-11-28T10:27:22+00:00",
-"stage": "얼럿"
-}
-],
-"level": "BULLETIN",
-"latest": "경북 안동 오르막길서 트럭 정비하던 60대 운전자 차량에 깔려 숨져",
-"tok": [
-"60대",
-"경북",
-"깔려",
-"덤프트럭",
-"미끄러져",
-"사망",
-"숨져",
-"심정지",
-"안동",
-"안동서",
-"오르막길서",
-"운전자",
-"정비",
-"정비하다",
-"정비하던",
-"차량",
-"트럭"
-]
 }
 ],
 "sns": {
@@ -1922,7 +1887,7 @@
 },
 "폭발": {
 "n30": 4,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "붕괴": {
@@ -1941,7 +1906,7 @@
 "spike": false
 },
 "속보": {
-"n30": 9,
+"n30": 8,
 "base": 0.1,
 "spike": true
 },
@@ -1952,7 +1917,7 @@
 },
 "사고": {
 "n30": 2,
-"base": 1.3,
+"base": 1.4,
 "spike": false
 },
 "실종": {
@@ -2213,24 +2178,24 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 9,
+"n30": 8,
 "base": 0.1,
 "spike": true,
-"since": "2026-11-28T16:25:17.024991+00:00"
+"since": "2026-11-28T16:27:28.583158+00:00"
 }
 ],
 "baseline": {
-"지진": 0.13,
+"지진": 0.12,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.41,
-"붕괴": 0.2,
+"폭발": 0.37,
+"붕괴": 0.18,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 1.38,
+"사고": 1.44,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2468,9 +2433,9 @@
 "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1021769"
 },
 {
-"title": "맨유도 이제는 포기하나! 어느덧 29세…'주급 6억' 래시포드 \"매각 가능성 열어둬\"",
-"source": "스포탈코리아",
-"link": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553738459"
+"title": "'드디어 선발 기회 잡았는데' 맨체스터 유나이티드 640억 공격수 끝내 방출 고려!…\"대체자 구하면 떠날 가능성 있다\"",
+"source": "마이데일리",
+"link": "https://www.mydaily.co.kr/page/view/2026112817124678631"
 }
 ],
 "new": true
@@ -2553,14 +2518,14 @@
 "time": "2026-11-28T14:20:00+00:00",
 "news": [
 {
-"title": "ถ่ายทอดสด MU vs Brentford 0-0 (ครึ่งแรก): พลาด!!! MU รอดพ้นจากความพ่ายแพ้ไปได้อย่างหวุดหวิด",
-"source": "Vietnam.vn",
-"link": "https://www.vietnam.vn/th/truc-tiep-mu-vs-brentford-0-0-h1-khong-vao-mu-thoat-thua"
-},
-{
 "title": "LIVE ดูบอลสด แมนยู พบ เบรนท์ฟอร์ด บอลวันนี้ (28 พ.ย. 69) 22.00 น. พรีเมียร์ลีก 2026-27",
 "source": "thairath.co.th",
 "link": "https://www.thairath.co.th/sport/eurofootball/premierleague/2973516"
+},
+{
+"title": "ถ่ายทอดสด MU vs Brentford 0-0 (ครึ่งแรก): พลาด!!! MU รอดพ้นจากความพ่ายแพ้ไปได้อย่างหวุดหวิด",
+"source": "Vietnam.vn",
+"link": "https://www.vietnam.vn/th/truc-tiep-mu-vs-brentford-0-0-h1-khong-vao-mu-thoat-thua"
 }
 ],
 "new": true
