@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-28T18:23:58.342426+00:00",
+"updated": "2026-11-28T18:26:09.477446+00:00",
 "errors": [],
 "events": [
 {
@@ -712,52 +712,13 @@
 "체류비",
 "추수감사절"
 ]
-},
-{
-"id": "wNISX20261128_00038872951224",
-"first": "2026-11-28T12:24:25+00:00",
-"last": "2026-11-28T12:24:25+00:00",
-"updated": "2026-11-28T12:28:28.307171+00:00",
-"headline": "강풍 몰아친 제주, 판넬에 깔려 1명 병원 이송…하늘길 68편 결항(종합2보)",
-"cat": "재난",
-"regions": [
-"제주"
-],
-"sources": [
-"뉴시스"
-],
-"updates": [
-{
-"title": "강풍 몰아친 제주, 판넬에 깔려 1명 병원 이송…하늘길 68편 결항(종합2보)",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261128_0003887295",
-"time": "2026-11-28T12:24:25+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "강풍 몰아친 제주, 판넬에 깔려 1명 병원 이송…하늘길 68편 결항(종합2보)",
-"tok": [
-"1명",
-"68편",
-"강풍",
-"결항",
-"깔려",
-"몰아친",
-"병원",
-"이송",
-"제주",
-"종합2보",
-"판넬",
-"하늘길"
-]
 }
 ],
 "sns": {
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "화재": {
@@ -776,7 +737,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 8,
+"n30": 6,
 "base": 0.5,
 "spike": true
 },
@@ -801,13 +762,13 @@
 "spike": false
 },
 "지하철": {
-"n30": 3,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
 "사고": {
 "n30": 2,
-"base": 1.5,
+"base": 1.6,
 "spike": false
 },
 "실종": {
@@ -1079,24 +1040,24 @@
 "spikes": [
 {
 "term": "폭발",
-"n30": 8,
+"n30": 6,
 "base": 0.5,
 "spike": true,
-"since": "2026-11-28T18:23:58.342426+00:00"
+"since": "2026-11-28T18:26:09.477446+00:00"
 }
 ],
 "baseline": {
-"지진": 0.5,
+"지진": 0.55,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.51,
+"폭발": 0.56,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 1.55,
+"사고": 1.59,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -1380,6 +1341,24 @@
 "new": true
 },
 {
+"term": "분데스리가",
+"traffic": "1000+",
+"time": "2026-11-28T16:20:00+00:00",
+"news": [
+{
+"title": "'참사 참사 대참사!' 황희찬 교체 투입 샬케, 파더보른 원정서 무려 1-8 초대형 패배...리그 강등권 16위 - 머니투데이",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/sports/2026/11/29/202611290129770655O"
+},
+{
+"title": "'참사 참사 대참사!' 황희찬 교체 투입 샬케, 파더보른 원정서 무려 1-8 초대형 패배...리그 강등권 16위",
+"source": "조선일보",
+"link": "https://www.chosun.com/sports/world-football/2026/11/29/GM4WMYZSMYZTOZJSGQ2DKYLGMI/"
+}
+],
+"new": true
+},
+{
 "term": "비정규직",
 "traffic": "100+",
 "time": "2026-11-28T15:40:00+00:00",
@@ -1454,24 +1433,6 @@
 "title": "Walmart Black Friday shoppers are rushing to get massive 85-inch QLED TV under $500",
 "source": "Cleveland.com",
 "link": "https://www.cleveland.com/shopping/2026/11/walmart-shoppers-are-rushing-to-get-massive-85-inch-qled-tv-under-500-for-black-friday.html"
-}
-],
-"new": true
-},
-{
-"term": "쾰른 대 엘버스베르크",
-"traffic": "200+",
-"time": "2026-11-28T14:40:00+00:00",
-"news": [
-{
-"title": "Köln vs Elversberg: German Bundesliga stats & head-to-head",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/crwy47jywz75t"
-},
-{
-"title": "Koln vs Elversberg predictions and betting tips: Koln will edge a lively one",
-"source": "Squawka",
-"link": "https://www.squawka.com/en/news/previews/koln-vs-elversberg-predictions-betting-tips-28-11-26/"
 }
 ],
 "new": true
