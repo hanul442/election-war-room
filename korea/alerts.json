@@ -1,7 +1,42 @@
 {
-"updated": "2026-11-28T19:12:25.139336+00:00",
+"updated": "2026-11-28T19:14:37.749736+00:00",
 "errors": [],
 "events": [
+{
+"id": "viewAKR202611290034000531910",
+"first": "2026-11-28T19:10:04+00:00",
+"last": "2026-11-28T19:10:04+00:00",
+"updated": "2026-11-28T19:14:37.749736+00:00",
+"headline": "경북 경주 양남면서 산불 발생…대응 1단계 발령",
+"cat": "재난",
+"regions": [
+"경북"
+],
+"sources": [
+"연합뉴스"
+],
+"updates": [
+{
+"title": "경북 경주 양남면서 산불 발생…대응 1단계 발령",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261129003400053",
+"time": "2026-11-28T19:10:04+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "경북 경주 양남면서 산불 발생…대응 1단계 발령",
+"tok": [
+"1단계",
+"경북",
+"경주",
+"대응",
+"발령",
+"발생",
+"산불",
+"양남면서"
+]
+},
 {
 "id": "YMk41T2V1OXd3Z1RjSVd3oc51752",
 "first": "2026-11-28T17:52:29+00:00",
@@ -685,7 +720,7 @@
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "화재": {
@@ -709,8 +744,8 @@
 "spike": false
 },
 "붕괴": {
-"n30": 1,
-"base": 0.7,
+"n30": 0,
+"base": 0.6,
 "spike": false
 },
 "대피": {
@@ -734,7 +769,7 @@
 "spike": false
 },
 "사고": {
-"n30": 2,
+"n30": 1,
 "base": 1.8,
 "spike": false
 },
@@ -783,16 +818,6 @@
 "time": "2026-11-28T18:45:09Z",
 "term": "지진",
 "url": "https://www.youtube.com/watch?v=qh2wQ3MAXIo"
-},
-{
-"text": "뭐 별로 닫을 정도의 큰 사고는 아니었어요",
-"handle": "dapoiskanataya.bsky.social",
-"name": "one ever",
-"time": "2026-11-28T18:44:09.742Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/dapoiskanataya.bsky.social/post/3n3febxo5es2b",
-"term": "사고"
 },
 {
 "platform": "YouTube",
@@ -995,17 +1020,17 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.68,
+"지진": 0.61,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.16,
-"붕괴": 0.62,
+"폭발": 0.14,
+"붕괴": 0.56,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.45,
-"사고": 1.82,
+"지하철": 0.41,
+"사고": 1.74,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -1316,24 +1341,6 @@
 "new": true
 },
 {
-"term": "분데스리가",
-"traffic": "1000+",
-"time": "2026-11-28T16:20:00+00:00",
-"news": [
-{
-"title": "'참사 참사 대참사!' 황희찬 교체 투입 샬케, 파더보른 원정서 무려 1-8 초대형 패배...리그 강등권 16위 - 머니투데이",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/sports/2026/11/29/202611290129770655O"
-},
-{
-"title": "'참사 참사 대참사!' 황희찬 교체 투입 샬케, 파더보른 원정서 무려 1-8 초대형 패배...리그 강등권 16위",
-"source": "조선일보",
-"link": "https://www.chosun.com/sports/world-football/2026/11/29/GM4WMYZSMYZTOZJSGQ2DKYLGMI/"
-}
-],
-"new": true
-},
-{
 "term": "비정규직",
 "traffic": "100+",
 "time": "2026-11-28T15:40:00+00:00",
@@ -1390,6 +1397,24 @@
 "title": "Walmart Black Friday shoppers are rushing to get massive 85-inch QLED TV under $500",
 "source": "Cleveland.com",
 "link": "https://www.cleveland.com/shopping/2026/11/walmart-shoppers-are-rushing-to-get-massive-85-inch-qled-tv-under-500-for-black-friday.html"
+}
+],
+"new": true
+},
+{
+"term": "쾰른 대 엘버스베르크",
+"traffic": "500+",
+"time": "2026-11-28T14:40:00+00:00",
+"news": [
+{
+"title": "Licensable picture: VfB Stuttgart vs. Eintracht Frankfurt",
+"source": "Reuters Connect",
+"link": "https://www.reutersconnect.com/item/vfb-stuttgart-vs-eintracht-frankfurt/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX0RQQUFQSVMyNjExMjhYOTlYNDE5Mjgz"
+},
+{
+"title": "German President Steinmeier arrives in Kenya for talks with Ruto",
+"source": "Daily Nation",
+"link": "https://nation.africa/kenya/news/german-president-steinmeier-arrives-in-kenya-for-talks-with-ruto-5683630"
 }
 ],
 "new": true
