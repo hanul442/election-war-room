@@ -1,7 +1,45 @@
 {
-"updated": "2026-11-28T19:57:02.311429+00:00",
+"updated": "2026-11-28T19:59:17.992113+00:00",
 "errors": [],
 "events": [
+{
+"id": "FZV1V6SmY4U1RyYmxhZXYoc51954",
+"first": "2026-11-28T19:54:45+00:00",
+"last": "2026-11-28T19:54:45+00:00",
+"updated": "2026-11-28T19:59:17.992113+00:00",
+"headline": "[속보3] 오전11시 41분, LA 맨해튼비치 해상 규모 4.6 강한 여진…두 시간 넘게 지진 잇따라",
+"cat": "재난",
+"regions": [],
+"sources": [
+"라디오코리아"
+],
+"updates": [
+{
+"title": "[속보3] 오전11시 41분, LA 맨해튼비치 해상 규모 4.6 강한 여진…두 시간 넘게 지진 잇따라",
+"source": "라디오코리아",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nWk5BTWxCQ3BHMkxsZGF0NnJNSnUxcmNvOVgtRXF5c1FTWFo1MWN2OGxlQ3FiQm8wakwtWnpDNWZzWmxQdTBBRHJwNkY1dGlSLUpVNkFZV1V6SmY4U1RyYmxhZXY?oc=5",
+"time": "2026-11-28T19:54:45+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "[속보3] 오전11시 41분, LA 맨해튼비치 해상 규모 4.6 강한 여진…두 시간 넘게 지진 잇따라",
+"tok": [
+"41분",
+"LA",
+"강한",
+"규모",
+"넘게",
+"맨해튼비치",
+"속보3",
+"시간",
+"여진",
+"오전11시",
+"잇따라",
+"지진",
+"해상"
+]
+},
 {
 "id": "FBnVXVMTXVvZDVFS00zeQoc51937",
 "first": "2026-11-28T19:37:00+00:00",
@@ -163,7 +201,7 @@
 "id": "wNISX20261129_00038873231625",
 "first": "2026-11-28T16:25:42+00:00",
 "last": "2026-11-28T19:18:49+00:00",
-"updated": "2026-11-28T19:21:13.063923+00:00",
+"updated": "2026-11-28T19:59:17.992113+00:00",
 "headline": "인천 십리포해수욕장 인근서 산불…대응1단계 발령",
 "cat": "재난",
 "regions": [
@@ -171,7 +209,8 @@
 ],
 "sources": [
 "SBS",
-"뉴시스"
+"뉴시스",
+"연합뉴스TV"
 ],
 "updates": [
 {
@@ -180,6 +219,13 @@
 "link": "https://www.newsis.com/view/NISX20261129_0003887323",
 "time": "2026-11-28T16:25:42+00:00",
 "stage": "1보"
+},
+{
+"title": "인천 십리포해수욕장 인근서 산불…대응1단계",
+"source": "연합뉴스TV",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83eTJWcFIzdDNjS1NqVTVVUFNRZE1nVXdRY3JZck5JMlFzdG1XcjVBeDBWTkt6UzNIR1prcmR1WkFNMjJjb2pRd0pKejd2OXpLbkM2LVFzSkFEY3hmbTUyN2wwcGc5QlU?oc=5",
+"time": "2026-11-28T17:58:00+00:00",
+"stage": "후속"
 },
 {
 "title": "인천 십리포해수욕장 인근 산불…대응 1단계 발령",
@@ -761,7 +807,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -781,9 +827,9 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 0,
@@ -792,7 +838,7 @@
 },
 "사고": {
 "n30": 1,
-"base": 0.8,
+"base": 0.9,
 "spike": false
 },
 "실종": {
@@ -1022,27 +1068,19 @@
 "url": "https://www.youtube.com/watch?v=uqfDd7Osaoc"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-11-28T19:57:02.311429+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.09,
+"지진": 0.08,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.08,
+"붕괴": 0.07,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 0.86,
+"사고": 0.87,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
