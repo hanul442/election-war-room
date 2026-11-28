@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-28T16:31:54.273768+00:00",
+"updated": "2026-11-28T16:34:05.740353+00:00",
 "errors": [],
 "events": [
 {
@@ -1753,13 +1753,13 @@
 "spike": false
 },
 "폭발": {
-"n30": 2,
+"n30": 1,
 "base": 0.3,
 "spike": false
 },
 "붕괴": {
 "n30": 1,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "대피": {
@@ -1773,18 +1773,18 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 3,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "사고": {
 "n30": 3,
-"base": 1.6,
+"base": 1.7,
 "spike": false
 },
 "실종": {
@@ -2052,27 +2052,19 @@
 "url": "https://www.youtube.com/watch?v=YaF0m8VUmWM"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-11-28T16:31:54.273768+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.1,
+"지진": 0.09,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.3,
-"붕괴": 0.14,
+"폭발": 0.27,
+"붕괴": 0.13,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 1.74,
+"사고": 1.87,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2377,14 +2369,14 @@
 "time": "2026-11-28T14:30:00+00:00",
 "news": [
 {
-"title": "Man United 0-2 Brentford: Cú đúp cho Wilson",
-"source": "yeuthethao.net.vn",
-"link": "https://yeuthethao.net.vn/man-united-0-2-brentford-cu-dup-cho-wilson-d904262.html"
+"title": "Previa del partido Manchester United vs. Brentford: Un punto clave en la lucha por el título.",
+"source": "شبكة تواصل الإخبارية",
+"link": "https://twaslnews1.twaslnews.com/8431900/"
 },
 {
-"title": "مانچسٹر یونائیٹڈ بمقابلہ برینٹ فورڈ پیش نظارہ: ٹاپ ریس میں ایک گرم مقام",
-"source": "Vietnam.vn",
-"link": "https://www.vietnam.vn/ur/nhan-dinh-manchester-united-vs-brentford-diem-nong-cuoc-dua-top-dau"
+"title": "Bruno Fernandes vượt qua cơn ốm để đá chính cho Man United",
+"source": "Bongda24h",
+"link": "https://bongda24h.vn/bong-da-anh/bruno-fernandes-vuot-qua-con-om-de-da-chinh-cho-man-united-172-465943.html"
 }
 ],
 "new": true
@@ -2408,44 +2400,44 @@
 "new": true
 },
 {
-"term": "웨스트 햄 대 스토크 시티",
-"traffic": "500+",
-"time": "2026-11-28T14:20:00+00:00",
-"news": [
-{
-"title": "West Ham: Why Scott Parker is struggling to halt the slide after inheriting a host of problems",
-"source": "Sky Sports",
-"link": "https://www.skysports.com/football/news/13616425/why-scott-parker-has-been-unable-to-halt-west-ham-s-slide-in-the-early-weeks-of-his-tenure-after-inheriting-significant-problems"
-},
-{
-"title": "West Ham fan's view: Hammers must undo mistakes to be successful",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/articles/c6zxvy970eq5o"
-}
-],
-"new": true
-},
-{
 "term": "파이낸셜뉴스",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-11-28T14:20:00+00:00",
 "news": [],
 "new": false
 },
 {
+"term": "웨스트 햄 대 스토크 시티",
+"traffic": "500+",
+"time": "2026-11-28T14:20:00+00:00",
+"news": [
+{
+"title": "Championship: Build-up to 11 games starting with Blackburn v Charlton, Lincoln v Wolves & Preston v Norwich",
+"source": "BBC",
+"link": "https://www.bbc.com/sport/football/live/cmwydqw5vl0gt"
+},
+{
+"title": "Championship: Build-up to 11 games starting with Blackburn v Charlton, Lincoln v Wolves & Preston v Norwich",
+"source": "BBC",
+"link": "https://www.bbc.co.uk/sport/football/live/cmwydqw5vl0gt"
+}
+],
+"new": true
+},
+{
 "term": "리즈 유나이티드 대 코번트리",
-"traffic": "2000+",
+"traffic": "1000+",
 "time": "2026-11-28T14:10:00+00:00",
 "news": [
 {
-"title": "Pochettino faces injury concerns ahead of Manchester United home debut",
-"source": "Chosunbiz",
-"link": "https://biz.chosun.com/en/en-sports/2026/11/28/5WCMDMNS5JAVHBCUH5XCCKTU7A/"
+"title": "Leeds United vs Coventry City: Premier League preview, team news, stats & head-to-head",
+"source": "BBC",
+"link": "https://www.bbc.com/sport/football/live/c6dx1kdx25dnt"
 },
 {
-"title": "Premier League: Brentford two up at Man Utd, Leeds lead Coventry",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/cmz9823qpznet"
+"title": "Premier League live: score, updates and analysis",
+"source": "The Times",
+"link": "https://www.thetimes.com/sport/football/article/premier-league-live-score-analysis-commentary-manchester-united-leeds-aston-villa-latest-news-9vtdgm27v"
 }
 ],
 "new": true
