@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-28T17:53:17.604121+00:00",
+"updated": "2026-11-28T17:55:29.246987+00:00",
 "errors": [],
 "events": [
 {
@@ -854,7 +854,7 @@
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.2,
+"base": 0.3,
 "spike": false
 },
 "화재": {
@@ -873,9 +873,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 6,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 0,
@@ -898,13 +898,13 @@
 "spike": false
 },
 "지하철": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "사고": {
 "n30": 2,
-"base": 1.2,
+"base": 1.3,
 "spike": false
 },
 "실종": {
@@ -1172,17 +1172,9 @@
 "url": "https://www.youtube.com/watch?v=dtabtjFHRU0"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 6,
-"base": 0.1,
-"spike": true,
-"since": "2026-11-28T17:53:17.604121+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.29,
+"지진": 0.36,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
@@ -1192,7 +1184,7 @@
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 1.31,
+"사고": 1.38,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -1418,32 +1410,14 @@
 "time": "2026-11-28T16:50:00+00:00",
 "news": [
 {
-"title": "Ipswich Town vs Aston Villa: Premier League preview, team news, stats & head-to-head",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/cmy49k14lne9t"
+"title": "Ipswich Town v Aston Villa: Premier League – live",
+"source": "The Guardian",
+"link": "https://www.theguardian.com/football/live/2026/nov/28/ipswich-town-v-aston-villa-premier-league-live"
 },
 {
 "title": "Premier League predictions & Jones Knows' best bets: Arsenal vs Manchester City and more!",
 "source": "Sky Sports",
 "link": "https://www.skysports.com/football/news/13616076/premier-league-predictions-and-jones-knows-best-bets-nottingham-forest-vs-chelsea-arsenal-vs-manchester-city-and-more"
-}
-],
-"new": true
-},
-{
-"term": "맨체스터 유나이티드 fc",
-"traffic": "100+",
-"time": "2026-11-28T16:50:00+00:00",
-"news": [
-{
-"title": "‘독점·1급 공신력’ 맨유 결국 발동했다! ‘캡틴’ 브루노 페르난데스 끝없는 이적설 속 ‘1년 계약 연장 옵션’...",
-"source": "스포츠경향",
-"link": "https://sports.khan.co.kr/article/202611280606003"
-},
-{
-"title": "'캡틴' 페르난데스, 맨유서 1년 더 뛴다...구단 연장 옵션 행사",
-"source": "이데일리",
-"link": "https://www.edaily.co.kr/News/Read?newsId=01571126645650312&mediaCodeNo=257"
 }
 ],
 "new": true
@@ -1464,11 +1438,29 @@
 "link": "https://sports.khan.co.kr/article/202611280937003"
 }
 ],
+"new": false
+},
+{
+"term": "맨체스터 유나이티드 fc",
+"traffic": "100+",
+"time": "2026-11-28T16:50:00+00:00",
+"news": [
+{
+"title": "‘독점·1급 공신력’ 맨유 결국 발동했다! ‘캡틴’ 브루노 페르난데스 끝없는 이적설 속 ‘1년 계약 연장 옵션’...",
+"source": "스포츠경향",
+"link": "https://sports.khan.co.kr/article/202611280606003"
+},
+{
+"title": "'캡틴' 페르난데스, 맨유서 1년 더 뛴다...구단 연장 옵션 행사",
+"source": "이데일리",
+"link": "https://www.edaily.co.kr/News/Read?newsId=01571126645650312&mediaCodeNo=257"
+}
+],
 "new": true
 },
 {
 "term": "엘체 대 아틀레티코",
-"traffic": "2000+",
+"traffic": "5000+",
 "time": "2026-11-28T16:40:00+00:00",
 "news": [
 {
@@ -1480,24 +1472,6 @@
 "title": "'27위 추락' 아틀레티코 구할 이강인 출격! 시메오네 선택받았다...비킹전 선발, UCL 시즌 첫 골 정조준 - 머니투데이",
 "source": "머니투데이",
 "link": "https://www.mt.co.kr/sports/2026/11/26/202611260446778645O"
-}
-],
-"new": true
-},
-{
-"term": "manchester united",
-"traffic": "100+",
-"time": "2026-11-28T16:20:00+00:00",
-"news": [
-{
-"title": "Match Summary",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/cmz9823qpznet"
-},
-{
-"title": "Premier League: Ipswich host Villa after Brentford thrash Man Utd and Leeds beat Coventry",
-"source": "Yahoo Sports",
-"link": "https://sports.yahoo.com/soccer/articles/premier-league-ipswich-host-villa-165902202.html"
 }
 ],
 "new": true
@@ -1516,24 +1490,6 @@
 "title": "\"급식 멈췄다\" 학교비정규직 하루 총파업...교육부, 비상 대응",
 "source": "YTN",
 "link": "https://www.ytn.co.kr/_cs/_ln_0103_202611272217501967_005.html"
-}
-],
-"new": true
-},
-{
-"term": "hamburg vs bayern",
-"traffic": "100+",
-"time": "2026-11-28T15:30:00+00:00",
-"news": [
-{
-"title": "Licensable picture: SC Paderborn 07 vs. FC Schalke 04",
-"source": "Reuters Connect",
-"link": "https://www.reutersconnect.com/item/sc-paderborn-07-vs-fc-schalke-04/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX0RQQUFQSVMyNjExMjhYOTlYNDE4MzUy"
-},
-{
-"title": "German President Steinmeier arrives in Kenya for talks with Ruto",
-"source": "Daily Nation",
-"link": "https://nation.africa/kenya/news/german-president-steinmeier-arrives-in-kenya-for-talks-with-ruto-5683630"
 }
 ],
 "new": true
@@ -1577,6 +1533,42 @@
 "title": "Walmart Black Friday shoppers are rushing to get massive 85-inch QLED TV under $500",
 "source": "Cleveland.com",
 "link": "https://www.cleveland.com/shopping/2026/11/walmart-shoppers-are-rushing-to-get-massive-85-inch-qled-tv-under-500-for-black-friday.html"
+}
+],
+"new": true
+},
+{
+"term": "쾰른 대 엘버스베르크",
+"traffic": "200+",
+"time": "2026-11-28T14:40:00+00:00",
+"news": [
+{
+"title": "Licensable picture: SC Paderborn 07 vs. FC Schalke 04",
+"source": "Reuters Connect",
+"link": "https://www.reutersconnect.com/item/sc-paderborn-07-vs-fc-schalke-04/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX0RQQUFQSVMyNjExMjhYOTlYNDE4MzUy"
+},
+{
+"title": "German President Steinmeier arrives in Kenya for talks with Ruto",
+"source": "Daily Nation",
+"link": "https://nation.africa/kenya/news/german-president-steinmeier-arrives-in-kenya-for-talks-with-ruto-5683630"
+}
+],
+"new": true
+},
+{
+"term": "man utd đấu với brentford",
+"traffic": "500+",
+"time": "2026-11-28T14:30:00+00:00",
+"news": [
+{
+"title": "Man United 0-2 Brentford: Lacey suýt có siêu phẩm",
+"source": "yeuthethao.net.vn",
+"link": "https://yeuthethao.net.vn/man-united-0-2-brentford-lacey-suyt-co-sieu-pham-d904262.html"
+},
+{
+"title": "MU thảm bại 0-4 tại Old Trafford, nguy cơ xuống hạng hiện rõ",
+"source": "Báo Điện tử An ninh Thủ đô",
+"link": "https://anninhthudo.vn/mu-tham-bai-0-4-tai-old-trafford-nguy-co-xuong-hang-hien-ro-post677345.antd"
 }
 ],
 "new": true
