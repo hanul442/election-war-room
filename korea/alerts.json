@@ -1,7 +1,49 @@
 {
-"updated": "2026-11-29T12:02:34.021711+00:00",
+"updated": "2026-11-29T12:04:51.139808+00:00",
 "errors": [],
 "events": [
+{
+"id": "VOSWd2UEdKbUJ1ellIdGsoc51145",
+"first": "2026-11-29T11:45:00+00:00",
+"last": "2026-11-29T12:01:39+00:00",
+"updated": "2026-11-29T12:04:51.139808+00:00",
+"headline": "[날씨] 이번 주 때아닌 초봄 날씨…동해안 건조특보",
+"cat": "재난",
+"regions": [
+"서울"
+],
+"sources": [
+"SBS",
+"연합뉴스TV"
+],
+"updates": [
+{
+"title": "[날씨] 이번 주 때아닌 초봄 날씨…동해안 건조특보",
+"source": "연합뉴스TV",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKU2Vxc253UW11cEN0d0dRSHRMeGljZTUtSWdzQVhGVlpUY2ZGQlRWME83c0ZWTXRZZUpBWVZEX19CblE5RzBMLUdMaVphcGJXclF0S1UzODVOSWd2UEdKbUJ1ellIdGs?oc=5",
+"time": "2026-11-29T11:45:00+00:00",
+"stage": "1보"
+},
+{
+"title": "[날씨] 내일 서울 낮 16도…동해안 건조특보 확대",
+"source": "SBS",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868876&plink=RSSLINK&cooper=RSSREADER",
+"time": "2026-11-29T12:01:39+00:00",
+"stage": "후속"
+}
+],
+"level": "ALERT",
+"latest": "[날씨] 내일 서울 낮 16도…동해안 건조특보 확대",
+"tok": [
+"건조특보",
+"날씨",
+"동해안",
+"때아닌",
+"서울",
+"초봄",
+"확대"
+]
+},
 {
 "id": "hrSkN6UmVxOHU3Q2hFOWMoc51155",
 "first": "2026-11-29T11:55:00+00:00",
@@ -811,36 +853,6 @@
 "시군",
 "재건",
 "피해"
-]
-},
-{
-"id": "VOSWd2UEdKbUJ1ellIdGsoc51145",
-"first": "2026-11-29T11:45:00+00:00",
-"last": "2026-11-29T11:45:00+00:00",
-"updated": "2026-11-29T11:51:21.321485+00:00",
-"headline": "[날씨] 이번 주 때아닌 초봄 날씨…동해안 건조특보",
-"cat": "재난",
-"regions": [],
-"sources": [
-"연합뉴스TV"
-],
-"updates": [
-{
-"title": "[날씨] 이번 주 때아닌 초봄 날씨…동해안 건조특보",
-"source": "연합뉴스TV",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKU2Vxc253UW11cEN0d0dRSHRMeGljZTUtSWdzQVhGVlpUY2ZGQlRWME83c0ZWTXRZZUpBWVZEX19CblE5RzBMLUdMaVphcGJXclF0S1UzODVOSWd2UEdKbUJ1ellIdGs?oc=5",
-"time": "2026-11-29T11:45:00+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "[날씨] 이번 주 때아닌 초봄 날씨…동해안 건조특보",
-"tok": [
-"건조특보",
-"날씨",
-"동해안",
-"때아닌",
-"초봄"
 ]
 },
 {
@@ -3621,7 +3633,7 @@
 },
 "정전": {
 "n30": 3,
-"base": 0.2,
+"base": 0.3,
 "spike": false
 },
 "폭발": {
@@ -3641,7 +3653,7 @@
 },
 "미사일": {
 "n30": 0,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "속보": {
@@ -3651,12 +3663,12 @@
 },
 "지하철": {
 "n30": 5,
-"base": 1.0,
+"base": 0.9,
 "spike": true
 },
 "사고": {
 "n30": 7,
-"base": 4.5,
+"base": 4.7,
 "spike": false
 },
 "실종": {
@@ -3844,7 +3856,7 @@
 "handle": "vetinari.bsky.social",
 "name": "작두타는여인",
 "time": "2026-11-29T11:57:07.341Z",
-"likes": 0,
+"likes": 1,
 "reposts": 0,
 "url": "https://bsky.app/profile/vetinari.bsky.social/post/3n3h5yzmoh22n",
 "term": "정전"
@@ -3943,32 +3955,32 @@
 "n30": 7,
 "base": 0.3,
 "spike": true,
-"since": "2026-11-29T12:02:34.021711+00:00"
+"since": "2026-11-29T12:04:51.139808+00:00"
 },
 {
 "term": "지하철",
 "n30": 5,
-"base": 1.0,
+"base": 0.9,
 "spike": true,
-"since": "2026-11-29T12:02:34.021711+00:00"
+"since": "2026-11-29T12:04:51.139808+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.32,
-"폭발": 0.27,
+"정전": 0.39,
+"폭발": 0.24,
 "붕괴": 0.05,
 "대피": 0.05,
-"미사일": 0.33,
-"속보": 0.74,
-"지하철": 0.86,
-"사고": 4.73,
-"실종": 0.9,
+"미사일": 0.3,
+"속보": 0.77,
+"지하철": 0.77,
+"사고": 4.96,
+"실종": 0.91,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.51,
+"먹통": 0.56,
 "산불": 0.05
 },
 "errors": [],
@@ -4158,26 +4170,44 @@
 },
 "trends": [
 {
+"term": "에버턴 대 리버풀",
+"traffic": "5000+",
+"time": "2026-11-29T11:00:00+00:00",
+"news": [
+{
+"title": "에버턴 대 리버풀의 프리미어 리그 12라운드 축구 경기 생중계",
+"source": "Vietnam.vn",
+"link": "https://www.vietnam.vn/ko/truc-tiep-bong-da-everton-vs-liverpool-vong-12-ngoai-hang-anh"
+},
+{
+"title": "3연승 달리던 리버풀, 하필 더비 앞두고 부상 악재… 각포 결장 확정, 흐라벤베르흐·무뇨스도 출전 불투명",
+"source": "베스트일레븐",
+"link": "https://www.besteleven.com/news/articleView.html?idxno=314410"
+}
+],
+"new": true
+},
+{
 "term": "종합 부동산 세",
-"traffic": "2000+",
+"traffic": "1000+",
 "time": "2026-11-29T10:50:00+00:00",
 "news": [
 {
-"title": "\"집값 내가 올렸냐?\"…3700만원 찍힌 고지서에 '부글부글' [김익환의 부처 핸즈업]",
-"source": "한국경제",
-"link": "https://www.hankyung.com/article/202611296957i"
+"title": "원베일리 84㎡ 보유세 4544만원?…공시가 올해만큼 오르면 벌어질 일",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/realestate/12220907"
 },
 {
-"title": "다주택자 매도 '골든타임' 온다…\"내년 양도세 부담 최저\" 매물 쏟아지나 - 머니투데이",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/estate/2026/11/29/2026112409502863060"
+"title": "집값 뛰는 경기 남부, 내년 종부세 부담 우려…서울은 최대 2배 추산",
+"source": "경기일보",
+"link": "https://www.kyeonggi.com/article/20261129580036"
 }
 ],
 "new": true
 },
 {
 "term": "박보검",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-11-29T10:50:00+00:00",
 "news": [
 {
@@ -4315,24 +4345,6 @@
 "title": "오렌지전차에 탑승한 북극곰...한화생명e스포츠, '캐니언' 김건부 영입 발표",
 "source": "www.xportsnews.com",
 "link": "https://www.xportsnews.com/article/2222565"
-}
-],
-"new": true
-},
-{
-"term": "england vs australia",
-"traffic": "200+",
-"time": "2026-11-29T09:00:00+00:00",
-"news": [
-{
-"title": "Australia vs England, fourth T20, Sydney Cricket Ground",
-"source": "Sky Sports",
-"link": "https://www.skysports.com/cricket/live-blog/13617441/australia-vs-england-fourth-t20-live-latest-cricket-score-and-updates-from-the-sydney-cricket-ground-as-harry-brooks-side-target-series-win"
-},
-{
-"title": "Billy Stanlake: Aneurin Donald and Phil Salt make history as first Wales-born England opening pair",
-"source": "شبكة تواصل الإخبارية",
-"link": "https://twaslnews1.twaslnews.com/8385320/"
 }
 ],
 "new": true
