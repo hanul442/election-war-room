@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T22:22:09.564700+00:00",
+"updated": "2026-11-29T22:24:24.878769+00:00",
 "errors": [],
 "events": [
 {
@@ -1011,7 +1011,7 @@
 },
 "폭발": {
 "n30": 9,
-"base": 0.3,
+"base": 0.4,
 "spike": true
 },
 "붕괴": {
@@ -1036,11 +1036,11 @@
 },
 "지하철": {
 "n30": 2,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "사고": {
-"n30": 0,
+"n30": 1,
 "base": 0.8,
 "spike": false
 },
@@ -1071,6 +1071,16 @@
 }
 },
 "posts": [
+{
+"text": "카쿠노도 하나 샀다.. 이로서 만 원 이하 만년필이 3개가 됐으니 다음엔 4~5만원짜리도 하나 사고 싶",
+"handle": "yuu520.bsky.social",
+"name": "YUU",
+"time": "2026-11-29T22:23:41.844Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/yuu520.bsky.social/post/3n3iazhobd22o",
+"term": "사고"
+},
 {
 "text": "지하철에서 만나면 자지 실컷 비벼줘야겠네요",
 "handle": "toz0909.bsky.social",
@@ -1305,21 +1315,21 @@
 "n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-11-29T22:22:09.564700+00:00"
+"since": "2026-11-29T22:24:24.878769+00:00"
 },
 {
 "term": "폭발",
 "n30": 9,
-"base": 0.3,
+"base": 0.4,
 "spike": true,
-"since": "2026-11-29T22:22:09.564700+00:00"
+"since": "2026-11-29T22:24:24.878769+00:00"
 },
 {
 "term": "속보",
 "n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-11-29T22:22:09.564700+00:00"
+"since": "2026-11-29T22:24:24.878769+00:00"
 }
 ],
 "baseline": {
@@ -1327,13 +1337,13 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.39,
+"폭발": 0.45,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.23,
-"사고": 0.77,
+"지하철": 0.31,
+"사고": 0.79,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -1554,8 +1564,44 @@
 },
 "trends": [
 {
+"term": "화장실",
+"traffic": "100+",
+"time": "2026-11-29T21:20:00+00:00",
+"news": [
+{
+"title": "\"고약한 유행\"… 휴지 뭉치로 '탕탕' 초토화된 놀이터 화장실 [어떻게 생각하세요]",
+"source": "파이낸셜뉴스",
+"link": "https://www.fnnews.com/news/202611270842566921"
+},
+{
+"title": "“이게 장난으로 보이냐”…화장실 갔다가 분노, 요즘 아이들 사이에 유행?",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/society/12220902"
+}
+],
+"new": false
+},
+{
+"term": "이승우",
+"traffic": "100+",
+"time": "2026-11-29T21:20:00+00:00",
+"news": [
+{
+"title": "박문성, 이승우 '멱살 잡기'에 쓴소리…\"쉴드 안 된다\"",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261129_0003887378"
+},
+{
+"title": "격차 이 정도로 커졌나···‘5전 전패에 0골 11실점’ 일본 원정서 ‘벽 느꼈다’ 망신 당한 K리그",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202611261438001"
+}
+],
+"new": true
+},
+{
 "term": "투수",
-"traffic": "500+",
+"traffic": "1000+",
 "time": "2026-11-29T21:10:00+00:00",
 "news": [
 {
@@ -1693,42 +1739,6 @@
 "title": "美 백악관 내부서 “AI칩 ‘나쁜 손’에 갔다면 통제 강화해야”…공화당도 젠슨 황 직격",
 "source": "동아일보",
 "link": "https://www.donga.com/news/Inter/article/all/20261130/135112245/1"
-}
-],
-"new": true
-},
-{
-"term": "이찬원",
-"traffic": "500+",
-"time": "2026-11-29T20:40:00+00:00",
-"news": [
-{
-"title": "황윤성, 알고 보니 농장집 도련님…이찬원도 놀란 시골집 규모",
-"source": "스포츠동아",
-"link": "https://sports.donga.com/ent/article/all/20261127/135101093/1"
-},
-{
-"title": "이찬원, 황윤성 본가서 김장 400포기 날벼락 (편스토랑)",
-"source": "스포츠경향",
-"link": "https://sports.khan.co.kr/article/202611270923003"
-}
-],
-"new": true
-},
-{
-"term": "셀타 비고 대 비야레알",
-"traffic": "200+",
-"time": "2026-11-29T20:40:00+00:00",
-"news": [
-{
-"title": "Celta Vigo vs. Villarreal - Game Highlights",
-"source": "ESPN",
-"link": "https://www.espn.com/video/clip/_/id/50635888/celta-vigo-vs-villarreal-game-highlights"
-},
-{
-"title": "Celta Vigo vs Villarreal: Spanish La Liga stats & head-to-head",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/crd917l7905gt"
 }
 ],
 "new": true
