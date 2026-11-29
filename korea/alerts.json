@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T16:30:31.036611+00:00",
+"updated": "2026-11-29T16:32:46.627999+00:00",
 "errors": [],
 "events": [
 {
@@ -2875,77 +2875,17 @@
 "호남고속도",
 "화물차"
 ]
-},
-{
-"id": "zZIaXN3T2xGaV9qa09Sawoc50752",
-"first": "2026-11-29T07:52:00+00:00",
-"last": "2026-11-29T10:32:03+00:00",
-"updated": "2026-11-29T11:46:51.411308+00:00",
-"headline": "이 대통령, 출입기자단과 산행...오찬 간담회도 진행",
-"cat": "정치",
-"regions": [],
-"sources": [
-"YTN",
-"경향신문",
-"뉴시스"
-],
-"updates": [
-{
-"title": "[속보] 이 대통령, 출입기자단과 산행...오찬 간담회도 진행",
-"source": "YTN",
-"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sMFFDdkRpSW1CRUQ2ZDZQVXRZenJJV1NZd3hpY015bE53TlpFZWpuZkpSZ0dCeE9QNV9IWWJDSk02SVVmSl9jLXZjdGVud2g1NUJrVnNkd05Xb2dqWlNoVzZIaXN3T2xGaV9qa09Saw?oc=5",
-"time": "2026-11-29T07:52:00+00:00",
-"stage": "얼럿"
-},
-{
-"title": "출입기자단과 산행·점심·간담회···이 대통령의 ‘1일 3소통’",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202611291859001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-"time": "2026-11-29T09:59:00+00:00",
-"stage": "후속"
-},
-{
-"title": "출입기자단과 산행·점심·간담회···이 대통령의 ‘1일 3소통’",
-"source": "경향신문",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4UV9tM2ZHSXpPNFFHVjVwdFlqWXlzcWJTVVlQcERHNXRoUXhmczB4V053MVJPYnBGal9Fakhld213akg2aGE3RjlVSDBtemtMdUJUMWRzdUNtQdIBX0FVX3lxTE53RDlxeXY3aWtNZWUwTzBHX1pzcFdvb2d6dUNZSmV3aXA4djJYODVlTEtuRXNOb2UzWThNXzZBemNBaE1IWjByQ2oybTlpY3h4WUJGVTBGZGY2bFUwaDdJ?oc=5",
-"time": "2026-11-29T09:59:00+00:00",
-"stage": "후속"
-},
-{
-"title": "이 대통령, 출입기자단과 산행·점심·간담회…6시간30분 전방위 소통",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261129_0003887821",
-"time": "2026-11-29T10:32:03+00:00",
-"stage": "후속"
-}
-],
-"level": "URGENT",
-"latest": "이 대통령, 출입기자단과 산행·점심·간담회…6시간30분 전방위 소통",
-"tok": [
-"1일",
-"3소통",
-"6시간30분",
-"간담회",
-"대통령",
-"산행",
-"소통",
-"오찬",
-"전방위",
-"점심",
-"진행",
-"출입기자단"
-]
 }
 ],
 "sns": {
 "terms": {
 "지진": {
 "n30": 2,
-"base": 0.3,
+"base": 0.4,
 "spike": false
 },
 "화재": {
-"n30": 2,
+"n30": 1,
 "base": 0.7,
 "spike": false
 },
@@ -2960,9 +2900,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 4,
 "base": 0.4,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 0,
@@ -2980,7 +2920,7 @@
 "spike": false
 },
 "속보": {
-"n30": 7,
+"n30": 6,
 "base": 0.1,
 "spike": true
 },
@@ -2991,7 +2931,7 @@
 },
 "사고": {
 "n30": 2,
-"base": 2.7,
+"base": 2.6,
 "spike": false
 },
 "실종": {
@@ -3271,32 +3211,25 @@
 ],
 "spikes": [
 {
-"term": "폭발",
-"n30": 5,
-"base": 0.4,
-"spike": true,
-"since": "2026-11-29T16:30:31.036611+00:00"
-},
-{
 "term": "속보",
-"n30": 7,
+"n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-11-29T16:30:31.036611+00:00"
+"since": "2026-11-29T16:32:46.627999+00:00"
 }
 ],
 "baseline": {
-"지진": 0.39,
-"화재": 0.71,
+"지진": 0.45,
+"화재": 0.74,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.38,
+"폭발": 0.34,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 2.61,
+"사고": 2.55,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3689,9 +3622,9 @@
 "link": "https://www.bbc.com/sport/football/live/c64gnd9dgzklt"
 },
 {
-"title": "C Palace 2-3 Hull (Nov 29, 2026) Game Analysis",
-"source": "ESPN",
-"link": "https://www.espn.com/soccer/report/_/gameId/401879230"
+"title": "McBurnie heads Hull City 1-0 in front of Palace",
+"source": "NBC Sports",
+"link": "https://www.nbcsports.com/watch/watch/premier-league/oli-mcburnie-heads-hull-city-1-0-in-front-of-crystal-palace"
 }
 ],
 "new": true
