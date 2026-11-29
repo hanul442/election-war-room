@@ -1,17 +1,18 @@
 {
-"updated": "2026-11-29T08:00:39.730210+00:00",
+"updated": "2026-11-29T08:03:00.811495+00:00",
 "errors": [],
 "events": [
 {
 "id": "wNISX20261129_00038876450756",
 "first": "2026-11-29T07:56:52+00:00",
-"last": "2026-11-29T07:56:52+00:00",
-"updated": "2026-11-29T08:00:39.730210+00:00",
+"last": "2026-11-29T07:58:48+00:00",
+"updated": "2026-11-29T08:03:00.811495+00:00",
 "headline": "'호키 33점' 삼성화재, 현대캐피탈 3-2로 꺾고 선두 수성…5연승",
 "cat": "재난",
 "regions": [],
 "sources": [
-"뉴시스"
+"뉴시스",
+"연합뉴스"
 ],
 "updates": [
 {
@@ -20,10 +21,17 @@
 "link": "https://www.newsis.com/view/NISX20261129_0003887645",
 "time": "2026-11-29T07:56:52+00:00",
 "stage": "1보"
+},
+{
+"title": "삼성화재, 현대캐피탈 3-2로 꺾고 파죽의 5연승…선두 질주",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261129043000007",
+"time": "2026-11-29T07:58:48+00:00",
+"stage": "후속"
 }
 ],
 "level": "ALERT",
-"latest": "'호키 33점' 삼성화재, 현대캐피탈 3-2로 꺾고 선두 수성…5연승",
+"latest": "삼성화재, 현대캐피탈 3-2로 꺾고 파죽의 5연승…선두 질주",
 "tok": [
 "2로",
 "33점",
@@ -32,6 +40,8 @@
 "삼성화재",
 "선두",
 "수성",
+"질주",
+"파죽",
 "현대캐피탈",
 "호키"
 ]
@@ -1453,7 +1463,7 @@
 "id": "jJzelU4Vmtlbkg2ZU1zdwoc50605",
 "first": "2026-11-29T06:05:46+00:00",
 "last": "2026-11-29T07:05:36+00:00",
-"updated": "2026-11-29T07:09:57.943163+00:00",
+"updated": "2026-11-29T08:03:00.811495+00:00",
 "headline": "세종시 전의면 산불… 인근 도로 주의",
 "cat": "재난",
 "regions": [
@@ -1496,6 +1506,13 @@
 "title": "[속보] 파주시 법원읍 가야리 산9임 산불 발생… 인근 도로 주의 요망",
 "source": "스페셜타임스",
 "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KcUx2MzgzZXF3akxld1NXaklPNnFtN1FHa3hpNVVYemRxSDFNbWJ6bS1IR0tDMVg3RVRCSmpFcGJTemVhMTU0Z1FvTnNMT2pqdE5wcEZfWVcwNkFZcTdaY3lzcnVHRkhiZk1PV2tmYkRGUQ?oc=5",
+"time": "2026-11-29T07:05:36+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보] 파주시 법원읍 가야리 산9임 산불 발생… 인근 도로 주의 요망",
+"source": "스페셜타임스",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyZUtfdjdLdlkwdHdhVWRrSFB3WWpMNGt6TTRIckhCb1lKcHYxOFdianY1cENLYXlOVXY5eWJwWjQ3YUk4aW1tcUpWZzNjcm12M3BxeVZZY3hMWjZqdTQxU2lBZU5hUk1NY2N5amdkbHNiOUE?oc=5",
 "time": "2026-11-29T07:05:36+00:00",
 "stage": "속보"
 }
@@ -4308,7 +4325,7 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -4323,18 +4340,18 @@
 "spike": false
 },
 "정전": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "폭발": {
 "n30": 3,
-"base": 1.2,
+"base": 1.3,
 "spike": false
 },
 "붕괴": {
 "n30": 1,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "대피": {
@@ -4359,7 +4376,7 @@
 },
 "사고": {
 "n30": 1,
-"base": 1.6,
+"base": 1.5,
 "spike": false
 },
 "실종": {
@@ -4614,7 +4631,7 @@
 "n30": 7,
 "base": 0.1,
 "spike": true,
-"since": "2026-11-29T08:00:39.730210+00:00"
+"since": "2026-11-29T08:03:00.811495+00:00"
 }
 ],
 "baseline": {
@@ -4622,14 +4639,14 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.32,
-"붕괴": 0.41,
+"폭발": 1.39,
+"붕괴": 0.37,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 1.48,
-"실종": 0.45,
+"사고": 1.33,
+"실종": 0.41,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -4840,6 +4857,24 @@
 },
 "trends": [
 {
+"term": "예멘",
+"traffic": "100+",
+"time": "2026-11-29T07:00:00+00:00",
+"news": [
+{
+"title": "후티-사우디, 수도 겨냥해 맞불 난타전…무력 충돌 격화",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261129008300009"
+},
+{
+"title": "사우디 연합군 \"사우디 남부 향하던 탄도미사일 요격\"",
+"source": "연합뉴스TV",
+"link": "https://www.yonhapnewstv.co.kr/news/AKR20261129015656nHK"
+}
+],
+"new": true
+},
+{
 "term": "상속",
 "traffic": "2000+",
 "time": "2026-11-29T06:10:00+00:00",
@@ -4989,24 +5024,6 @@
 }
 ],
 "new": false
-},
-{
-"term": "수원fc 대 충북청주",
-"traffic": "1000+",
-"time": "2026-11-29T05:00:00+00:00",
-"news": [
-{
-"title": "\"감독님 내년에도 남아주세요!\"... '韓 1년 만에' 선수단 사로잡은 퀸타 감독 \"이미 구단에 잔류 의사 밝혔다\" [수원 현장] - 머니투데이",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/sports/2026/11/29/2026112912513545853"
-},
-{
-"title": "'승격 확정' K리그2 수원FC, 충북청주와 3-3 비겨…프리조 멀티골",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261129_0003887606"
-}
-],
-"new": true
 }
 ],
 "trendSeen": [
