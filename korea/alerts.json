@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T13:49:21.494251+00:00",
+"updated": "2026-11-29T13:51:36.119340+00:00",
 "errors": [],
 "events": [
 {
@@ -3658,13 +3658,13 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
-"base": 1.0,
-"spike": true
+"n30": 4,
+"base": 0.9,
+"spike": false
 },
 "붕괴": {
 "n30": 0,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "대피": {
@@ -3674,7 +3674,7 @@
 },
 "미사일": {
 "n30": 1,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "속보": {
@@ -3683,13 +3683,13 @@
 "spike": false
 },
 "지하철": {
-"n30": 3,
+"n30": 4,
 "base": 1.8,
 "spike": false
 },
 "사고": {
 "n30": 7,
-"base": 8.7,
+"base": 8.5,
 "spike": false
 },
 "실종": {
@@ -3719,6 +3719,16 @@
 }
 },
 "posts": [
+{
+"text": "대학 때 지하철 40분 걸려서 셤있으면 지하철에서 공부했었는데 ㅋㅋㅋ ㅈ된거 맞았음 ㅋㅋ",
+"handle": "batmask.bsky.social",
+"name": "BATMASK",
+"time": "2026-11-29T13:49:52.541Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/batmask.bsky.social/post/3n3hecntb222r",
+"term": "지하철"
+},
 {
 "text": "텀블벅에서 책 사고 싶은데 내가 책 놓을 곳이 읎어… 전작인 오늘도 핸드메이드, 모퉁이 뜨개방 둘 다 갖고 있어서 모으고는 싶은데 ㅠㅠ",
 "handle": "ho-rong.bsky.social",
@@ -3789,7 +3799,7 @@
 "handle": "sp-alcoholfree.bsky.social",
 "name": "sp-alcoholfree",
 "time": "2026-11-29T13:33:54.050Z",
-"likes": 0,
+"likes": 1,
 "reposts": 0,
 "url": "https://bsky.app/profile/sp-alcoholfree.bsky.social/post/3n3hdg4fji2yo",
 "term": "사고"
@@ -3970,28 +3980,20 @@
 "url": "https://www.youtube.com/watch?v=09DUp0zg5Ws"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 5,
-"base": 1.0,
-"spike": true,
-"since": "2026-11-29T13:49:21.494251+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.07,
+"지진": 0.06,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.87,
-"붕괴": 0.7,
+"폭발": 0.78,
+"붕괴": 0.63,
 "대피": 0.05,
-"미사일": 0.56,
+"미사일": 0.6,
 "속보": 0.05,
-"지하철": 1.8,
-"사고": 8.5,
-"실종": 0.12,
+"지하철": 1.92,
+"사고": 8.35,
+"실종": 0.11,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
