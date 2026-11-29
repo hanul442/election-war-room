@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T12:39:19.108205+00:00",
+"updated": "2026-11-29T12:41:42.146821+00:00",
 "errors": [],
 "events": [
 {
@@ -382,15 +382,23 @@
 "id": "k5iQ2RoX2NfUXplSXFwUQoc51145",
 "first": "2026-11-29T11:45:39+00:00",
 "last": "2026-11-29T11:54:50+00:00",
-"updated": "2026-11-29T12:13:52.007616+00:00",
+"updated": "2026-11-29T12:41:42.146821+00:00",
 "headline": "이용철 신임 법무장관 \"새 형사사법체제 안착 최우선…막중한 책임\"",
 "cat": "정치",
 "regions": [],
 "sources": [
 "SBS",
+"연합뉴스TV",
 "파이낸셜뉴스"
 ],
 "updates": [
+{
+"title": "이용철 법무장관 공식 임명…공소취소 논란 본격화",
+"source": "연합뉴스TV",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nbXpSTDBXWmo3cnZpR3lQd2VVUzhQYzQ3QnJ2N1d5Q04xeXBLb0tXT0loekc2ZU5fcmZHSDlKZVd4Ym9ZWWxReGs5OURoVE9fS3d6SjFRcTNPWS10dXNaT1pjb2xuSkE?oc=5",
+"time": "2026-11-29T11:44:00+00:00",
+"stage": "후속"
+},
 {
 "title": "[속보] 이용철 신임 법무장관 \"새 형사사법체제 안착 최우선…막중한 책임\"",
 "source": "파이낸셜뉴스",
@@ -409,8 +417,11 @@
 "level": "URGENT",
 "latest": "이용철 법무장관 임명…\"새 형사사법체계 안착 최우선\"",
 "tok": [
+"공소취소",
+"공식",
 "막중한",
 "법무장관",
+"본격화",
 "신임",
 "안착",
 "이용철",
@@ -3579,11 +3590,11 @@
 "terms": {
 "지진": {
 "n30": 5,
-"base": 0.4,
+"base": 0.5,
 "spike": true
 },
 "화재": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -3594,17 +3605,17 @@
 },
 "정전": {
 "n30": 0,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "폭발": {
 "n30": 3,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "붕괴": {
 "n30": 2,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "대피": {
@@ -3629,12 +3640,12 @@
 },
 "사고": {
 "n30": 4,
-"base": 4.1,
+"base": 4.0,
 "spike": false
 },
 "실종": {
-"n30": 2,
-"base": 1.2,
+"n30": 1,
+"base": 1.3,
 "spike": false
 },
 "단수": {
@@ -3749,7 +3760,7 @@
 "handle": "u-970110.bsky.social",
 "name": "⭐",
 "time": "2026-11-29T12:28:06.343Z",
-"likes": 2,
+"likes": 3,
 "reposts": 0,
 "url": "https://bsky.app/profile/u-970110.bsky.social/post/3n3h7qd5kk22m",
 "term": "사고"
@@ -3883,16 +3894,6 @@
 "url": "https://www.youtube.com/watch?v=4h4kQ8jnhxE"
 },
 {
-"text": "일하고 있어서 우울한데 하의실종 보고 발기차졌습니다",
-"handle": "jsy90.bsky.social",
-"name": "jsy90.bsky.social",
-"time": "2026-11-29T12:11:07.941Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/jsy90.bsky.social/post/3n3h6s4bap22b",
-"term": "실종"
-},
-{
 "platform": "YouTube",
 "text": "[속보] 한동훈, '국힘 제명 처분'에 법적 대응…\"무효 소송·가처분 신청할 것\" [이슈PLAY] / JTBC News",
 "handle": "UCsU-I-vHLiaMfV_ceaYz5rQ",
@@ -3906,34 +3907,34 @@
 {
 "term": "지진",
 "n30": 5,
-"base": 0.4,
+"base": 0.5,
 "spike": true,
-"since": "2026-11-29T12:39:19.108205+00:00"
+"since": "2026-11-29T12:41:42.146821+00:00"
 },
 {
 "term": "속보",
 "n30": 5,
 "base": 0.2,
 "spike": true,
-"since": "2026-11-29T12:39:19.108205+00:00"
+"since": "2026-11-29T12:41:42.146821+00:00"
 }
 ],
 "baseline": {
-"지진": 0.45,
+"지진": 0.51,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.41,
-"폭발": 0.58,
-"붕괴": 0.62,
+"정전": 0.37,
+"폭발": 0.62,
+"붕괴": 0.56,
 "대피": 0.05,
-"미사일": 0.06,
-"속보": 0.16,
-"지하철": 0.16,
-"사고": 4.05,
-"실종": 1.31,
+"미사일": 0.05,
+"속보": 0.14,
+"지하철": 0.14,
+"사고": 4.04,
+"실종": 1.28,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.3,
+"먹통": 0.27,
 "산불": 0.05
 },
 "errors": [],
