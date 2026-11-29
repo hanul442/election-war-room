@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T11:31:07.859390+00:00",
+"updated": "2026-11-29T11:33:22.496589+00:00",
 "errors": [],
 "events": [
 {
@@ -3692,9 +3692,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 4,
 "base": 0.6,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 1,
@@ -3708,7 +3708,7 @@
 },
 "미사일": {
 "n30": 1,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "속보": {
@@ -3728,7 +3728,7 @@
 },
 "실종": {
 "n30": 0,
-"base": 1.1,
+"base": 1.0,
 "spike": false
 },
 "단수": {
@@ -3977,33 +3977,26 @@
 ],
 "spikes": [
 {
-"term": "폭발",
-"n30": 5,
-"base": 0.6,
-"spike": true,
-"since": "2026-11-29T11:31:07.859390+00:00"
-},
-{
 "term": "지하철",
 "n30": 5,
 "base": 1.6,
 "spike": true,
-"since": "2026-11-29T11:31:07.859390+00:00"
+"since": "2026-11-29T11:33:22.496589+00:00"
 }
 ],
 "baseline": {
-"지진": 0.2,
+"지진": 0.18,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.64,
+"폭발": 0.68,
 "붕괴": 0.05,
 "대피": 0.05,
-"미사일": 0.56,
+"미사일": 0.6,
 "속보": 0.05,
-"지하철": 1.58,
-"사고": 2.08,
-"실종": 0.97,
+"지하철": 1.52,
+"사고": 2.07,
+"실종": 0.87,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -4187,6 +4180,24 @@
 },
 "trends": [
 {
+"term": "자영업",
+"traffic": "500+",
+"time": "2026-11-29T10:30:00+00:00",
+"news": [
+{
+"title": "“저만 이런가요…” 코로나 때보다 못 버는 자영업 “매출 반토막”",
+"source": "한겨레",
+"link": "https://www.hani.co.kr/arti/economy/economy_general/1289595.html"
+},
+{
+"title": "소득 줄어도 학원비 지출은 7% 늘었다",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8725325"
+}
+],
+"new": true
+},
+{
 "term": "pakistan a vs sri lanka a",
 "traffic": "500+",
 "time": "2026-11-29T10:10:00+00:00",
@@ -4200,6 +4211,24 @@
 "title": "Pakistan A vs Sri Lanka A Final 2026: Check Match Details, Head-to-Head Record and Live Streaming",
 "source": "Jagran Josh",
 "link": "https://www.jagranjosh.com/general-knowledge/pakistan-a-vs-sri-lanka-a-final-2026-time-and-live-streaming-1820014254-1"
+}
+],
+"new": true
+},
+{
+"term": "치지직컵 2026",
+"traffic": "1000+",
+"time": "2026-11-29T09:50:00+00:00",
+"news": [
+{
+"title": "[치지직컵] 풀리그 성료, 6개 팀이 만든 뜨거운 승부 그룹 배틀로",
+"source": "경향게임스",
+"link": "https://www.khgames.co.kr/news/articleView.html?idxno=310822"
+},
+{
+"title": "[치지직컵] '소우릎'의 코리안 룰렛-'큐베'의 뚱치즈, 치지직 롤파크로!",
+"source": "인벤",
+"link": "https://www.inven.co.kr/webzine/news/?news=323962"
 }
 ],
 "new": true
@@ -4220,13 +4249,6 @@
 "link": "https://www.chosun.com/entertainments/music/2026/11/29/GU3TOZLCMFRDMMRWGZRTSNJZGQ/"
 }
 ],
-"new": true
-},
-{
-"term": "치지직컵 2026",
-"traffic": "200+",
-"time": "2026-11-29T09:50:00+00:00",
-"news": [],
 "new": true
 },
 {
@@ -4258,9 +4280,9 @@
 "link": "https://www.osen.co.kr/article/G1112916516"
 },
 {
-"title": "오렌지전차에 탑승한 북극곰...한화생명e스포츠, '캐니언' 김건부 영입 발표",
-"source": "www.xportsnews.com",
-"link": "https://www.xportsnews.com/article/2222565"
+"title": "한화생명, DK가 내보낸 서포터 ‘커리어’ 영입…딜라이트와 맞바꾸며 2027 로스터 완성",
+"source": "위키트리",
+"link": "https://www.wikitree.co.kr/articles/1178778"
 }
 ],
 "new": true
@@ -4333,24 +4355,6 @@
 "title": "혈당 관리, 무조건 덜 먹기보다 식단부터…키위·양배추·낫토 주목",
 "source": "세계일보",
 "link": "https://www.segye.com/newsView/20261128504260?OutUrl=google"
-}
-],
-"new": true
-},
-{
-"term": "persita vs persib bandung",
-"traffic": "500+",
-"time": "2026-11-29T08:20:00+00:00",
-"news": [
-{
-"title": "19 Lokasi Nobar Persib Vs Persita Tersebar di Bandung",
-"source": "شبكة تواصل الإخبارية",
-"link": "https://twaslnews1.twaslnews.com/8479184/"
-},
-{
-"title": "Polsek Legok Monitor Keberangkatan 46 Suporter Persita LBV Legok Raya Menuju Banten International Stadium",
-"source": "Kicaunews",
-"link": "https://kicaunews.com/2026/11/29/polsek-legok-monitor-keberangkatan-46-suporter-persita-lbv-legok-raya-menuju-banten-international-stadium/"
 }
 ],
 "new": true
