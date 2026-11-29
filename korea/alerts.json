@@ -1,16 +1,17 @@
 {
-"updated": "2026-11-29T15:42:40.273303+00:00",
+"updated": "2026-11-29T15:44:54.443139+00:00",
 "errors": [],
 "events": [
 {
 "id": "3VkRzlJTE9wMFh6Nmszdwoc51518",
 "first": "2026-11-29T15:18:42+00:00",
-"last": "2026-11-29T15:39:24+00:00",
-"updated": "2026-11-29T15:42:40.273303+00:00",
+"last": "2026-11-29T15:43:18+00:00",
+"updated": "2026-11-29T15:44:54.443139+00:00",
 "headline": "사천시 곤양면 산불 발생…흥사·작팔·목단마을 주민 대피 요청",
 "cat": "재난",
 "regions": [],
 "sources": [
+"금강일보",
 "뉴시스",
 "톱스타뉴스"
 ],
@@ -28,16 +29,26 @@
 "link": "https://www.newsis.com/view/NISX20261130_0003887878",
 "time": "2026-11-29T15:39:24+00:00",
 "stage": "후속"
+},
+{
+"title": "[속보] 사천 곤양면 산불... 흥사·작팔·목단 주민 대피령",
+"source": "금강일보",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JWmFCZlpweFRpM2h5RWgwSkhkMGhJM0JaNnVodVd4ME8xNmhTVFlKTmVuMld3LVV3SnJYNGhVOFhpZGdpX21rSEdWdHAwbVI1b18xNi11ckkxTFVYQmRKdlBhb1NRUHhH?oc=5",
+"time": "2026-11-29T15:43:18+00:00",
+"stage": "속보"
 }
 ],
-"level": "URGENT",
-"latest": "사천시 곤양면 야산서 산불…주민 대피 재난문자 발송",
+"level": "FLASH",
+"latest": "사천 곤양면 산불... 흥사·작팔·목단 주민 대피령",
 "tok": [
 "곤양면",
 "대피",
+"대피령",
+"목단",
 "목단마",
 "발생",
 "발송",
+"사천",
 "사천시",
 "산불",
 "야산서",
@@ -2948,7 +2959,7 @@
 "spike": false
 },
 "화재": {
-"n30": 0,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
@@ -2958,17 +2969,17 @@
 "spike": false
 },
 "정전": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "폭발": {
-"n30": 0,
+"n30": 8,
 "base": 0.2,
-"spike": false
+"spike": true
 },
 "붕괴": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -2983,18 +2994,18 @@
 "spike": false
 },
 "속보": {
-"n30": 0,
+"n30": 3,
 "base": 0.1,
 "spike": false
 },
 "지하철": {
-"n30": 0,
+"n30": 1,
 "base": 0.4,
 "spike": false
 },
 "사고": {
 "n30": 4,
-"base": 2.8,
+"base": 2.9,
 "spike": false
 },
 "실종": {
@@ -3025,6 +3036,33 @@
 },
 "posts": [
 {
+"platform": "YouTube",
+"text": "칭찬 듣고 신나서 애교 폭발한 아기 #baby",
+"handle": "UC-5lF591lEgp1Sq5KBrWPaQ",
+"name": "obok",
+"time": "2026-11-29T15:43:17Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=4LTFtC6fX4E"
+},
+{
+"platform": "YouTube",
+"text": "[MV] 입꼬리 살짝 | 출근길 지하철, 나도 모르게 미소 짓게 되는 노래 | Cielu(시엘루) #Shorts",
+"handle": "UCEGjAwgM0fh-bWQhu6LRPBA",
+"name": "Cielu",
+"time": "2026-11-29T15:42:00Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=i3cJmo93ko8"
+},
+{
+"platform": "YouTube",
+"text": "왜 이제 샀을까! 후기 폭발 탁상용 미니 선풍기 무소음 꿀조합: 에너비·탁상용·신일 총정리",
+"handle": "UCvfMB1THLNgtTZiY3Un65QQ",
+"name": "스마트쇼핑페스티벌",
+"time": "2026-11-29T15:41:09Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=T6-hWh9fSP8"
+},
+{
 "text": "바삭이랑 서사고 뭐고 없이 오로지 관상용으로. 서로를 위해 빚어준 피그말리온 자관",
 "handle": "bokchipunch.bsky.social",
 "name": "복치",
@@ -3033,6 +3071,24 @@
 "reposts": 0,
 "url": "https://bsky.app/profile/bokchipunch.bsky.social/post/3n3hkbzawos22",
 "term": "사고"
+},
+{
+"platform": "YouTube",
+"text": "20261121 韓國好地方 #김민솔 #金旼率 #삼성화재",
+"handle": "UCzlR6S_TgR9PDCBYX11sYeA",
+"name": "Kony 陳",
+"time": "2026-11-29T15:34:13Z",
+"term": "화재",
+"url": "https://www.youtube.com/watch?v=9kl8IDRke-M"
+},
+{
+"platform": "YouTube",
+"text": "왜 이제 샀을까! 후기 폭발 화장실 변기 세정제 꿀조합: 180g·청그린·변기세정제병 총정리",
+"handle": "UCeg9U5K3Hg70O7uYg6oIhEg",
+"name": "블랙프라이데이쇼핑",
+"time": "2026-11-29T15:33:00Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=uLcilRhJGEY"
 },
 {
 "text": "개완 사고 싶네",
@@ -3045,6 +3101,24 @@
 "term": "사고"
 },
 {
+"platform": "YouTube",
+"text": "[2017년 영상] 폴딩패닉룸 홍보영상 (한국어) | 아파트 화재 대피공간",
+"handle": "UCiJK7xg54LSktEcKsc-JWlA",
+"name": "BOLD 119 Official",
+"time": "2026-11-29T15:32:09Z",
+"term": "화재",
+"url": "https://www.youtube.com/watch?v=G1z5a0MnWP0"
+},
+{
+"platform": "YouTube",
+"text": "노후 차단기 교체 전, 정전 가능 시간부터 | 세호테크",
+"handle": "UCuE5OZ0jymp28GcHA-9suxg",
+"name": "세호테크",
+"time": "2026-11-29T15:31:38Z",
+"term": "정전",
+"url": "https://www.youtube.com/watch?v=LohKef7JBtU"
+},
+{
 "text": "아르타리온 좋아하는 사람은 이 디앤디 라이브 쇼 보면 진짜 좋아할 것 같다. 예전에 여기에도 영상링크 올렸는데 youtu.be/imf5VIk_zmQ?... 여전히 타브/더지 없을 때 사고치고 다니는 4인방 (카를라크, 레이젤, 윌, 아스타리온)에게 찾아온 모험의 기회! 참고 : DM으로 나온 사람은 제레미 크로퍼드, 디앤디 게임디자이너였는데 현재의 퀴어프랜들리한 디앤디 시대를 연 장본인 중 ",
 "handle": "zuccadudu.bsky.social",
 "name": "두호! 🏹🏳️‍🌈🏳️‍⚧️🇦🇪🪾",
@@ -3053,6 +3127,60 @@
 "reposts": 0,
 "url": "https://bsky.app/profile/zuccadudu.bsky.social/post/3n3hjxpkfis2u",
 "term": "사고"
+},
+{
+"platform": "YouTube",
+"text": "(속보) 최민희 '해명이 계속 바뀌는 모양새'…방송 '정청래 깃발·전당대회 요구' 분석",
+"handle": "UCtaDy8cdT-ah3-9rKjLXMUA",
+"name": "정치의순간",
+"time": "2026-11-29T15:30:33Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=gkYMIM72gJQ"
+},
+{
+"platform": "YouTube",
+"text": "왜 이제 샀을까! 후기 폭발 경량 접이식 캠핑 의자 꿀조합: 초경량·접이식·멜로우버디 총정리",
+"handle": "UCwdA34fsKCZ-H9u2XH2yRzQ",
+"name": "프라이스마스터",
+"time": "2026-11-29T15:28:58Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=HXgZG0V0Ptg"
+},
+{
+"platform": "YouTube",
+"text": "통가 화산이 폭발하자 영국 기압계가 두 번 튀었다",
+"handle": "UC1jyOnBWuAfp_KZglYs_ckg",
+"name": "미스터리캣",
+"time": "2026-11-29T15:23:57Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=fps1zdSPgQA"
+},
+{
+"platform": "YouTube",
+"text": "#점핑하이#신창점#수빈쌤#비타쌤#도파민폭발#점핑중독#운동#건강#무료체험#음악과함께 #댄스#점핑코리아#jumping#고강도유산소#근력운동#체력증진#강사직강센터#남녀노소#사계절운동",
+"handle": "UCX-whCeJh1kilzk9Pc1l0_Q",
+"name": "점핑하이♥︎신창점",
+"time": "2026-11-29T15:22:53Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=OUeDgGVs3eA"
+},
+{
+"platform": "YouTube",
+"text": "[코스피(KOSPI) 지수 전망] 새벽 속보 !! 하이퍼리퀴드 4% 폭등 떴다 ! 오늘 한국 증시 난리 났다 ! 절대 하락론자가 되시면 안 됩니다 !",
+"handle": "UCjphUpdIBR3SaQjFviL251A",
+"name": "세력주분석채널",
+"time": "2026-11-29T15:22:30Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=sFe3mi8xuAw"
+},
+{
+"platform": "YouTube",
+"text": "퇴근한 엄마 보자마자 반응 폭발한 해외 아기 🥹 원어민 생활영어 4표현 #Shorts",
+"handle": "UCFORqRj2JGs7IGoDR8tk5Pw",
+"name": "Tiny Moments",
+"time": "2026-11-29T15:20:59Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=LiRuUCdlJVk"
 },
 {
 "text": "이야기를 들어도 이해가 안되는 사고방식인데 저런 사고방식이 도대체 어디서 기원하는가를 생각해보면 역시 기독교가 튀어나오는게 아닌가 뭐 그런 생각을 하게 되는데...",
@@ -3066,6 +3194,42 @@
 },
 {
 "platform": "YouTube",
+"text": "이번 한 주도 마무리는 즐겁게 웃어보자 [붕괴: 스타레일]",
+"handle": "UCbrZ7NVHgQBYGJuVEn8sxbA",
+"name": "지킬 J 메클라렌",
+"time": "2026-11-29T15:18:34Z",
+"term": "붕괴",
+"url": "https://www.youtube.com/watch?v=q6kdkUQojvw"
+},
+{
+"platform": "YouTube",
+"text": "[청와대 속보] 집값 '전세가 밑으로' 폭락, 비상대책!!",
+"handle": "UCHNwpYjtV8qc_HJlOfnDcAg",
+"name": "파가시-아파트 가격시황",
+"time": "2026-11-29T15:15:34Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=uzlaLWNwBYE"
+},
+{
+"platform": "YouTube",
+"text": "2027 정시 다군, 정말 경쟁률 폭발할까?",
+"handle": "UCzcq6qEm7wJx0mHOoc6fZQQ",
+"name": "댓츠원 That's One",
+"time": "2026-11-29T15:15:18Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=XSlWQZTNc-U"
+},
+{
+"platform": "YouTube",
+"text": "왜 이제 샀을까! 후기 폭발 캠핑 코펠 식기세트 꿀조합: 올인원·연마제세척·7종 총정리",
+"handle": "UCpDWf-u8P6NCusiO8qkGgCQ",
+"name": "프라이스헌터",
+"time": "2026-11-29T15:13:07Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=FvzcJK1Dbsk"
+},
+{
+"platform": "YouTube",
 "text": "긴급 속보교도소 영치금 대신 남경필이 아들에게 매달 넣어준 의외의 물건",
 "handle": "UCdWm3YskoB6UnQrokMjEefA",
 "name": "영박이",
@@ -3081,174 +3245,29 @@
 "time": "2026-11-29T15:12:11Z",
 "term": "폭발",
 "url": "https://www.youtube.com/watch?v=cMm-Bik43Cw"
-},
-{
-"platform": "YouTube",
-"text": "#뉴스 #속보 #정치뉴스 #최민희 #민주당",
-"handle": "UC7yIePnF0xuF8h-4zZrxwng",
-"name": "이슈클래스",
-"time": "2026-11-29T15:08:51Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=GyTVgfBpYz4"
-},
-{
-"platform": "YouTube",
-"text": "외국인이 놀란 서울 지하철의 비밀.....  #서울지하철 #대중교통 #외국생활 #한국이좋은이유 #대한민국",
-"handle": "UCL8lSa3eA8877nYpCnYn50w",
-"name": "대한민국을 만든 보통 사람들",
-"time": "2026-11-29T15:08:20Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=KD8jJAaTLrU"
-},
-{
-"platform": "YouTube",
-"text": "#웃음폭발 #유머영상 #인기영상 #짧은클립",
-"handle": "UCRjnwg2Tw5UF57oCxT8eseA",
-"name": "Md Kamrul lslam",
-"time": "2026-11-29T15:06:10Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=rYFv6l-i5DQ"
-},
-{
-"platform": "YouTube",
-"text": "왜 이제 샀을까! 후기 폭발 액자 인테리어 포스터 꿀조합: 애니핀·보강블럭·픽스본드 총정리",
-"handle": "UCpDWf-u8P6NCusiO8qkGgCQ",
-"name": "프라이스헌터",
-"time": "2026-11-29T15:05:14Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=1qS2WcCrQXU"
-},
-{
-"platform": "YouTube",
-"text": "[해외반응] 방한 외국인 1,500만 역대 최단 돌파… 인천공항·지하철·KTX 탄 외국인들이 충격받은 진짜 이유",
-"handle": "UCUwbjEmG5dbZpVvKfzEOmXA",
-"name": "월드리액션",
-"time": "2026-11-29T15:00:38Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=Bp5WAfjKXYM"
-},
-{
-"platform": "YouTube",
-"text": "역대급 황당한 지하철 승객 TOP3ㅋㅋ '내릴게요'가 시작이었습니다",
-"handle": "UCr5NHYpmfFAT2eyc89AQRjg",
-"name": "웃다가 끝",
-"time": "2026-11-29T15:00:31Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=5rHiLrV1RBg"
-},
-{
-"platform": "YouTube",
-"text": "전기장판, 두꺼운 이불 덮으면 화재 위험 커집니다 🔥 5년간 37명 숨진 난방기기, 오늘 밤 지킬 3가지",
-"handle": "UCWsTMc-u3SnnoQaMP4-Q-6Q",
-"name": "우리집니네집",
-"time": "2026-11-29T15:00:30Z",
-"term": "화재",
-"url": "https://www.youtube.com/watch?v=TTSa3PKlI9k"
-},
-{
-"platform": "YouTube",
-"text": "술 마시면 식욕이 폭발하는 이유",
-"handle": "UCWaCd8H-PciWPEaO1PiILSg",
-"name": "근데 왜?",
-"time": "2026-11-29T15:00:26Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=yDQzLaP0vIA"
-},
-{
-"platform": "YouTube",
-"text": "대한민국 정부비판 일부작가 패족들이 붕괴 초읽기에 들어간 원인과 처방 #korean #정부비판 #일부작가 #패족들 #붕괴 #초읽기",
-"handle": "UCczH5Speho3IKZrvSwabC3w",
-"name": "믿음연가 Love Song of Faith Life.",
-"time": "2026-11-29T15:00:25Z",
-"term": "붕괴",
-"url": "https://www.youtube.com/watch?v=d2rDSvqr6vQ"
-},
-{
-"platform": "YouTube",
-"text": "한국 정부비판 일부작가 패족들이 붕괴 초읽기에 들어간 원인과 처방 #korean #정부비판 #일부작가 #패족들 #붕괴초읽기 #들어간 #원인 #처방 #원인과처방",
-"handle": "UCKCAPS8kfi3bdBXYWETF6tg",
-"name": "1청년일상. 1Young Man's Daily Life.",
-"time": "2026-11-29T15:00:24Z",
-"term": "붕괴",
-"url": "https://www.youtube.com/watch?v=xqf7gBtsJCg"
-},
-{
-"platform": "YouTube",
-"text": "[개발부지 72억] 기존 건물 철거 후 신축·다목적 개발! 지하철 1호선 대구대역 호재 경산 하양 2,550평 토지 매매 (공장·주거·상업 디벨롭)",
-"handle": "UCgGHeUOtEsPMRJ1UUM3Ebhg",
-"name": "허프로 상공 브리핑",
-"time": "2026-11-29T15:00:23Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=15OPzm-tNYE"
-},
-{
-"platform": "YouTube",
-"text": "속보) 이재명 결국 故 박원순 따라가나....산중에서 보인 충격 행동! 등산화 밑창을 보니 앞날이 보인다는데....",
-"handle": "UCUNwNXVrWAHQpc8gPp1c6kw",
-"name": "정의구현 박완석",
-"time": "2026-11-29T15:00:18Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=Bue1iudcPwA"
-},
-{
-"platform": "YouTube",
-"text": "일본 시미즈항에서 발견한 로컬 맛집! 첫인상부터 기대감 폭발",
-"handle": "UCA8Alot7TtI6C_WSPuI5L1Q",
-"name": "MANOXNOMA",
-"time": "2026-11-29T15:00:02Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=bB4nRhUDUwc"
-},
-{
-"platform": "YouTube",
-"text": "정전되면 아파트 물이 끊기는 이유 #shorts",
-"handle": "UCM0AHteLB6oe5lE33XNJ8Ag",
-"name": "다크코드",
-"time": "2026-11-29T15:00:00Z",
-"term": "정전",
-"url": "https://www.youtube.com/watch?v=pRybBmMeZsk"
-},
-{
-"platform": "YouTube",
-"text": "벼랑 끝 LAFC 구해낸 손흥민 미친 멀티 골 폭발!",
-"handle": "UC1DPCIVxq41e4fBgO37hHyw",
-"name": "폼캐치",
-"time": "2026-11-29T14:58:56Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=M2NRRnw2rYk"
-},
-{
-"platform": "YouTube",
-"text": "마사지 도중 폭발한 원인은 뭘까? #vtuber #버튜버 #해외밈 #폭발 #마사지",
-"handle": "UCOjhxmzAVGsKnwbm0rePUEA",
-"name": "신강",
-"time": "2026-11-29T14:58:30Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=zfpVdUbFkHA"
-},
-{
-"platform": "YouTube",
-"text": "[욕망의 덫] 고은설 납치 위기에 김정선 분노 폭발, 27년 만의 모녀 상봉!",
-"handle": "UCRoOmZ0Mf44Syoww9QcjFcQ",
-"name": "드라마핏",
-"time": "2026-11-29T14:57:45Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=8mJPRRNnjts"
 }
 ],
-"spikes": [],
+"spikes": [
+{
+"term": "폭발",
+"n30": 8,
+"base": 0.2,
+"spike": true,
+"since": "2026-11-29T15:44:54.443139+00:00"
+}
+],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.16,
+"폭발": 0.14,
 "붕괴": 0.05,
-"대피": 0.06,
+"대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.39,
-"사고": 2.88,
+"지하철": 0.35,
+"사고": 2.99,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3259,6 +3278,159 @@
 "ytPosts": [
 {
 "platform": "YouTube",
+"text": "[MV] 입꼬리 살짝 | 출근길 지하철, 나도 모르게 미소 짓게 되는 노래 | Cielu(시엘루) #Shorts",
+"handle": "UCEGjAwgM0fh-bWQhu6LRPBA",
+"name": "Cielu",
+"time": "2026-11-29T15:42:00Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=i3cJmo93ko8"
+},
+{
+"platform": "YouTube",
+"text": "칭찬 듣고 신나서 애교 폭발한 아기 #baby",
+"handle": "UC-5lF591lEgp1Sq5KBrWPaQ",
+"name": "obok",
+"time": "2026-11-29T15:43:17Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=4LTFtC6fX4E"
+},
+{
+"platform": "YouTube",
+"text": "왜 이제 샀을까! 후기 폭발 탁상용 미니 선풍기 무소음 꿀조합: 에너비·탁상용·신일 총정리",
+"handle": "UCvfMB1THLNgtTZiY3Un65QQ",
+"name": "스마트쇼핑페스티벌",
+"time": "2026-11-29T15:41:09Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=T6-hWh9fSP8"
+},
+{
+"platform": "YouTube",
+"text": "20261121 韓國好地方 #김민솔 #金旼率 #삼성화재",
+"handle": "UCzlR6S_TgR9PDCBYX11sYeA",
+"name": "Kony 陳",
+"time": "2026-11-29T15:34:13Z",
+"term": "화재",
+"url": "https://www.youtube.com/watch?v=9kl8IDRke-M"
+},
+{
+"platform": "YouTube",
+"text": "노후 차단기 교체 전, 정전 가능 시간부터 | 세호테크",
+"handle": "UCuE5OZ0jymp28GcHA-9suxg",
+"name": "세호테크",
+"time": "2026-11-29T15:31:38Z",
+"term": "정전",
+"url": "https://www.youtube.com/watch?v=LohKef7JBtU"
+},
+{
+"platform": "YouTube",
+"text": "[2017년 영상] 폴딩패닉룸 홍보영상 (한국어) | 아파트 화재 대피공간",
+"handle": "UCiJK7xg54LSktEcKsc-JWlA",
+"name": "BOLD 119 Official",
+"time": "2026-11-29T15:32:09Z",
+"term": "화재",
+"url": "https://www.youtube.com/watch?v=G1z5a0MnWP0"
+},
+{
+"platform": "YouTube",
+"text": "왜 이제 샀을까! 후기 폭발 화장실 변기 세정제 꿀조합: 180g·청그린·변기세정제병 총정리",
+"handle": "UCeg9U5K3Hg70O7uYg6oIhEg",
+"name": "블랙프라이데이쇼핑",
+"time": "2026-11-29T15:33:00Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=uLcilRhJGEY"
+},
+{
+"platform": "YouTube",
+"text": "(속보) 최민희 '해명이 계속 바뀌는 모양새'…방송 '정청래 깃발·전당대회 요구' 분석",
+"handle": "UCtaDy8cdT-ah3-9rKjLXMUA",
+"name": "정치의순간",
+"time": "2026-11-29T15:30:33Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=gkYMIM72gJQ"
+},
+{
+"platform": "YouTube",
+"text": "왜 이제 샀을까! 후기 폭발 경량 접이식 캠핑 의자 꿀조합: 초경량·접이식·멜로우버디 총정리",
+"handle": "UCwdA34fsKCZ-H9u2XH2yRzQ",
+"name": "프라이스마스터",
+"time": "2026-11-29T15:28:58Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=HXgZG0V0Ptg"
+},
+{
+"platform": "YouTube",
+"text": "#점핑하이#신창점#수빈쌤#비타쌤#도파민폭발#점핑중독#운동#건강#무료체험#음악과함께 #댄스#점핑코리아#jumping#고강도유산소#근력운동#체력증진#강사직강센터#남녀노소#사계절운동",
+"handle": "UCX-whCeJh1kilzk9Pc1l0_Q",
+"name": "점핑하이♥︎신창점",
+"time": "2026-11-29T15:22:53Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=OUeDgGVs3eA"
+},
+{
+"platform": "YouTube",
+"text": "통가 화산이 폭발하자 영국 기압계가 두 번 튀었다",
+"handle": "UC1jyOnBWuAfp_KZglYs_ckg",
+"name": "미스터리캣",
+"time": "2026-11-29T15:23:57Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=fps1zdSPgQA"
+},
+{
+"platform": "YouTube",
+"text": "[코스피(KOSPI) 지수 전망] 새벽 속보 !! 하이퍼리퀴드 4% 폭등 떴다 ! 오늘 한국 증시 난리 났다 ! 절대 하락론자가 되시면 안 됩니다 !",
+"handle": "UCjphUpdIBR3SaQjFviL251A",
+"name": "세력주분석채널",
+"time": "2026-11-29T15:22:30Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=sFe3mi8xuAw"
+},
+{
+"platform": "YouTube",
+"text": "퇴근한 엄마 보자마자 반응 폭발한 해외 아기 🥹 원어민 생활영어 4표현 #Shorts",
+"handle": "UCFORqRj2JGs7IGoDR8tk5Pw",
+"name": "Tiny Moments",
+"time": "2026-11-29T15:20:59Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=LiRuUCdlJVk"
+},
+{
+"platform": "YouTube",
+"text": "이번 한 주도 마무리는 즐겁게 웃어보자 [붕괴: 스타레일]",
+"handle": "UCbrZ7NVHgQBYGJuVEn8sxbA",
+"name": "지킬 J 메클라렌",
+"time": "2026-11-29T15:18:34Z",
+"term": "붕괴",
+"url": "https://www.youtube.com/watch?v=q6kdkUQojvw"
+},
+{
+"platform": "YouTube",
+"text": "2027 정시 다군, 정말 경쟁률 폭발할까?",
+"handle": "UCzcq6qEm7wJx0mHOoc6fZQQ",
+"name": "댓츠원 That's One",
+"time": "2026-11-29T15:15:18Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=XSlWQZTNc-U"
+},
+{
+"platform": "YouTube",
+"text": "[청와대 속보] 집값 '전세가 밑으로' 폭락, 비상대책!!",
+"handle": "UCHNwpYjtV8qc_HJlOfnDcAg",
+"name": "파가시-아파트 가격시황",
+"time": "2026-11-29T15:15:34Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=uzlaLWNwBYE"
+},
+{
+"platform": "YouTube",
+"text": "왜 이제 샀을까! 후기 폭발 캠핑 코펠 식기세트 꿀조합: 올인원·연마제세척·7종 총정리",
+"handle": "UCpDWf-u8P6NCusiO8qkGgCQ",
+"name": "프라이스헌터",
+"time": "2026-11-29T15:13:07Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=FvzcJK1Dbsk"
+},
+{
+"platform": "YouTube",
 "text": "확률 20% 뚫고 2골 폭발한 손흥민, 최종 3차전은 이길까?",
 "handle": "UCn5xOTfPWXnys9hEgBrb5kg",
 "name": "사연곱빼기",
@@ -3274,167 +3446,32 @@
 "time": "2026-11-29T15:12:16Z",
 "term": "속보",
 "url": "https://www.youtube.com/watch?v=xK5ekuVKoac"
-},
-{
-"platform": "YouTube",
-"text": "#뉴스 #속보 #정치뉴스 #최민희 #민주당",
-"handle": "UC7yIePnF0xuF8h-4zZrxwng",
-"name": "이슈클래스",
-"time": "2026-11-29T15:08:51Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=GyTVgfBpYz4"
-},
-{
-"platform": "YouTube",
-"text": "외국인이 놀란 서울 지하철의 비밀.....  #서울지하철 #대중교통 #외국생활 #한국이좋은이유 #대한민국",
-"handle": "UCL8lSa3eA8877nYpCnYn50w",
-"name": "대한민국을 만든 보통 사람들",
-"time": "2026-11-29T15:08:20Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=KD8jJAaTLrU"
-},
-{
-"platform": "YouTube",
-"text": "#웃음폭발 #유머영상 #인기영상 #짧은클립",
-"handle": "UCRjnwg2Tw5UF57oCxT8eseA",
-"name": "Md Kamrul lslam",
-"time": "2026-11-29T15:06:10Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=rYFv6l-i5DQ"
-},
-{
-"platform": "YouTube",
-"text": "왜 이제 샀을까! 후기 폭발 액자 인테리어 포스터 꿀조합: 애니핀·보강블럭·픽스본드 총정리",
-"handle": "UCpDWf-u8P6NCusiO8qkGgCQ",
-"name": "프라이스헌터",
-"time": "2026-11-29T15:05:14Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=1qS2WcCrQXU"
-},
-{
-"platform": "YouTube",
-"text": "대한민국 정부비판 일부작가 패족들이 붕괴 초읽기에 들어간 원인과 처방 #korean #정부비판 #일부작가 #패족들 #붕괴 #초읽기",
-"handle": "UCczH5Speho3IKZrvSwabC3w",
-"name": "믿음연가 Love Song of Faith Life.",
-"time": "2026-11-29T15:00:25Z",
-"term": "붕괴",
-"url": "https://www.youtube.com/watch?v=d2rDSvqr6vQ"
-},
-{
-"platform": "YouTube",
-"text": "[개발부지 72억] 기존 건물 철거 후 신축·다목적 개발! 지하철 1호선 대구대역 호재 경산 하양 2,550평 토지 매매 (공장·주거·상업 디벨롭)",
-"handle": "UCgGHeUOtEsPMRJ1UUM3Ebhg",
-"name": "허프로 상공 브리핑",
-"time": "2026-11-29T15:00:23Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=15OPzm-tNYE"
-},
-{
-"platform": "YouTube",
-"text": "전기장판, 두꺼운 이불 덮으면 화재 위험 커집니다 🔥 5년간 37명 숨진 난방기기, 오늘 밤 지킬 3가지",
-"handle": "UCWsTMc-u3SnnoQaMP4-Q-6Q",
-"name": "우리집니네집",
-"time": "2026-11-29T15:00:30Z",
-"term": "화재",
-"url": "https://www.youtube.com/watch?v=TTSa3PKlI9k"
-},
-{
-"platform": "YouTube",
-"text": "역대급 황당한 지하철 승객 TOP3ㅋㅋ '내릴게요'가 시작이었습니다",
-"handle": "UCr5NHYpmfFAT2eyc89AQRjg",
-"name": "웃다가 끝",
-"time": "2026-11-29T15:00:31Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=5rHiLrV1RBg"
-},
-{
-"platform": "YouTube",
-"text": "술 마시면 식욕이 폭발하는 이유",
-"handle": "UCWaCd8H-PciWPEaO1PiILSg",
-"name": "근데 왜?",
-"time": "2026-11-29T15:00:26Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=yDQzLaP0vIA"
-},
-{
-"platform": "YouTube",
-"text": "[해외반응] 방한 외국인 1,500만 역대 최단 돌파… 인천공항·지하철·KTX 탄 외국인들이 충격받은 진짜 이유",
-"handle": "UCUwbjEmG5dbZpVvKfzEOmXA",
-"name": "월드리액션",
-"time": "2026-11-29T15:00:38Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=Bp5WAfjKXYM"
-},
-{
-"platform": "YouTube",
-"text": "한국 정부비판 일부작가 패족들이 붕괴 초읽기에 들어간 원인과 처방 #korean #정부비판 #일부작가 #패족들 #붕괴초읽기 #들어간 #원인 #처방 #원인과처방",
-"handle": "UCKCAPS8kfi3bdBXYWETF6tg",
-"name": "1청년일상. 1Young Man's Daily Life.",
-"time": "2026-11-29T15:00:24Z",
-"term": "붕괴",
-"url": "https://www.youtube.com/watch?v=xqf7gBtsJCg"
-},
-{
-"platform": "YouTube",
-"text": "속보) 이재명 결국 故 박원순 따라가나....산중에서 보인 충격 행동! 등산화 밑창을 보니 앞날이 보인다는데....",
-"handle": "UCUNwNXVrWAHQpc8gPp1c6kw",
-"name": "정의구현 박완석",
-"time": "2026-11-29T15:00:18Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=Bue1iudcPwA"
-},
-{
-"platform": "YouTube",
-"text": "정전되면 아파트 물이 끊기는 이유 #shorts",
-"handle": "UCM0AHteLB6oe5lE33XNJ8Ag",
-"name": "다크코드",
-"time": "2026-11-29T15:00:00Z",
-"term": "정전",
-"url": "https://www.youtube.com/watch?v=pRybBmMeZsk"
-},
-{
-"platform": "YouTube",
-"text": "일본 시미즈항에서 발견한 로컬 맛집! 첫인상부터 기대감 폭발",
-"handle": "UCA8Alot7TtI6C_WSPuI5L1Q",
-"name": "MANOXNOMA",
-"time": "2026-11-29T15:00:02Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=bB4nRhUDUwc"
-},
-{
-"platform": "YouTube",
-"text": "[욕망의 덫] 고은설 납치 위기에 김정선 분노 폭발, 27년 만의 모녀 상봉!",
-"handle": "UCRoOmZ0Mf44Syoww9QcjFcQ",
-"name": "드라마핏",
-"time": "2026-11-29T14:57:45Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=8mJPRRNnjts"
-},
-{
-"platform": "YouTube",
-"text": "마사지 도중 폭발한 원인은 뭘까? #vtuber #버튜버 #해외밈 #폭발 #마사지",
-"handle": "UCOjhxmzAVGsKnwbm0rePUEA",
-"name": "신강",
-"time": "2026-11-29T14:58:30Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=zfpVdUbFkHA"
-},
-{
-"platform": "YouTube",
-"text": "벼랑 끝 LAFC 구해낸 손흥민 미친 멀티 골 폭발!",
-"handle": "UC1DPCIVxq41e4fBgO37hHyw",
-"name": "폼캐치",
-"time": "2026-11-29T14:58:56Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=M2NRRnw2rYk"
 }
 ],
-"ytAt": "2026-11-29T15:13:14.139448+00:00"
+"ytAt": "2026-11-29T15:44:54.443139+00:00"
 },
 "trends": [
 {
+"term": "프리미어리그 순위",
+"traffic": "200+",
+"time": "2026-11-29T14:40:00+00:00",
+"news": [
+{
+"title": "마레스카, \"우리는 발전과 미래를 만드는 데 집중하고 있다\"",
+"source": "Manchester City FC",
+"link": "https://kr.mancity.com/news/mens/enzo-maresca-arsenal-manchester-city-manager-preview-63931398"
+},
+{
+"title": "“우리는 아직 그 수준에 도달하지 못했다”…우승도 성에 차지 않는 아르테타, 맨시티의 ‘승점 100’ 기록에 도...",
+"source": "스포츠경향",
+"link": "https://sports.khan.co.kr/article/202611280937003"
+}
+],
+"new": false
+},
+{
 "term": "deportivo vs barcelona",
-"traffic": "500+",
+"traffic": "1000+",
 "time": "2026-11-29T14:30:00+00:00",
 "news": [
 {
@@ -3560,18 +3597,18 @@
 },
 {
 "term": "채권",
-"traffic": "200+",
+"traffic": "2000+",
 "time": "2026-11-29T13:30:00+00:00",
 "news": [
 {
-"title": "주식·부동산 이어 채권까지…100원 단위로 24시간 거래 가능",
-"source": "한국경제",
-"link": "https://www.hankyung.com/article/2026112972951"
+"title": "건설매출 작년 7.3% 감소…매출채권 회수기간 5년째 증가",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261129033500003"
 },
 {
-"title": "다가오는 토큰증권(STO) 시대…\"네 개의 관문 열려야 첫 거래 시작\" [코리아 핀테크 위크 2026]",
-"source": "한국금융신문",
-"link": "https://www.fntimes.com/html/view.php?ud=202611272055052718179ad43907_18"
+"title": "건설업 매출 10년 만에 최대폭 감소…중소업체 수익성 악화",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261129_0003887598"
 }
 ],
 "new": true
@@ -3590,24 +3627,6 @@
 "title": "Oli McBurnie heads Hull City 1-0 in front of Crystal Palace",
 "source": "NBC Sports",
 "link": "https://www.nbcsports.com/watch/watch/premier-league/oli-mcburnie-heads-hull-city-1-0-in-front-of-crystal-palace"
-}
-],
-"new": true
-},
-{
-"term": "사수올로 대 나폴리",
-"traffic": "500+",
-"time": "2026-11-29T13:20:00+00:00",
-"news": [
-{
-"title": "[𝙇𝙄𝙑𝙀𝙎𝙏𝙍𝙀𝘼𝙈𝙨] Brighton & Hove Albion VS Newcastle United Live Free Score Updates, Stats and Soccer Football Play-by-Play 2026",
-"source": "tallahatchienews.ms",
-"link": "https://www.tallahatchienews.ms/node/494904"
-},
-{
-"title": "Watch: Sassuolo v Napoli in Serie A",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/cq99e4p491d5t"
 }
 ],
 "new": true
