@@ -1,7 +1,39 @@
 {
-"updated": "2026-11-29T20:01:52.567693+00:00",
+"updated": "2026-11-29T20:04:10.452136+00:00",
 "errors": [],
 "events": [
+{
+"id": "J542WNZJEM5FDAIV6NNXEPUM2000",
+"first": "2026-11-29T20:00:00+00:00",
+"last": "2026-11-29T20:00:00+00:00",
+"updated": "2026-11-29T20:04:10.452136+00:00",
+"headline": "‘정원오 후원 강요 의혹’ 서울교통공사 압수수색",
+"cat": "기타",
+"regions": [
+"서울"
+],
+"sources": [
+"조선일보"
+],
+"updates": [
+{
+"title": "[단독] ‘정원오 후원 강요 의혹’ 서울교통공사 압수수색",
+"source": "조선일보",
+"link": "https://www.chosun.com/national/national_general/2026/11/30/ODJ542WNZJEM5FDAIV6NNXEPUM/",
+"time": "2026-11-29T20:00:00+00:00",
+"stage": "단독"
+}
+],
+"level": "URGENT",
+"latest": "‘정원오 후원 강요 의혹’ 서울교통공사 압수수색",
+"tok": [
+"강요",
+"서울교통공사",
+"압수수색",
+"정원오",
+"후원"
+]
+},
 {
 "id": "viewAKR202611300015000821911",
 "first": "2026-11-29T19:11:37+00:00",
@@ -705,7 +737,7 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -745,9 +777,9 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 1,
@@ -1003,15 +1035,7 @@
 "url": "https://www.youtube.com/watch?v=_UjcinsKpjg"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-11-29T20:01:52.567693+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
@@ -1024,7 +1048,7 @@
 "속보": 0.05,
 "지하철": 0.05,
 "사고": 0.05,
-"실종": 0.11,
+"실종": 0.1,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -1253,8 +1277,26 @@
 },
 "trends": [
 {
+"term": "폐암",
+"traffic": "2000+",
+"time": "2026-11-29T19:00:00+00:00",
+"news": [
+{
+"title": "건강검진 폐암 놓친 의사 3억5천만원 배상 판결…환자도 의사였다",
+"source": "한겨레",
+"link": "https://www.hani.co.kr/arti/area/yeongnam/1289594.html"
+},
+{
+"title": "건강검진 ‘정상’ 1년 뒤 폐암 4기… “진단의사, 3.6억 배상해야”",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Society/article/all/20261130/135111637/2"
+}
+],
+"new": true
+},
+{
 "term": "엘니뇨",
-"traffic": "500+",
+"traffic": "1000+",
 "time": "2026-11-29T18:50:00+00:00",
 "news": [
 {
@@ -1266,6 +1308,24 @@
 "title": "'메가 엘니뇨'가 몰고 온 물폭탄...해수 온도 7도 뛰자 발생한 재앙 [자막뉴스]",
 "source": "YTN",
 "link": "https://www.ytn.co.kr/_ln/0134_202611291051331104"
+}
+],
+"new": true
+},
+{
+"term": "อาร์เซนอล พบ แมนซิตี",
+"traffic": "100+",
+"time": "2026-11-29T18:50:00+00:00",
+"news": [
+{
+"title": "มีดราม่าวีเออาร์ อาร์เซนอล เปิดบ้านไล่เจ๊า แมนฯ ซิตี้ สุดมันศึกบิ๊กแมตช์ พรีเมียร์ลีก",
+"source": "ข่าวสด",
+"link": "https://www.khaosod.co.th/sports/news_10488409"
+},
+{
+"title": "ไขข้อสงสัย : ทำไมจังหวะ เยอเคเรส แฮนด์บอลถึงไม่เป็นจุดโทษ?",
+"source": "Sporting News",
+"link": "https://www.sportingnews.com/th/football/news/why-wasnt-penalty-awarded-handball-gy%C3%B6keres/2cf6cd7e1f17722ae2b385a2"
 }
 ],
 "new": true
@@ -1353,9 +1413,9 @@
 "link": "https://www.tufutbolero.com/en/news/1899-hoffenheim-0-4-fc-augsburg-four-goals-and-rots-sent-off-5d582e"
 },
 {
-"title": "A comprehensive defeat for TSG against Augsburg",
-"source": "TSG Hoffenheim",
-"link": "https://www.tsg-hoffenheim.de/en/news/overview/2026/11/a-comprehensive-defeat-for-tsg-against-augsburg"
+"title": "Fabian Rieder masterclass sinks 10-man Hoffenheim as Augsburg end winless away run",
+"source": "Bundesliga | official website",
+"link": "https://www.bundesliga.com/en/bundesliga/news/hoffenheim-augsburg-match-report-highlights-matchday-11-40218"
 }
 ],
 "new": false
@@ -1395,46 +1455,9 @@
 }
 ],
 "new": true
-},
-{
-"term": "라리가",
-"traffic": "200+",
-"time": "2026-11-29T17:10:00+00:00",
-"news": [
-{
-"title": "이강인, 73일 만에 시즌 3호골…아틀레티코, 엘체에 3-2 승리",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261129007100007"
-},
-{
-"title": "레알 마드리드 밀어낸 이강인, 이제 바르셀로나 잡으러 간다...득점 확률 3% 뚫어낸 환상골에도 \"아직 적응하는 중\"",
-"source": "조선일보",
-"link": "https://www.chosun.com/sports/world-football/2026/11/29/MVSDINTEGJTDKNBRGZRDEZBSMQ/"
-}
-],
-"new": true
-},
-{
-"term": "아스날 맨시티",
-"traffic": "2000+",
-"time": "2026-11-29T16:10:00+00:00",
-"news": [
-{
-"title": "마레스카, \"우리는 발전과 미래를 만드는 데 집중하고 있다\"",
-"source": "Manchester City FC",
-"link": "https://kr.mancity.com/news/mens/enzo-maresca-arsenal-manchester-city-manager-preview-63931398"
-},
-{
-"title": "“우리는 아직 그 수준에 도달하지 못했다”…우승도 성에 차지 않는 아르테타, 맨시티의 ‘승점 100’ 기록에 도...",
-"source": "스포츠경향",
-"link": "https://sports.khan.co.kr/article/202611280937003"
-}
-],
-"new": true
 }
 ],
 "trendSeen": [
-"테슬라 모델 y",
 "테슬라 사이버캡",
 "테슬라 사이버트럭",
 "테슬라 주가",
@@ -1499,6 +1522,7 @@
 "편지",
 "평가",
 "평택시장",
+"폐암",
 "포도",
 "포르투갈 대 덴마크",
 "포수",
