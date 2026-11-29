@@ -1,7 +1,42 @@
 {
-"updated": "2026-11-29T15:29:00.095191+00:00",
+"updated": "2026-11-29T15:31:15.650626+00:00",
 "errors": [],
 "events": [
+{
+"id": "1NRZ3NLQi1MRnBiaEgwTQoc51529",
+"first": "2026-11-29T15:29:02+00:00",
+"last": "2026-11-29T15:29:02+00:00",
+"updated": "2026-11-29T15:31:15.650626+00:00",
+"headline": "日 좌완 이마나가, 텍사스와 3년 5000만 달러 FA 계약 합의…디그롬과 한솥밥",
+"cat": "기타",
+"regions": [],
+"sources": [
+"MHN스포츠"
+],
+"updates": [
+{
+"title": "[속보] 日 좌완 이마나가, 텍사스와 3년 5000만 달러 FA 계약 합의…디그롬과 한솥밥",
+"source": "MHN스포츠",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4xR3NPUmdxUk5LUlRzU1kzNDJDT0lDVllvRm5Db0JYTVlFZEhGaU5scHNLSVFsRnlrUm9NZmR2X3BRRFMwd2NmVGlRNGVEUFMxUWxOV1NRZ3NLQi1MRnBiaEgwTQ?oc=5",
+"time": "2026-11-29T15:29:02+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "日 좌완 이마나가, 텍사스와 3년 5000만 달러 FA 계약 합의…디그롬과 한솥밥",
+"tok": [
+"3년",
+"FA",
+"계약",
+"달러",
+"디그롬",
+"이마나",
+"좌완",
+"텍사스",
+"한솥밥",
+"합의"
+]
+},
 {
 "id": "3VkRzlJTE9wMFh6Nmszdwoc51518",
 "first": "2026-11-29T15:18:42+00:00",
@@ -2973,7 +3008,7 @@
 "spike": false
 },
 "화재": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -2983,17 +3018,17 @@
 "spike": false
 },
 "정전": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 3,
 "base": 0.3,
-"spike": true
+"spike": false
 },
 "붕괴": {
-"n30": 2,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -3008,13 +3043,13 @@
 "spike": false
 },
 "속보": {
-"n30": 3,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
 "지하철": {
-"n30": 4,
-"base": 0.8,
+"n30": 1,
+"base": 0.7,
 "spike": false
 },
 "사고": {
@@ -3241,27 +3276,19 @@
 "url": "https://www.youtube.com/watch?v=8mJPRRNnjts"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 5,
-"base": 0.3,
-"spike": true,
-"since": "2026-11-29T15:29:00.095191+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.3,
+"폭발": 0.27,
 "붕괴": 0.05,
-"대피": 0.12,
+"대피": 0.11,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.73,
-"사고": 2.26,
+"지하철": 0.66,
+"사고": 2.23,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
