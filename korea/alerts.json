@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T17:59:54.351436+00:00",
+"updated": "2026-11-29T18:02:10.635309+00:00",
 "errors": [],
 "events": [
 {
@@ -1388,48 +1388,6 @@
 "징역",
 "학부모"
 ]
-},
-{
-"id": "VOSWd2UEdKbUJ1ellIdGsoc51145",
-"first": "2026-11-29T11:45:00+00:00",
-"last": "2026-11-29T12:01:39+00:00",
-"updated": "2026-11-29T12:04:51.139808+00:00",
-"headline": "[날씨] 이번 주 때아닌 초봄 날씨…동해안 건조특보",
-"cat": "재난",
-"regions": [
-"서울"
-],
-"sources": [
-"SBS",
-"연합뉴스TV"
-],
-"updates": [
-{
-"title": "[날씨] 이번 주 때아닌 초봄 날씨…동해안 건조특보",
-"source": "연합뉴스TV",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKU2Vxc253UW11cEN0d0dRSHRMeGljZTUtSWdzQVhGVlpUY2ZGQlRWME83c0ZWTXRZZUpBWVZEX19CblE5RzBMLUdMaVphcGJXclF0S1UzODVOSWd2UEdKbUJ1ellIdGs?oc=5",
-"time": "2026-11-29T11:45:00+00:00",
-"stage": "1보"
-},
-{
-"title": "[날씨] 내일 서울 낮 16도…동해안 건조특보 확대",
-"source": "SBS",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868876&plink=RSSLINK&cooper=RSSREADER",
-"time": "2026-11-29T12:01:39+00:00",
-"stage": "후속"
-}
-],
-"level": "ALERT",
-"latest": "[날씨] 내일 서울 낮 16도…동해안 건조특보 확대",
-"tok": [
-"건조특보",
-"날씨",
-"동해안",
-"때아닌",
-"서울",
-"초봄",
-"확대"
-]
 }
 ],
 "sns": {
@@ -1455,7 +1413,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 4,
+"n30": 3,
 "base": 0.6,
 "spike": false
 },
@@ -1475,9 +1433,9 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 2,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 0,
@@ -1516,6 +1474,16 @@
 }
 },
 "posts": [
+{
+"text": "찐슈탈트붕괴on",
+"handle": "sa-oez.bsky.social",
+"name": "사옴",
+"time": "2026-11-29T18:00:35.450Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/sa-oez.bsky.social/post/3n3hscytup22c",
+"term": "붕괴"
+},
 {
 "platform": "YouTube",
 "text": "[한미약품 주가전망] *주말 속보* 비만약 초도 물량 완판에 학회 호재까지 나왔는데 주춤했던 이유, “이것” 모르면 당합니다.",
@@ -1715,27 +1683,19 @@
 "url": "https://www.youtube.com/watch?v=RuuF3PxQ0U8"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-11-29T17:59:54.351436+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.56,
-"붕괴": 0.05,
+"폭발": 0.5,
+"붕괴": 0.15,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 0.48,
+"사고": 0.43,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
