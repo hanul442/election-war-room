@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T19:43:55.551593+00:00",
+"updated": "2026-11-29T19:46:12.033183+00:00",
 "errors": [],
 "events": [
 {
@@ -706,9 +706,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 3,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 0,
@@ -742,7 +742,7 @@
 },
 "실종": {
 "n30": 0,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "단수": {
@@ -966,15 +966,7 @@
 "url": "https://www.youtube.com/watch?v=RBYG3w5jtaM"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-11-29T19:43:55.551593+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
@@ -982,12 +974,12 @@
 "정전": 0.05,
 "폭발": 0.05,
 "붕괴": 0.05,
-"대피": 0.13,
+"대피": 0.12,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
 "사고": 0.05,
-"실종": 0.24,
+"실종": 0.22,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -1198,6 +1190,42 @@
 },
 "trends": [
 {
+"term": "이용철",
+"traffic": "100+",
+"time": "2026-11-29T18:30:00+00:00",
+"news": [
+{
+"title": "[속보] 이 대통령, 이용철 임명…수사·기소 분리 후 첫 법무장관",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202611291431001"
+},
+{
+"title": "이용철 임명안 靑 재가… \"최우선 과제는 새 사법체계 안착\" - 머니투데이",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/index.php/society/2026/11/30/2026112919420626328"
+}
+],
+"new": true
+},
+{
+"term": "탈원전 정책",
+"traffic": "100+",
+"time": "2026-11-29T18:10:00+00:00",
+"news": [
+{
+"title": "대만, '탈원전 폐기' 국민투표 가결…AI 전력 수요에 원전 부활 - 머니투데이",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/world/2026/11/29/2026112917520139771"
+},
+{
+"title": "李대통령, 용인·평택 반도체 전력·용수 조달에 우려…원전 증설 가능성도 열어둬",
+"source": "마켓인",
+"link": "https://marketin.edaily.co.kr/News/ReadE?newsId=01997526645650640"
+}
+],
+"new": true
+},
+{
 "term": "arsenal đấu với man city",
 "traffic": "100+",
 "time": "2026-11-29T18:10:00+00:00",
@@ -1244,9 +1272,9 @@
 "link": "https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT"
 },
 {
-"title": "F1 2026 Qatar Grand Prix race result",
-"source": "The Race",
-"link": "https://www.the-race.com/formula-1/f1-2026-qatar-grand-prix-race-result-with-post-race-penalties/"
+"title": "F1 2026 – The F1 World Championship standings after the Qatar Grand Prix",
+"source": "https://www.autohebdof1.com/",
+"link": "https://www.autohebdof1.com/news/f1/F1-2026%3A-The-F1-World-Championship-standings-after-the-Qatar-Grand-Prix.html"
 }
 ],
 "new": true
@@ -1337,42 +1365,6 @@
 "title": "레알 마드리드 밀어낸 이강인, 이제 바르셀로나 잡으러 간다...득점 확률 3% 뚫어낸 환상골에도 \"아직 적응하는 중\"",
 "source": "조선일보",
 "link": "https://www.chosun.com/sports/world-football/2026/11/29/MVSDINTEGJTDKNBRGZRDEZBSMQ/"
-}
-],
-"new": true
-},
-{
-"term": "김재윤",
-"traffic": "100+",
-"time": "2026-11-29T15:00:00+00:00",
-"news": [
-{
-"title": "‘세이브왕’ 삼성 김재윤 “내년엔 KS 우승 마운드 직접 지키고파”",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725370"
-},
-{
-"title": "'KBO 통산 SV 4위' 초특급 마무리, 36세에 '끝내' 첫 구원왕 타이틀 따내다 \"정말 받고 싶었던 상\" 감격 [잠실 현장] - 머니투데이",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/sports/2026/11/26/2026112613151369658"
-}
-],
-"new": true
-},
-{
-"term": "크리스탈 팰리스",
-"traffic": "100+",
-"time": "2026-11-29T15:00:00+00:00",
-"news": [
-{
-"title": "감독도 바꿨는데…맨유, 안방서 브렌트퍼드에 89년 만의 패배",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261129017900007"
-},
-{
-"title": "12경기 1승 27실점 골득실 -13, 이대로라면 최종 승점 고작 25점→95년 전 강등 악몽 재현 위기...맨유 강등, 더 이상 농담 아니다 - 머니투데이",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/sports/2026/11/29/202611290436770679O"
 }
 ],
 "new": true
