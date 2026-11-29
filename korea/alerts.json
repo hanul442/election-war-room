@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T01:42:14.421269+00:00",
+"updated": "2026-11-29T01:44:27.697473+00:00",
 "errors": [],
 "events": [
 {
@@ -2423,7 +2423,7 @@
 "spike": false
 },
 "화재": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -2438,7 +2438,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 3,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
@@ -2453,12 +2453,12 @@
 "spike": false
 },
 "미사일": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 8,
+"n30": 7,
 "base": 0.1,
 "spike": true
 },
@@ -2469,7 +2469,7 @@
 },
 "사고": {
 "n30": 1,
-"base": 1.6,
+"base": 1.5,
 "spike": false
 },
 "실종": {
@@ -2499,6 +2499,16 @@
 }
 },
 "posts": [
+{
+"text": "낡은 팔레트에 있는 물감 옮겨보려다가 물감이 패트리어트 미사일 마냥 튀어서...빠른 정리",
+"handle": "deadbodyyoyo.bsky.social",
+"name": "뎃",
+"time": "2026-11-29T01:43:57.241Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/deadbodyyoyo.bsky.social/post/3n3g3qljhhc2b",
+"term": "미사일"
+},
 {
 "platform": "YouTube",
 "text": "대한민국 최악의 지하철 대참사",
@@ -2675,10 +2685,10 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 8,
+"n30": 7,
 "base": 0.1,
 "spike": true,
-"since": "2026-11-29T01:42:14.421269+00:00"
+"since": "2026-11-29T01:44:27.697473+00:00"
 }
 ],
 "baseline": {
@@ -2689,10 +2699,10 @@
 "폭발": 0.05,
 "붕괴": 0.05,
 "대피": 0.05,
-"미사일": 0.05,
+"미사일": 0.15,
 "속보": 0.05,
-"지하철": 0.37,
-"사고": 1.5,
+"지하철": 0.33,
+"사고": 1.45,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2868,6 +2878,60 @@
 },
 "trends": [
 {
+"term": "엘에이 fc 대 세인트루이스 시티 sc",
+"traffic": "20000+",
+"time": "2026-11-29T00:40:00+00:00",
+"news": [
+{
+"title": "Match Preview | St. Louis CITY SC Heads to California to Face LAFC in Round One Game 2 on Saturday at BMO Stadium",
+"source": "St. Louis CITY SC",
+"link": "https://www.stlcitysc.com/news/match-preview-st-louis-city-sc-heads-to-california-to-face-lafc-in-round-one-game-2-on-saturday-at-bmo-stadium"
+},
+{
+"title": "City SC heads to Los Angeles for Game 2, hoping there won't be a Game 3",
+"source": "STLtoday.com",
+"link": "https://www.stltoday.com/sports/professional/mls/city-sc/article_b79773d4-9f02-49b5-a430-1392fbbded2e.html"
+}
+],
+"new": true
+},
+{
+"term": "골프",
+"traffic": "1000+",
+"time": "2026-11-29T00:40:00+00:00",
+"news": [
+{
+"title": "“비싸도 너무 비싸”…골프장서 싹 사라진 젊은 사람들, 어디로 갔나 봤더니",
+"source": "서울경제",
+"link": "https://www.sedaily.com/article/20118235"
+},
+{
+"title": "캐디들 떠난다는데…골프장 길고양이 밥은 이제 누가 주나",
+"source": "중앙일보",
+"link": "https://www.joongang.co.kr/article/25482072"
+}
+],
+"new": true
+},
+{
+"term": "사고",
+"traffic": "200+",
+"time": "2026-11-29T00:40:00+00:00",
+"news": [
+{
+"title": "인천 앞바다서 300t 예인선·어선 충돌···해경, 구조 급파",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202611291006001"
+},
+{
+"title": "인천 옹진군 대초지도 해상서 선박 충돌…해경, 긴급 대응",
+"source": "인천일보",
+"link": "https://www.incheonilbo.com/news/articleView.html?idxno=1338053"
+}
+],
+"new": true
+},
+{
 "term": "공매도",
 "traffic": "2000+",
 "time": "2026-11-29T00:20:00+00:00",
@@ -2891,14 +2955,14 @@
 "time": "2026-11-28T23:50:00+00:00",
 "news": [
 {
-"title": "고수의 퇴직연금 세 원칙…\"쏠림 방지·분산 투자·목표 수익률 설정\"",
-"source": "마켓인",
-"link": "https://marketin.edaily.co.kr/News/ReadE?newsId=01256246645650640"
+"title": "국민연금 적립금 202조 하늘로...\"주식시장 활성화시키려 만든 게 아냐\" [자막뉴스]",
+"source": "YTN",
+"link": "https://www.ytn.co.kr/_ln/0134_202611280905291051"
 },
 {
-"title": "“더 넣은 돈은 0원인데, 노후자금 1.3억 껑충”…은퇴 시 수익률 2%p 격차",
-"source": "매일경제 마켓",
-"link": "https://stock.mk.co.kr/news/view/1207245"
+"title": "국민연금 적립금 석달만에 202조원↓…3분기 수익률 13%",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261127153400530"
 }
 ],
 "new": true
@@ -2909,14 +2973,14 @@
 "time": "2026-11-28T23:50:00+00:00",
 "news": [
 {
-"title": "올해 들어 국내 신규 등록된 전동화 차량 80만대 돌파",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261127167600003"
+"title": "“현기차 뭐 했나?”…테슬라 최신 FSD에 한국인들 탄식 터진 이유 [핫클립]",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8723519"
 },
 {
-"title": "전기차 75% 급성장에도…현대차·기아 안방 점유율 '뚝'",
-"source": "파이낸셜뉴스",
-"link": "https://www.fnnews.com/news/202611291014319091"
+"title": "[김장현의 테크와 사람] 〈114〉테슬라, 혁신 속도가 경쟁력이다",
+"source": "전자신문",
+"link": "https://www.etnews.com/20261126000112"
 }
 ],
 "new": false
@@ -2941,7 +3005,7 @@
 },
 {
 "term": "배우",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-11-28T23:30:00+00:00",
 "news": [
 {
@@ -2981,68 +3045,14 @@
 "time": "2026-11-28T23:20:00+00:00",
 "news": [
 {
-"title": "공원은 6배 늘었는데 관리인력은 고작 4명…검단 공원행정 ‘불균형’",
-"source": "브릿지경제",
-"link": "https://www.viva100.com/article/20261129500250"
-},
-{
-"title": "양인모 인천시의회 의원 “아라 센트럴파크 활용도 제고·검단권역 공원관리 예산 증액 시급”",
-"source": "데일리스포츠한국",
-"link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436036"
-}
-],
-"new": true
-},
-{
-"term": "휴온스 pba 챔피언십",
-"traffic": "200+",
-"time": "2026-11-28T23:10:00+00:00",
-"news": [
-{
-"title": "‘당구 여신’ 정수빈, ‘무적’ 김가영 또 꺾었다 ... 시즌 2승째",
-"source": "조선일보",
-"link": "https://www.chosun.com/sports/sports_general/2026/11/29/7LRD23XDXFE37CO4SOL3WDAWGM/"
-},
-{
-"title": "정수빈, '20승 도전' 김가영 누르고 LPBA 6차투어 우승…시즌 2승",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261129_0003887376"
-}
-],
-"new": false
-},
-{
-"term": "조선민주주의인민공화국",
-"traffic": "100+",
-"time": "2026-11-28T23:10:00+00:00",
-"news": [
-{
-"title": "[한반도브리핑] 외교·안보 '자주파' 동반 퇴진…김정은, 핵시설 시찰",
+"title": "대구시, 장애인 복지 예산 14.8% 증액…돌봄 확대에 초점",
 "source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/MYH20261128008800038"
+"link": "https://www.yna.co.kr/view/AKR20261129016700053"
 },
 {
-"title": "통일부 정례브리핑",
-"source": "대한민국 정책브리핑",
-"link": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156791165"
-}
-],
-"new": true
-},
-{
-"term": "순찰",
-"traffic": "500+",
-"time": "2026-11-28T23:00:00+00:00",
-"news": [
-{
-"title": "근무 도중 순찰차 세워두고 ‘족구’ 시합···“경찰관 중징계는 정당”",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202611290900031"
-},
-{
-"title": "'순찰 시간에 족구' 파출소 경찰관, 중징계 불복 소송 패소",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261127159400054"
+"title": "대구시, 내년 장애인 복지예산 6300억 편성…전국 첫 ‘주말·공휴일 활동지원’",
+"source": "쿠키뉴스",
+"link": "https://www.kukinews.com/article/view/kuk202611290011"
 }
 ],
 "new": true
