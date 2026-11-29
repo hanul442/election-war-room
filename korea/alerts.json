@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T03:00:46.849092+00:00",
+"updated": "2026-11-29T03:03:00.386513+00:00",
 "errors": [],
 "events": [
 {
@@ -72,14 +72,40 @@
 "id": "FfTVlFcFlmcVdMZjloMGcoc50255",
 "first": "2026-11-29T02:55:00+00:00",
 "last": "2026-11-29T02:55:00+00:00",
-"updated": "2026-11-29T03:00:46.849092+00:00",
+"updated": "2026-11-29T03:03:00.386513+00:00",
 "headline": "보행자 치고 달아난 택시, 차량 2대 충돌…운전자 심정지",
 "cat": "기타",
-"regions": [],
+"regions": [
+"서울"
+],
 "sources": [
+"경향신문",
+"뉴시스",
+"연합뉴스",
 "채널A"
 ],
 "updates": [
+{
+"title": "서울 관악구서 보행자 치고 달아나다 차량 2대 들이받은 택시···7명 중경상",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202611291123011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+"time": "2026-11-29T02:23:01+00:00",
+"stage": "후속"
+},
+{
+"title": "관악구서 보행자 치고 달아난 택시, 차량 2대 충돌…운전자 심정지",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261129_0003887541",
+"time": "2026-11-29T02:32:11+00:00",
+"stage": "후속"
+},
+{
+"title": "보행자 치고 도주하던 택시, 연달아 추돌사고…7명 부상",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261129025100004",
+"time": "2026-11-29T02:41:31+00:00",
+"stage": "후속"
+},
 {
 "title": "[속보]보행자 치고 달아난 택시, 차량 2대 충돌…운전자 심정지",
 "source": "채널A",
@@ -92,11 +118,21 @@
 "latest": "보행자 치고 달아난 택시, 차량 2대 충돌…운전자 심정지",
 "tok": [
 "2대",
+"7명",
+"관악구서",
+"달아나다",
 "달아난",
+"도주하던",
+"들이받",
 "보행자",
+"부상",
+"서울",
 "심정지",
+"연달아",
 "운전자",
+"중경상",
 "차량",
+"추돌사고",
 "충돌",
 "치고",
 "택시"
@@ -3179,7 +3215,7 @@
 "terms": {
 "지진": {
 "n30": 0,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "화재": {
@@ -3204,7 +3240,7 @@
 },
 "붕괴": {
 "n30": 0,
-"base": 1.0,
+"base": 0.9,
 "spike": false
 },
 "대피": {
@@ -3224,12 +3260,12 @@
 },
 "지하철": {
 "n30": 1,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "사고": {
 "n30": 1,
-"base": 0.8,
+"base": 0.9,
 "spike": false
 },
 "실종": {
@@ -3264,7 +3300,7 @@
 "handle": "nunnun2.bsky.social",
 "name": "눙히",
 "time": "2026-11-29T02:42:29.848Z",
-"likes": 19,
+"likes": 20,
 "reposts": 0,
 "url": "https://bsky.app/profile/nunnun2.bsky.social/post/3n3g6z7lqb22p",
 "term": "사고"
@@ -3443,17 +3479,17 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.23,
+"지진": 0.21,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.87,
+"붕괴": 0.78,
 "대피": 0.05,
-"미사일": 0.1,
+"미사일": 0.09,
 "속보": 0.05,
-"지하철": 0.24,
-"사고": 0.86,
+"지하철": 0.22,
+"사고": 0.87,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3638,6 +3674,24 @@
 },
 "trends": [
 {
+"term": "tsmc",
+"traffic": "100+",
+"time": "2026-11-29T02:00:00+00:00",
+"news": [
+{
+"title": "Trump to break ground on massive Arizona chip plant expansion expected to support 21,000 jobs",
+"source": "Fox Business",
+"link": "https://www.foxbusiness.com/politics/trump-break-ground-massive-arizona-chip-plant-expansion-expected-support-21000-jobs"
+},
+{
+"title": "Trump to visit Arizona manufacturer of semiconductor chips, including Nvidia's",
+"source": "CBS News",
+"link": "https://www.cbsnews.com/news/trump-visit-tsmc-semiconductor-facility-phoenix-nvidia/"
+}
+],
+"new": true
+},
+{
 "term": "mls",
 "traffic": "1000+",
 "time": "2026-11-29T01:40:00+00:00",
@@ -3781,27 +3835,9 @@
 "link": "https://sports.khan.co.kr/article/202611281503003"
 },
 {
-"title": "\"임금님 옷에 갓이라니\"…경복궁 찾은 김가연 '소신 발언'",
-"source": "한국경제",
-"link": "https://www.hankyung.com/article/2026112860987"
-}
-],
-"new": true
-},
-{
-"term": "대리모",
-"traffic": "500+",
-"time": "2026-11-29T01:00:00+00:00",
-"news": [
-{
-"title": "대리모 출산에 탈세 논란…연예계 퇴출된 유명 여배우가 5년만에 전한 근황",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/world/12220644"
-},
-{
-"title": "정솽은 실수를 인정하며 미국에서의 삶이 쉽지 않다고 털어놓았다.",
-"source": "Vietnam.vn",
-"link": "https://www.vietnam.vn/ko/trinh-sang-thua-nhan-mac-sai-lam-he-lo-cuoc-song-khong-de-dang-tai-my"
+"title": "‘임요한♥’ 김가연, ‘경복궁 한복’에 소신 발언..“이상한 것 많아, 자각할 필요 有” (게임부부)",
+"source": "조선일보",
+"link": "https://www.chosun.com/entertainments/broadcast/2026/11/27/ME4WEOJTMY2TSNZZME4TANTDG4/"
 }
 ],
 "new": true
