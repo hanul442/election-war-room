@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T18:32:01.908478+00:00",
+"updated": "2026-11-29T18:34:15.707832+00:00",
 "errors": [],
 "events": [
 {
@@ -1137,13 +1137,13 @@
 "spike": false
 },
 "폭발": {
-"n30": 6,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 0,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "대피": {
@@ -1397,27 +1397,19 @@
 "url": "https://www.youtube.com/watch?v=R3tsP2ANrHE"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 6,
-"base": 0.1,
-"spike": true,
-"since": "2026-11-29T18:32:01.908478+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.13,
-"붕괴": 0.69,
+"폭발": 0.12,
+"붕괴": 0.62,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 0.12,
+"사고": 0.11,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -1629,6 +1621,42 @@
 },
 "trends": [
 {
+"term": "f1",
+"traffic": "200+",
+"time": "2026-11-29T17:30:00+00:00",
+"news": [
+{
+"title": "Antonelli wins Qatar GP as car damage denies Russell",
+"source": "Formula 1",
+"link": "https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT"
+},
+{
+"title": "George Russell blasts ‘unacceptable’ conditions as major damage costs victory",
+"source": "RacingNews365",
+"link": "https://racingnews365.com/george-russell-blasts-unacceptable-conditions-as-major-damage-costs-victory"
+}
+],
+"new": true
+},
+{
+"term": "la liga",
+"traffic": "200+",
+"time": "2026-11-29T17:30:00+00:00",
+"news": [
+{
+"title": "Deportivo de A Coruna vs Barcelona Confirmed Lineups",
+"source": "WhoScored.com",
+"link": "https://www.whoscored.com/news/kZ1byApc-UWzvTT_g_2w5w/show/cng112-20261129-deportivo-de-a-coruna-vs-barcelona-confirmed-lineup-1795961833"
+},
+{
+"title": "Licensable picture: LaLiga - Deportivo de A Coruna v FC Barcelona",
+"source": "Reuters Connect",
+"link": "https://www.reutersconnect.com/item/laliga-deportivo-de-a-coruna-v-fc-barcelona/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQlQxN1BWREw"
+}
+],
+"new": true
+},
+{
 "term": "라리가",
 "traffic": "200+",
 "time": "2026-11-29T17:10:00+00:00",
@@ -1642,6 +1670,24 @@
 "title": "\"음바페 퇴장시킨 그 심판이 권력 과시\" '다이빙 퇴장' 벨링엄 감싼 무리뉴... 레알, 알라베스에 1-2패 '10연승 끝'",
 "source": "조선일보",
 "link": "https://www.chosun.com/sports/world-football/2026/11/29/GA2GMNJZGFSGKZTEMEYDONJSMQ/"
+}
+],
+"new": true
+},
+{
+"term": "arsenal",
+"traffic": "100+",
+"time": "2026-11-29T16:50:00+00:00",
+"news": [
+{
+"title": "Timber escapes red card after pulling Doku's hair at City",
+"source": "Tu Futbolero",
+"link": "https://www.tufutbolero.com/en/news/timber-escapes-red-card-after-pulling-doku-s-hair-at-city-41e42d"
+},
+{
+"title": "Gary Neville rages and demands Arsenal star is sent off in major VAR controversy",
+"source": "Daily Express",
+"link": "https://www.express.co.uk/sport/football/2270252/Arsenal-Man-City-Timber-Doku-hair-Neville"
 }
 ],
 "new": true
@@ -1666,7 +1712,7 @@
 },
 {
 "term": "arsenal vs man city",
-"traffic": "1000+",
+"traffic": "500+",
 "time": "2026-11-29T15:50:00+00:00",
 "news": [
 {
@@ -1750,60 +1796,6 @@
 "title": "12경기 1승 27실점 골득실 -13, 이대로라면 최종 승점 고작 25점→95년 전 강등 악몽 재현 위기...맨유 강등, 더 이상 농담 아니다 - 머니투데이",
 "source": "머니투데이",
 "link": "https://www.mt.co.kr/sports/2026/11/29/202611290436770679O"
-}
-],
-"new": true
-},
-{
-"term": "deportivo vs barcelona",
-"traffic": "1000+",
-"time": "2026-11-29T14:30:00+00:00",
-"news": [
-{
-"title": "Raphinha, doblete en Riazor y líder del Pichichi con 16 goles",
-"source": "Tu Futbolero",
-"link": "https://www.tufutbolero.com/novedades/raphinha-doblete-en-riazor-y-lider-del-pichichi-con-16-goles-1f67fa"
-},
-{
-"title": "Lamine Yamal volvió a la titularidad en Barcelona tras descansar por Champions League",
-"source": "Yahoo",
-"link": "https://es-us.noticias.yahoo.com/deportes/lamine-yamal-volvi%C3%B3-titularidad-barcelona-145900672.html"
-}
-],
-"new": true
-},
-{
-"term": "프리미어리그 경기",
-"traffic": "200+",
-"time": "2026-11-29T14:30:00+00:00",
-"news": [
-{
-"title": "호앙 안 지아 라이, 맨체스터 유나이티드, 레알 마드리드 경기를 어디서 생중계로 볼 수 있나요?",
-"source": "Vietnam.vn",
-"link": "https://www.vietnam.vn/ko/xem-truc-tiep-hoang-anh-gia-lai-man-united-va-real-madrid-tren-kenh-nao"
-},
-{
-"title": "11월 29일 오늘 축구 경기 일정: 프리미어 리그, 라리가, 세리에 A, V리그",
-"source": "Vietnam.vn",
-"link": "https://www.vietnam.vn/ko/lich-thi-dau-bong-da-hom-nay-29-11-ngoai-hang-anh-la-liga-serie-a-va-v-league"
-}
-],
-"new": false
-},
-{
-"term": "rsa",
-"traffic": "100+",
-"time": "2026-11-29T14:30:00+00:00",
-"news": [
-{
-"title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
-"source": "The Guardian",
-"link": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos"
-},
-{
-"title": "Can AI crack encryption?",
-"source": "Financial Times",
-"link": "https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1"
 }
 ],
 "new": true
