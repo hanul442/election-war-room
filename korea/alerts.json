@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-30T16:21:16.582011+00:00",
+"updated": "2026-11-30T16:23:36.578701+00:00",
 "errors": [],
 "events": [
 {
@@ -5788,7 +5788,7 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -5828,18 +5828,18 @@
 "spike": false
 },
 "속보": {
-"n30": 3,
+"n30": 7,
 "base": 0.1,
-"spike": false
+"spike": true
 },
 "지하철": {
 "n30": 1,
-"base": 0.3,
+"base": 0.4,
 "spike": false
 },
 "사고": {
 "n30": 1,
-"base": 2.1,
+"base": 2.0,
 "spike": false
 },
 "실종": {
@@ -5869,6 +5869,46 @@
 }
 },
 "posts": [
+{
+"text": "속보: 암호학 연구자인 나딤 코베이시(Nadim Kobeissi)는 Anthropic이 Claude라는 AI 모델을 통해 완전히 개발된 중요한 암호학적 발견을 발표할 준비를 하고 있다고 밝혔습니다.\n\n@insiderpaper를 팔로우하세요.",
+"handle": "newsky144th.bsky.social",
+"name": "하통시대",
+"time": "2026-11-30T16:23:27.440Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/newsky144th.bsky.social/post/3n3k5eannn22m",
+"term": "속보"
+},
+{
+"text": "속보: 규모 6.8의 지진이 멕시코시티를 강타했습니다.\n\n이번 지진은 멕시코 수도의 여러 지역뿐만 아니라, 과테말라와 국경을 접하고 있는 타바스코와 치아파스 등 남부 주에서도 감지되었습니다.\n\n자세히 보기: insiderpaper.com/magnitude-6-...",
+"handle": "newsky144th.bsky.social",
+"name": "하통시대",
+"time": "2026-11-30T16:23:06.249Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/newsky144th.bsky.social/post/3n3k5dhl7vk2m",
+"term": "지진"
+},
+{
+"text": "속보 - 엔비디아, 텡 CEO의 의회 청문회에 앞서 수출 통제를 강화합니다.\n\n자세히 보기: t.co/Jtv2ga1oaB\n\n더 많은 뉴스를 위해 @InsiderPaper를 팔로우하세요.",
+"handle": "newsky144th.bsky.social",
+"name": "하통시대",
+"time": "2026-11-30T16:22:18.841Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/newsky144th.bsky.social/post/3n3k5c75fkk2m",
+"term": "속보"
+},
+{
+"text": "속보 - 아이젠코트, 네타냐후 당과의 통합 협상이 '교착 상태'에 빠졌다고 발표했습니다.\n\n자세히 보기: t.co/lHRM4mnwzc\n\n더 많은 뉴스를 위해 @InsiderPaper를 팔로우하세요.",
+"handle": "newsky144th.bsky.social",
+"name": "하통시대",
+"time": "2026-11-30T16:21:49.844Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/newsky144th.bsky.social/post/3n3k5bcycls2m",
+"term": "속보"
+},
 {
 "text": "지하철 겜 재밌다",
 "handle": "aggroff.bsky.social",
@@ -6070,9 +6110,17 @@
 "url": "https://www.youtube.com/watch?v=kBr5JsEbQr4"
 }
 ],
-"spikes": [],
+"spikes": [
+{
+"term": "속보",
+"n30": 7,
+"base": 0.1,
+"spike": true,
+"since": "2026-11-30T16:23:36.578701+00:00"
+}
+],
 "baseline": {
-"지진": 0.05,
+"지진": 0.15,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
@@ -6080,9 +6128,9 @@
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.05,
-"지하철": 0.4,
-"사고": 1.96,
+"속보": 0.45,
+"지하철": 0.46,
+"사고": 1.86,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
