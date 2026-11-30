@@ -1,23 +1,32 @@
 {
-"updated": "2026-11-30T16:14:20.237920+00:00",
+"updated": "2026-11-30T16:16:39.869666+00:00",
 "errors": [],
 "events": [
 {
 "id": "wNISX20261201_00038896641608",
 "first": "2026-11-30T16:08:26+00:00",
-"last": "2026-11-30T16:10:45+00:00",
-"updated": "2026-11-30T16:14:20.237920+00:00",
+"last": "2026-11-30T16:10:48+00:00",
+"updated": "2026-11-30T16:16:39.869666+00:00",
 "headline": "'제자 성폭행' 혐의 남경주, 1심서 징역 1년 6개월 실형",
 "cat": "기타",
 "regions": [
 "경북"
 ],
 "sources": [
+"뉴스1",
 "뉴시스",
 "매일신문",
+"연합뉴스",
 "파이낸셜뉴스"
 ],
 "updates": [
+{
+"title": "[속보] '제자 성폭행 혐의' 남경주 1심서 징역 1년 6개월",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261201001000004",
+"time": "2026-11-30T16:07:56+00:00",
+"stage": "속보"
+},
 {
 "title": "[속보]'제자 성폭행' 혐의 남경주, 1심서 징역 1년 6개월 실형",
 "source": "뉴시스",
@@ -38,10 +47,17 @@
 "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01alRzUWFyUURETUlaUFJoTlJuWEtqQVMwNEV0alQxZk1Sb0xGeklpaHR5WEY3SlEtblExczlLWHJpN3JGTzkzV3pnQjZ2V2tueHBXWXpWUXRyUQ?oc=5",
 "time": "2026-11-30T16:10:45+00:00",
 "stage": "속보"
+},
+{
+"title": "[속보] '제자 성폭행 혐의' 남경주, 징역 1년 6개월 선고",
+"source": "뉴스1",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1ZFYtc0VURm5LUzRldE9Pbk9LWkRya0dBaDJzc3ViYzYzUzVHTTlGd3VhTllVX3Fyei1sc21ESEw3aHdIblVVWHFxM1I1cTBBbWRPMTMyd3dnOGxDOS0yWi1wcnY?oc=5",
+"time": "2026-11-30T16:10:48+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
-"latest": "'제자 성폭행' 혐의 남경주, 1심서 징역 1년 6개월",
+"latest": "'제자 성폭행 혐의' 남경주, 징역 1년 6개월 선고",
 "tok": [
 "1년",
 "1심",
@@ -5772,9 +5788,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 0,
@@ -5798,12 +5814,12 @@
 },
 "지하철": {
 "n30": 1,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "사고": {
 "n30": 1,
-"base": 2.5,
+"base": 2.3,
 "spike": false
 },
 "실종": {
@@ -6036,18 +6052,11 @@
 ],
 "spikes": [
 {
-"term": "폭발",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-11-30T16:14:20.237920+00:00"
-},
-{
 "term": "속보",
 "n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-11-30T16:14:20.237920+00:00"
+"since": "2026-11-30T16:16:39.869666+00:00"
 }
 ],
 "baseline": {
@@ -6060,8 +6069,8 @@
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.18,
-"사고": 2.32,
+"지하철": 0.26,
+"사고": 2.19,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
