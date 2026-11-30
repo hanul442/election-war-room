@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-30T22:19:09.376659+00:00",
+"updated": "2026-11-30T22:21:25.150513+00:00",
 "errors": [],
 "events": [
 {
@@ -179,7 +179,7 @@
 "id": "mU0YVdWckx4bGdhT1F5dwoc51904",
 "first": "2026-11-30T19:04:29+00:00",
 "last": "2026-11-30T22:12:53+00:00",
-"updated": "2026-11-30T22:16:53.355432+00:00",
+"updated": "2026-11-30T22:21:25.150513+00:00",
 "headline": "강릉시 금산리 산불 확산…강릉시, 인근 주민에 대피 명령",
 "cat": "재난",
 "regions": [
@@ -207,6 +207,7 @@
 "연합뉴스",
 "이투데이",
 "천지일보",
+"크리스찬 뉴스",
 "톱스타뉴스",
 "파이낸셜뉴스"
 ],
@@ -450,6 +451,13 @@
 "stage": "속보"
 },
 {
+"title": "[속보]강릉 금산교회 인근 산불 확산",
+"source": "크리스찬 뉴스",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBibFNmQWlYRG5CS3NqcERBbGhsVko0eTVxT05lRTEwN2RNZC1NUjZPcEtqRkxKUFlEWWE2VVZxVWZfV1BlcnpJZmVFTnJNYTRyLVFycWZaTnZHd21lQUoySmh5THBDUFV6X29yeXFMc3JmQVE?oc=5",
+"time": "2026-11-30T22:12:02+00:00",
+"stage": "속보"
+},
+{
 "title": "[속보] 강릉 성산면 산불 국가동원령 발령…주민·학생 400여명 대피",
 "source": "경북신문",
 "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pWmJVVXZYVVduVVc5eWRZaUNfMm8zZHdxSXdlMkFuUmdkNUNsd0V3cDc3dlNRWHV0bzJXbFRPRDVXWjU0aUhyWk1BLUtHNGpVMGJCNjZwVjc?oc=5",
@@ -478,6 +486,7 @@
 "강풍",
 "고속도",
 "국가동원령",
+"금산교회",
 "금산리",
 "긴급속보",
 "내려온",
@@ -505,8 +514,7 @@
 "야산에서",
 "영상",
 "인근",
-"일대",
-"재난문자"
+"일대"
 ]
 },
 {
@@ -3796,42 +3804,6 @@
 "통제",
 "해제"
 ]
-},
-{
-"id": "Cb1hPY2JyQkdIaWJhUzhhoc51620",
-"first": "2026-11-30T16:20:00+00:00",
-"last": "2026-11-30T16:20:00+00:00",
-"updated": "2026-11-30T16:32:47.218299+00:00",
-"headline": "비트코인(BTC) 6만 달러 회복 시험대…미 증시 반등·엔비디아 흐름 주목",
-"cat": "경제",
-"regions": [],
-"sources": [
-"CBC뉴스"
-],
-"updates": [
-{
-"title": "[속보]비트코인(BTC) 6만 달러 회복 시험대…미 증시 반등·엔비디아 흐름 주목",
-"source": "CBC뉴스",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yWEFsYlVYMnVVWlhGM2xwalgzLWJGbFlIVnhjSDVTWTgyeHNjNnpGX1NaVmdQVHppOHViYmdxSi16T05hSVEyTVYxYTVvSEFyX1Mxa3R3TmhCb1hPY2JyQkdIaWJhUzhh?oc=5",
-"time": "2026-11-30T16:20:00+00:00",
-"stage": "얼럿"
-}
-],
-"level": "URGENT",
-"latest": "비트코인(BTC) 6만 달러 회복 시험대…미 증시 반등·엔비디아 흐름 주목",
-"tok": [
-"6만",
-"BTC",
-"달러",
-"반등",
-"비트코인",
-"시험대",
-"엔비디아",
-"주목",
-"증시",
-"회복",
-"흐름"
-]
 }
 ],
 "sns": {
@@ -3842,7 +3814,7 @@
 "spike": false
 },
 "화재": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -3857,38 +3829,38 @@
 "spike": false
 },
 "폭발": {
-"n30": 0,
+"n30": 5,
 "base": 0.8,
-"spike": false
+"spike": true
 },
 "붕괴": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "대피": {
-"n30": 0,
+"n30": 4,
 "base": 0.1,
 "spike": false
 },
 "미사일": {
-"n30": 0,
+"n30": 3,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 0,
+"n30": 7,
 "base": 0.1,
-"spike": false
+"spike": true
 },
 "지하철": {
-"n30": 0,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
 "사고": {
-"n30": 1,
-"base": 0.7,
+"n30": 2,
+"base": 0.8,
 "spike": false
 },
 "실종": {
@@ -3919,6 +3891,222 @@
 },
 "posts": [
 {
+"platform": "YouTube",
+"text": "[속보] 소방 당국, 강릉 성산면 산불 국가동원령 발령 / 강릉 산불 현장 영상",
+"handle": "UC5aPmY-FMH7R8Kcshf8Szpg",
+"name": "강원도민TV",
+"time": "2026-11-30T22:21:18Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=rMlIDG2On5s"
+},
+{
+"platform": "YouTube",
+"text": "이강인 골에 시메오네가 폭발한 이유",
+"handle": "UCpSUCIeSm3oIMSFCs-O_rEw",
+"name": "싸커한입",
+"time": "2026-11-30T22:19:50Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=FTyTfy10q0w"
+},
+{
+"platform": "YouTube",
+"text": "[속보] 강릉 성산면 금산리 한 야산에서 산불 발생#강릉산불 #강릉성산면산불 #강름성산면금산리산불 #산불조심",
+"handle": "UCOBU8R6P52X4nR-vyO6Ypcw",
+"name": "긍정홍양",
+"time": "2026-11-30T22:19:15Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=RSAPjhVw-xc"
+},
+{
+"platform": "YouTube",
+"text": "뉴욕시 '페어 페어스' 확대…저소득층 지하철·버스 요금 50% 할인 | K-RADIO",
+"handle": "UCmsv4APvmOh8qXVifSaxCzw",
+"name": "KRADIO LIVE",
+"time": "2026-11-30T22:19:06Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=hQNAtd3wEyk"
+},
+{
+"platform": "YouTube",
+"text": "[속보] 강릉 산불 '국가동원령' 발령! 478명 대피·진화헬기 16대 투입…동해고속도로 전면 통제 #shorts",
+"handle": "UCqDhWZ3Tu_O3GFYVRSRS9WQ",
+"name": "콤뉴스",
+"time": "2026-11-30T22:18:39Z",
+"term": "대피",
+"url": "https://www.youtube.com/watch?v=bC26FXyoQUk"
+},
+{
+"platform": "YouTube",
+"text": "뷔페 온 유모차, 음식 43봉지 몰래 숨기다 맞은 최후 #뉴스 #이슈 #사건사고 #shorts",
+"handle": "UCVi2pZwfBiMQhl-wric_o0w",
+"name": "와글와글 이슈창구",
+"time": "2026-11-30T22:17:50Z",
+"term": "사고",
+"url": "https://www.youtube.com/watch?v=AsgCSSdaO7c"
+},
+{
+"platform": "YouTube",
+"text": "납품 전날 터진 해킹 삼 초 붕괴 뒤집을까",
+"handle": "UCZbifE0Na3UxNTb6HQ8-WpA",
+"name": "쨍하고해뜰날",
+"time": "2026-11-30T22:16:09Z",
+"term": "붕괴",
+"url": "https://www.youtube.com/watch?v=hzd_ijgeXoQ"
+},
+{
+"platform": "YouTube",
+"text": "얼음 1,387m 밑에서 식물이 나왔다, 뚫은 곳은 핵미사일 계획 기지 #그린란드 #캠프센추리 #미스터리",
+"handle": "UCG3qzWiDQKC2SL8mqjXZtug",
+"name": "세계속창",
+"time": "2026-11-30T22:15:37Z",
+"term": "미사일",
+"url": "https://www.youtube.com/watch?v=69hN58qjbDo"
+},
+{
+"platform": "YouTube",
+"text": "[해외감동사연] \"단 한 발도 못 뚫었다!\" 이란 미사일 '150발' 전부 격추한 한국 무기! 독일조차 두 손 든 사막의 하늘을 홀로 지켜낸 충격적인 기술에 전세계 경악한 상황!",
+"handle": "UC8fQw_8XH_wIAsYuEYtraCA",
+"name": "감동을 전하는 이야기",
+"time": "2026-11-30T22:15:20Z",
+"term": "미사일",
+"url": "https://www.youtube.com/watch?v=ukeexf9Og_4"
+},
+{
+"platform": "YouTube",
+"text": "현무의 시초가 된 대한민국 최초의 유도 미사일",
+"handle": "UCnV8OkBZAQCXc4MROCAk7Hw",
+"name": "그날의 기록, 리플레이",
+"time": "2026-11-30T22:15:07Z",
+"term": "미사일",
+"url": "https://www.youtube.com/watch?v=Bvn5k5Y_eW0"
+},
+{
+"platform": "YouTube",
+"text": "미국 LA 폭우 앞두고 산불 피해 지역 일부 대피 명령",
+"handle": "UCl8RvyvQt3HPOY-a_LW-_cw",
+"name": "이슈텐",
+"time": "2026-11-30T22:14:56Z",
+"term": "대피",
+"url": "https://www.youtube.com/watch?v=YMDkAEYwujk"
+},
+{
+"platform": "YouTube",
+"text": "#뉴스 #속보 #정치뉴스 #이재명 #공공요금인상 #서민물가",
+"handle": "UC7yIePnF0xuF8h-4zZrxwng",
+"name": "이슈클래스",
+"time": "2026-11-30T22:14:40Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=VOWIdYE--sY"
+},
+{
+"platform": "YouTube",
+"text": "1991 방글라데시 사이클론, 대피 외침 묵살된 비극",
+"handle": "UCAU8Sd3gglYvjPzOmgf-dRw",
+"name": "재난로그",
+"time": "2026-11-30T22:14:15Z",
+"term": "대피",
+"url": "https://www.youtube.com/watch?v=YxQudPqgRP0"
+},
+{
+"platform": "YouTube",
+"text": "판사 83% \"조희대 탄핵 반대!\" 사법부 폭발 #Shorts",
+"handle": "UCZ5pNEcV08n4-7biJAkxjmw",
+"name": "보수시선 60초",
+"time": "2026-11-30T22:09:40Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=s50pKm26bFA"
+},
+{
+"platform": "YouTube",
+"text": "[🔴속보] 법관대표회의 '대법원장 탄핵' 관련 의견 표명키로…재석 109명 중 94명 찬성/ 연합뉴스TV(YonhapnewsTV)",
+"handle": "UCTHCOPwqNfZ0uiKOvFyhGwg",
+"name": "연합뉴스TV",
+"time": "2026-11-30T22:09:26Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=K7oG4NLdAnM"
+},
+{
+"platform": "YouTube",
+"text": "💦 아기 침 폭발의 시기 (Fear. 투레질)",
+"handle": "UC75INKc8qW4dABJ8l6Jrh_A",
+"name": "꽈리 Kkwarri",
+"time": "2026-11-30T22:08:48Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=4JdhUDcLk54"
+},
+{
+"platform": "YouTube",
+"text": "[주성엔지니어링 주가전망] *새벽 속보* 와.. 매치법 악재까지 겹쳤는데 주가가 버틴 \"진짜 이유\", 오늘 \"이 자리\" 보세요",
+"handle": "UCs-VUSOSWP22YuJHoDWTz_w",
+"name": "주식구조대TV",
+"time": "2026-11-30T22:08:25Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=wf36XM0eMEs"
+},
+{
+"platform": "YouTube",
+"text": "[SK이노베이션 주가전망] *새벽 속보* 결국 우려하던 유가 변수 터졌다, 정유 마진과 차트에서 경고 신호 나왔네요.",
+"handle": "UCtEg_LyuNhbFWvhwV4DZAoQ",
+"name": "슈퍼장대양봉TV",
+"time": "2026-11-30T22:08:22Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=BFf1IW3BqMQ"
+},
+{
+"platform": "YouTube",
+"text": "왜 이제 샀을까! 후기 폭발 골프 거리측정기 꿀조합: 초경량·접이식·이누어 총정리",
+"handle": "UCSvCgk8t2phscZl4oDMLtlA",
+"name": "오랜지쇼핑",
+"time": "2026-11-30T22:07:11Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=qDLLCraV4HE"
+},
+{
+"platform": "YouTube",
+"text": "비행기·지하철에서 시간 순삭되는 오프라인 전략 게임 3가지 이유 [타워킹]",
+"handle": "UCYXHCDT243hmcO9aurQcuhQ",
+"name": "IRUMX DISCOVERY",
+"time": "2026-11-30T22:06:06Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=T_7iSn-4sQk"
+},
+{
+"platform": "YouTube",
+"text": "전기장판 화재 예방 | 라텍스랑 같이 쓰면 안 되는 이유",
+"handle": "UCm4VCOGmuGk-y_c4XeWHLQw",
+"name": "살림1컷",
+"time": "2026-11-30T22:05:17Z",
+"term": "화재",
+"url": "https://www.youtube.com/watch?v=pDaiipObgPI"
+},
+{
+"platform": "YouTube",
+"text": "속보) 이재명 대참사!!김민석 충격적 징계!?주진우 충격폭로!!발칵 뒤집어졌다!!",
+"handle": "UCrBML79auXt-4UuWt9byqbw",
+"name": "태근TV (정치 평론가)",
+"time": "2026-11-30T22:05:03Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=7AAy5N-JcZ8"
+},
+{
+"platform": "YouTube",
+"text": "​🚨 댕댕이 코카콜라 멘토스 폭발 챌린지 🚨 #코믹 #웃긴영상 #말티즈 #웰시코기 #Shorts",
+"handle": "UC7ib9D_LDxpR_-LiK9B83Dw",
+"name": "코코스튜디오 CapCut",
+"time": "2026-11-30T22:04:05Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=rLJMNalYlbk"
+},
+{
+"platform": "YouTube",
+"text": "강릉 성산면 새벽 산불, 강풍 타고 확산…주민·대학생 325명 대피 #Shorts",
+"handle": "UCajPTHVxgPvWyS2IG3_yRyg",
+"name": "매일의 실화 범죄",
+"time": "2026-11-30T22:03:27Z",
+"term": "대피",
+"url": "https://www.youtube.com/watch?v=U3Rhm-b3PeA"
+},
+{
 "text": "산불이라니 ㅠㅠ",
 "handle": "woodadadathecat.bsky.social",
 "name": "Wooda🐈_Dada🐈_The_Cat",
@@ -3937,391 +4125,262 @@
 "reposts": 0,
 "url": "https://bsky.app/profile/bada1016.bsky.social/post/3n3kpxgby422g",
 "term": "사고"
-},
-{
-"platform": "YouTube",
-"text": "지하철 놓쳤을 때 고수의 대처법 #shorts",
-"handle": "UC65fIUpVF8x_198O7QXgKrw",
-"name": "이론상가능",
-"time": "2026-11-30T21:46:13Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=A6r5dchmRD0"
-},
-{
-"platform": "YouTube",
-"text": "[신제품 속보] 보쉬 콘크리트 홈파기 GNF20-40 곧 출시 | Bosch GNF 20-40 Wall Chaser Coming Soon",
-"handle": "UCtyPdbIH-xp5MpB0UNSY9cQ",
-"name": "차공구",
-"time": "2026-11-30T21:45:41Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=-5cLb2_TTNo"
-},
-{
-"platform": "YouTube",
-"text": "모범생이 참다 참다 일진에게 폭발하면 #하이스쿨 히어로즈 #드라마리뷰 #명장면",
-"handle": "UCEIkFV9ISd-wQeG9vtmLBfA",
-"name": "올빼미시네마",
-"time": "2026-11-30T21:45:14Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=s-4kbuXBLD8"
-},
-{
-"platform": "YouTube",
-"text": "10개월 만에 터진 한동훈의 승부수 #한동훈 #속보 #shorts",
-"handle": "UCQlDejvT4WaCegaquaVEiuw",
-"name": "어바웃마인드",
-"time": "2026-11-30T21:45:08Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=ZvMqjv5CB3U"
-},
-{
-"platform": "YouTube",
-"text": "강릉 산불 확산, 325명 대피 | 12월 1일 아침 30초 뉴스 #shorts",
-"handle": "UCncYJ7NJHoPJaLsMm_CS2sg",
-"name": "30초 뉴스&이슈",
-"time": "2026-11-30T21:42:10Z",
-"term": "대피",
-"url": "https://www.youtube.com/watch?v=30W4JPQggM8"
-},
-{
-"platform": "YouTube",
-"text": "강릉 성산면에 대형산불 발생/고속도로 진입금지/주민대피/Large forest fire breaks out in Gangneung; residents being evacuated",
-"handle": "UC7CRACOc3UeO0QrUlV2PPZA",
-"name": "최청풍TV",
-"time": "2026-11-30T21:41:43Z",
-"term": "대피",
-"url": "https://www.youtube.com/watch?v=9Cjk3E_Cp1E"
-},
-{
-"platform": "YouTube",
-"text": "12월의 시작, 조용한 지하철에서 맞이하는 아침",
-"handle": "UCbmscaHqQXBhuUzrtSv8MfQ",
-"name": "지타남",
-"time": "2026-11-30T21:40:39Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=wP757xRVvN4"
-},
-{
-"platform": "YouTube",
-"text": "왜 이제 샀을까! 후기 폭발 저분자 히알루론산 수분크림 꿀조합: 수분·대용량·수부지 총정리",
-"handle": "UC70I6OttY-_KCOOyvillEzA",
-"name": "한주간인기상품",
-"time": "2026-11-30T21:40:33Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=0tFGvKgce9k"
-},
-{
-"platform": "YouTube",
-"text": "[12/01] 세종 중학교 외부인 흉기 난동 교직원 2명 피습 경찰 동기 조사 속보 #shorts",
-"handle": "UCIW06p_bVoyrAZDrzOPcR0Q",
-"name": "한국 콘텐츠 뉴스",
-"time": "2026-11-30T21:39:44Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=yYf53Id_z_c"
-},
-{
-"platform": "YouTube",
-"text": "[12/01] 예산안 자동부의 미래대응기금 162조 여야 정면충돌 국민의힘 전액 삭감 속보 #shorts",
-"handle": "UCIW06p_bVoyrAZDrzOPcR0Q",
-"name": "한국 콘텐츠 뉴스",
-"time": "2026-11-30T21:38:39Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=41b22YrTWE4"
-},
-{
-"platform": "YouTube",
-"text": "[3.1속보]🚨테슬라 한주 520달러? 합병 목표가 나왔따!]#3.1경제독립tv",
-"handle": "UCNlQ2wMsg_mR7brbvOkHrwQ",
-"name": "3.1경제독립tv",
-"time": "2026-11-30T21:38:31Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=LAIyoP8Yuxc"
-},
-{
-"platform": "YouTube",
-"text": "[🔴속보] \"러우전쟁 전장 확대…韓무기 매력도 더 높아져\"｜ 러시아 전장 확산에 유럽 군비 증강 / 연합뉴스TV(YonhapnewsTV)",
-"handle": "UCTHCOPwqNfZ0uiKOvFyhGwg",
-"name": "연합뉴스TV",
-"time": "2026-11-30T21:37:33Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=mpJYRRLfJY4"
-},
-{
-"platform": "YouTube",
-"text": "[휴림로봇 주가전망] AI 로봇·휴머노이드 기대감 폭발! 12월 산타랠리 급등의 방아쇠 당겨지나?",
-"handle": "UCN2ApcWLqDzz-4qTeCuswFw",
-"name": "3D Pulse",
-"time": "2026-11-30T21:37:03Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=tLU8Oa-AUIk"
-},
-{
-"platform": "YouTube",
-"text": "왜 이제 샀을까! 후기 폭발 경량 방풍 바람막이 자켓 꿀조합: 장바9니·남자바람막이·얇은점퍼 총정리",
-"handle": "UCvfMB1THLNgtTZiY3Un65QQ",
-"name": "스마트쇼핑페스티벌",
-"time": "2026-11-30T21:36:04Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=Dh8adzMcjSw"
-},
-{
-"platform": "YouTube",
-"text": "새벽 4시 '즉시 대피' 문자 터진 강릉 산불",
-"handle": "UCkctOtFxP8qZLRj321qlGUw",
-"name": "백수냥이",
-"time": "2026-11-30T21:34:21Z",
-"term": "대피",
-"url": "https://www.youtube.com/watch?v=5CaHCrKwHJ8"
-},
-{
-"platform": "YouTube",
-"text": "U17아르헨VS멕시코 4골 폭발 승 32강",
-"handle": "UCOIOa3hVxXQdwFywDLKjQLw",
-"name": "SPOLEGO",
-"time": "2026-11-30T21:34:14Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=nxyY03Ciyy4"
-},
-{
-"platform": "YouTube",
-"text": "강릉 산불, 강풍 타고 확산..주민 대피 명령 / SBS 모닝와이드",
-"handle": "UCkinYTS9IHqOEwR1Sze2JTw",
-"name": "SBS 뉴스",
-"time": "2026-11-30T21:33:22Z",
-"term": "대피",
-"url": "https://www.youtube.com/watch?v=eFZOkBsrw4A"
-},
-{
-"platform": "YouTube",
-"text": "김정은 방중 직전 5일, 핵·미사일·공군 다 돌았다 #shorts",
-"handle": "UCStx_kPEvrWADfFSb8l_Y9g",
-"name": "멸공",
-"time": "2026-11-30T21:31:46Z",
-"term": "미사일",
-"url": "https://www.youtube.com/watch?v=jMovXkyd2v0"
-},
-{
-"platform": "YouTube",
-"text": "장윤정, 지하철 생일 광고를 기다리다 팬을 만나면? #shorts",
-"handle": "UC-JYZZFUgts_11R4Oey9xzQ",
-"name": "B.S.M RECORD OFICIAL ",
-"time": "2026-11-30T21:30:17Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=7-UJRcMs2dw"
-},
-{
-"platform": "YouTube",
-"text": "[🔴속보] 세종시 중학교 흉기난동 가해자 정체 '섬뜩'…\"일주일 전 파면\"/ 연합뉴스TV(YonhapnewsTV)",
-"handle": "UCTHCOPwqNfZ0uiKOvFyhGwg",
-"name": "연합뉴스TV",
-"time": "2026-11-30T21:05:57Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=HoFb6Bha15Y"
 }
 ],
-"spikes": [],
+"spikes": [
+{
+"term": "폭발",
+"n30": 5,
+"base": 0.8,
+"spike": true,
+"since": "2026-11-30T22:21:25.150513+00:00"
+},
+{
+"term": "속보",
+"n30": 7,
+"base": 0.1,
+"spike": true,
+"since": "2026-11-30T22:21:25.150513+00:00"
+}
+],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.77,
+"폭발": 0.69,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 0.75,
+"사고": 0.78,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
-"산불": 0.6
+"산불": 0.64
 },
 "errors": [],
 "ytPosts": [
 {
 "platform": "YouTube",
-"text": "10개월 만에 터진 한동훈의 승부수 #한동훈 #속보 #shorts",
-"handle": "UCQlDejvT4WaCegaquaVEiuw",
-"name": "어바웃마인드",
-"time": "2026-11-30T21:45:08Z",
+"text": "[속보] 소방 당국, 강릉 성산면 산불 국가동원령 발령 / 강릉 산불 현장 영상",
+"handle": "UC5aPmY-FMH7R8Kcshf8Szpg",
+"name": "강원도민TV",
+"time": "2026-11-30T22:21:18Z",
 "term": "속보",
-"url": "https://www.youtube.com/watch?v=ZvMqjv5CB3U"
+"url": "https://www.youtube.com/watch?v=rMlIDG2On5s"
 },
 {
 "platform": "YouTube",
-"text": "지하철 놓쳤을 때 고수의 대처법 #shorts",
-"handle": "UC65fIUpVF8x_198O7QXgKrw",
-"name": "이론상가능",
-"time": "2026-11-30T21:46:13Z",
+"text": "이강인 골에 시메오네가 폭발한 이유",
+"handle": "UCpSUCIeSm3oIMSFCs-O_rEw",
+"name": "싸커한입",
+"time": "2026-11-30T22:19:50Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=FTyTfy10q0w"
+},
+{
+"platform": "YouTube",
+"text": "[속보] 강릉 성산면 금산리 한 야산에서 산불 발생#강릉산불 #강릉성산면산불 #강름성산면금산리산불 #산불조심",
+"handle": "UCOBU8R6P52X4nR-vyO6Ypcw",
+"name": "긍정홍양",
+"time": "2026-11-30T22:19:15Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=RSAPjhVw-xc"
+},
+{
+"platform": "YouTube",
+"text": "뉴욕시 '페어 페어스' 확대…저소득층 지하철·버스 요금 50% 할인 | K-RADIO",
+"handle": "UCmsv4APvmOh8qXVifSaxCzw",
+"name": "KRADIO LIVE",
+"time": "2026-11-30T22:19:06Z",
 "term": "지하철",
-"url": "https://www.youtube.com/watch?v=A6r5dchmRD0"
+"url": "https://www.youtube.com/watch?v=hQNAtd3wEyk"
 },
 {
 "platform": "YouTube",
-"text": "[신제품 속보] 보쉬 콘크리트 홈파기 GNF20-40 곧 출시 | Bosch GNF 20-40 Wall Chaser Coming Soon",
-"handle": "UCtyPdbIH-xp5MpB0UNSY9cQ",
-"name": "차공구",
-"time": "2026-11-30T21:45:41Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=-5cLb2_TTNo"
+"text": "뷔페 온 유모차, 음식 43봉지 몰래 숨기다 맞은 최후 #뉴스 #이슈 #사건사고 #shorts",
+"handle": "UCVi2pZwfBiMQhl-wric_o0w",
+"name": "와글와글 이슈창구",
+"time": "2026-11-30T22:17:50Z",
+"term": "사고",
+"url": "https://www.youtube.com/watch?v=AsgCSSdaO7c"
 },
 {
 "platform": "YouTube",
-"text": "모범생이 참다 참다 일진에게 폭발하면 #하이스쿨 히어로즈 #드라마리뷰 #명장면",
-"handle": "UCEIkFV9ISd-wQeG9vtmLBfA",
-"name": "올빼미시네마",
-"time": "2026-11-30T21:45:14Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=s-4kbuXBLD8"
-},
-{
-"platform": "YouTube",
-"text": "강릉 산불 확산, 325명 대피 | 12월 1일 아침 30초 뉴스 #shorts",
-"handle": "UCncYJ7NJHoPJaLsMm_CS2sg",
-"name": "30초 뉴스&이슈",
-"time": "2026-11-30T21:42:10Z",
+"text": "[속보] 강릉 산불 '국가동원령' 발령! 478명 대피·진화헬기 16대 투입…동해고속도로 전면 통제 #shorts",
+"handle": "UCqDhWZ3Tu_O3GFYVRSRS9WQ",
+"name": "콤뉴스",
+"time": "2026-11-30T22:18:39Z",
 "term": "대피",
-"url": "https://www.youtube.com/watch?v=30W4JPQggM8"
+"url": "https://www.youtube.com/watch?v=bC26FXyoQUk"
 },
 {
 "platform": "YouTube",
-"text": "강릉 성산면에 대형산불 발생/고속도로 진입금지/주민대피/Large forest fire breaks out in Gangneung; residents being evacuated",
-"handle": "UC7CRACOc3UeO0QrUlV2PPZA",
-"name": "최청풍TV",
-"time": "2026-11-30T21:41:43Z",
-"term": "대피",
-"url": "https://www.youtube.com/watch?v=9Cjk3E_Cp1E"
-},
-{
-"platform": "YouTube",
-"text": "왜 이제 샀을까! 후기 폭발 저분자 히알루론산 수분크림 꿀조합: 수분·대용량·수부지 총정리",
-"handle": "UC70I6OttY-_KCOOyvillEzA",
-"name": "한주간인기상품",
-"time": "2026-11-30T21:40:33Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=0tFGvKgce9k"
-},
-{
-"platform": "YouTube",
-"text": "12월의 시작, 조용한 지하철에서 맞이하는 아침",
-"handle": "UCbmscaHqQXBhuUzrtSv8MfQ",
-"name": "지타남",
-"time": "2026-11-30T21:40:39Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=wP757xRVvN4"
-},
-{
-"platform": "YouTube",
-"text": "[12/01] 세종 중학교 외부인 흉기 난동 교직원 2명 피습 경찰 동기 조사 속보 #shorts",
-"handle": "UCIW06p_bVoyrAZDrzOPcR0Q",
-"name": "한국 콘텐츠 뉴스",
-"time": "2026-11-30T21:39:44Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=yYf53Id_z_c"
-},
-{
-"platform": "YouTube",
-"text": "[3.1속보]🚨테슬라 한주 520달러? 합병 목표가 나왔따!]#3.1경제독립tv",
-"handle": "UCNlQ2wMsg_mR7brbvOkHrwQ",
-"name": "3.1경제독립tv",
-"time": "2026-11-30T21:38:31Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=LAIyoP8Yuxc"
-},
-{
-"platform": "YouTube",
-"text": "[12/01] 예산안 자동부의 미래대응기금 162조 여야 정면충돌 국민의힘 전액 삭감 속보 #shorts",
-"handle": "UCIW06p_bVoyrAZDrzOPcR0Q",
-"name": "한국 콘텐츠 뉴스",
-"time": "2026-11-30T21:38:39Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=41b22YrTWE4"
-},
-{
-"platform": "YouTube",
-"text": "[🔴속보] \"러우전쟁 전장 확대…韓무기 매력도 더 높아져\"｜ 러시아 전장 확산에 유럽 군비 증강 / 연합뉴스TV(YonhapnewsTV)",
-"handle": "UCTHCOPwqNfZ0uiKOvFyhGwg",
-"name": "연합뉴스TV",
-"time": "2026-11-30T21:37:33Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=mpJYRRLfJY4"
-},
-{
-"platform": "YouTube",
-"text": "[휴림로봇 주가전망] AI 로봇·휴머노이드 기대감 폭발! 12월 산타랠리 급등의 방아쇠 당겨지나?",
-"handle": "UCN2ApcWLqDzz-4qTeCuswFw",
-"name": "3D Pulse",
-"time": "2026-11-30T21:37:03Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=tLU8Oa-AUIk"
-},
-{
-"platform": "YouTube",
-"text": "왜 이제 샀을까! 후기 폭발 경량 방풍 바람막이 자켓 꿀조합: 장바9니·남자바람막이·얇은점퍼 총정리",
-"handle": "UCvfMB1THLNgtTZiY3Un65QQ",
-"name": "스마트쇼핑페스티벌",
-"time": "2026-11-30T21:36:04Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=Dh8adzMcjSw"
-},
-{
-"platform": "YouTube",
-"text": "U17아르헨VS멕시코 4골 폭발 승 32강",
-"handle": "UCOIOa3hVxXQdwFywDLKjQLw",
-"name": "SPOLEGO",
-"time": "2026-11-30T21:34:14Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=nxyY03Ciyy4"
-},
-{
-"platform": "YouTube",
-"text": "새벽 4시 '즉시 대피' 문자 터진 강릉 산불",
-"handle": "UCkctOtFxP8qZLRj321qlGUw",
-"name": "백수냥이",
-"time": "2026-11-30T21:34:21Z",
-"term": "대피",
-"url": "https://www.youtube.com/watch?v=5CaHCrKwHJ8"
-},
-{
-"platform": "YouTube",
-"text": "강릉 산불, 강풍 타고 확산..주민 대피 명령 / SBS 모닝와이드",
-"handle": "UCkinYTS9IHqOEwR1Sze2JTw",
-"name": "SBS 뉴스",
-"time": "2026-11-30T21:33:22Z",
-"term": "대피",
-"url": "https://www.youtube.com/watch?v=eFZOkBsrw4A"
-},
-{
-"platform": "YouTube",
-"text": "김정은 방중 직전 5일, 핵·미사일·공군 다 돌았다 #shorts",
-"handle": "UCStx_kPEvrWADfFSb8l_Y9g",
-"name": "멸공",
-"time": "2026-11-30T21:31:46Z",
+"text": "[해외감동사연] \"단 한 발도 못 뚫었다!\" 이란 미사일 '150발' 전부 격추한 한국 무기! 독일조차 두 손 든 사막의 하늘을 홀로 지켜낸 충격적인 기술에 전세계 경악한 상황!",
+"handle": "UC8fQw_8XH_wIAsYuEYtraCA",
+"name": "감동을 전하는 이야기",
+"time": "2026-11-30T22:15:20Z",
 "term": "미사일",
-"url": "https://www.youtube.com/watch?v=jMovXkyd2v0"
+"url": "https://www.youtube.com/watch?v=ukeexf9Og_4"
 },
 {
 "platform": "YouTube",
-"text": "장윤정, 지하철 생일 광고를 기다리다 팬을 만나면? #shorts",
-"handle": "UC-JYZZFUgts_11R4Oey9xzQ",
-"name": "B.S.M RECORD OFICIAL ",
-"time": "2026-11-30T21:30:17Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=7-UJRcMs2dw"
+"text": "현무의 시초가 된 대한민국 최초의 유도 미사일",
+"handle": "UCnV8OkBZAQCXc4MROCAk7Hw",
+"name": "그날의 기록, 리플레이",
+"time": "2026-11-30T22:15:07Z",
+"term": "미사일",
+"url": "https://www.youtube.com/watch?v=Bvn5k5Y_eW0"
 },
 {
 "platform": "YouTube",
-"text": "[🔴속보] 세종시 중학교 흉기난동 가해자 정체 '섬뜩'…\"일주일 전 파면\"/ 연합뉴스TV(YonhapnewsTV)",
+"text": "얼음 1,387m 밑에서 식물이 나왔다, 뚫은 곳은 핵미사일 계획 기지 #그린란드 #캠프센추리 #미스터리",
+"handle": "UCG3qzWiDQKC2SL8mqjXZtug",
+"name": "세계속창",
+"time": "2026-11-30T22:15:37Z",
+"term": "미사일",
+"url": "https://www.youtube.com/watch?v=69hN58qjbDo"
+},
+{
+"platform": "YouTube",
+"text": "납품 전날 터진 해킹 삼 초 붕괴 뒤집을까",
+"handle": "UCZbifE0Na3UxNTb6HQ8-WpA",
+"name": "쨍하고해뜰날",
+"time": "2026-11-30T22:16:09Z",
+"term": "붕괴",
+"url": "https://www.youtube.com/watch?v=hzd_ijgeXoQ"
+},
+{
+"platform": "YouTube",
+"text": "#뉴스 #속보 #정치뉴스 #이재명 #공공요금인상 #서민물가",
+"handle": "UC7yIePnF0xuF8h-4zZrxwng",
+"name": "이슈클래스",
+"time": "2026-11-30T22:14:40Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=VOWIdYE--sY"
+},
+{
+"platform": "YouTube",
+"text": "미국 LA 폭우 앞두고 산불 피해 지역 일부 대피 명령",
+"handle": "UCl8RvyvQt3HPOY-a_LW-_cw",
+"name": "이슈텐",
+"time": "2026-11-30T22:14:56Z",
+"term": "대피",
+"url": "https://www.youtube.com/watch?v=YMDkAEYwujk"
+},
+{
+"platform": "YouTube",
+"text": "1991 방글라데시 사이클론, 대피 외침 묵살된 비극",
+"handle": "UCAU8Sd3gglYvjPzOmgf-dRw",
+"name": "재난로그",
+"time": "2026-11-30T22:14:15Z",
+"term": "대피",
+"url": "https://www.youtube.com/watch?v=YxQudPqgRP0"
+},
+{
+"platform": "YouTube",
+"text": "💦 아기 침 폭발의 시기 (Fear. 투레질)",
+"handle": "UC75INKc8qW4dABJ8l6Jrh_A",
+"name": "꽈리 Kkwarri",
+"time": "2026-11-30T22:08:48Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=4JdhUDcLk54"
+},
+{
+"platform": "YouTube",
+"text": "[SK이노베이션 주가전망] *새벽 속보* 결국 우려하던 유가 변수 터졌다, 정유 마진과 차트에서 경고 신호 나왔네요.",
+"handle": "UCtEg_LyuNhbFWvhwV4DZAoQ",
+"name": "슈퍼장대양봉TV",
+"time": "2026-11-30T22:08:22Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=BFf1IW3BqMQ"
+},
+{
+"platform": "YouTube",
+"text": "판사 83% \"조희대 탄핵 반대!\" 사법부 폭발 #Shorts",
+"handle": "UCZ5pNEcV08n4-7biJAkxjmw",
+"name": "보수시선 60초",
+"time": "2026-11-30T22:09:40Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=s50pKm26bFA"
+},
+{
+"platform": "YouTube",
+"text": "[🔴속보] 법관대표회의 '대법원장 탄핵' 관련 의견 표명키로…재석 109명 중 94명 찬성/ 연합뉴스TV(YonhapnewsTV)",
 "handle": "UCTHCOPwqNfZ0uiKOvFyhGwg",
 "name": "연합뉴스TV",
-"time": "2026-11-30T21:05:57Z",
+"time": "2026-11-30T22:09:26Z",
 "term": "속보",
-"url": "https://www.youtube.com/watch?v=HoFb6Bha15Y"
+"url": "https://www.youtube.com/watch?v=K7oG4NLdAnM"
+},
+{
+"platform": "YouTube",
+"text": "[주성엔지니어링 주가전망] *새벽 속보* 와.. 매치법 악재까지 겹쳤는데 주가가 버틴 \"진짜 이유\", 오늘 \"이 자리\" 보세요",
+"handle": "UCs-VUSOSWP22YuJHoDWTz_w",
+"name": "주식구조대TV",
+"time": "2026-11-30T22:08:25Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=wf36XM0eMEs"
+},
+{
+"platform": "YouTube",
+"text": "비행기·지하철에서 시간 순삭되는 오프라인 전략 게임 3가지 이유 [타워킹]",
+"handle": "UCYXHCDT243hmcO9aurQcuhQ",
+"name": "IRUMX DISCOVERY",
+"time": "2026-11-30T22:06:06Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=T_7iSn-4sQk"
+},
+{
+"platform": "YouTube",
+"text": "왜 이제 샀을까! 후기 폭발 골프 거리측정기 꿀조합: 초경량·접이식·이누어 총정리",
+"handle": "UCSvCgk8t2phscZl4oDMLtlA",
+"name": "오랜지쇼핑",
+"time": "2026-11-30T22:07:11Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=qDLLCraV4HE"
+},
+{
+"platform": "YouTube",
+"text": "​🚨 댕댕이 코카콜라 멘토스 폭발 챌린지 🚨 #코믹 #웃긴영상 #말티즈 #웰시코기 #Shorts",
+"handle": "UC7ib9D_LDxpR_-LiK9B83Dw",
+"name": "코코스튜디오 CapCut",
+"time": "2026-11-30T22:04:05Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=rLJMNalYlbk"
+},
+{
+"platform": "YouTube",
+"text": "전기장판 화재 예방 | 라텍스랑 같이 쓰면 안 되는 이유",
+"handle": "UCm4VCOGmuGk-y_c4XeWHLQw",
+"name": "살림1컷",
+"time": "2026-11-30T22:05:17Z",
+"term": "화재",
+"url": "https://www.youtube.com/watch?v=pDaiipObgPI"
+},
+{
+"platform": "YouTube",
+"text": "속보) 이재명 대참사!!김민석 충격적 징계!?주진우 충격폭로!!발칵 뒤집어졌다!!",
+"handle": "UCrBML79auXt-4UuWt9byqbw",
+"name": "태근TV (정치 평론가)",
+"time": "2026-11-30T22:05:03Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=7AAy5N-JcZ8"
+},
+{
+"platform": "YouTube",
+"text": "강릉 성산면 새벽 산불, 강풍 타고 확산…주민·대학생 325명 대피 #Shorts",
+"handle": "UCajPTHVxgPvWyS2IG3_yRyg",
+"name": "매일의 실화 범죄",
+"time": "2026-11-30T22:03:27Z",
+"term": "대피",
+"url": "https://www.youtube.com/watch?v=U3Rhm-b3PeA"
 }
 ],
-"ytAt": "2026-11-30T21:49:45.953883+00:00"
+"ytAt": "2026-11-30T22:21:25.150513+00:00"
 },
 "trends": [
 {
