@@ -1,7 +1,41 @@
 {
-"updated": "2026-11-30T21:58:46.549159+00:00",
+"updated": "2026-11-30T22:01:02.076106+00:00",
 "errors": [],
 "events": [
+{
+"id": "wNISX20261130_00038894512200",
+"first": "2026-11-30T22:00:00+00:00",
+"last": "2026-11-30T22:00:00+00:00",
+"updated": "2026-11-30T22:01:02.076106+00:00",
+"headline": "상폐 기준 완화에 관리종목 무더기 '불기둥'…묻지마 투자 주의보",
+"cat": "재난",
+"regions": [],
+"sources": [
+"뉴시스"
+],
+"updates": [
+{
+"title": "상폐 기준 완화에 관리종목 무더기 '불기둥'…묻지마 투자 주의보",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261130_0003889451",
+"time": "2026-11-30T22:00:00+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "상폐 기준 완화에 관리종목 무더기 '불기둥'…묻지마 투자 주의보",
+"tok": [
+"관리종목",
+"기준",
+"무더기",
+"묻지마",
+"불기둥",
+"상폐",
+"완화",
+"주의보",
+"투자"
+]
+},
 {
 "id": "wNISX20261130_00038893800809",
 "first": "2026-11-30T08:09:29+00:00",
@@ -221,12 +255,13 @@
 "id": "HVDcUZLU0xWcEQ4WU5Bdwoc52109",
 "first": "2026-11-30T21:09:45+00:00",
 "last": "2026-11-30T21:51:00+00:00",
-"updated": "2026-11-30T21:54:16.439323+00:00",
+"updated": "2026-11-30T22:01:02.076106+00:00",
 "headline": "김정은 방중에 부인 리설주 동행…조용원, 최선희 등 수행",
 "cat": "기타",
 "regions": [],
 "sources": [
 "MBC 뉴스",
+"뉴데일리",
 "뉴시스",
 "더팩트",
 "연합뉴스",
@@ -255,6 +290,13 @@
 "source": "중앙일보",
 "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4VVVWaTlYeG1rYnlpZG14SndpNnFQd3B6MUo1V3hub1dfSUVPbnZ1bjVOb0JueWhCVEhLS2Fpdm05MUpaMkhHQ05FZ0d2bGlSeXM4N0l3?oc=5",
 "time": "2026-11-30T21:11:55+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보] 北김정은, 전용열차로 방중 출발 … 리설주·조용원·최선희 동행",
+"source": "뉴데일리",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZLTZHbHBfa1VWRHNDQmV4SXNZMTBVOXB5aFlHQ3NEYVpval9OYzhhc3ZydVA3Y1lSTC12OXJDRzVUeXk0anVyd1ZJTUZNZGJfemRwVUZ2OWg4TEtxek1iYWVQaHF6TW1ISWxiaEJoYXFiazE5NlV6NVh4b9IBgAFBVV95cUxOakRFZlZBMjhGZkdIeV95LWR4Q2ExZFQ5dEtkakUyYXdkLVQ5eTJvTkRtZTlwS2xBMGpleFBOdGdVRXl4S2g0NU1vaHFfdUVxclVjX0JRaml5TkVVSGJQWmM2c3lFd2hXNWZYdmZNVWh1S2RYUlRuUmFKRWR3dHpHcg?oc=5",
+"time": "2026-11-30T21:12:00+00:00",
 "stage": "속보"
 },
 {
@@ -317,6 +359,7 @@
 "level": "URGENT",
 "latest": "김정은, 리설주와 전용열차로 방중…조용원·최선희 등 수행",
 "tok": [
+"北김정",
 "김정",
 "동행",
 "리설주",
@@ -3586,13 +3629,13 @@
 "spike": true
 },
 "지하철": {
-"n30": 3,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
 "사고": {
 "n30": 1,
-"base": 0.3,
+"base": 0.4,
 "spike": false
 },
 "실종": {
@@ -3829,14 +3872,14 @@
 "n30": 6,
 "base": 1.1,
 "spike": true,
-"since": "2026-11-30T21:58:46.549159+00:00"
+"since": "2026-11-30T22:01:02.076106+00:00"
 },
 {
 "term": "속보",
 "n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-11-30T21:58:46.549159+00:00"
+"since": "2026-11-30T22:01:02.076106+00:00"
 }
 ],
 "baseline": {
@@ -3850,7 +3893,7 @@
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 0.36,
+"사고": 0.42,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4121,14 +4164,14 @@
 "time": "2026-11-30T20:10:00+00:00",
 "news": [
 {
-"title": "법관대표회의 \"재판독립 뿌리째 흔드는 부당한 정치적 탄핵 반대\"",
-"source": "조선일보",
-"link": "https://www.chosun.com/national/court_law/2026/11/30/75PZ2WFUXZENLK6BQMK33RB22Y/"
+"title": "법관대표들 “부당한 탄핵 반대”…‘성찰’ 빠진 ‘강경’ 입장",
+"source": "한겨레",
+"link": "https://www.hani.co.kr/arti/society/society_general/1289858.html"
 },
 {
-"title": "법관회의 \"재판 독립 흔드는 탄핵 시도 반대\"",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/replay/2026/nwtoday/article/6869852_37012.html"
+"title": "범여권 “빠른 시일 내 탄핵안 검토”…야 “장외 규탄” “무기한 단식”",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8726694"
 }
 ],
 "new": true
