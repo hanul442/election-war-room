@@ -1,7 +1,65 @@
 {
-"updated": "2026-11-30T03:28:51.882866+00:00",
+"updated": "2026-11-30T03:31:09.192304+00:00",
 "errors": [],
 "events": [
+{
+"id": "viewAKR202611300890000010312",
+"first": "2026-11-30T03:12:51+00:00",
+"last": "2026-11-30T03:27:44+00:00",
+"updated": "2026-11-30T03:31:09.192304+00:00",
+"headline": "국정원 \"김정은 오늘 오후 열차로 평양 출발, 새벽 단둥 경유\"",
+"cat": "교통",
+"regions": [],
+"sources": [
+"KBS 뉴스",
+"SBS",
+"연합뉴스"
+],
+"updates": [
+{
+"title": "[속보] 국정원 \"김정은 오늘 오후 열차로 평양 출발, 새벽 단둥 경유\"",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261130089000001",
+"time": "2026-11-30T03:12:51+00:00",
+"stage": "얼럿"
+},
+{
+"title": "[속보] 국정원 “김정은 오늘 오후 열차로 중국으로 출발, 내일 새벽 단둥 경유할 듯” 국회 보고",
+"source": "KBS 뉴스",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE82Sy1na1Vkb2FuS2xnRk8yLXFTbXJLMnpsN0E2czM4RGtkV2MwTHZvX0U1TUZvZzZHRjdLVnZCR2hwNm5wT0d2S0k5SWRnZmxEX2gydDUtNS1lNVNNY3dQcm1ma3UxQQ?oc=5",
+"time": "2026-11-30T03:23:00+00:00",
+"stage": "속보"
+},
+{
+"title": "국정원 \"김정은 오늘 단둥 경유 중국행…내달 3일 복귀\"",
+"source": "SBS",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869939&plink=RSSLINK&cooper=RSSREADER",
+"time": "2026-11-30T03:27:44+00:00",
+"stage": "후속"
+}
+],
+"level": "URGENT",
+"latest": "국정원 \"김정은 오늘 단둥 경유 중국행…내달 3일 복귀\"",
+"tok": [
+"3일",
+"경유",
+"경유할",
+"국정원",
+"국회",
+"김정",
+"내달",
+"단둥",
+"보고",
+"복귀",
+"새벽",
+"열차",
+"오후",
+"중국으",
+"중국행",
+"출발",
+"평양"
+]
+},
 {
 "id": "jF1aS1HdVBqQ0MyT1l5UQoc50240",
 "first": "2026-11-30T02:40:21+00:00",
@@ -266,52 +324,6 @@
 "탄핵",
 "표명",
 "회의"
-]
-},
-{
-"id": "viewAKR202611300890000010312",
-"first": "2026-11-30T03:12:51+00:00",
-"last": "2026-11-30T03:23:00+00:00",
-"updated": "2026-11-30T03:26:35.243988+00:00",
-"headline": "국정원 \"김정은 오늘 오후 열차로 평양 출발, 새벽 단둥 경유\"",
-"cat": "교통",
-"regions": [],
-"sources": [
-"KBS 뉴스",
-"연합뉴스"
-],
-"updates": [
-{
-"title": "[속보] 국정원 \"김정은 오늘 오후 열차로 평양 출발, 새벽 단둥 경유\"",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261130089000001",
-"time": "2026-11-30T03:12:51+00:00",
-"stage": "얼럿"
-},
-{
-"title": "[속보] 국정원 “김정은 오늘 오후 열차로 중국으로 출발, 내일 새벽 단둥 경유할 듯” 국회 보고",
-"source": "KBS 뉴스",
-"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE82Sy1na1Vkb2FuS2xnRk8yLXFTbXJLMnpsN0E2czM4RGtkV2MwTHZvX0U1TUZvZzZHRjdLVnZCR2hwNm5wT0d2S0k5SWRnZmxEX2gydDUtNS1lNVNNY3dQcm1ma3UxQQ?oc=5",
-"time": "2026-11-30T03:23:00+00:00",
-"stage": "속보"
-}
-],
-"level": "URGENT",
-"latest": "국정원 “김정은 오늘 오후 열차로 중국으로 출발, 내일 새벽 단둥 경유할 듯” 국회 보고",
-"tok": [
-"경유",
-"경유할",
-"국정원",
-"국회",
-"김정",
-"단둥",
-"보고",
-"새벽",
-"열차",
-"오후",
-"중국으",
-"출발",
-"평양"
 ]
 },
 {
@@ -4772,7 +4784,7 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 1,
+"n30": 0,
 "base": 0.2,
 "spike": false
 },
@@ -4812,18 +4824,18 @@
 "spike": false
 },
 "속보": {
-"n30": 6,
+"n30": 5,
 "base": 0.1,
 "spike": true
 },
 "지하철": {
-"n30": 5,
+"n30": 4,
 "base": 1.1,
-"spike": true
+"spike": false
 },
 "사고": {
-"n30": 7,
-"base": 3.9,
+"n30": 9,
+"base": 4.2,
 "spike": false
 },
 "실종": {
@@ -4854,6 +4866,26 @@
 },
 "posts": [
 {
+"text": "내년 생일에 사과연필 사고 미니로 그림을 그릴 수 있는지 실험해 볼게\n프로크리○이트도 삼 (왜?)",
+"handle": "perrphecy.bsky.social",
+"name": "봬",
+"time": "2026-11-30T03:30:31.650Z",
+"likes": 1,
+"reposts": 0,
+"url": "https://bsky.app/profile/perrphecy.bsky.social/post/3n3is63zpbs2u",
+"term": "사고"
+},
+{
+"text": "나는 충동구매 욕구 올 때\n- 일주일 동안 안 사고 버텨보기 (한 3일 지나면 벌써 마음이 식고 까먹을 수도 있음)\n- 슨스에 절대 못 올린다고 해도 괜찮나? 그 누구에게도 자랑 못함\n\n이걸로 버티면 좀 걸러짐..",
+"handle": "twomothersuns.bsky.social",
+"name": "찬 Chan",
+"time": "2026-11-30T03:30:26.353Z",
+"likes": 1,
+"reposts": 1,
+"url": "https://bsky.app/profile/twomothersuns.bsky.social/post/3n3is5wip7s2k",
+"term": "사고"
+},
+{
 "text": "흠...원통형 크로스백 사고십다...\n인터넷 아울렛에서 딱 이거다 싶은걸 보긴했는데 너무비싸서 못샀어.........",
 "handle": "gugugo999.bsky.social",
 "name": "꾸구",
@@ -4871,26 +4903,6 @@
 "likes": 0,
 "reposts": 0,
 "url": "https://bsky.app/profile/una-em.bsky.social/post/3n3iru3dpik2r",
-"term": "사고"
-},
-{
-"text": "최민희 징계문제는 최민희 의원이 ‘개인’이 그동안 친 사고에 포커스를 맞춰야지 \n무슨 친청계 탄압? 프레임 씌우는게 얼탱 없음\n\n최민희 의원은 1960년생 어르신인데 나이 공으로 먹은게 아니라 자신의 말과 행동에 책임지는 참어른이 됩시다",
-"handle": "mojito0309.bsky.social",
-"name": "🍹모히또🎗",
-"time": "2026-11-30T03:23:16.150Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/mojito0309.bsky.social/post/3n3irr35vb22u",
-"term": "사고"
-},
-{
-"text": "←아패미니 사고 싶어병 완치",
-"handle": "perrphecy.bsky.social",
-"name": "봬",
-"time": "2026-11-30T03:19:43.445Z",
-"likes": 1,
-"reposts": 0,
-"url": "https://bsky.app/profile/perrphecy.bsky.social/post/3n3irkryuv22u",
 "term": "사고"
 },
 {
@@ -5033,31 +5045,24 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 6,
+"n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-11-30T03:28:51.882866+00:00"
-},
-{
-"term": "지하철",
-"n30": 5,
-"base": 1.1,
-"spike": true,
-"since": "2026-11-30T03:28:51.882866+00:00"
+"since": "2026-11-30T03:31:09.192304+00:00"
 }
 ],
 "baseline": {
-"지진": 0.2,
+"지진": 0.18,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.06,
+"폭발": 0.05,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 1.11,
-"사고": 4.18,
+"지하철": 1.1,
+"사고": 4.66,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -5310,9 +5315,9 @@
 "time": "2026-11-30T01:50:00+00:00",
 "news": [
 {
-"title": "데이비스컵 4연패, 우승컵 바라보는 이탈리아 선수들",
+"title": "이탈리아, 스페인 꺾고 데이비스컵 4연패",
 "source": "뉴시스",
-"link": "https://mobile.newsis.com/photo/NISI20261130_0002305531"
+"link": "https://mobile.newsis.com/photo_view.html?pict_id=NISI20261130_0002305532&pID=1&cID=&sID=1&type=photoMain&idx=5"
 },
 {
 "title": "'무세티 2승' 이탈리아, 데이비스컵 4연패…알카라스의 스페인은 준우승",
