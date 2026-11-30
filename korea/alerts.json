@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-30T11:45:36.888033+00:00",
+"updated": "2026-11-30T11:47:52.689021+00:00",
 "errors": [],
 "events": [
 {
@@ -458,7 +458,7 @@
 "id": "WFoZndlT3hGYmNWeUdSeAoc50828",
 "first": "2026-11-30T08:28:00+00:00",
 "last": "2026-11-30T11:25:07+00:00",
-"updated": "2026-11-30T11:34:09.144029+00:00",
+"updated": "2026-11-30T11:47:52.689021+00:00",
 "headline": "남경주 \"분위기가 로맨틱했다\"…제자 성폭행 혐의 부인, '성 접촉'만 인정",
 "cat": "기타",
 "regions": [
@@ -481,7 +481,8 @@
 "아시아경제",
 "엑스포츠뉴스",
 "연합뉴스",
-"일간스포츠"
+"일간스포츠",
+"한국경제"
 ],
 "updates": [
 {
@@ -510,6 +511,13 @@
 "source": "뉴스1",
 "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0ZDJaRk5hd3hBc3ZWSlM4b3B3MHQ4YVFqTllCOUtvbjFjbGNab1I5SmF3c085Zkk2ZlRBRXZHeGo4U3d5aGthQXJyeERyR0U1WVhfZTVJN0hNb19jVi05ZFJqcUo?oc=5",
 "time": "2026-11-30T10:52:21+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보] 공소청, '제자 성폭행' 남경주에 징역 5년 구형",
+"source": "한국경제",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZQU42MXhha2NxLVd0Uzl4ZTZZcGdpQjV1NlloaXFsSHc0VzFzQ3ZqUWQ1OWtpeHF2U3NBb2IwemVxbHZlVXg3bWtLeGpUNWpEZnYydzR0ckZ2dw?oc=5",
+"time": "2026-11-30T10:53:16+00:00",
 "stage": "속보"
 },
 {
@@ -7158,7 +7166,7 @@
 },
 "폭발": {
 "n30": 2,
-"base": 0.7,
+"base": 0.8,
 "spike": false
 },
 "붕괴": {
@@ -7178,7 +7186,7 @@
 },
 "속보": {
 "n30": 6,
-"base": 0.6,
+"base": 0.7,
 "spike": true
 },
 "지하철": {
@@ -7187,13 +7195,13 @@
 "spike": false
 },
 "사고": {
-"n30": 2,
-"base": 1.7,
+"n30": 3,
+"base": 1.8,
 "spike": false
 },
 "실종": {
-"n30": 2,
-"base": 2.8,
+"n30": 1,
+"base": 2.7,
 "spike": false
 },
 "단수": {
@@ -7218,6 +7226,16 @@
 }
 },
 "posts": [
+{
+"text": "일본애니메이트는 발매가 더 늦길래 누카샵에 재고 있는 것도 사고 싶고 해서 누카샵에서 오늘 다 주문했어요 ㅋㅋㅋ마자요 넘비싼 ㅠㅠㅠ해배비라 어쩔수없지만,,,,애니메이트에서 바로 살 수 있음 좋겠어요ㅠ_ㅠ,,,,,",
+"handle": "aawhffu.bsky.social",
+"name": "아라니",
+"time": "2026-11-30T11:46:20.551Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/aawhffu.bsky.social/post/3n3jnun4gnc2c",
+"term": "사고"
+},
 {
 "platform": "YouTube",
 "text": "15cm 킬힐 신고 지하철 탄 서인영, 잠실역에서 구두를 벗은 이유",
@@ -7368,16 +7386,6 @@
 "url": "https://www.youtube.com/watch?v=1WNufbGOHbk"
 },
 {
-"text": "\"대상자가 저지른 폭력에 의한 실종\"\n+2D 이야기임",
-"handle": "marapapiyas.bsky.social",
-"name": "장수말벌",
-"time": "2026-11-30T11:17:16.246Z",
-"likes": 2,
-"reposts": 0,
-"url": "https://bsky.app/profile/marapapiyas.bsky.social/post/3n3jmapanpk22",
-"term": "실종"
-},
-{
 "platform": "YouTube",
 "text": "#정제윤작가 #삼성화재모빌리티뮤지엄 #드라이브",
 "handle": "UCOkNu5k-6UBEOqmxp0yMSzQ",
@@ -7391,9 +7399,9 @@
 {
 "term": "속보",
 "n30": 6,
-"base": 0.6,
+"base": 0.7,
 "spike": true,
-"since": "2026-11-30T11:45:36.888033+00:00"
+"since": "2026-11-30T11:47:52.689021+00:00"
 }
 ],
 "baseline": {
@@ -7401,14 +7409,14 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.77,
+"폭발": 0.79,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.68,
+"속보": 0.71,
 "지하철": 0.05,
-"사고": 1.75,
-"실종": 2.68,
+"사고": 1.88,
+"실종": 2.51,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -7624,14 +7632,14 @@
 "time": "2026-11-30T08:30:00+00:00",
 "news": [
 {
-"title": "[속보] 법관대표회의 ‘조희대 탄핵’ 관련 입장 낸다…109명 중 94명 찬성",
-"source": "한겨레",
-"link": "https://www.hani.co.kr/arti/society/society_general/1289803.html"
+"title": "법관대표회의 \"재판독립 뿌리째 흔드는 부당한 정치적 탄핵 반대\"",
+"source": "조선일보",
+"link": "https://www.chosun.com/national/court_law/2026/11/30/75PZ2WFUXZENLK6BQMK33RB22Y/"
 },
 {
-"title": "\"탄핵 그대로\" vs \"행동 나서야\"…엇갈린 정치권",
-"source": "SBS 뉴스",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870636"
+"title": "대한민국 법관들 “조희대 탄핵에 반대” 한목소리",
+"source": "에너지경제신문",
+"link": "https://www.ekn.kr/web/view.php?key=20261130024226790"
 }
 ],
 "new": true
