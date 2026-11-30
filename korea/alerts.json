@@ -1,7 +1,44 @@
 {
-"updated": "2026-11-30T23:22:51.772974+00:00",
+"updated": "2026-11-30T23:25:15.284021+00:00",
 "errors": [],
 "events": [
+{
+"id": "viewAKR202612010241000622319",
+"first": "2026-11-30T23:19:25+00:00",
+"last": "2026-11-30T23:19:25+00:00",
+"updated": "2026-11-30T23:25:15.284021+00:00",
+"headline": "[르포] 강풍 타고 거세게 번진 강릉 산불…새벽부터 대피 행렬",
+"cat": "재난",
+"regions": [
+"강원"
+],
+"sources": [
+"연합뉴스"
+],
+"updates": [
+{
+"title": "[르포] 강풍 타고 거세게 번진 강릉 산불…새벽부터 대피 행렬",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261201024100062",
+"time": "2026-11-30T23:19:25+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "[르포] 강풍 타고 거세게 번진 강릉 산불…새벽부터 대피 행렬",
+"tok": [
+"강릉",
+"강풍",
+"거세게",
+"대피",
+"르포",
+"번진",
+"산불",
+"새벽부터",
+"타고",
+"행렬"
+]
+},
 {
 "id": "4TENTGGU4TGZBTGRRWCN3EHE2319",
 "first": "2026-11-30T23:19:00+00:00",
@@ -231,14 +268,22 @@
 "id": "wb0ZTRk9zT3ZrV0FxaWh3oc52316",
 "first": "2026-11-30T23:16:28+00:00",
 "last": "2026-11-30T23:16:28+00:00",
-"updated": "2026-11-30T23:22:51.772974+00:00",
+"updated": "2026-11-30T23:25:15.284021+00:00",
 "headline": "세종 흉기난동 피해 직원 치료 중 사망…경찰, 살인혐의로 전환",
 "cat": "사회",
 "regions": [],
 "sources": [
+"미주중앙일보",
 "중앙일보"
 ],
 "updates": [
+{
+"title": "[속보] 세종 흉기난동 피해 직원 치료 중 사망…경찰, 살인혐의로 전환",
+"source": "미주중앙일보",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ibTFJZVl3N01TLUNvVFVsWlNrSm5KaVhsOXYtMnh2RzJjUTNCdEtQS090VzdQczhidnhOUzg0ajhNNVR0bEZhLWRILUtBQ0NRRUZuY193b1ZYVks0RFpMMXZn?oc=5",
+"time": "2026-11-30T23:16:00+00:00",
+"stage": "속보"
+},
 {
 "title": "[속보] 세종 흉기난동 피해 직원 치료 중 사망…경찰, 살인혐의로 전환",
 "source": "중앙일보",
@@ -681,7 +726,7 @@
 "id": "viewAKR202612010224000632300",
 "first": "2026-11-30T23:00:26+00:00",
 "last": "2026-11-30T23:11:33+00:00",
-"updated": "2026-11-30T23:22:51.772974+00:00",
+"updated": "2026-11-30T23:25:15.284021+00:00",
 "headline": "흉기 피습 세종시 중학교 교직원 끝내 사망",
 "cat": "사회",
 "regions": [
@@ -695,6 +740,7 @@
 "아시아경제",
 "연합뉴스",
 "중앙일보",
+"천지일보",
 "파이낸셜뉴스"
 ],
 "updates": [
@@ -745,6 +791,13 @@
 "source": "파이낸셜뉴스",
 "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CQTlDOGphSmxLLU1yRWpXSkdpU3Z5djVFSldZb3VtVDllblVEQ2c5NG1ydFctQ0dOYWo3bXNyT2pYcjZKbFM2Y216RC0ySXkzRVNWSjQxTDhkZw?oc=5",
 "time": "2026-11-30T23:08:24+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보] 세종시 중학교 흉기 피습 교직원 끝내 사망",
+"source": "천지일보",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Eak9mTVVuMTVmSlRHdElvcXFSQ2VWbVZuLWRYR0ZEUkhiWEVSenNWWEY0MU5XdVBpN00zYldsMS1HZlFzbENBWlp1b1R1dlBoMjZPamVqNEE4TUFCT1hyZ3pEeTE5ZG1Dd2c?oc=5",
+"time": "2026-11-30T23:09:48+00:00",
 "stage": "속보"
 },
 {
@@ -4633,17 +4686,17 @@
 },
 "폭발": {
 "n30": 8,
-"base": 0.3,
+"base": 0.2,
 "spike": true
 },
 "붕괴": {
 "n30": 0,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "대피": {
-"n30": 6,
-"base": 0.7,
+"n30": 5,
+"base": 0.8,
 "spike": true
 },
 "미사일": {
@@ -4658,11 +4711,11 @@
 },
 "지하철": {
 "n30": 3,
-"base": 1.3,
+"base": 1.4,
 "spike": false
 },
 "사고": {
-"n30": 1,
+"n30": 0,
 "base": 0.8,
 "spike": false
 },
@@ -4687,8 +4740,8 @@
 "spike": false
 },
 "산불": {
-"n30": 2,
-"base": 1.5,
+"n30": 0,
+"base": 1.6,
 "spike": false
 }
 },
@@ -4825,7 +4878,7 @@
 "handle": "s-ppyong.bsky.social",
 "name": "새뿅",
 "time": "2026-11-30T23:06:01.152Z",
-"likes": 3,
+"likes": 5,
 "reposts": 2,
 "url": "https://bsky.app/profile/s-ppyong.bsky.social/post/3n3kttxkddc2w",
 "term": "지하철"
@@ -4910,59 +4963,29 @@
 "time": "2026-11-30T23:00:02Z",
 "term": "폭발",
 "url": "https://www.youtube.com/watch?v=NaLbusfkeyI"
-},
-{
-"text": "강릉 산불 확산 국가소방동원령 발령, 주민 478명 긴급 대피…진화 작업 총력\n\n2026년 12월 1일 새벽 강릉 성산면에서 발생한 대형 산불이 강풍을 타고 빠르게 번지며 국가소방동원령이 발령됐습니다. 소방차 102대·헬기 19대 투입, 주민 478명 긴급 대피 현황과 피해 규모를 정리했습니다.\n\nm.blog.naver.com/hampi2/22449...",
-"handle": "hampi2.bsky.social",
-"name": "hampi2.bsky.social",
-"time": "2026-11-30T22:54:11.154Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/hampi2.bsky.social/post/3n3kt6uefok2o",
-"term": "대피"
-},
-{
-"text": "아이고. 인명사고 없기를.",
-"handle": "0101je.bsky.social",
-"name": "JE Lee",
-"time": "2026-11-30T22:53:38.441Z",
-"likes": 1,
-"reposts": 0,
-"url": "https://bsky.app/profile/0101je.bsky.social/post/3n3kt5vsydk25",
-"term": "사고"
-},
-{
-"text": "아이고 산불이네. ㅠㅠ",
-"handle": "soorisoori.bsky.social",
-"name": "soorisoori",
-"time": "2026-11-30T22:53:21.454Z",
-"likes": 1,
-"reposts": 0,
-"url": "https://bsky.app/profile/soorisoori.bsky.social/post/3n3kt5ghayc2i",
-"term": "산불"
 }
 ],
 "spikes": [
 {
 "term": "폭발",
 "n30": 8,
-"base": 0.3,
+"base": 0.2,
 "spike": true,
-"since": "2026-11-30T23:22:51.772974+00:00"
+"since": "2026-11-30T23:25:15.284021+00:00"
 },
 {
 "term": "대피",
-"n30": 6,
-"base": 0.7,
+"n30": 5,
+"base": 0.8,
 "spike": true,
-"since": "2026-11-30T23:22:51.772974+00:00"
+"since": "2026-11-30T23:25:15.284021+00:00"
 },
 {
 "term": "속보",
 "n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-11-30T23:22:51.772974+00:00"
+"since": "2026-11-30T23:25:15.284021+00:00"
 }
 ],
 "baseline": {
@@ -4970,18 +4993,18 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.25,
-"붕괴": 0.41,
-"대피": 0.77,
+"폭발": 0.23,
+"붕괴": 0.37,
+"대피": 0.69,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 1.38,
-"사고": 0.81,
+"지하철": 1.44,
+"사고": 0.73,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
-"산불": 1.55
+"산불": 1.4
 },
 "errors": [],
 "ytPosts": [
@@ -5188,6 +5211,42 @@
 },
 "trends": [
 {
+"term": "수소연료전지",
+"traffic": "1000+",
+"time": "2026-11-30T22:20:00+00:00",
+"news": [
+{
+"title": "중국, AI 전력 공급에도 수소 활용 추진…수소산업 육성 가속",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261129032500003"
+},
+{
+"title": "현장서 울린 경고등…\"가격 지원·상용차·국산화로 생태계 재건해야\" [K수소, 녹색성장의 판을 바꾸다]",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261127_0003885393"
+}
+],
+"new": true
+},
+{
+"term": "지역화폐",
+"traffic": "500+",
+"time": "2026-11-30T22:20:00+00:00",
+"news": [
+{
+"title": "잠자는 카드포인트로 지역경제 살린다",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202611302049025"
+},
+{
+"title": "남는 카드포인트 지역화폐로 바꾼다…행안부·금융위 등 맞손",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261130049600530"
+}
+],
+"new": true
+},
+{
 "term": "국민연금공단",
 "traffic": "1000+",
 "time": "2026-11-30T22:10:00+00:00",
@@ -5216,16 +5275,16 @@
 "link": "https://news.kbs.co.kr/news/view.do?ncd=8726707"
 },
 {
-"title": "[3분증시] 뉴욕증시, 바닥론 확산에 이틀 연속 상승",
-"source": "연합뉴스TV",
-"link": "https://www.yonhapnewstv.co.kr/news/MYH20261201075704Y5O"
+"title": "[글로벌 마켓시황] 3대 지수 일제히 상승…추수감사절 연휴 견조한 소비 지출",
+"source": "SBS 뉴스",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870914"
 }
 ],
 "new": true
 },
 {
 "term": "미세먼지",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-11-30T22:10:00+00:00",
 "news": [
 {
@@ -5247,14 +5306,14 @@
 "time": "2026-11-30T22:00:00+00:00",
 "news": [
 {
-"title": "DL이앤씨, 광명 하안주공9단지 재건축 시공사 선정",
-"source": "연합뉴스TV",
-"link": "https://www.yonhapnewstv.co.kr/news/AKR20261130135822Vgw"
+"title": "분당서도 “재건축 초과이익 환수제 폐지” 목소리",
+"source": "인천일보",
+"link": "https://www.incheonilbo.com/news/articleView.html?idxno=1338118"
 },
 {
-"title": "IPARK현산, 서울·광주서 9천700억원 규모 재개발 시공권 확보",
-"source": "매일경제 마켓",
-"link": "https://stock.mk.co.kr/news/view/1208180"
+"title": "법무법인 세종, '재건축부담금대응팀' 출범 - 머니투데이",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/society/2026/11/30/2026113009153528647"
 }
 ],
 "new": true
@@ -5319,50 +5378,14 @@
 "time": "2026-11-30T21:50:00+00:00",
 "news": [
 {
-"title": "KB손보, 가족이 조종하다 낸 사고도 보장…드론보험 개정",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261130041800002"
+"title": "지난해 노인 건보 진료비 57조 6천억 원…전체의 절반 수준",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8725929"
 },
 {
-"title": "KB손보, 드론 커뮤니티 의견 담아 드론보험 개정 출시 By EBN",
-"source": "Investing.com 한국어",
-"link": "https://kr.investing.com/news/stock-market-news/article-2193076"
-}
-],
-"new": true
-},
-{
-"term": "간호사",
-"traffic": "200+",
-"time": "2026-11-30T21:40:00+00:00",
-"news": [
-{
-"title": "야간노동자 건강보호 첫 가이드라인 마련…0~4시 더 두텁게 보호",
-"source": "대한민국 정책브리핑",
-"link": "https://www.korea.kr/news/policyNewsView.do?newsId=148976777&pWise=sub&pWiseSub=C4"
-},
-{
-"title": "물류업계, '초심야 근무 제한' 예의주시…\"중소·영세업자 부담\"",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261130108700030"
-}
-],
-"new": true
-},
-{
-"term": "cj그룹",
-"traffic": "200+",
-"time": "2026-11-30T21:40:00+00:00",
-"news": [
-{
-"title": "CJ도너스캠프, '2026 청소년 문화동아리' 발표회…19개팀 참가",
-"source": "매일경제 마켓",
-"link": "https://stock.mk.co.kr/news/view/1207995"
-},
-{
-"title": "CJ도너스캠프, ‘2026 CJ도너스캠프 문화동아리 쇼케이스’ 피날레… 10대 창작자들의 꿈 향한 ‘이정표’",
-"source": "CJ 뉴스룸",
-"link": "https://cjnews.cj.net/cj%EB%8F%84%EB%84%88%EC%8A%A4%EC%BA%A0%ED%94%84-2026-cj%EB%8F%84%EB%84%88%EC%8A%A4%EC%BA%A0%ED%94%84-%EB%AC%B8%ED%99%94%EB%8F%99%EC%95%84%EB%A6%AC-%EC%87%BC%EC%BC%80%EC%9D%B4%EC%8A%A4/"
+"title": "노인 진료비 4년 새 16조 '쑥'…전체 절반 육박",
+"source": "SBS 뉴스",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870924"
 }
 ],
 "new": true
