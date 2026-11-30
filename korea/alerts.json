@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-30T07:40:40.773734+00:00",
+"updated": "2026-11-30T07:42:54.765576+00:00",
 "errors": [],
 "events": [
 {
@@ -5618,7 +5618,7 @@
 "spike": false
 },
 "화재": {
-"n30": 2,
+"n30": 3,
 "base": 0.8,
 "spike": false
 },
@@ -5634,7 +5634,7 @@
 },
 "폭발": {
 "n30": 10,
-"base": 2.6,
+"base": 2.4,
 "spike": true
 },
 "붕괴": {
@@ -5658,13 +5658,13 @@
 "spike": true
 },
 "지하철": {
-"n30": 4,
-"base": 1.4,
+"n30": 3,
+"base": 1.5,
 "spike": false
 },
 "사고": {
-"n30": 4,
-"base": 2.9,
+"n30": 5,
+"base": 3.0,
 "spike": false
 },
 "실종": {
@@ -5674,7 +5674,7 @@
 },
 "단수": {
 "n30": 0,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "통신 장애": {
@@ -5694,6 +5694,26 @@
 }
 },
 "posts": [
+{
+"text": "레벨업도 해야하고 살 건 사고 할 건 해야하고… 다 별거 아니고 나 좋자고 하는 일을 안하려고 들까 왜… 정신을 차리고 해야지… 어차피 다 기본만 하고 있는거라 별 일도 아닌데 안한다…",
+"handle": "sodol.bsky.social",
+"name": "Sodol",
+"time": "2026-11-30T07:42:40.845Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/sodol.bsky.social/post/3n3jaayqr2c2i",
+"term": "사고"
+},
+{
+"text": "서류에 화재라는 말을 통상적으로 들어가는 대제목에만 썼는데 왜 자꾸 화재.. 얘길 하시지?",
+"handle": "untilwakingup.bsky.social",
+"name": "쿨쿨💤",
+"time": "2026-11-30T07:40:34.444Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/untilwakingup.bsky.social/post/3n3ja5ifvvc2o",
+"term": "화재"
+},
 {
 "text": "펠리컨적 사고로 줄을 서보기(?)",
 "handle": "mumuhandle.bsky.social",
@@ -5941,58 +5961,38 @@
 "time": "2026-11-30T07:18:11Z",
 "term": "속보",
 "url": "https://www.youtube.com/watch?v=QVHcxZWtO1Y"
-},
-{
-"text": "게다가 저들끼리 아는 외계어로만 말해서 선생님이 필요했는데,\n\n독학하기엔 국문 정보가 아무것도 없었어요\n\n그땐 일본어도 못 읽어서 정말 원어룰북만 사고 멍하니 서 있었음\n\n5년을요",
-"handle": "tx2406.bsky.social",
-"name": "다방고양이",
-"time": "2026-11-30T07:14:46.449Z",
-"likes": 5,
-"reposts": 0,
-"url": "https://bsky.app/profile/tx2406.bsky.social/post/3n3j6p4bwq22u",
-"term": "사고"
-},
-{
-"text": "지하철 드디어 탓다... 하.. 분명 가라는데로 갔는데 왜 없어...? 하고 보니까 공사하느라 막아놓았음. 괜히 뺑이쳤자너...ㅁ",
-"handle": "b1ue1ine.bsky.social",
-"name": "청선 🔞",
-"time": "2026-11-30T07:11:58.340Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/b1ue1ine.bsky.social/post/3n3j6k3p7bk24",
-"term": "지하철"
 }
 ],
 "spikes": [
 {
 "term": "폭발",
 "n30": 10,
-"base": 2.6,
+"base": 2.4,
 "spike": true,
-"since": "2026-11-30T07:40:40.773734+00:00"
+"since": "2026-11-30T07:42:54.765576+00:00"
 },
 {
 "term": "속보",
 "n30": 9,
 "base": 0.1,
 "spike": true,
-"since": "2026-11-30T07:40:40.773734+00:00"
+"since": "2026-11-30T07:42:54.765576+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 0.78,
+"화재": 0.9,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 2.4,
-"붕괴": 0.45,
+"폭발": 2.26,
+"붕괴": 0.41,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.1,
-"지하철": 1.5,
-"사고": 2.96,
+"속보": 0.09,
+"지하철": 1.45,
+"사고": 3.16,
 "실종": 0.05,
-"단수": 0.41,
+"단수": 0.37,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
