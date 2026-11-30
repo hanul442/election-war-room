@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-30T01:28:26.453794+00:00",
+"updated": "2026-11-30T01:30:45.735449+00:00",
 "errors": [],
 "events": [
 {
@@ -753,14 +753,16 @@
 "id": "FZGYW1hMFpMUE4tUF9OQQoc50110",
 "first": "2026-11-30T01:10:16+00:00",
 "last": "2026-11-30T01:22:38+00:00",
-"updated": "2026-11-30T01:26:11.930623+00:00",
+"updated": "2026-11-30T01:30:45.735449+00:00",
 "headline": "법관대표회의 구성원 130명 중 111명 참석…개의 정족수 충족",
 "cat": "기타",
 "regions": [],
 "sources": [
+"뉴스1",
 "뉴시스",
 "더팩트",
 "연합뉴스",
+"이투데이",
 "조세일보",
 "파이낸셜뉴스"
 ],
@@ -778,6 +780,20 @@
 "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsbDVGUV9PYkRHN3VrQUFUSFYwZjZ3NXVvdlZaLU1rWklSVEo5TGlNQ0R1NWVQZnZRTWRRamozSk5Zcmc2U0drMmQ4bFZGYW1hMFpMUE4tUF9OQQ?oc=5",
 "time": "2026-11-30T01:10:16+00:00",
 "stage": "얼럿"
+},
+{
+"title": "[속보] 전국법관대표회의 130명 중 111명 참석…정족수 충족",
+"source": "뉴스1",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1sa3ZrdncxNkNxZ0F6dGY4LVZPN0ZhYVRQZjF1YnY2d3NTNVUxQW9lbWQwcnkzQ0x0bmpSNkw5QkZzR0dwc3RvMzU4MEZPSWU3R1dVZldIa0RDazNCVHNYUVlFRnI?oc=5",
+"time": "2026-11-30T01:12:20+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보] 전국법관대표회의, 10시 개의 기준 111명 참석",
+"source": "이투데이",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAzNXdFRjBrVWpYdkdMcl9FMDNuZjY2YWNCZVQ4cTJXS3F4aEFCUlBJM1ptYVVWTDNoMXVxNG0zN1M4Y0VzVndaYjJyXzJRV09teGRwSQ?oc=5",
+"time": "2026-11-30T01:13:00+00:00",
+"stage": "속보"
 },
 {
 "title": "[속보] 전국법관대표회의 개의...130명 중 111명 참석",
@@ -4037,7 +4053,7 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 2,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -4057,12 +4073,12 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 2,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "붕괴": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -4077,18 +4093,18 @@
 "spike": false
 },
 "속보": {
-"n30": 11,
+"n30": 7,
 "base": 0.5,
 "spike": true
 },
 "지하철": {
 "n30": 3,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "사고": {
 "n30": 3,
-"base": 1.5,
+"base": 1.7,
 "spike": false
 },
 "실종": {
@@ -4350,18 +4366,11 @@
 ],
 "spikes": [
 {
-"term": "폭발",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-11-30T01:28:26.453794+00:00"
-},
-{
 "term": "속보",
-"n30": 11,
+"n30": 7,
 "base": 0.5,
 "spike": true,
-"since": "2026-11-30T01:28:26.453794+00:00"
+"since": "2026-11-30T01:30:45.735449+00:00"
 }
 ],
 "baseline": {
@@ -4373,9 +4382,9 @@
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.54,
-"지하철": 0.41,
-"사고": 1.67,
+"속보": 0.59,
+"지하철": 0.37,
+"사고": 1.8,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
