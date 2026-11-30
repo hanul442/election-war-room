@@ -1,7 +1,41 @@
 {
-"updated": "2026-11-30T17:33:53.943845+00:00",
+"updated": "2026-11-30T17:36:08.792917+00:00",
 "errors": [],
 "events": [
+{
+"id": "XJTZVdaMV9NYnRRY0VKZAoc51730",
+"first": "2026-11-30T17:30:22+00:00",
+"last": "2026-11-30T17:30:22+00:00",
+"updated": "2026-11-30T17:36:08.792917+00:00",
+"headline": "러시아, 우크라이나 6개 지역 변전소 공격…9개 지역 일부 정전",
+"cat": "재난",
+"regions": [],
+"sources": [
+"토큰포스트"
+],
+"updates": [
+{
+"title": "러시아, 우크라이나 6개 지역 변전소 공격…9개 지역 일부 정전",
+"source": "토큰포스트",
+"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WT0pKcTJwWkpqclYyNjgySW5LQ1FON01JOU4yaWZ5dE1aRF82UldOV05NeHRpd2FLbnR5OUF1QjdaQnhKeXRocXllVG9GT2ZDSzM4bFFsT2VMNFM5RHJJ0gFkQVVfeXFMT24wYk95WUpqdjhwY2pTd3QwenE4bzNLUkMwcWlVMTFLVEh6MGVobG9NcHp2djBnY0g1WUFkaTJWcFZ2N1c3OGxOYnVBMlhsOU5JalFRcXJTZVdaMV9NYnRRY0VKZA?oc=5",
+"time": "2026-11-30T17:30:22+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "러시아, 우크라이나 6개 지역 변전소 공격…9개 지역 일부 정전",
+"tok": [
+"6개",
+"9개",
+"공격",
+"러시아",
+"변전소",
+"우크라이나",
+"일부",
+"정전",
+"지역"
+]
+},
 {
 "id": "viewAKR202611300895000080317",
 "first": "2026-11-30T03:17:42+00:00",
@@ -5026,61 +5060,17 @@
 "재산",
 "피해"
 ]
-},
-{
-"id": "p0Ymh0eVFHTUZtcWhELUEoc51130",
-"first": "2026-11-30T11:30:00+00:00",
-"last": "2026-11-30T11:34:00+00:00",
-"updated": "2026-11-30T11:41:00.118726+00:00",
-"headline": "11월 30일 축구 속보: 맨시티, 아스날전 심판 판정 명확화 요구",
-"cat": "기타",
-"regions": [],
-"sources": [
-"Laodong.vn",
-"연합뉴스TV"
-],
-"updates": [
-{
-"title": "11월 30일 축구 속보: 맨시티, 아스날전 심판 판정 명확화 요구",
-"source": "Laodong.vn",
-"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYVhob25hRjI5MVdZbkczT3pwV2NFNkNEQkpaczROUlhKWmY1VTV2VUJuM1h5SXBmQ0dUM19zZzVlbmhZakVIMDllMmtQVE50OHNEVW5ZLUtVSGRPbDVXTjNKZXh6c2lEam9HZEdmUnNQdFdhZkZubW1SOXd2eXdSQWl2WHJiSGVZSXo0akVsdjk0U05UTHVhWFQ5ajJlMDRFZzI3dVNzMkJFOFI3aE9YVWthTEltUVU4ZmwwWjFDZU5fOHp0Ymh0eVFHTUZtcWhELUE?oc=5",
-"time": "2026-11-30T11:30:00+00:00",
-"stage": "1보"
-},
-{
-"title": "[이시각헤드라인] 11월 30일 뉴스리뷰",
-"source": "연합뉴스TV",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDNGMwcXhBTGNpVEVMVnJ4bUljWFh5cVhaMWlLajRwdVkyNm9ROXE5bXRhb1c4STNLTXctMl92cjVyRWY1X1p5YS10M2h4Zm5NNDRyZXVKc2hIaTdHd0hXbllFYlQySWs?oc=5",
-"time": "2026-11-30T11:34:00+00:00",
-"stage": "후속"
-}
-],
-"level": "ALERT",
-"latest": "[이시각헤드라인] 11월 30일 뉴스리뷰",
-"tok": [
-"11월",
-"30일",
-"뉴스리뷰",
-"맨시티",
-"명확화",
-"심판",
-"아스날전",
-"요구",
-"이시각헤드라인",
-"축구",
-"판정"
-]
 }
 ],
 "sns": {
 "terms": {
 "지진": {
-"n30": 0,
-"base": 0.3,
+"n30": 1,
+"base": 0.2,
 "spike": false
 },
 "화재": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -5090,17 +5080,17 @@
 "spike": false
 },
 "정전": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "폭발": {
-"n30": 0,
+"n30": 5,
 "base": 0.1,
-"spike": false
+"spike": true
 },
 "붕괴": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -5110,13 +5100,13 @@
 "spike": false
 },
 "미사일": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 0,
-"base": 1.7,
+"n30": 4,
+"base": 1.5,
 "spike": false
 },
 "지하철": {
@@ -5157,6 +5147,24 @@
 },
 "posts": [
 {
+"platform": "YouTube",
+"text": "원톱 손흥민의 멀티골 폭발 #손흥민 #손흥민멀티골 #손흥민원톱",
+"handle": "UCOrgvrlY6tljaqxDo_vyVXg",
+"name": "반응모음단 txt",
+"time": "2026-11-30T17:34:07Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=GGSPJK5CjDw"
+},
+{
+"platform": "YouTube",
+"text": "[코리아써키트 주가전망] *마감 속보* 와..지난주 이탈은 함정이었네요, 10만원 재돌파 \"이 신호\" 터졌습니다",
+"handle": "UCtEg_LyuNhbFWvhwV4DZAoQ",
+"name": "슈퍼장대양봉TV",
+"time": "2026-11-30T17:28:11Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=x4tu34501SM"
+},
+{
 "text": "국경 넘고 물류와 자금 이동하는 게 쉬워진 시대가 맞긴 한데, 쉬워졌다고 해서 무슨 사고 터지면 그것도 쉽다는 소린 아니지.\n\n본인 육체에 어떤 일이 발생하고야 만 걸 본인이 아파서 깨달으면 꽤 타이밍이 좋지 않다는 뜻이긴 해. 이 정도로 절대적으로 인구가 많이 행동했으면 일정 비율은 그런 케이스가 반드시 나오고. 부작용 사례 보고가 잘 되기나 하면 다행이긴 하겠다.",
 "handle": "tsuta.bsky.social",
 "name": "츠타蔦_漸龑",
@@ -5165,6 +5173,114 @@
 "reposts": 0,
 "url": "https://bsky.app/profile/tsuta.bsky.social/post/3n3kaw62q3222",
 "term": "사고"
+},
+{
+"platform": "YouTube",
+"text": "손흥민 22분 만에 멀티골 폭발! 벼랑 끝 LAFC를 구했다",
+"handle": "UCsi0ho36khb-76mYhrJUk2A",
+"name": "미제사건 파일",
+"time": "2026-11-30T17:25:14Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=F15B66bcrBg"
+},
+{
+"platform": "YouTube",
+"text": "붕괴: 스타레일 4.7 허구 이야기 명전 히메코 쌀먹팟 0라클 - 6cost",
+"handle": "UCYMwI-FIgsWLQ6ssGeNmwdA",
+"name": "잔말",
+"time": "2026-11-30T17:23:57Z",
+"term": "붕괴",
+"url": "https://www.youtube.com/watch?v=PIrJEK-3pOE"
+},
+{
+"platform": "YouTube",
+"text": "[삼성화재 주가전망]476,000원 찍고 5.92% 반등! 534,000원 사수… 매수가 534,000원 목표가 592,000원 #삼성화재",
+"handle": "UCM5-h4xCOs_klhgX2Vi2Ydg",
+"name": "테헤란주식리서치",
+"time": "2026-11-30T17:20:02Z",
+"term": "화재",
+"url": "https://www.youtube.com/watch?v=rFUx2n2rR2k"
+},
+{
+"platform": "YouTube",
+"text": "갈아탄다는 말에 발끈 귀여움 폭발한 김채원",
+"handle": "UCO00NJ-CD83347Zb4sU2UEA",
+"name": "입덕시간",
+"time": "2026-11-30T17:19:32Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=mP8m-dqRsZQ"
+},
+{
+"platform": "YouTube",
+"text": "(속보) 강금실 국정원장·한준호 행안부 개각…조희대 탄핵 추진 속사정 분석",
+"handle": "UCEICGyNeJMUmUaGTdl_wSxw",
+"name": "정치본론",
+"time": "2026-11-30T17:18:33Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=Iwu1xr7hS7Q"
+},
+{
+"platform": "YouTube",
+"text": "미사일을 막는 건 천 한 장 | 패트리엇 증산의 병목",
+"handle": "UCX0XUdtGlNhwKXPWk2JAzPw",
+"name": "Dapian",
+"time": "2026-11-30T17:15:39Z",
+"term": "미사일",
+"url": "https://www.youtube.com/watch?v=Q6kBYNMjYlo"
+},
+{
+"platform": "YouTube",
+"text": "BTS 정국 감성 폭발하는 보컬 라인과 타격감 넘치는 비트 씽크 🎶💫",
+"handle": "UCSekf0YO5e1uWx34kXwWCUw",
+"name": "BTS LOVERS",
+"time": "2026-11-30T17:10:50Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=AgmZ3cvcYPk"
+},
+{
+"platform": "YouTube",
+"text": "악수한 남북, 왜 다시 멀어졌을까? | 정전 이후 남북관계",
+"handle": "UCufAJLn62sBE9GSm3avUkeg",
+"name": "콕플랜",
+"time": "2026-11-30T17:10:07Z",
+"term": "정전",
+"url": "https://www.youtube.com/watch?v=nhQZHdGZdAE"
+},
+{
+"platform": "YouTube",
+"text": "*속보*: 예언이 정확하고 상세하게 성취되었습니다!( *⬆️2026년 11월 20일,) 하늘이 열렸습니다. 주님의 가장 두려운 선지자, 비의 선지자 엘리야의 말씀대로 말입니다.",
+"handle": "UCzBkGPgZMWZqjZU9w5eWBEQ",
+"name": "회개의 복음",
+"time": "2026-11-30T17:09:36Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=ZMAwPtvbexQ"
+},
+{
+"platform": "YouTube",
+"text": "이 버튜버는 폭발해버렸습니다!",
+"handle": "UC8vDkWQb4NyrhTFGIKwAfzg",
+"name": "켄치코",
+"time": "2026-11-30T17:09:00Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=dL5ujtFQ3ak"
+},
+{
+"platform": "YouTube",
+"text": "[두산 주가전망] *긴급 속보* 코스피 폭등에 나스닥 훈풍까지! 두산 시초 갭 방향에 운명이 달렸습니다.",
+"handle": "UCDxcUb833NGzX543SrpZY0g",
+"name": "아테나 주식",
+"time": "2026-11-30T17:08:30Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=M3tNJYWeXSk"
+},
+{
+"platform": "YouTube",
+"text": "집주인 10명 중 9명은 지진보험이 없습니다 — 큰 지진 오면 누가 내나요?",
+"handle": "UCgVUKIFNxhtGjXybVsbXnUA",
+"name": "SoCal Nest 소칼네스트",
+"time": "2026-11-30T17:08:26Z",
+"term": "지진",
+"url": "https://www.youtube.com/watch?v=Iy1gv-UL-bc"
 },
 {
 "text": "PN전쟁(이능력자-무능력자 간의 전쟁)중 사고로 하지가 마비됨.\n여자를 좋아하며, 또 좋아하는 음식은 술.",
@@ -5178,6 +5294,24 @@
 },
 {
 "platform": "YouTube",
+"text": "[도지코인반등] 🚀대형 변동성 폭발 직전! 과매도 탈출! 단기 목표가 공개",
+"handle": "UCVHb5VDsyV6rmEPP0H6cfDQ",
+"name": "더불림 파트너스",
+"time": "2026-11-30T17:06:06Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=-FkEVXnPsiQ"
+},
+{
+"platform": "YouTube",
+"text": "EP02 지하철 빌런",
+"handle": "UCCQZLQrYJTNx_VHHIktnW1A",
+"name": "Roro",
+"time": "2026-11-30T17:05:06Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=yxpXTQeuYKQ"
+},
+{
+"platform": "YouTube",
 "text": "전 세계 대정전이 오면 3일도 못 버틸 한국 도시 10곳 (당신의 도시는?)",
 "handle": "UCvecWihXNU6V055BCUMny_A",
 "name": "대비하는 삶",
@@ -5214,161 +5348,25 @@
 },
 {
 "platform": "YouTube",
-"text": "[기아 주가전망] *7분전 속보* 와..결국 터졌습니다, 52주 신저가 이후 심상치 않은 \"이 신호\" 미리 준비하세요.",
-"handle": "UC2nCdx_osQqV62wyIs9CbpQ",
-"name": "수급추적24시",
-"time": "2026-11-30T16:58:33Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=boG2WIpOWXo"
-},
-{
-"platform": "YouTube",
-"text": "[가온전선 주가전망] *마감 속보* 와..결국 두 번 막혔던 23만 원 뚫었네요, 다음 흐름은 \"이 가격\"에 달렸습니다.",
-"handle": "UCtEg_LyuNhbFWvhwV4DZAoQ",
-"name": "슈퍼장대양봉TV",
-"time": "2026-11-30T16:58:13Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=rVGxBLJauIY"
-},
-{
-"platform": "YouTube",
-"text": "[속보] ‘제자 성폭행’ 남경주 1심 징역 1년6개월…배심원 만장일치 유...",
-"handle": "UCs8ngXeIbNRf8HLpDUTPQZQ",
-"name": "오늘뜸",
-"time": "2026-11-30T16:53:44Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=QFDb1U8bd4g"
-},
-{
-"platform": "YouTube",
-"text": "[LG씨엔에스 주가전망] *저녁 속보* 거래량 줄었는데도 올라온 이유 보셨나요? 숨겨진 “이 자리”가 핵심입니다.",
-"handle": "UCDxcUb833NGzX543SrpZY0g",
-"name": "아테나 주식",
-"time": "2026-11-30T16:48:38Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=7qUZmBemQAk"
-},
-{
-"platform": "YouTube",
-"text": "왜 이제 샀을까! 후기 폭발 무선 전동 드릴 드라이버 꿀조합: 가정용·108종·보쉬 총정리",
-"handle": "UCfU31sgzBIrve7hGNEjBH4w",
-"name": "베스트픽5",
-"time": "2026-11-30T16:47:53Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=JeAa1XNLXiQ"
-},
-{
-"platform": "YouTube",
 "text": "[🔴이슈를 켜라] [LIVE] [속보] 美 당국 \"알래스카 애투섬 인근 규모 7.5 강진\" / 채널A",
 "handle": "UCfq4V1DAuaojnr2ryvWNysw",
 "name": "채널A News",
 "time": "2026-11-30T16:45:13Z",
 "term": "속보",
 "url": "https://www.youtube.com/watch?v=XX-ipVEYMRE"
-},
-{
-"platform": "YouTube",
-"text": "만약 지진이 지금 난다면? 딱 3가지만 기억하세요 #shorts",
-"handle": "UCTMVtEIrhB29-vM-W-krYhw",
-"name": "잘정",
-"time": "2026-11-30T16:44:55Z",
-"term": "지진",
-"url": "https://www.youtube.com/watch?v=Ryz7C9-AudU"
-},
-{
-"platform": "YouTube",
-"text": "뉴욕 지하철 아무 입구로 내려가면 큰일 납니다 | 티머니 찍으면? #뉴욕여행 #shorts",
-"handle": "UCEJt-2rX3LmJtJzGGH5iV7Q",
-"name": "미국에서 살아남기",
-"time": "2026-11-30T16:44:31Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=orrflP5CE84"
-},
-{
-"platform": "YouTube",
-"text": "노선도에 없는 새벽 3시 33분 지하철 역 (끝까지 보세요) 😱 #Shorts #미스터리 #공포",
-"handle": "UCdV2xEKboHLMRQ7aS--i1BA",
-"name": "kihnof lojmyp",
-"time": "2026-11-30T16:42:50Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=uGkhH8-iCcA"
-},
-{
-"platform": "YouTube",
-"text": "[삼성전자 주가전망] 새벽 속보 !! 美나스닥+반도체 폭등 터졌다 !! 오늘 20만 돌파 하나 ?? 더 올라갈 수밖에 없는 진짜 이유 !",
-"handle": "UCjphUpdIBR3SaQjFviL251A",
-"name": "세력주분석채널",
-"time": "2026-11-30T16:40:14Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=nTOhzpt-rcE"
-},
-{
-"platform": "YouTube",
-"text": "고향집 향기 폭발 들기름 햇김구이 달래간장.          #햇김구이 #들기름김구이 #달래간장 #양념간장 #고향밥상 #엄마손맛",
-"handle": "UCcdr30y-obeas8rTwi1a6zw",
-"name": "먹어야 산다",
-"time": "2026-11-30T16:40:10Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=4an2VVAoTeQ"
-},
-{
-"platform": "YouTube",
-"text": "[속보] [미국] 엔비디아 CEO, AI 칩 수출 통제 강화 계획 발표",
-"handle": "UCori1mrf9ZKmubUQND5d5zA",
-"name": "Haru 뉴스",
-"time": "2026-11-30T16:39:56Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=H4kmDUZNqyU"
-},
-{
-"platform": "YouTube",
-"text": "왜 이제 샀을까! 후기 폭발 자동차 가죽 키링 꿀조합: 프리마클라쎄·스마트·HAKO 총정리",
-"handle": "UClcnsh8r6LuyNytihWvWTrw",
-"name": "쇼핑리뷰픽",
-"time": "2026-11-30T16:39:49Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=UhbwE4UKifI"
-},
-{
-"platform": "YouTube",
-"text": "언제쯤이면 #스카프리오#남대문#스카프아저씨#서울#퇴근길#지하철#코노#출근길#부산#해운대#광안리#부산대#커피#한잔#부천#금뽑#금뽑증상#미션#진심#뽑기#금뽑#겨울#첫눈",
-"handle": "UCf8vGRIHn0sC2WuAcNLK7Dg",
-"name": "아리",
-"time": "2026-11-30T16:39:46Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=t65tsIfLpaI"
-},
-{
-"platform": "YouTube",
-"text": "왜 이제 샀을까! 후기 폭발 보습 컬러 립밤 꿀조합: 보습·3가지 핵심·9가지 제품을 총정리",
-"handle": "UCxtOrziUCX6sTbdPA7IN56w",
-"name": "베스트픽업5",
-"time": "2026-11-30T16:39:40Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=EhU0qi273is"
-},
-{
-"platform": "YouTube",
-"text": "폭발하는 사퇴요구, 대책없는 김민석... 그냥 쌩까기로 했다?",
-"handle": "UCTYfJ6IIFID0KOK9B2kHtiw",
-"name": "장용진TV",
-"time": "2026-11-30T16:39:28Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=AjtBECiTSt8"
-},
-{
-"platform": "YouTube",
-"text": "🚨 [긴급속보] 김정은 전격 방중! 시진핑과 반년 만에 정상회담…G20 앞두고 북중 밀착, 미국도 주목한 이유!",
-"handle": "UCyNrcp1ZU7htiJEyGn1F3pQ",
-"name": "코리아 브리핑 – KOREA BRIEFING",
-"time": "2026-11-30T16:38:30Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=Z7O5rnNMxxc"
 }
 ],
-"spikes": [],
+"spikes": [
+{
+"term": "폭발",
+"n30": 5,
+"base": 0.1,
+"spike": true,
+"since": "2026-11-30T17:36:08.792917+00:00"
+}
+],
 "baseline": {
-"지진": 0.25,
+"지진": 0.23,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
@@ -5376,9 +5374,9 @@
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 1.49,
-"지하철": 0.08,
-"사고": 2.06,
+"속보": 1.34,
+"지하철": 0.07,
+"사고": 2.05,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -5389,6 +5387,150 @@
 "ytPosts": [
 {
 "platform": "YouTube",
+"text": "원톱 손흥민의 멀티골 폭발 #손흥민 #손흥민멀티골 #손흥민원톱",
+"handle": "UCOrgvrlY6tljaqxDo_vyVXg",
+"name": "반응모음단 txt",
+"time": "2026-11-30T17:34:07Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=GGSPJK5CjDw"
+},
+{
+"platform": "YouTube",
+"text": "[코리아써키트 주가전망] *마감 속보* 와..지난주 이탈은 함정이었네요, 10만원 재돌파 \"이 신호\" 터졌습니다",
+"handle": "UCtEg_LyuNhbFWvhwV4DZAoQ",
+"name": "슈퍼장대양봉TV",
+"time": "2026-11-30T17:28:11Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=x4tu34501SM"
+},
+{
+"platform": "YouTube",
+"text": "손흥민 22분 만에 멀티골 폭발! 벼랑 끝 LAFC를 구했다",
+"handle": "UCsi0ho36khb-76mYhrJUk2A",
+"name": "미제사건 파일",
+"time": "2026-11-30T17:25:14Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=F15B66bcrBg"
+},
+{
+"platform": "YouTube",
+"text": "붕괴: 스타레일 4.7 허구 이야기 명전 히메코 쌀먹팟 0라클 - 6cost",
+"handle": "UCYMwI-FIgsWLQ6ssGeNmwdA",
+"name": "잔말",
+"time": "2026-11-30T17:23:57Z",
+"term": "붕괴",
+"url": "https://www.youtube.com/watch?v=PIrJEK-3pOE"
+},
+{
+"platform": "YouTube",
+"text": "[삼성화재 주가전망]476,000원 찍고 5.92% 반등! 534,000원 사수… 매수가 534,000원 목표가 592,000원 #삼성화재",
+"handle": "UCM5-h4xCOs_klhgX2Vi2Ydg",
+"name": "테헤란주식리서치",
+"time": "2026-11-30T17:20:02Z",
+"term": "화재",
+"url": "https://www.youtube.com/watch?v=rFUx2n2rR2k"
+},
+{
+"platform": "YouTube",
+"text": "갈아탄다는 말에 발끈 귀여움 폭발한 김채원",
+"handle": "UCO00NJ-CD83347Zb4sU2UEA",
+"name": "입덕시간",
+"time": "2026-11-30T17:19:32Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=mP8m-dqRsZQ"
+},
+{
+"platform": "YouTube",
+"text": "(속보) 강금실 국정원장·한준호 행안부 개각…조희대 탄핵 추진 속사정 분석",
+"handle": "UCEICGyNeJMUmUaGTdl_wSxw",
+"name": "정치본론",
+"time": "2026-11-30T17:18:33Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=Iwu1xr7hS7Q"
+},
+{
+"platform": "YouTube",
+"text": "미사일을 막는 건 천 한 장 | 패트리엇 증산의 병목",
+"handle": "UCX0XUdtGlNhwKXPWk2JAzPw",
+"name": "Dapian",
+"time": "2026-11-30T17:15:39Z",
+"term": "미사일",
+"url": "https://www.youtube.com/watch?v=Q6kBYNMjYlo"
+},
+{
+"platform": "YouTube",
+"text": "악수한 남북, 왜 다시 멀어졌을까? | 정전 이후 남북관계",
+"handle": "UCufAJLn62sBE9GSm3avUkeg",
+"name": "콕플랜",
+"time": "2026-11-30T17:10:07Z",
+"term": "정전",
+"url": "https://www.youtube.com/watch?v=nhQZHdGZdAE"
+},
+{
+"platform": "YouTube",
+"text": "*속보*: 예언이 정확하고 상세하게 성취되었습니다!( *⬆️2026년 11월 20일,) 하늘이 열렸습니다. 주님의 가장 두려운 선지자, 비의 선지자 엘리야의 말씀대로 말입니다.",
+"handle": "UCzBkGPgZMWZqjZU9w5eWBEQ",
+"name": "회개의 복음",
+"time": "2026-11-30T17:09:36Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=ZMAwPtvbexQ"
+},
+{
+"platform": "YouTube",
+"text": "BTS 정국 감성 폭발하는 보컬 라인과 타격감 넘치는 비트 씽크 🎶💫",
+"handle": "UCSekf0YO5e1uWx34kXwWCUw",
+"name": "BTS LOVERS",
+"time": "2026-11-30T17:10:50Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=AgmZ3cvcYPk"
+},
+{
+"platform": "YouTube",
+"text": "이 버튜버는 폭발해버렸습니다!",
+"handle": "UC8vDkWQb4NyrhTFGIKwAfzg",
+"name": "켄치코",
+"time": "2026-11-30T17:09:00Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=dL5ujtFQ3ak"
+},
+{
+"platform": "YouTube",
+"text": "[두산 주가전망] *긴급 속보* 코스피 폭등에 나스닥 훈풍까지! 두산 시초 갭 방향에 운명이 달렸습니다.",
+"handle": "UCDxcUb833NGzX543SrpZY0g",
+"name": "아테나 주식",
+"time": "2026-11-30T17:08:30Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=M3tNJYWeXSk"
+},
+{
+"platform": "YouTube",
+"text": "집주인 10명 중 9명은 지진보험이 없습니다 — 큰 지진 오면 누가 내나요?",
+"handle": "UCgVUKIFNxhtGjXybVsbXnUA",
+"name": "SoCal Nest 소칼네스트",
+"time": "2026-11-30T17:08:26Z",
+"term": "지진",
+"url": "https://www.youtube.com/watch?v=Iy1gv-UL-bc"
+},
+{
+"platform": "YouTube",
+"text": "[도지코인반등] 🚀대형 변동성 폭발 직전! 과매도 탈출! 단기 목표가 공개",
+"handle": "UCVHb5VDsyV6rmEPP0H6cfDQ",
+"name": "더불림 파트너스",
+"time": "2026-11-30T17:06:06Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=-FkEVXnPsiQ"
+},
+{
+"platform": "YouTube",
+"text": "EP02 지하철 빌런",
+"handle": "UCCQZLQrYJTNx_VHHIktnW1A",
+"name": "Roro",
+"time": "2026-11-30T17:05:06Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=yxpXTQeuYKQ"
+},
+{
+"platform": "YouTube",
 "text": "정전된 서울, 한 집만 대낮처럼 빛났다 | 밀레니엄 4화",
 "handle": "UCd_p3zO1I3VUms7UqYoo65A",
 "name": "Eternal Road",
@@ -5425,159 +5567,15 @@
 },
 {
 "platform": "YouTube",
-"text": "[가온전선 주가전망] *마감 속보* 와..결국 두 번 막혔던 23만 원 뚫었네요, 다음 흐름은 \"이 가격\"에 달렸습니다.",
-"handle": "UCtEg_LyuNhbFWvhwV4DZAoQ",
-"name": "슈퍼장대양봉TV",
-"time": "2026-11-30T16:58:13Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=rVGxBLJauIY"
-},
-{
-"platform": "YouTube",
-"text": "[기아 주가전망] *7분전 속보* 와..결국 터졌습니다, 52주 신저가 이후 심상치 않은 \"이 신호\" 미리 준비하세요.",
-"handle": "UC2nCdx_osQqV62wyIs9CbpQ",
-"name": "수급추적24시",
-"time": "2026-11-30T16:58:33Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=boG2WIpOWXo"
-},
-{
-"platform": "YouTube",
-"text": "[속보] ‘제자 성폭행’ 남경주 1심 징역 1년6개월…배심원 만장일치 유...",
-"handle": "UCs8ngXeIbNRf8HLpDUTPQZQ",
-"name": "오늘뜸",
-"time": "2026-11-30T16:53:44Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=QFDb1U8bd4g"
-},
-{
-"platform": "YouTube",
-"text": "[LG씨엔에스 주가전망] *저녁 속보* 거래량 줄었는데도 올라온 이유 보셨나요? 숨겨진 “이 자리”가 핵심입니다.",
-"handle": "UCDxcUb833NGzX543SrpZY0g",
-"name": "아테나 주식",
-"time": "2026-11-30T16:48:38Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=7qUZmBemQAk"
-},
-{
-"platform": "YouTube",
-"text": "왜 이제 샀을까! 후기 폭발 무선 전동 드릴 드라이버 꿀조합: 가정용·108종·보쉬 총정리",
-"handle": "UCfU31sgzBIrve7hGNEjBH4w",
-"name": "베스트픽5",
-"time": "2026-11-30T16:47:53Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=JeAa1XNLXiQ"
-},
-{
-"platform": "YouTube",
-"text": "만약 지진이 지금 난다면? 딱 3가지만 기억하세요 #shorts",
-"handle": "UCTMVtEIrhB29-vM-W-krYhw",
-"name": "잘정",
-"time": "2026-11-30T16:44:55Z",
-"term": "지진",
-"url": "https://www.youtube.com/watch?v=Ryz7C9-AudU"
-},
-{
-"platform": "YouTube",
-"text": "뉴욕 지하철 아무 입구로 내려가면 큰일 납니다 | 티머니 찍으면? #뉴욕여행 #shorts",
-"handle": "UCEJt-2rX3LmJtJzGGH5iV7Q",
-"name": "미국에서 살아남기",
-"time": "2026-11-30T16:44:31Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=orrflP5CE84"
-},
-{
-"platform": "YouTube",
 "text": "[🔴이슈를 켜라] [LIVE] [속보] 美 당국 \"알래스카 애투섬 인근 규모 7.5 강진\" / 채널A",
 "handle": "UCfq4V1DAuaojnr2ryvWNysw",
 "name": "채널A News",
 "time": "2026-11-30T16:45:13Z",
 "term": "속보",
 "url": "https://www.youtube.com/watch?v=XX-ipVEYMRE"
-},
-{
-"platform": "YouTube",
-"text": "노선도에 없는 새벽 3시 33분 지하철 역 (끝까지 보세요) 😱 #Shorts #미스터리 #공포",
-"handle": "UCdV2xEKboHLMRQ7aS--i1BA",
-"name": "kihnof lojmyp",
-"time": "2026-11-30T16:42:50Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=uGkhH8-iCcA"
-},
-{
-"platform": "YouTube",
-"text": "[삼성전자 주가전망] 새벽 속보 !! 美나스닥+반도체 폭등 터졌다 !! 오늘 20만 돌파 하나 ?? 더 올라갈 수밖에 없는 진짜 이유 !",
-"handle": "UCjphUpdIBR3SaQjFviL251A",
-"name": "세력주분석채널",
-"time": "2026-11-30T16:40:14Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=nTOhzpt-rcE"
-},
-{
-"platform": "YouTube",
-"text": "왜 이제 샀을까! 후기 폭발 자동차 가죽 키링 꿀조합: 프리마클라쎄·스마트·HAKO 총정리",
-"handle": "UClcnsh8r6LuyNytihWvWTrw",
-"name": "쇼핑리뷰픽",
-"time": "2026-11-30T16:39:49Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=UhbwE4UKifI"
-},
-{
-"platform": "YouTube",
-"text": "언제쯤이면 #스카프리오#남대문#스카프아저씨#서울#퇴근길#지하철#코노#출근길#부산#해운대#광안리#부산대#커피#한잔#부천#금뽑#금뽑증상#미션#진심#뽑기#금뽑#겨울#첫눈",
-"handle": "UCf8vGRIHn0sC2WuAcNLK7Dg",
-"name": "아리",
-"time": "2026-11-30T16:39:46Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=t65tsIfLpaI"
-},
-{
-"platform": "YouTube",
-"text": "고향집 향기 폭발 들기름 햇김구이 달래간장.          #햇김구이 #들기름김구이 #달래간장 #양념간장 #고향밥상 #엄마손맛",
-"handle": "UCcdr30y-obeas8rTwi1a6zw",
-"name": "먹어야 산다",
-"time": "2026-11-30T16:40:10Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=4an2VVAoTeQ"
-},
-{
-"platform": "YouTube",
-"text": "폭발하는 사퇴요구, 대책없는 김민석... 그냥 쌩까기로 했다?",
-"handle": "UCTYfJ6IIFID0KOK9B2kHtiw",
-"name": "장용진TV",
-"time": "2026-11-30T16:39:28Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=AjtBECiTSt8"
-},
-{
-"platform": "YouTube",
-"text": "[속보] [미국] 엔비디아 CEO, AI 칩 수출 통제 강화 계획 발표",
-"handle": "UCori1mrf9ZKmubUQND5d5zA",
-"name": "Haru 뉴스",
-"time": "2026-11-30T16:39:56Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=H4kmDUZNqyU"
-},
-{
-"platform": "YouTube",
-"text": "왜 이제 샀을까! 후기 폭발 보습 컬러 립밤 꿀조합: 보습·3가지 핵심·9가지 제품을 총정리",
-"handle": "UCxtOrziUCX6sTbdPA7IN56w",
-"name": "베스트픽업5",
-"time": "2026-11-30T16:39:40Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=EhU0qi273is"
-},
-{
-"platform": "YouTube",
-"text": "🚨 [긴급속보] 김정은 전격 방중! 시진핑과 반년 만에 정상회담…G20 앞두고 북중 밀착, 미국도 주목한 이유!",
-"handle": "UCyNrcp1ZU7htiJEyGn1F3pQ",
-"name": "코리아 브리핑 – KOREA BRIEFING",
-"time": "2026-11-30T16:38:30Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=Z7O5rnNMxxc"
 }
 ],
-"ytAt": "2026-11-30T17:04:29.012676+00:00"
+"ytAt": "2026-11-30T17:36:08.792917+00:00"
 },
 "trends": [
 {
@@ -5607,7 +5605,7 @@
 },
 {
 "term": "김병준",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-11-30T15:10:00+00:00",
 "news": [
 {
