@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-01T22:06:03.324710+00:00",
+"updated": "2026-12-01T22:08:19.965697+00:00",
 "errors": [],
 "events": [
 {
@@ -77,14 +77,16 @@
 "id": "viewAKR202612020136005042143",
 "first": "2026-12-01T21:43:27+00:00",
 "last": "2026-12-01T22:01:00+00:00",
-"updated": "2026-12-01T22:03:48.244726+00:00",
+"updated": "2026-12-01T22:08:19.965697+00:00",
 "headline": "北, 북중정상회담 보도…\"조중, 특수하고 공고한 전략적 관계\"",
 "cat": "기타",
 "regions": [],
 "sources": [
 "JTBC",
 "뉴시스",
+"미주중앙일보",
 "연합뉴스",
+"연합뉴스TV",
 "파이낸셜뉴스",
 "한겨레"
 ],
@@ -95,6 +97,13 @@
 "link": "https://www.yna.co.kr/view/AKR20261202013600504",
 "time": "2026-12-01T21:43:27+00:00",
 "stage": "얼럿"
+},
+{
+"title": "[속보] 北, 북중정상회담 보도…“조중, 특수하고 공고한 관계”",
+"source": "미주중앙일보",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wdy1URVBhNUZrNGR0WGk4QmpSeEFHWl83ellWWmZxMGZEZ3dpaGVhdG9FRnBjbnZ6dzc1bTlobXhRYXlId1RONzFOaUNkUC0zM29TT3p3RjdGbUNuUFRYQjJB?oc=5",
+"time": "2026-12-01T21:45:00+00:00",
+"stage": "속보"
 },
 {
 "title": "[속보] 북한, 북중정상회담 보도…\"조중, 특수하고 공고한 전략적 관계\"",
@@ -123,10 +132,17 @@
 "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wck9rckN6NDFNSDRSdWpleGItaGlKU1VGVTJleEZhOW4tc2RnM25adFUzaXA2SWR5LWV1QjNrUWVPaF9kMmUxcFhXRXZmRTU1S0JDWmJsVnZxd201WV9rTDFTSlJhU2hKczBIeTFfNVM0NUdP?oc=5",
 "time": "2026-12-01T22:01:00+00:00",
 "stage": "속보"
+},
+{
+"title": "[속보] 北 북중정상회담 보도…\"특수·공고한 전략적 관계\"",
+"source": "연합뉴스TV",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFTmFEQld6VmNubHphX08tOTBod29GYVdKMVhPX3JGTFZsYkdQT3VQOHd0UE9UU3BEcVJqaElZajFWRUhVN002clpPT3BrWDliR05CTHlubEJfeVN6M2cyckFnS0lKME0?oc=5",
+"time": "2026-12-01T22:01:00+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
-"latest": "북한 매체 북중 정상회담 보도 “조중, 특수하고 공고한 전략적 관계”",
+"latest": "北 북중정상회담 보도…\"특수·공고한 전략적 관계\"",
 "tok": [
 "가장",
 "공고한",
@@ -141,6 +157,7 @@
 "전략적",
 "정상회담",
 "조중",
+"특수",
 "특수하고"
 ]
 },
@@ -1555,7 +1572,7 @@
 },
 "화재": {
 "n30": 1,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "불났": {
@@ -1589,7 +1606,7 @@
 "spike": false
 },
 "속보": {
-"n30": 9,
+"n30": 8,
 "base": 0.1,
 "spike": true
 },
@@ -1600,7 +1617,7 @@
 },
 "사고": {
 "n30": 2,
-"base": 0.2,
+"base": 0.3,
 "spike": false
 },
 "실종": {
@@ -1873,28 +1890,28 @@
 "n30": 5,
 "base": 0.5,
 "spike": true,
-"since": "2026-12-01T22:06:03.324710+00:00"
+"since": "2026-12-01T22:08:19.965697+00:00"
 },
 {
 "term": "속보",
-"n30": 9,
+"n30": 8,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-01T22:06:03.324710+00:00"
+"since": "2026-12-01T22:08:19.965697+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 0.24,
+"화재": 0.32,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.48,
+"폭발": 0.43,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 0.31,
+"사고": 0.38,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2237,14 +2254,14 @@
 "time": "2026-12-01T20:30:00+00:00",
 "news": [
 {
-"title": "새만금 '재생에너지 특별선도단지' 추진…현대차 거점 포함",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261202_0003891554"
-},
-{
 "title": "새만금 'RE100 산단' 밑그림…재생에너지 선도단지 지정 추진",
 "source": "연합뉴스",
 "link": "https://www.yna.co.kr/view/AKR20261201165100055"
+},
+{
+"title": "새만금 '재생에너지 특별선도단지' 추진…현대차 거점 포함",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261202_0003891554"
 }
 ],
 "new": true
