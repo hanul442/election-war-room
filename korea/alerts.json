@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-01T09:52:37.682112+00:00",
+"updated": "2026-12-01T09:54:51.607662+00:00",
 "errors": [],
 "events": [
 {
 "id": "wNISX20261201_00038912570828",
 "first": "2026-12-01T08:28:12+00:00",
-"last": "2026-12-01T09:42:44+00:00",
-"updated": "2026-12-01T09:50:24.033121+00:00",
+"last": "2026-12-01T09:45:30+00:00",
+"updated": "2026-12-01T09:54:51.607662+00:00",
 "headline": "日매체 \"김정은 첫 국빈방중…북중 정상회담은 2일 개최\"",
 "cat": "기타",
 "regions": [],
@@ -16,6 +16,7 @@
 "SBS",
 "YTN",
 "경향신문",
+"노컷뉴스",
 "뉴스웍스",
 "뉴시스",
 "매일신문",
@@ -187,10 +188,17 @@
 "link": "https://www.yna.co.kr/view/AKR20261201169051083",
 "time": "2026-12-01T09:42:44+00:00",
 "stage": "종합"
+},
+{
+"title": "[속보] 김정은-시진핑 정상회담 개최",
+"source": "노컷뉴스",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWjE5VDVheUM2Z240ZGtVNWtkdzFCaW5jWjVpREtnTjAzUnJfSUVLMFhNLWtPQ1VXVk5WOWgzcVJDbVh6VVQ3UFpkeHh3RVgzVGp4alBHamxUZ3dmeGpMVEUzaVJJZ3FWSzdieW5QdmlJaVVhX3FJdmx1Uk5seWo3LVRsWUp0Z2NZb2lUT18yREM4SXZITkNnR0hMazF0NnRkNWZMdFR3RQ?oc=5",
+"time": "2026-12-01T09:45:30+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
-"latest": "시진핑, 베이징서 김정은 국빈방문 환영행사 이어 회담",
+"latest": "김정은-시진핑 정상회담 개최",
 "tok": [
 "2일",
 "CCTV",
@@ -4545,12 +4553,12 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 0,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
 "화재": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -4570,7 +4578,7 @@
 "spike": false
 },
 "붕괴": {
-"n30": 0,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
@@ -4585,17 +4593,17 @@
 "spike": false
 },
 "속보": {
-"n30": 0,
+"n30": 6,
 "base": 0.1,
-"spike": false
+"spike": true
 },
 "지하철": {
-"n30": 1,
-"base": 0.4,
+"n30": 3,
+"base": 0.5,
 "spike": false
 },
 "사고": {
-"n30": 1,
+"n30": 2,
 "base": 1.3,
 "spike": false
 },
@@ -4606,7 +4614,7 @@
 },
 "단수": {
 "n30": 0,
-"base": 1.0,
+"base": 0.9,
 "spike": false
 },
 "통신 장애": {
@@ -4620,12 +4628,40 @@
 "spike": false
 },
 "산불": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 }
 },
 "posts": [
+{
+"text": "생각보다 성적 도파민에 절여진 사람이 아니라서 더 가리는 게 많은 것 같기도..? 예시로 갱뱅 → 궁금한데 굳이? 관클 → 궁금한데 굳이? 이런 사고 흐름이라🫠 성적 도파민보다는 그냥 잼얘가 더 좋아",
+"handle": "fluffy-thing.bsky.social",
+"name": "랑",
+"time": "2026-12-01T09:53:18.949Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/fluffy-thing.bsky.social/post/3n3lxzk737c2m",
+"term": "사고"
+},
+{
+"platform": "YouTube",
+"text": "경주 강동면 산불 주불 진화",
+"handle": "UCEbyGEnwvmfKr64MaCEdKug",
+"name": "대구일보TV",
+"time": "2026-12-01T09:46:04Z",
+"term": "산불",
+"url": "https://www.youtube.com/watch?v=0LLAULQqSP4"
+},
+{
+"platform": "YouTube",
+"text": "[닐리온 코인] 긴급속보 오늘 장중 9프로 넘게 급등 그저께 1년 신저가 결정적 날짜공개 고래 수급분석 완료",
+"handle": "UCsMj1KDjoarwnKWK_TYVwJA",
+"name": "팔로우경제",
+"time": "2026-12-01T09:44:18Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=aR_aIDSKS6A"
+},
 {
 "text": "ㅋㅋㅋ 안에만 계셔서 모르시나... 라기엔,지하철에 난방 나와서 기절하겠더라구요.",
 "handle": "omija.bsky.social",
@@ -4648,150 +4684,131 @@
 },
 {
 "platform": "YouTube",
-"text": "[오리온 주가전망] *마감 속보* 해외 비중 70% 넘고 실적도 늘었는데 왜 빠질까? 진짜 핵심은 “이것”입니다.",
-"handle": "UCDxcUb833NGzX543SrpZY0g",
-"name": "아테나 주식",
-"time": "2026-12-01T09:18:13Z",
+"text": "#속보;#유시민,\"심판원들. 스탈린의 개다 막말! 풉^^//#조국, #이호철 살리다/#민주당,/1월 이중 당적자 처리 한다",
+"handle": "UCeT0GkyO7uZ2q1osAaEv8Pw",
+"name": "연이연TV",
+"time": "2026-12-01T09:40:24Z",
 "term": "속보",
-"url": "https://www.youtube.com/watch?v=FwqlrZtgstc"
+"url": "https://www.youtube.com/watch?v=zBud7gp2jBg"
 },
 {
 "platform": "YouTube",
-"text": "어릴 적 가지고 놀던 장난감 폭발사고 겪고 오른손 잃었다 #지뢰 #폭발 #쇼츠 #로드다큐만남 #다큐 #시골 #농사 #노인 #부부 #마음 #웃음 #따듯함",
-"handle": "UCKRzvNMudg0lZQ41lafuahg",
-"name": "OBS TV",
-"time": "2026-12-01T09:15:38Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=oBQJYSJMvv0"
+"text": "화재 발생 시 꼭 알아두세요! 🚨 도시철도 화재대피용 방독면 사용법｜수어 포함",
+"handle": "UCVIs6DqCoafGiZPMETjKE-Q",
+"name": "사통팔달 DTRO TV - 대구교통공사 공식 유튜브",
+"time": "2026-12-01T09:37:04Z",
+"term": "화재",
+"url": "https://www.youtube.com/watch?v=7yw0hzEB9V0"
 },
 {
 "platform": "YouTube",
-"text": "대통령궁까지 뒤흔든... 규모 6.8 강진 강타~!!! #멕시코 #치아파스 #지진 #강진 #붕괴 #불의고리 #shorts",
-"handle": "UCJxxje1Y3O0rcDrCMnChSeg",
-"name": "세상 돋보기",
-"time": "2026-12-01T09:15:29Z",
+"text": "[속보] 강릉 이어 경주에서도 산불..세계문화유산 양동마을 근처 야산 불 - [MBC 뉴스속보] MBC뉴스 2026년 12월 01일",
+"handle": "UCF4Wxdo3inmxP-Y59wXDsFw",
+"name": "MBCNEWS",
+"time": "2026-12-01T09:32:32Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=35SImDJzkrU"
+},
+{
+"platform": "YouTube",
+"text": "LA에 이어 멕시코도... '불의 고리' 대지진 전조 현상?",
+"handle": "UCnHyx6H7fhKfUoAAaVGYvxQ",
+"name": "동아일보",
+"time": "2026-12-01T09:32:29Z",
 "term": "지진",
-"url": "https://www.youtube.com/watch?v=vqfKILaMZSM"
+"url": "https://www.youtube.com/watch?v=bbkyM99e0Lk"
 },
 {
 "platform": "YouTube",
-"text": "미 해군 홍해 요격 미사일 220발, 재장전 못 한 사이 뜬 천무",
-"handle": "UCPkS3Zgap1zr9_xSK90pV8g",
-"name": "시선도달",
-"time": "2026-12-01T09:15:23Z",
-"term": "미사일",
-"url": "https://www.youtube.com/watch?v=NMtbSJg0Nd0"
-},
-{
-"platform": "YouTube",
-"text": "(속보) 새벽 강릉 산불…주민 512명 대피, 축구장 53개 면적 탔다 #shorts",
-"handle": "UC-k4-RTRlEKjRF5cFdm1jPA",
-"name": "매일ISSUE",
-"time": "2026-12-01T09:14:51Z",
-"term": "대피",
-"url": "https://www.youtube.com/watch?v=EPXzCL04Zx4"
-},
-{
-"platform": "YouTube",
-"text": "강릉 산불 7시간 만에 주불 진화…산림 37.81헥타르·주민 512명 대피 #Shorts",
-"handle": "UCHGkqrWdoB93urWKm4Gn_Vw",
-"name": "30초 시사픽",
-"time": "2026-12-01T09:14:44Z",
-"term": "대피",
-"url": "https://www.youtube.com/watch?v=v8O47N89m08"
-},
-{
-"platform": "YouTube",
-"text": "[속보] 中 CCTV \"조금 전 김정은, 인민대회당 도착\" / 연합뉴스TV (YonhapnewsTV)",
-"handle": "UCTHCOPwqNfZ0uiKOvFyhGwg",
-"name": "연합뉴스TV",
-"time": "2026-12-01T09:12:24Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=1UOwb5VeAgQ"
-},
-{
-"platform": "YouTube",
-"text": "[🔴이슈를 켜라] [LIVE] [속보] 최민희 \"가혹한 결정…\" 재심 신청 / 채널A",
-"handle": "UCfq4V1DAuaojnr2ryvWNysw",
-"name": "채널A News",
-"time": "2026-12-01T09:11:15Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=kGjnEu9F9X8"
-},
-{
-"platform": "YouTube",
-"text": "[속보] 中 CCTV \"오늘 시진핑-김정은 회담 예정\"  / 연합뉴스TV (YonhapnewsTV)",
-"handle": "UCTHCOPwqNfZ0uiKOvFyhGwg",
-"name": "연합뉴스TV",
-"time": "2026-12-01T09:10:46Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=91CB5EyiKGY"
-},
-{
-"platform": "YouTube",
-"text": "두산에너빌리티💥속보 \"미국 연준 극비속보 발표..!!\" 내일 수요일 이렇게 꼭 대응하세요..!! 두산에너빌리티 긴급속보 브리핑!! 두산에너빌리티주가전망",
-"handle": "UCh65lIIGPZBxm2LDBS-eMeQ",
-"name": "김재성의 딱딱주식",
-"time": "2026-12-01T09:07:38Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=17YaGjyNLkA"
-},
-{
-"platform": "YouTube",
-"text": "[속보] 李대통령 장남, 오늘 고소인 조사 받아…황제골프 의혹 반박 [뉴스플레이리스트] / 채널A",
-"handle": "UCfq4V1DAuaojnr2ryvWNysw",
-"name": "채널A News",
-"time": "2026-12-01T09:05:52Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=bqZ0hQH33W8"
-},
-{
-"platform": "YouTube",
-"text": "9시 뉴스 앵커에게 똥침 속보를 맡겼더니ㅋㅋ｜김경란 TOP5 #쇼츠 #김경란 #노빠꾸탁재훈 #탁재훈 #유머 #쇼츠 #예능 #탁재훈 #shorts #웃긴영상 #입담 ＃김경란 #예능",
-"handle": "UCm7pywSQf--6VSre-7OER5A",
-"name": "스마일박스",
-"time": "2026-12-01T09:03:36Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=lnO4vwZY48M"
-},
-{
-"platform": "YouTube",
-"text": "선급금 70% 챙겨간 철도업체에 이재명 대통령 직접 폭발했다 #이재명 #국토부 #다원시스 #선급금 #업무보고 #더불어민주당",
-"handle": "UCYQtinyfO6hDvDGFHgNmRqA",
-"name": "체어워먼",
-"time": "2026-12-01T09:03:05Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=o3445zykIr4"
-},
-{
-"platform": "YouTube",
-"text": "[속보] 배현진 \"장동혁 의총 나올 때까지 소집 요구할 것\" [현장영상] / 채널A",
-"handle": "UCfq4V1DAuaojnr2ryvWNysw",
-"name": "채널A News",
-"time": "2026-12-01T09:01:46Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=x5A5vTGgyFw"
-},
-{
-"platform": "YouTube",
-"text": "지하철에서 내 벌금을 대신 내준 빨간 목도리 아주머니",
-"handle": "UCtlIQQxyY-D_qj91wxtYYgA",
-"name": "엄마친구얘기",
-"time": "2026-12-01T09:00:28Z",
+"text": "만원 지하철에서 자리 없을 때 강아지가 가는 곳 🚇💤 #shorts",
+"handle": "UCgI0yYxBuJuk2UAiyquadRA",
+"name": "링구(솔리드링크)",
+"time": "2026-12-01T09:31:40Z",
 "term": "지하철",
-"url": "https://www.youtube.com/watch?v=_sTPhRKgtnc"
+"url": "https://www.youtube.com/watch?v=NwznWPO3VLQ"
 },
 {
 "platform": "YouTube",
-"text": "판사 대표들 탄핵 입장 속보에 곽수산 일침 \"어쩌라고로 뜻을 모았다\" #곽수산 #이재석 #다섯시이재석입니다",
-"handle": "UCGueozE5-NuvkhSwu2WWLgg",
-"name": "깨시민톡",
-"time": "2026-12-01T09:00:23Z",
+"text": "조금전 은행 8% 더 못버텨 아파트 파산 50% 반토막 붕괴 난리났다!",
+"handle": "UCHe72Z53SZEhfIfW0qoJAJw",
+"name": "뻔뻔한 복덕방",
+"time": "2026-12-01T09:30:24Z",
+"term": "붕괴",
+"url": "https://www.youtube.com/watch?v=RY0oakb2tIU"
+},
+{
+"platform": "YouTube",
+"text": "지하철 노숙자 깨우다 핑크 테이저건 맞고 기절한 여자 #투브로크걸스",
+"handle": "UCeZdsk7ZZbtFdJ-mTazulIw",
+"name": "와구와구",
+"time": "2026-12-01T09:30:21Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=OQLazOJtwyQ"
+},
+{
+"platform": "YouTube",
+"text": "[유에스디에스 코인]세력들 이탈? 4천원 붕괴 직전 상황! 업비트 물량공개, 내일 9시 또 올린다#USDS #유에스디에스코인 #유에스디에스",
+"handle": "UCxMvCLcNgNWbkzVP9H5LjEg",
+"name": "고독한분석가",
+"time": "2026-12-01T09:30:05Z",
+"term": "붕괴",
+"url": "https://www.youtube.com/watch?v=VrdxC3CA_8E"
+},
+{
+"platform": "YouTube",
+"text": "[속보] \"시진핑, 김정은 환영식 후 정상회담 돌입\" / 연합뉴스TV (YonhapnewsTV)",
+"handle": "UCTHCOPwqNfZ0uiKOvFyhGwg",
+"name": "연합뉴스TV",
+"time": "2026-12-01T09:30:00Z",
 "term": "속보",
-"url": "https://www.youtube.com/watch?v=rWjFqcc_uOA"
+"url": "https://www.youtube.com/watch?v=8JYeps7NC0Y"
+},
+{
+"platform": "YouTube",
+"text": "#music #사망 #중대재해 #속보 #뉴스 #breakingnews #산재 #adventure #pubgmobile #relaxingmusic #사고 #중처법 #재해 #노등자",
+"handle": "UCaxEjDfoB8_ENWjKg0_cDBw",
+"name": "10초 싸이렌",
+"time": "2026-12-01T09:29:33Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=u8_-u7O52zs"
+},
+{
+"platform": "YouTube",
+"text": "#music #사망 #중대재해 #속보 #뉴스 #breakingnews #산재 #adventure #pubgmobile #relaxingmusic #사고 #중처법 #재해 #노등자",
+"handle": "UCaxEjDfoB8_ENWjKg0_cDBw",
+"name": "10초 싸이렌",
+"time": "2026-12-01T09:28:46Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=CkaIDm49k_M"
+},
+{
+"platform": "YouTube",
+"text": "\"지진 취재했다고 행안부 장관? 그럼 이진숙은 국방부 장관…!\" [흑백여의도]",
+"handle": "UCdp4_yTBhQmB8E339Lafzow",
+"name": "조선일보",
+"time": "2026-12-01T09:28:45Z",
+"term": "지진",
+"url": "https://www.youtube.com/watch?v=J-JldE03X_U"
+},
+{
+"platform": "YouTube",
+"text": "충격 속보주민은 굶는데 김정은이 매달 스위스서 공수하는 1억 음식",
+"handle": "UCyhijoyWaOoRP-NDUUbd1_A",
+"name": "화",
+"time": "2026-12-01T09:24:42Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=_eebZHh3RBQ"
 }
 ],
-"spikes": [],
+"spikes": [
+{
+"term": "속보",
+"n30": 6,
+"base": 0.1,
+"spike": true,
+"since": "2026-12-01T09:54:51.607662+00:00"
+}
+],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
@@ -4802,10 +4819,10 @@
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.47,
-"사고": 1.27,
+"지하철": 0.52,
+"사고": 1.34,
 "실종": 0.05,
-"단수": 0.91,
+"단수": 0.82,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
@@ -4814,152 +4831,179 @@
 "ytPosts": [
 {
 "platform": "YouTube",
-"text": "[오리온 주가전망] *마감 속보* 해외 비중 70% 넘고 실적도 늘었는데 왜 빠질까? 진짜 핵심은 “이것”입니다.",
-"handle": "UCDxcUb833NGzX543SrpZY0g",
-"name": "아테나 주식",
-"time": "2026-12-01T09:18:13Z",
+"text": "경주 강동면 산불 주불 진화",
+"handle": "UCEbyGEnwvmfKr64MaCEdKug",
+"name": "대구일보TV",
+"time": "2026-12-01T09:46:04Z",
+"term": "산불",
+"url": "https://www.youtube.com/watch?v=0LLAULQqSP4"
+},
+{
+"platform": "YouTube",
+"text": "[닐리온 코인] 긴급속보 오늘 장중 9프로 넘게 급등 그저께 1년 신저가 결정적 날짜공개 고래 수급분석 완료",
+"handle": "UCsMj1KDjoarwnKWK_TYVwJA",
+"name": "팔로우경제",
+"time": "2026-12-01T09:44:18Z",
 "term": "속보",
-"url": "https://www.youtube.com/watch?v=FwqlrZtgstc"
+"url": "https://www.youtube.com/watch?v=aR_aIDSKS6A"
 },
 {
 "platform": "YouTube",
-"text": "(속보) 새벽 강릉 산불…주민 512명 대피, 축구장 53개 면적 탔다 #shorts",
-"handle": "UC-k4-RTRlEKjRF5cFdm1jPA",
-"name": "매일ISSUE",
-"time": "2026-12-01T09:14:51Z",
-"term": "대피",
-"url": "https://www.youtube.com/watch?v=EPXzCL04Zx4"
+"text": "#속보;#유시민,\"심판원들. 스탈린의 개다 막말! 풉^^//#조국, #이호철 살리다/#민주당,/1월 이중 당적자 처리 한다",
+"handle": "UCeT0GkyO7uZ2q1osAaEv8Pw",
+"name": "연이연TV",
+"time": "2026-12-01T09:40:24Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=zBud7gp2jBg"
 },
 {
 "platform": "YouTube",
-"text": "강릉 산불 7시간 만에 주불 진화…산림 37.81헥타르·주민 512명 대피 #Shorts",
-"handle": "UCHGkqrWdoB93urWKm4Gn_Vw",
-"name": "30초 시사픽",
-"time": "2026-12-01T09:14:44Z",
-"term": "대피",
-"url": "https://www.youtube.com/watch?v=v8O47N89m08"
+"text": "화재 발생 시 꼭 알아두세요! 🚨 도시철도 화재대피용 방독면 사용법｜수어 포함",
+"handle": "UCVIs6DqCoafGiZPMETjKE-Q",
+"name": "사통팔달 DTRO TV - 대구교통공사 공식 유튜브",
+"time": "2026-12-01T09:37:04Z",
+"term": "화재",
+"url": "https://www.youtube.com/watch?v=7yw0hzEB9V0"
 },
 {
 "platform": "YouTube",
-"text": "대통령궁까지 뒤흔든... 규모 6.8 강진 강타~!!! #멕시코 #치아파스 #지진 #강진 #붕괴 #불의고리 #shorts",
-"handle": "UCJxxje1Y3O0rcDrCMnChSeg",
-"name": "세상 돋보기",
-"time": "2026-12-01T09:15:29Z",
+"text": "LA에 이어 멕시코도... '불의 고리' 대지진 전조 현상?",
+"handle": "UCnHyx6H7fhKfUoAAaVGYvxQ",
+"name": "동아일보",
+"time": "2026-12-01T09:32:29Z",
 "term": "지진",
-"url": "https://www.youtube.com/watch?v=vqfKILaMZSM"
+"url": "https://www.youtube.com/watch?v=bbkyM99e0Lk"
 },
 {
 "platform": "YouTube",
-"text": "미 해군 홍해 요격 미사일 220발, 재장전 못 한 사이 뜬 천무",
-"handle": "UCPkS3Zgap1zr9_xSK90pV8g",
-"name": "시선도달",
-"time": "2026-12-01T09:15:23Z",
-"term": "미사일",
-"url": "https://www.youtube.com/watch?v=NMtbSJg0Nd0"
-},
-{
-"platform": "YouTube",
-"text": "어릴 적 가지고 놀던 장난감 폭발사고 겪고 오른손 잃었다 #지뢰 #폭발 #쇼츠 #로드다큐만남 #다큐 #시골 #농사 #노인 #부부 #마음 #웃음 #따듯함",
-"handle": "UCKRzvNMudg0lZQ41lafuahg",
-"name": "OBS TV",
-"time": "2026-12-01T09:15:38Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=oBQJYSJMvv0"
-},
-{
-"platform": "YouTube",
-"text": "[속보] 中 CCTV \"조금 전 김정은, 인민대회당 도착\" / 연합뉴스TV (YonhapnewsTV)",
-"handle": "UCTHCOPwqNfZ0uiKOvFyhGwg",
-"name": "연합뉴스TV",
-"time": "2026-12-01T09:12:24Z",
+"text": "[속보] 강릉 이어 경주에서도 산불..세계문화유산 양동마을 근처 야산 불 - [MBC 뉴스속보] MBC뉴스 2026년 12월 01일",
+"handle": "UCF4Wxdo3inmxP-Y59wXDsFw",
+"name": "MBCNEWS",
+"time": "2026-12-01T09:32:32Z",
 "term": "속보",
-"url": "https://www.youtube.com/watch?v=1UOwb5VeAgQ"
+"url": "https://www.youtube.com/watch?v=35SImDJzkrU"
 },
 {
 "platform": "YouTube",
-"text": "[속보] 中 CCTV \"오늘 시진핑-김정은 회담 예정\"  / 연합뉴스TV (YonhapnewsTV)",
-"handle": "UCTHCOPwqNfZ0uiKOvFyhGwg",
-"name": "연합뉴스TV",
-"time": "2026-12-01T09:10:46Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=91CB5EyiKGY"
-},
-{
-"platform": "YouTube",
-"text": "[🔴이슈를 켜라] [LIVE] [속보] 최민희 \"가혹한 결정…\" 재심 신청 / 채널A",
-"handle": "UCfq4V1DAuaojnr2ryvWNysw",
-"name": "채널A News",
-"time": "2026-12-01T09:11:15Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=kGjnEu9F9X8"
-},
-{
-"platform": "YouTube",
-"text": "두산에너빌리티💥속보 \"미국 연준 극비속보 발표..!!\" 내일 수요일 이렇게 꼭 대응하세요..!! 두산에너빌리티 긴급속보 브리핑!! 두산에너빌리티주가전망",
-"handle": "UCh65lIIGPZBxm2LDBS-eMeQ",
-"name": "김재성의 딱딱주식",
-"time": "2026-12-01T09:07:38Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=17YaGjyNLkA"
-},
-{
-"platform": "YouTube",
-"text": "[속보] 李대통령 장남, 오늘 고소인 조사 받아…황제골프 의혹 반박 [뉴스플레이리스트] / 채널A",
-"handle": "UCfq4V1DAuaojnr2ryvWNysw",
-"name": "채널A News",
-"time": "2026-12-01T09:05:52Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=bqZ0hQH33W8"
-},
-{
-"platform": "YouTube",
-"text": "9시 뉴스 앵커에게 똥침 속보를 맡겼더니ㅋㅋ｜김경란 TOP5 #쇼츠 #김경란 #노빠꾸탁재훈 #탁재훈 #유머 #쇼츠 #예능 #탁재훈 #shorts #웃긴영상 #입담 ＃김경란 #예능",
-"handle": "UCm7pywSQf--6VSre-7OER5A",
-"name": "스마일박스",
-"time": "2026-12-01T09:03:36Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=lnO4vwZY48M"
-},
-{
-"platform": "YouTube",
-"text": "선급금 70% 챙겨간 철도업체에 이재명 대통령 직접 폭발했다 #이재명 #국토부 #다원시스 #선급금 #업무보고 #더불어민주당",
-"handle": "UCYQtinyfO6hDvDGFHgNmRqA",
-"name": "체어워먼",
-"time": "2026-12-01T09:03:05Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=o3445zykIr4"
-},
-{
-"platform": "YouTube",
-"text": "[속보] 배현진 \"장동혁 의총 나올 때까지 소집 요구할 것\" [현장영상] / 채널A",
-"handle": "UCfq4V1DAuaojnr2ryvWNysw",
-"name": "채널A News",
-"time": "2026-12-01T09:01:46Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=x5A5vTGgyFw"
-},
-{
-"platform": "YouTube",
-"text": "지하철에서 내 벌금을 대신 내준 빨간 목도리 아주머니",
-"handle": "UCtlIQQxyY-D_qj91wxtYYgA",
-"name": "엄마친구얘기",
-"time": "2026-12-01T09:00:28Z",
+"text": "만원 지하철에서 자리 없을 때 강아지가 가는 곳 🚇💤 #shorts",
+"handle": "UCgI0yYxBuJuk2UAiyquadRA",
+"name": "링구(솔리드링크)",
+"time": "2026-12-01T09:31:40Z",
 "term": "지하철",
-"url": "https://www.youtube.com/watch?v=_sTPhRKgtnc"
+"url": "https://www.youtube.com/watch?v=NwznWPO3VLQ"
 },
 {
 "platform": "YouTube",
-"text": "판사 대표들 탄핵 입장 속보에 곽수산 일침 \"어쩌라고로 뜻을 모았다\" #곽수산 #이재석 #다섯시이재석입니다",
-"handle": "UCGueozE5-NuvkhSwu2WWLgg",
-"name": "깨시민톡",
-"time": "2026-12-01T09:00:23Z",
+"text": "지하철 노숙자 깨우다 핑크 테이저건 맞고 기절한 여자 #투브로크걸스",
+"handle": "UCeZdsk7ZZbtFdJ-mTazulIw",
+"name": "와구와구",
+"time": "2026-12-01T09:30:21Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=OQLazOJtwyQ"
+},
+{
+"platform": "YouTube",
+"text": "조금전 은행 8% 더 못버텨 아파트 파산 50% 반토막 붕괴 난리났다!",
+"handle": "UCHe72Z53SZEhfIfW0qoJAJw",
+"name": "뻔뻔한 복덕방",
+"time": "2026-12-01T09:30:24Z",
+"term": "붕괴",
+"url": "https://www.youtube.com/watch?v=RY0oakb2tIU"
+},
+{
+"platform": "YouTube",
+"text": "[유에스디에스 코인]세력들 이탈? 4천원 붕괴 직전 상황! 업비트 물량공개, 내일 9시 또 올린다#USDS #유에스디에스코인 #유에스디에스",
+"handle": "UCxMvCLcNgNWbkzVP9H5LjEg",
+"name": "고독한분석가",
+"time": "2026-12-01T09:30:05Z",
+"term": "붕괴",
+"url": "https://www.youtube.com/watch?v=VrdxC3CA_8E"
+},
+{
+"platform": "YouTube",
+"text": "[속보] \"시진핑, 김정은 환영식 후 정상회담 돌입\" / 연합뉴스TV (YonhapnewsTV)",
+"handle": "UCTHCOPwqNfZ0uiKOvFyhGwg",
+"name": "연합뉴스TV",
+"time": "2026-12-01T09:30:00Z",
 "term": "속보",
-"url": "https://www.youtube.com/watch?v=rWjFqcc_uOA"
+"url": "https://www.youtube.com/watch?v=8JYeps7NC0Y"
+},
+{
+"platform": "YouTube",
+"text": "#music #사망 #중대재해 #속보 #뉴스 #breakingnews #산재 #adventure #pubgmobile #relaxingmusic #사고 #중처법 #재해 #노등자",
+"handle": "UCaxEjDfoB8_ENWjKg0_cDBw",
+"name": "10초 싸이렌",
+"time": "2026-12-01T09:28:46Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=CkaIDm49k_M"
+},
+{
+"platform": "YouTube",
+"text": "#music #사망 #중대재해 #속보 #뉴스 #breakingnews #산재 #adventure #pubgmobile #relaxingmusic #사고 #중처법 #재해 #노등자",
+"handle": "UCaxEjDfoB8_ENWjKg0_cDBw",
+"name": "10초 싸이렌",
+"time": "2026-12-01T09:29:33Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=u8_-u7O52zs"
+},
+{
+"platform": "YouTube",
+"text": "\"지진 취재했다고 행안부 장관? 그럼 이진숙은 국방부 장관…!\" [흑백여의도]",
+"handle": "UCdp4_yTBhQmB8E339Lafzow",
+"name": "조선일보",
+"time": "2026-12-01T09:28:45Z",
+"term": "지진",
+"url": "https://www.youtube.com/watch?v=J-JldE03X_U"
+},
+{
+"platform": "YouTube",
+"text": "충격 속보주민은 굶는데 김정은이 매달 스위스서 공수하는 1억 음식",
+"handle": "UCyhijoyWaOoRP-NDUUbd1_A",
+"name": "화",
+"time": "2026-12-01T09:24:42Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=_eebZHh3RBQ"
 }
 ],
-"ytAt": "2026-12-01T09:23:31.805079+00:00"
+"ytAt": "2026-12-01T09:54:51.607662+00:00"
 },
 "trends": [
+{
+"term": "mc 캉캉",
+"traffic": "2000+",
+"time": "2026-12-01T08:50:00+00:00",
+"news": [
+{
+"title": "'코미디에 빠지다' 활약 개그맨 MC캉캉, 45세로 별세",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261201108000005"
+},
+{
+"title": "45세 김보규 갑작스런 비보…김학래가 전한 안타까운 소식",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/entertainment/2026/12/01/2026120115255234600"
+}
+],
+"new": true
+},
+{
+"term": "중국 무비자",
+"traffic": "100+",
+"time": "2026-12-01T08:50:00+00:00",
+"news": [
+{
+"title": "中, 한국 등 49개국 무비자 정책 2028년 말까지 연장",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261201162200083"
+},
+{
+"title": "내후년까지 상하이·베이징 등 무비자로 중국 여행 간다",
+"source": "마켓인",
+"link": "https://marketin.edaily.co.kr/News/ReadE?newsId=04293526645674256"
+}
+],
+"new": true
+},
 {
 "term": "ตรวจหวย",
 "traffic": "1000+",
@@ -4997,26 +5041,8 @@
 "new": true
 },
 {
-"term": "첫출근",
-"traffic": "1000+",
-"time": "2026-12-01T08:30:00+00:00",
-"news": [
-{
-"title": "이용철 “공소취소, 법·원칙 따라 검사들이 순리대로 처리할 것”",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Society/article/all/20261130/135113207/1"
-},
-{
-"title": "이용철 새 법무장관 “검찰권 오남용에 따른 불신 해소해야”",
-"source": "한겨레",
-"link": "https://www.hani.co.kr/arti/society/society_general/1289709.html"
-}
-],
-"new": true
-},
-{
 "term": "디나미스원",
-"traffic": "500+",
+"traffic": "1000+",
 "time": "2026-12-01T08:30:00+00:00",
 "news": [
 {
@@ -5028,6 +5054,24 @@
 "title": "[이슈] 넥슨게임즈 \"디나미스 원의 블루 아카이브 사보타주 증거 확보했다\"",
 "source": "인벤",
 "link": "https://www.inven.co.kr/webzine/news/?news=324023"
+}
+],
+"new": true
+},
+{
+"term": "bangladesh vs south africa",
+"traffic": "500+",
+"time": "2026-12-01T08:30:00+00:00",
+"news": [
+{
+"title": "SA vs BAN 2026/27, SA vs BAN 1st ODI Match Preview - Bangladesh look for repeat of 2022 to end winless streak",
+"source": "Cricinfo",
+"link": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-1st-odi-1525664/match-preview"
+},
+{
+"title": "Litton targets CWC27 build-up against South Africa",
+"source": "ICC",
+"link": "https://www.icc-cricket.com/tournaments/icc-cricket-world-cup-2027/news/litton-targets-cwc27-build-up-against-south-africa"
 }
 ],
 "new": true
@@ -5051,19 +5095,19 @@
 "new": true
 },
 {
-"term": "bangladesh vs south africa",
-"traffic": "500+",
-"time": "2026-12-01T08:30:00+00:00",
+"term": "첫 출근",
+"traffic": "1000+",
+"time": "2026-12-01T08:20:00+00:00",
 "news": [
 {
-"title": "SA vs BAN 2026/27, SA vs BAN 1st ODI Match Preview - Bangladesh look for repeat of 2022 to end winless streak",
-"source": "Cricinfo",
-"link": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-1st-odi-1525664/match-preview"
+"title": "이용철 “공소취소, 법·원칙 따라 검사들이 순리대로 처리할 것”",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Society/article/all/20261130/135113207/1"
 },
 {
-"title": "ODI series ripe for Bangladesh to end losing streak",
-"source": "Cricbuzz",
-"link": "https://www.cricbuzz.com/cricket-news/141121/odi-series-ripe-for-bangladesh-to-end-losing-streak-cricbuzzcom"
+"title": "이용철 새 법무장관 “검찰권 오남용에 따른 불신 해소해야”",
+"source": "한겨레",
+"link": "https://www.hani.co.kr/arti/society/society_general/1289709.html"
 }
 ],
 "new": true
@@ -5100,42 +5144,6 @@
 "title": "'7억 로또' 서울 청량리 줍줍, 신축 25평 8억대 나온다",
 "source": "땅집고",
 "link": "https://realty.chosun.com/site/data/html_dir/2026/11/29/2026112901072.html"
-}
-],
-"new": true
-},
-{
-"term": "성과급",
-"traffic": "2000+",
-"time": "2026-12-01T07:40:00+00:00",
-"news": [
-{
-"title": "삼성전자 노조, 내년 임단협 교섭 요구…창구 단일화까지 진통 예상",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202612011438001"
-},
-{
-"title": "삼성전자 전영현, 초기업노조와 봉사…\"DS부문 경영 순조로워\"",
-"source": "아이뉴스24",
-"link": "http://www.inews24.com/view/2032108"
-}
-],
-"new": true
-},
-{
-"term": "박보경",
-"traffic": "200+",
-"time": "2026-12-01T07:40:00+00:00",
-"news": [
-{
-"title": "'대시', 신혜선·김준한·박보경 캐스팅 확정…미스터리 서스펜스 예고",
-"source": "YTN",
-"link": "https://www.ytn.co.kr/_ln/0117_202611301028240783"
-},
-{
-"title": "나란히 청룡상 받은 신혜선·박보경, '대시'로 반가운 재회…이번엔 숙적",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/entertainment/2026/11/30/2026113011487290025"
 }
 ],
 "new": true
