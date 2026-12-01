@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-01T22:58:15.988355+00:00",
+"updated": "2026-12-01T23:00:34.353422+00:00",
 "errors": [],
 "events": [
 {
 "id": "dLdndySGo2VkQ5VXpBSVgoc52225",
 "first": "2026-12-01T22:25:00+00:00",
 "last": "2026-12-01T22:54:00+00:00",
-"updated": "2026-12-01T22:58:15.988355+00:00",
+"updated": "2026-12-01T23:00:34.353422+00:00",
 "headline": "전도연, 또 대기록 ‘亞배우 최초’ 뉴욕비평가협회 여우주연상… 이창동 ‘가능한 사랑’ 2관왕",
 "cat": "기타",
 "regions": [],
@@ -15,6 +15,7 @@
 "YTN",
 "서울신문",
 "서울컬처",
+"스포츠조선",
 "연합뉴스"
 ],
 "updates": [
@@ -47,9 +48,23 @@
 "stage": "속보"
 },
 {
+"title": "[속보] 전도연, '아시아 배우 최초' 美뉴욕비평가협회 여우주연상 수상",
+"source": "스포츠조선",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTGdGSDJ1ZjdTZGtZck1QZ1VWcTMzTURzTkR3aE83d1U4SjloYS1fUU9hTFRoai1jc040VkRiQW1DU3A5aTlhdTZFTUdqRmVaRTZ4dURQdU1zY0VwOTktTWdFQV9fX0xsdUxZcDNHak9TenExU1NqTmFPLTNIUnVoR1B6SXE?oc=5",
+"time": "2026-12-01T22:50:06+00:00",
+"stage": "속보"
+},
+{
 "title": "[속보] 전도연, 亞 최초 뉴욕비평가협회 여우주연상 수상..‘가능한 사랑’ 2관왕",
 "source": "OSEN",
 "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ka29wN0lJd1VuTDd1MTE4ejdiSjRpbkVoSTRCWElWaEx0SzZieEd4WU1YXy1idTl2amJJWmxEMTVwQ0hfdWFKTUVMekMzZ1FXR2pv?oc=5",
+"time": "2026-12-01T22:54:00+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보] 전도연, 亞 최초 뉴욕비평가협회 여우주연상 수상..‘가능한 사랑’ 2관왕",
+"source": "OSEN",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WeEVrbExmVllmYjRiM3RjUmRucVdMT0c2TjJPbDhpXzFrNGpIWDlEMU9hSUdBdEhtRlJpcnI2c2RIamRvNjhWUnJpZFVQb0xVa05PZA?oc=5",
 "time": "2026-12-01T22:54:00+00:00",
 "stage": "속보"
 }
@@ -59,13 +74,16 @@
 "tok": [
 "2관왕",
 "亞배우",
+"美뉴욕비평가협회",
 "가능한",
 "뉴욕비평가협회",
 "뉴욕비평가협회賞",
 "대기록",
+"배우",
 "사랑",
 "수상",
 "시상식",
+"아시아",
 "여우주연상",
 "영화",
 "이창동",
@@ -2221,7 +2239,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 9,
+"n30": 8,
 "base": 0.7,
 "spike": true
 },
@@ -2236,17 +2254,17 @@
 "spike": false
 },
 "미사일": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "속보": {
 "n30": 3,
-"base": 0.9,
+"base": 0.8,
 "spike": false
 },
 "지하철": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -2449,24 +2467,24 @@
 "spikes": [
 {
 "term": "폭발",
-"n30": 9,
+"n30": 8,
 "base": 0.7,
 "spike": true,
-"since": "2026-12-01T22:58:15.988355+00:00"
+"since": "2026-12-01T23:00:34.353422+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 0.22,
+"화재": 0.2,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.74,
+"폭발": 0.77,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.8,
+"속보": 0.72,
 "지하철": 0.05,
-"사고": 0.26,
+"사고": 0.23,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
