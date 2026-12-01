@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-01T17:30:04.575449+00:00",
+"updated": "2026-12-01T17:32:18.221259+00:00",
 "errors": [],
 "events": [
 {
@@ -3584,41 +3584,6 @@
 "변기",
 "인정"
 ]
-},
-{
-"id": "h2V053RUx0MDVBMEJONVUoc51132",
-"first": "2026-12-01T11:32:17+00:00",
-"last": "2026-12-01T11:32:17+00:00",
-"updated": "2026-12-01T11:40:02.544653+00:00",
-"headline": "12월 1일 축구 속보: 호날두, 아들과 함께 뛰는 꿈을 향해 나아가다",
-"cat": "기타",
-"regions": [],
-"sources": [
-"Laodong.vn"
-],
-"updates": [
-{
-"title": "12월 1일 축구 속보: 호날두, 아들과 함께 뛰는 꿈을 향해 나아가다",
-"source": "Laodong.vn",
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT3pkVUhCNk9UYW56U3haVHZPUjFXcnFLS01EVlpCSXF5R0xPeUNBYVV6dGI5X1ZGSENOZk9PNEo2TDgwb2tHVnhHbFFuUmx3WERMcHo3RUVQS1o5T2pZYTFsUnA0VUpvTzZxYm1sV3Y2Y3NNTzExS09RVjI0UUtIdFZNYzN3N2VlOE1aQ3hSOWFmODZwTEhJb0IxNDRMRGNzWmpvY0dfUEh2V053RUx0MDVBMEJONVU?oc=5",
-"time": "2026-12-01T11:32:17+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "12월 1일 축구 속보: 호날두, 아들과 함께 뛰는 꿈을 향해 나아가다",
-"tok": [
-"12월",
-"1일",
-"꿈을",
-"나아가다",
-"뛰는",
-"아들",
-"축구",
-"함께",
-"향해",
-"호날두"
-]
 }
 ],
 "sns": {
@@ -3644,9 +3609,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 8,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 0,
@@ -3664,13 +3629,13 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 3,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
-"n30": 1,
-"base": 0.4,
+"n30": 0,
+"base": 0.3,
 "spike": false
 },
 "사고": {
@@ -3680,7 +3645,7 @@
 },
 "실종": {
 "n30": 0,
-"base": 1.1,
+"base": 1.0,
 "spike": false
 },
 "단수": {
@@ -3933,35 +3898,20 @@
 "url": "https://www.youtube.com/watch?v=G5Ii1NkKLo0"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 8,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-01T17:30:04.575449+00:00"
-},
-{
-"term": "속보",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-01T17:30:04.575449+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.45,
+"화재": 0.41,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.13,
+"폭발": 0.12,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.33,
-"사고": 1.44,
-"실종": 1.02,
+"지하철": 0.3,
+"사고": 1.5,
+"실종": 0.92,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
