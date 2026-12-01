@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-01T19:30:44.059939+00:00",
+"updated": "2026-12-01T19:32:59.273178+00:00",
 "errors": [],
 "events": [
 {
@@ -1754,7 +1754,7 @@
 "terms": {
 "지진": {
 "n30": 0,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "화재": {
@@ -1793,9 +1793,9 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 3,
@@ -1804,7 +1804,7 @@
 },
 "사고": {
 "n30": 2,
-"base": 1.5,
+"base": 1.6,
 "spike": false
 },
 "실종": {
@@ -2071,27 +2071,19 @@
 "url": "https://www.youtube.com/watch?v=1udBQxu83TM"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-01T19:30:44.059939+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.14,
+"지진": 0.13,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.08,
+"붕괴": 0.07,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 1.55,
+"사고": 1.59,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2321,6 +2313,24 @@
 },
 "trends": [
 {
+"term": "토토",
+"traffic": "100+",
+"time": "2026-12-01T18:30:00+00:00",
+"news": [
+{
+"title": "원정 강세에 웃은 단 한 명, 축구토토 1등 4억 7983만 원 '행운'",
+"source": "더팩트",
+"link": "https://news.tf.co.kr/read/toto/2394877.htm"
+},
+{
+"title": "축구토토 승무패 72회차 1등 1건…적중금 4억7983만원",
+"source": "스포츠경향",
+"link": "https://sports.khan.co.kr/article/202611301409003"
+}
+],
+"new": true
+},
+{
 "term": "전광훈",
 "traffic": "500+",
 "time": "2026-12-01T17:50:00+00:00",
@@ -2478,24 +2488,6 @@
 "title": "계좌이체·상품가입까지… AI에 금융거래 맡기는 시대 온다",
 "source": "머니투데이",
 "link": "https://www.mt.co.kr/finance/2026/12/02/2026120119503651684"
-}
-],
-"new": true
-},
-{
-"term": "youtube recap",
-"traffic": "1000+",
-"time": "2026-12-01T14:30:00+00:00",
-"news": [
-{
-"title": "YouTube 2026 top creators, songs, podcasts, and trending topics in the U.S.",
-"source": "YouTube Official Blog",
-"link": "https://blog.youtube/culture-and-trends/youtube-2026-top-creators-songs-podcasts-trends/"
-},
-{
-"title": "YouTube’s yearly video Recap lets you look all the way back to 2020",
-"source": "The Verge",
-"link": "https://www.theverge.com/streaming/1047902/youtube-video-recap-2026-features"
 }
 ],
 "new": true
