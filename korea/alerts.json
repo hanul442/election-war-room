@@ -1,7 +1,39 @@
 {
-"updated": "2026-12-01T09:32:31.494380+00:00",
+"updated": "2026-12-01T09:34:46.045810+00:00",
 "errors": [],
 "events": [
+{
+"id": "wNISX20261201_00038913410933",
+"first": "2026-12-01T09:33:01+00:00",
+"last": "2026-12-01T09:33:01+00:00",
+"updated": "2026-12-01T09:34:46.045810+00:00",
+"headline": "잇단 화재에 영광군수 현장갔다…\"겨울 화재 예방 철저\"",
+"cat": "재난",
+"regions": [],
+"sources": [
+"뉴시스"
+],
+"updates": [
+{
+"title": "잇단 화재에 영광군수 현장갔다…\"겨울 화재 예방 철저\"",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261201_0003891341",
+"time": "2026-12-01T09:33:01+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "잇단 화재에 영광군수 현장갔다…\"겨울 화재 예방 철저\"",
+"tok": [
+"겨울",
+"영광군수",
+"예방",
+"잇단",
+"철저",
+"현장갔다",
+"화재"
+]
+},
 {
 "id": "wNISX20261201_00038912570828",
 "first": "2026-12-01T08:28:12+00:00",
@@ -4493,53 +4525,6 @@
 "행추위",
 "후보"
 ]
-},
-{
-"id": "4Zzg1Vlh6WFRZRy14S2gwoc50657",
-"first": "2026-12-01T06:57:06+00:00",
-"last": "2026-12-01T07:00:58+00:00",
-"updated": "2026-12-01T07:04:10.460865+00:00",
-"headline": "中 국빈방문하는 김정은, 베이징 도착…시진핑, 이번에 영접 나올까",
-"cat": "기타",
-"regions": [],
-"sources": [
-"아시아경제",
-"프레시안"
-],
-"updates": [
-{
-"title": "[속보] 中 국빈방문하는 김정은, 베이징 도착…시진핑, 이번에 영접 나올까",
-"source": "프레시안",
-"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYRkVUY0w2Q1Z2WUNqSlpLRnVqTUlKUk1xem1WWlFHbUFfVm1heGZiMW8ycTdKTjlPX2J5MTNfdFZTSVBKRHhiN1NjdUlpM3oycWZHdllZcTVLRko4Zzg1Vlh6WFRZRy14S2gw?oc=5",
-"time": "2026-12-01T06:57:06+00:00",
-"stage": "얼럿"
-},
-{
-"title": "[속보] 中 국빈방문하는 김정은, 베이징 도착…시진핑, 이번에 영접 나올까",
-"source": "프레시안",
-"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hdGdiZEtKS1E0bFMtNHVLazdNZnEwaDExanNSQ2JGREdvblJqZWhZbXBJU1R0Y2t4T0dHM0RPdUhidmozYmI4TzQxenhPa2NmSGM5aWNQNWtkX1ZCTEVHMTItT3FMQ1BLakVVRzBxaFRUTTdIMjZVNDRZeWJIeTA?oc=5",
-"time": "2026-12-01T06:57:06+00:00",
-"stage": "속보"
-},
-{
-"title": "[속보] \"北 김정은, 베이징 도착\"",
-"source": "아시아경제",
-"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XX29xdTFqbllNbm54YWFSRF9tVGhaYVU3a2dRQjNCMk9aYjhOSzVvTTY1cHdNNE13UFo2eDlpcUZicVp3bGNjQmZSLU9jNFJ0WXBGMW5LbnQtMElwM3otWQ?oc=5",
-"time": "2026-12-01T07:00:58+00:00",
-"stage": "속보"
-}
-],
-"level": "URGENT",
-"latest": "\"北 김정은, 베이징 도착\"",
-"tok": [
-"국빈방문하",
-"김정",
-"나올까",
-"도착",
-"베이징",
-"시진핑",
-"영접"
-]
 }
 ],
 "sns": {
@@ -4565,7 +4550,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -4585,13 +4570,13 @@
 "spike": false
 },
 "속보": {
-"n30": 7,
+"n30": 6,
 "base": 0.1,
 "spike": true
 },
 "지하철": {
 "n30": 0,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "사고": {
@@ -4606,7 +4591,7 @@
 },
 "단수": {
 "n30": 2,
-"base": 1.2,
+"base": 1.3,
 "spike": false
 },
 "통신 장애": {
@@ -4804,10 +4789,10 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 7,
+"n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-01T09:32:31.494380+00:00"
+"since": "2026-12-01T09:34:46.045810+00:00"
 }
 ],
 "baseline": {
@@ -4820,10 +4805,10 @@
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.14,
-"사고": 1.85,
+"지하철": 0.13,
+"사고": 1.77,
 "실종": 0.05,
-"단수": 1.29,
+"단수": 1.36,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
@@ -4979,8 +4964,62 @@
 },
 "trends": [
 {
-"term": "첫 출근",
+"term": "디나미스원",
+"traffic": "500+",
+"time": "2026-12-01T08:30:00+00:00",
+"news": [
+{
+"title": "넥슨게임즈 \"디나미스원, 내부 자료 무단 도용 확인···책임 물을 것\"",
+"source": "글로벌E",
+"link": "https://www.globale.co.kr/news/articleView.html?idxno=41965"
+},
+{
+"title": "[이슈] 넥슨게임즈 \"디나미스 원의 블루 아카이브 사보타주 증거 확보했다\"",
+"source": "인벤",
+"link": "https://www.inven.co.kr/webzine/news/?news=324023"
+}
+],
+"new": true
+},
+{
+"term": "bangladesh vs south africa",
 "traffic": "200+",
+"time": "2026-12-01T08:30:00+00:00",
+"news": [
+{
+"title": "SA vs BAN 2026/27, SA vs BAN 1st ODI Match Preview - Bangladesh look for repeat of 2022 to end winless streak",
+"source": "Cricinfo",
+"link": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-1st-odi-1525664/match-preview"
+},
+{
+"title": "ODI series ripe for Bangladesh to end losing streak",
+"source": "Cricbuzz",
+"link": "https://www.cricbuzz.com/cricket-news/141121/odi-series-ripe-for-bangladesh-to-end-losing-streak-cricbuzzcom"
+}
+],
+"new": true
+},
+{
+"term": "기소",
+"traffic": "100+",
+"time": "2026-12-01T08:30:00+00:00",
+"news": [
+{
+"title": "\"조작기소 특검, 법치 파괴 폭거\"... 前검사장들, 법률대응단 구성",
+"source": "조선일보",
+"link": "https://www.chosun.com/national/court_law/2026/12/01/6ASFD26XLFBWFLZVZS2HIYPYAE/"
+},
+{
+"title": "[사설]이임성 조작기소 특검, 정치적 중립으로 진실 규명에 진력하길",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612011807001"
+}
+],
+"new": true
+},
+{
+"term": "첫 출근",
+"traffic": "500+",
 "time": "2026-12-01T08:20:00+00:00",
 "news": [
 {
@@ -5103,60 +5142,6 @@
 }
 ],
 "new": true
-},
-{
-"term": "박현주",
-"traffic": "100+",
-"time": "2026-12-01T07:10:00+00:00",
-"news": [
-{
-"title": "[단독] 박현주 회장 장남 준범씨, 미래에셋증권 팀장 승진",
-"source": "Chosunbiz",
-"link": "https://biz.chosun.com/stock/stock_general/2026/12/01/CL624NRJ2REZXFVMJVIWKXNWMU/"
-},
-{
-"title": "박현주 회장 장남 박준범, 미래에셋증권 성장투자팀장 승진",
-"source": "브릿지경제",
-"link": "https://www.viva100.com/article/20261201500498"
-}
-],
-"new": true
-},
-{
-"term": "윤수일",
-"traffic": "2000+",
-"time": "2026-12-01T07:00:00+00:00",
-"news": [
-{
-"title": "[단독] 윤수일, 서울 아파트도 ‘아파트’도 없다···저작권 넘어가",
-"source": "스포츠경향",
-"link": "https://sports.khan.co.kr/article/202612011222003"
-},
-{
-"title": "윤수일, '아파트' 저작재산권 이전…\"부당한 부분 있어 소송 중\"",
-"source": "뉴스1",
-"link": "https://www.news1.kr/entertain/music/6372236"
-}
-],
-"new": true
-},
-{
-"term": "헬로 키티 리 유저 블컵",
-"traffic": "2000+",
-"time": "2026-12-01T07:00:00+00:00",
-"news": [
-{
-"title": "스타벅스, 헬로키티 한정판 상품 출시 1분만에 품절… 연말 특수 공략 통했다",
-"source": "브릿지경제",
-"link": "https://www.viva100.com/article/20261201500454"
-},
-{
-"title": "스타벅스, 헬로키티 리유저블 컵 2종 출시... 이벤트 기간·대상 음료는?",
-"source": "금강일보",
-"link": "https://www.ggilbo.com/news/articleView.html?idxno=1196535"
-}
-],
-"new": false
 }
 ],
 "trendSeen": [
