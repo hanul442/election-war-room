@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-01T09:43:43.302631+00:00",
+"updated": "2026-12-01T09:45:57.169955+00:00",
 "errors": [],
 "events": [
 {
@@ -4507,7 +4507,7 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -4527,7 +4527,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -4537,12 +4537,12 @@
 "spike": false
 },
 "대피": {
-"n30": 2,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "미사일": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -4553,12 +4553,12 @@
 },
 "지하철": {
 "n30": 1,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "사고": {
 "n30": 1,
-"base": 1.5,
+"base": 1.4,
 "spike": false
 },
 "실종": {
@@ -4568,7 +4568,7 @@
 },
 "단수": {
 "n30": 0,
-"base": 1.5,
+"base": 1.4,
 "spike": false
 },
 "통신 장애": {
@@ -4764,10 +4764,10 @@
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.19,
-"사고": 1.41,
+"지하철": 0.27,
+"사고": 1.37,
 "실종": 0.05,
-"단수": 1.38,
+"단수": 1.24,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
@@ -4959,6 +4959,24 @@
 "new": true
 },
 {
+"term": "첫출근",
+"traffic": "1000+",
+"time": "2026-12-01T08:30:00+00:00",
+"news": [
+{
+"title": "이용철 “공소취소, 법·원칙 따라 검사들이 순리대로 처리할 것”",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Society/article/all/20261130/135113207/1"
+},
+{
+"title": "이용철 새 법무장관 “검찰권 오남용에 따른 불신 해소해야”",
+"source": "한겨레",
+"link": "https://www.hani.co.kr/arti/society/society_general/1289709.html"
+}
+],
+"new": true
+},
+{
 "term": "디나미스원",
 "traffic": "500+",
 "time": "2026-12-01T08:30:00+00:00",
@@ -4977,26 +4995,8 @@
 "new": true
 },
 {
-"term": "bangladesh vs south africa",
-"traffic": "200+",
-"time": "2026-12-01T08:30:00+00:00",
-"news": [
-{
-"title": "SA vs BAN 2026/27, SA vs BAN 1st ODI Match Preview - Bangladesh look for repeat of 2022 to end winless streak",
-"source": "Cricinfo",
-"link": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-1st-odi-1525664/match-preview"
-},
-{
-"title": "ODI series ripe for Bangladesh to end losing streak",
-"source": "Cricbuzz",
-"link": "https://www.cricbuzz.com/cricket-news/141121/odi-series-ripe-for-bangladesh-to-end-losing-streak-cricbuzzcom"
-}
-],
-"new": true
-},
-{
 "term": "기소",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-01T08:30:00+00:00",
 "news": [
 {
@@ -5013,26 +5013,26 @@
 "new": true
 },
 {
-"term": "첫 출근",
+"term": "bangladesh vs south africa",
 "traffic": "500+",
-"time": "2026-12-01T08:20:00+00:00",
+"time": "2026-12-01T08:30:00+00:00",
 "news": [
 {
-"title": "이용철 “공소취소, 법·원칙 따라 검사들이 순리대로 처리할 것”",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Society/article/all/20261130/135113207/1"
+"title": "SA vs BAN 2026/27, SA vs BAN 1st ODI Match Preview - Bangladesh look for repeat of 2022 to end winless streak",
+"source": "Cricinfo",
+"link": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-1st-odi-1525664/match-preview"
 },
 {
-"title": "이용철 새 법무장관 “검찰권 오남용에 따른 불신 해소해야”",
-"source": "한겨레",
-"link": "https://www.hani.co.kr/arti/society/society_general/1289709.html"
+"title": "ODI series ripe for Bangladesh to end losing streak",
+"source": "Cricbuzz",
+"link": "https://www.cricbuzz.com/cricket-news/141121/odi-series-ripe-for-bangladesh-to-end-losing-streak-cricbuzzcom"
 }
 ],
 "new": true
 },
 {
 "term": "네이버 멤버십",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-01T08:10:00+00:00",
 "news": [
 {
