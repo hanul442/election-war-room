@@ -1,17 +1,20 @@
 {
-"updated": "2026-12-01T03:41:07.112102+00:00",
+"updated": "2026-12-01T03:43:26.861852+00:00",
 "errors": [],
 "events": [
 {
 "id": "1NSEU5YU1LZEM1R2F2RTgoc50331",
 "first": "2026-12-01T03:31:31+00:00",
-"last": "2026-12-01T03:31:31+00:00",
-"updated": "2026-12-01T03:38:50.627021+00:00",
+"last": "2026-12-01T03:40:05+00:00",
+"updated": "2026-12-01T03:43:26.861852+00:00",
 "headline": "오세훈 “이재명, 부동산 폭등 적반하장식 책임 전가…박원순 만행 역사에 남길 것”",
 "cat": "경제",
-"regions": [],
+"regions": [
+"경기"
+],
 "sources": [
-"경기일보"
+"경기일보",
+"연합뉴스"
 ],
 "updates": [
 {
@@ -20,10 +23,17 @@
 "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04ZFA4SEIwWTlzS3V3dHllWW9LN2l1SlFKZEFrRkY1SFBiM08xclB3cmZ0bEQtdG5DdEduek1xSGZ6OTdVSHFhSFBSLW1NSEU5YU1LZEM1R2F2RTg?oc=5",
 "time": "2026-12-01T03:31:31+00:00",
 "stage": "얼럿"
+},
+{
+"title": "오세훈 \"이재명, 부동산 위기 초래해놓고 '적반하장'\"",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261201101700061",
+"time": "2026-12-01T03:40:05+00:00",
+"stage": "후속"
 }
 ],
 "level": "URGENT",
-"latest": "오세훈 “이재명, 부동산 폭등 적반하장식 책임 전가…박원순 만행 역사에 남길 것”",
+"latest": "오세훈 \"이재명, 부동산 위기 초래해놓고 '적반하장'\"",
 "tok": [
 "남길",
 "만행",
@@ -31,10 +41,13 @@
 "부동산",
 "역사",
 "오세훈",
+"위기",
 "이재명",
+"적반하장",
 "적반하장식",
 "전가",
 "책임",
+"초래해놓고",
 "폭등"
 ]
 },
@@ -117,11 +130,12 @@
 "id": "Gl3WlZvbjlBaVE3RjNwdwoc50239",
 "first": "2026-12-01T02:39:27+00:00",
 "last": "2026-12-01T03:26:18+00:00",
-"updated": "2026-12-01T03:27:27.828884+00:00",
+"updated": "2026-12-01T03:43:26.861852+00:00",
 "headline": "NH투자증권도 해킹 피해…5102명 정보 유출",
 "cat": "기타",
 "regions": [],
 "sources": [
+"SBS Biz",
 "국민일보",
 "뉴스1",
 "뉴스웍스",
@@ -158,6 +172,13 @@
 "source": "중앙일보",
 "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93WnQ1OElId3BfNHp1c1hiYk1pbGV0cDhWZ3FIdlFSRUJaV2VNOTlXWUdHTjd6WU1aMG9WSG5nQ3czMGpJaXF6aVZKUm10RzBIOGJiRXFn?oc=5",
 "time": "2026-12-01T02:42:54+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보] NH투자증권도 해킹 피해…5102명 정보 유출",
+"source": "SBS Biz",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PNFZuQU1tTko3eDNJTG1aRzZNUEJ6c1lHdUNfYnJDUjlZeUowa2FSZVo0aU5OZzFOQWhMeWhEWFNIT3dUQ0FtQXA5M0R5dk9vOWFNbVljQzJuaG00U25mQXVxRUpZdFHSAVhBVV95cUxPcElyQTdfTVJnS2lNY0FtcVZUZlVhTWNSNE1xcnd4eHBDQ1MzZ2haZTl1Q0lzdlNJclItU2lUZWtWZkdSNFc2NkZZNGZ1cV8wZmlPMUtKaGlK?oc=5",
+"time": "2026-12-01T02:54:47+00:00",
 "stage": "속보"
 },
 {
@@ -3930,7 +3951,7 @@
 },
 "폭발": {
 "n30": 2,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "붕괴": {
@@ -3960,7 +3981,7 @@
 },
 "사고": {
 "n30": 3,
-"base": 1.7,
+"base": 1.8,
 "spike": false
 },
 "실종": {
@@ -4208,7 +4229,7 @@
 "n30": 10,
 "base": 0.5,
 "spike": true,
-"since": "2026-12-01T03:41:07.112102+00:00"
+"since": "2026-12-01T03:43:26.861852+00:00"
 }
 ],
 "baseline": {
@@ -4216,13 +4237,13 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.5,
+"폭발": 0.45,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.48,
+"속보": 0.43,
 "지하철": 1.05,
-"사고": 1.79,
+"사고": 1.91,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4407,6 +4428,24 @@
 },
 "trends": [
 {
+"term": "맘스터치",
+"traffic": "100+",
+"time": "2026-12-01T02:40:00+00:00",
+"news": [
+{
+"title": "[게임스냅] 넥슨 '블루 아카이브', 맘스터치와 협업",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261201047400017"
+},
+{
+"title": "넥슨 '블루 아카이브', 맘스터치와 크리스마스 컬래버",
+"source": "전자신문",
+"link": "https://www.etnews.com/20261201000195"
+}
+],
+"new": true
+},
+{
 "term": "돈",
 "traffic": "5000+",
 "time": "2026-12-01T02:30:00+00:00",
@@ -4567,24 +4606,6 @@
 }
 ],
 "new": false
-},
-{
-"term": "경제",
-"traffic": "2000+",
-"time": "2026-12-01T01:30:00+00:00",
-"news": [
-{
-"title": "경기도, 평화경제특구 후보지에 김포 추가 선정",
-"source": "경기일보",
-"link": "https://www.kyeonggi.com/article/20261201580020"
-},
-{
-"title": "김포시, 경기도 평화경제특구 후보지 선정···내년 8월 정부 지정 신청",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202612011110001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
-}
-],
-"new": true
 }
 ],
 "trendSeen": [
