@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02T23:52:14.746132+00:00",
+"updated": "2026-12-02T23:54:33.369123+00:00",
 "errors": [],
 "events": [
 {
@@ -2472,7 +2472,7 @@
 },
 "화재": {
 "n30": 2,
-"base": 0.6,
+"base": 0.7,
 "spike": false
 },
 "불났": {
@@ -2486,12 +2486,12 @@
 "spike": false
 },
 "폭발": {
-"n30": 2,
+"n30": 1,
 "base": 1.1,
 "spike": false
 },
 "붕괴": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -2511,13 +2511,13 @@
 "spike": false
 },
 "지하철": {
-"n30": 5,
-"base": 0.9,
-"spike": true
+"n30": 4,
+"base": 1.0,
+"spike": false
 },
 "사고": {
 "n30": 0,
-"base": 0.9,
+"base": 0.8,
 "spike": false
 },
 "실종": {
@@ -2795,27 +2795,19 @@
 "url": "https://www.youtube.com/watch?v=LytjZ2qnvRI"
 }
 ],
-"spikes": [
-{
-"term": "지하철",
-"n30": 5,
-"base": 0.9,
-"spike": true,
-"since": "2026-12-02T23:52:14.746132+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.68,
+"화재": 0.71,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.14,
+"폭발": 1.13,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.99,
-"사고": 0.85,
+"지하철": 1.09,
+"사고": 0.77,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3036,8 +3028,69 @@
 },
 "trends": [
 {
+"term": "구룡마을",
+"traffic": "2000+",
+"time": "2026-12-02T22:50:00+00:00",
+"news": [],
+"new": true
+},
+{
+"term": "미인 대회",
+"traffic": "1000+",
+"time": "2026-12-02T22:50:00+00:00",
+"news": [
+{
+"title": "韓·베트남 혼혈 최초 미인대회 입상 \"내 정체성? 나는 그냥 나다\"",
+"source": "조선일보",
+"link": "https://www.chosun.com/international/international_general/2026/12/03/F67BGRRSFBH25OOJR3H6M32AJA/"
+},
+{
+"title": "미인대회 우승자, 왕관 빼앗겼다…단톡방 충격 대화 뭐길래",
+"source": "중앙일보",
+"link": "https://www.joongang.co.kr/article/25483101"
+}
+],
+"new": true
+},
+{
+"term": "fc barcelona vs atlético madrid standings",
+"traffic": "1000+",
+"time": "2026-12-02T22:50:00+00:00",
+"news": [
+{
+"title": "Barcelona beat Atletico to restore six-point lead",
+"source": "BBC",
+"link": "https://www.bbc.com/sport/football/live/crp3ev58j54lt"
+},
+{
+"title": "Barcelona lead Atletico Madrid 1-0 at halftime after Raphinha penalty",
+"source": "Chosunbiz",
+"link": "https://biz.chosun.com/en/en-sports/2026/12/03/NEDYBBCBXVAS5HGCH3E4BXJAYA/"
+}
+],
+"new": true
+},
+{
+"term": "이삭토스트",
+"traffic": "200+",
+"time": "2026-12-02T22:50:00+00:00",
+"news": [
+{
+"title": "\"사장님은 전생에 나라를 구했나?\"...600만 뷰 알바생 [나우쇼츠]",
+"source": "YTN",
+"link": "https://www.ytn.co.kr/_ln/0103_202612021222316790"
+},
+{
+"title": "’어떻게 굽길래?’ 토스트 영상 하나로 650만여 뷰…“1인 3역“ 알바생",
+"source": "연합뉴스TV",
+"link": "https://www.yonhapnewstv.co.kr/news/AKR20261202142245bSe"
+}
+],
+"new": true
+},
+{
 "term": "보조금",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-02T22:40:00+00:00",
 "news": [
 {
@@ -3073,7 +3126,7 @@
 },
 {
 "term": "상장폐지",
-"traffic": "1000+",
+"traffic": "2000+",
 "time": "2026-12-02T22:20:00+00:00",
 "news": [
 {
@@ -3139,78 +3192,6 @@
 "title": "Licensable picture: VfL Bochum - FC Augsburg",
 "source": "Reuters Connect",
 "link": "https://www.reutersconnect.com/item/vfl-bochum-fc-augsburg/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUREUE1FREREUDI5OTk3MDIx"
-}
-],
-"new": true
-},
-{
-"term": "필라델피아 반도체 지수",
-"traffic": "1000+",
-"time": "2026-12-02T22:00:00+00:00",
-"news": [
-{
-"title": "[뉴욕증시] 엔비디아에 발목 잡힌 AI株…3대 지수 혼조 마감",
-"source": "연합인포맥스",
-"link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447753"
-},
-{
-"title": "반도체→헬스케어 '순환매'…S&P·나스닥 4일만에 하락",
-"source": "마켓인",
-"link": "https://marketin.edaily.co.kr/News/ReadE?newsId=01548166645674912"
-}
-],
-"new": false
-},
-{
-"term": "전력",
-"traffic": "200+",
-"time": "2026-12-02T22:00:00+00:00",
-"news": [
-{
-"title": "'삼전닉스 주가 다시 달릴까'…미국서 날아든 2가지 호재",
-"source": "한국경제",
-"link": "https://www.hankyung.com/article/2026120360446"
-},
-{
-"title": "미 하원, 발전소·데이터센터 '인허가 단축법' 가결",
-"source": "YTN",
-"link": "https://www.ytn.co.kr/_ln/0104_202612021058102607"
-}
-],
-"new": true
-},
-{
-"term": "세스타오 대 비야레알",
-"traffic": "200+",
-"time": "2026-12-02T22:00:00+00:00",
-"news": [
-{
-"title": "Sestao vs. Villarreal - Game Highlights",
-"source": "ESPN",
-"link": "https://www.espn.com/video/clip/_/id/50667641/sestao-vs-villarreal-game-highlights"
-},
-{
-"title": "Sestao River vs Villarreal: Copa del Rey stats & head-to-head",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/cv8e0xrjd141t"
-}
-],
-"new": true
-},
-{
-"term": "코모 대 크레모네세",
-"traffic": "200+",
-"time": "2026-12-02T22:00:00+00:00",
-"news": [
-{
-"title": "Como vs Cremonese: Coppa Italia stats & head-to-head",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/c8lyd1wxe93kt"
-},
-{
-"title": "Coppa Italia shock: Second-tier Cremonese stun Como with 2-0 victory",
-"source": "CBS Sports",
-"link": "https://www.cbssports.com/soccer/news/coppa-italia-shock-second-tier-cremonese-stun-como-with-2-0-victory/"
 }
 ],
 "new": true
