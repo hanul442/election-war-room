@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02T15:04:36.702061+00:00",
+"updated": "2026-12-02T15:06:51.947285+00:00",
 "errors": [],
 "events": [
 {
@@ -4795,7 +4795,7 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -4815,13 +4815,13 @@
 "spike": false
 },
 "폭발": {
-"n30": 3,
+"n30": 2,
 "base": 0.8,
 "spike": false
 },
 "붕괴": {
 "n30": 0,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "대피": {
@@ -4841,12 +4841,12 @@
 },
 "지하철": {
 "n30": 1,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "사고": {
-"n30": 3,
-"base": 2.5,
+"n30": 1,
+"base": 2.6,
 "spike": false
 },
 "실종": {
@@ -4876,6 +4876,16 @@
 }
 },
 "posts": [
+{
+"text": "【지진 정보】일본 시간 12월 3일 00:01경\n진원: Ise Bay (M2.6, 깊이 약 10km)\n최대 진도: 1\n진도 1: 아이치현\n이 지진으로 인한 쓰나미 걱정은 없습니다.\n(일본 기상청 발표)\n#일본 #지진 #방재",
+"handle": "ko.soramoyou.yk-planning.jp",
+"name": "Soramoyou 한국어",
+"time": "2026-12-02T15:05:34.748Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/ko.soramoyou.yk-planning.jp/post/3n3ozwsxtpo2k",
+"term": "지진"
+},
 {
 "text": "출근하기 싫다 지하철 타기 싫다 더 놀고싶다 왜 나는 재벌 2세도 아니고 연예인 2세도 아니고 건물주의 자녀도 아니고 하다못해 서울에 자가있는 집안에서도 못태어난 거냐..",
 "handle": "xxxho.bsky.social",
@@ -4923,26 +4933,6 @@
 "time": "2026-12-02T14:36:30Z",
 "term": "폭발",
 "url": "https://www.youtube.com/watch?v=sEn-dG3jDYk"
-},
-{
-"text": "Ai 영상에 춤 잘 추는 녀석도 대형 사고 치면 버리겠지",
-"handle": "joinful.bsky.social",
-"name": "𝔏𝔢𝔞𝔣",
-"time": "2026-12-02T14:36:00.446Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/joinful.bsky.social/post/3n3oybwajmk2v",
-"term": "사고"
-},
-{
-"text": "ㄴㅅ게임회사는 대표적으로 ㄱㅇㄱ를 잘 이용해 먹다가 나중에 쉴드 못 칠 정도로 대형 사고 쳐서 강제 사직 시켰지",
-"handle": "joinful.bsky.social",
-"name": "𝔏𝔢𝔞𝔣",
-"time": "2026-12-02T14:35:13.051Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/joinful.bsky.social/post/3n3oyajgf222v",
-"term": "사고"
 },
 {
 "platform": "YouTube",
@@ -5109,19 +5099,19 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.05,
+"지진": 0.15,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.8,
-"붕괴": 0.24,
+"폭발": 0.82,
+"붕괴": 0.22,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.56,
-"사고": 2.59,
+"지하철": 0.6,
+"사고": 2.43,
 "실종": 0.05,
-"단수": 0.45,
+"단수": 0.41,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
