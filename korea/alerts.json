@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02T04:12:52.853415+00:00",
+"updated": "2026-12-02T04:15:06.986960+00:00",
 "errors": [],
 "events": [
 {
@@ -4649,7 +4649,7 @@
 },
 "화재": {
 "n30": 3,
-"base": 2.1,
+"base": 2.2,
 "spike": false
 },
 "불났": {
@@ -4674,12 +4674,12 @@
 },
 "대피": {
 "n30": 3,
-"base": 0.8,
+"base": 0.9,
 "spike": false
 },
 "미사일": {
 "n30": 1,
-"base": 0.2,
+"base": 0.3,
 "spike": false
 },
 "속보": {
@@ -4688,13 +4688,13 @@
 "spike": true
 },
 "지하철": {
-"n30": 5,
-"base": 1.2,
-"spike": true
+"n30": 4,
+"base": 1.3,
+"spike": false
 },
 "사고": {
 "n30": 6,
-"base": 4.7,
+"base": 4.8,
 "spike": false
 },
 "실종": {
@@ -4992,8 +4992,8 @@
 "handle": "raccoondaxter.bsky.social",
 "name": "라쿤 덱스터",
 "time": "2026-12-02T03:47:42.044Z",
-"likes": 0,
-"reposts": 1,
+"likes": 1,
+"reposts": 3,
 "url": "https://bsky.app/profile/raccoondaxter.bsky.social/post/3n3nu2njkkk27",
 "term": "화재"
 },
@@ -5023,16 +5023,6 @@
 "time": "2026-12-02T03:45:14Z",
 "term": "속보",
 "url": "https://www.youtube.com/watch?v=D7svLcQDynE"
-},
-{
-"text": "엊그제 서울가고 어제 대전에 잇엇는데 \n이동하면서 계속 잠 버스에서 자고 기차에서 자고 지하철에서 자고 \n대체 왜 계속 잠이 오는거냐~?",
-"handle": "neruna.bsky.social",
-"name": "당근",
-"time": "2026-12-02T03:44:57.750Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/neruna.bsky.social/post/3n3ntvrsw7s2v",
-"term": "지하철"
 }
 ],
 "spikes": [
@@ -5041,35 +5031,28 @@
 "n30": 7,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-02T04:12:52.853415+00:00"
+"since": "2026-12-02T04:15:06.986960+00:00"
 },
 {
 "term": "속보",
 "n30": 7,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-02T04:12:52.853415+00:00"
-},
-{
-"term": "지하철",
-"n30": 5,
-"base": 1.2,
-"spike": true,
-"since": "2026-12-02T04:12:52.853415+00:00"
+"since": "2026-12-02T04:15:06.986960+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 2.17,
+"화재": 2.25,
 "불났": 0.05,
-"정전": 0.51,
-"폭발": 0.08,
-"붕괴": 0.17,
-"대피": 0.95,
-"미사일": 0.32,
+"정전": 0.56,
+"폭발": 0.07,
+"붕괴": 0.15,
+"대피": 1.05,
+"미사일": 0.39,
 "속보": 0.05,
-"지하철": 1.26,
-"사고": 4.82,
+"지하철": 1.23,
+"사고": 4.94,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -5263,6 +5246,24 @@
 },
 "trends": [
 {
+"term": "청주국제공항",
+"traffic": "200+",
+"time": "2026-12-02T03:10:00+00:00",
+"news": [
+{
+"title": "에어로케이, 청주발 국제선 11월 13만명…누적 145만명 돌파",
+"source": "포인트데일리",
+"link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328350"
+},
+{
+"title": "에어로케이항공, 청주~야마가타 부정기편 운항…일본 관광객 유치 확대",
+"source": "뉴스충청인",
+"link": "http://www.cndnews.co.kr/464355"
+}
+],
+"new": true
+},
+{
 "term": "잠실 르엘",
 "traffic": "2000+",
 "time": "2026-12-02T03:00:00+00:00",
@@ -5282,7 +5283,7 @@
 },
 {
 "term": "태연",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-02T03:00:00+00:00",
 "news": [
 {
@@ -5318,7 +5319,7 @@
 },
 {
 "term": "중국",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-02T03:00:00+00:00",
 "news": [
 {
@@ -5330,6 +5331,42 @@
 "title": "김정은, '국빈 방중' 이틀째…추가 정상회담·경제 시찰 가능성",
 "source": "연합뉴스",
 "link": "https://www.yna.co.kr/view/AKR20261202100500083"
+}
+],
+"new": true
+},
+{
+"term": "일본 환율",
+"traffic": "100+",
+"time": "2026-12-02T02:50:00+00:00",
+"news": [
+{
+"title": "[외환] 美 '빅스텝' 경계보다 수급에 상승폭 축소…한때 하락 반전",
+"source": "연합인포맥스",
+"link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447642"
+},
+{
+"title": "환시에도 산타 올까…달러-원, 12월마다 어디로 향했나",
+"source": "연합인포맥스",
+"link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447618"
+}
+],
+"new": true
+},
+{
+"term": "주주",
+"traffic": "2000+",
+"time": "2026-12-02T02:40:00+00:00",
+"news": [
+{
+"title": "한컴, '역대 최대' 주주환원…자사주 200억 소각",
+"source": "전자신문",
+"link": "https://www.etnews.com/20261201000440"
+},
+{
+"title": "“시가총액의 10%, 주주께 돌려드립니다”…역대급 주주환원책 발표한 한컴",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/it/12223441"
 }
 ],
 "new": true
@@ -5373,60 +5410,6 @@
 "title": "이혼한 이혼 변호사 장나라…가족으로 시선 넓힌 '굿파트너2'",
 "source": "연합뉴스",
 "link": "https://www.yna.co.kr/view/AKR20261129027800005"
-}
-],
-"new": true
-},
-{
-"term": "윤석열",
-"traffic": "1000+",
-"time": "2026-12-02T02:10:00+00:00",
-"news": [
-{
-"title": "징계 재심 앞둔 최민희 \"신천지 의혹, 책임 안 묻겠다\"",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/news/2026/politics/article/6870284_36911.html"
-},
-{
-"title": "박지원, ‘이 대통령 윤석열 닮아가’ 유시민에 “보수로 간 배신자”",
-"source": "한겨레",
-"link": "https://www.hani.co.kr/arti/politics/politics_general/1290114.html"
-}
-],
-"new": true
-},
-{
-"term": "축구 감독",
-"traffic": "2000+",
-"time": "2026-12-02T02:00:00+00:00",
-"news": [
-{
-"title": "축구협회, 모레노 감독과 2027 아시안컵까지 재계약‥1년 더 동행",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/news/2026/sports/article/6870301_36946.html"
-},
-{
-"title": "로베르트 모레노 감독, 축구대표팀 정식 사령탑 부임…내년 아시안컵까지",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/view.do?ncd=8728144"
-}
-],
-"new": true
-},
-{
-"term": "xrp",
-"traffic": "500+",
-"time": "2026-12-02T01:50:00+00:00",
-"news": [
-{
-"title": "Ripple and Stellar outlook: XRP and XLM recovery gathers pace as selling pressure fades",
-"source": "FXStreet",
-"link": "https://www.fxstreet.com/cryptocurrencies/news/ripple-and-stellar-outlook-xrp-and-xlm-recovery-gathers-pace-as-selling-pressure-fades-202612010343"
-},
-{
-"title": "Top Altcoins Price Forecast: Signs of a bullish recovery emerge for Ripple, Cardano and Solana",
-"source": "www.tmgm.com",
-"link": "https://www.tmgm.com/en-eu/analysis/market-news/article/top-altcoins-price-forecast-ripple-cardano-and-solana-hint-at-a-bullish-comeback-202612010449"
 }
 ],
 "new": true
