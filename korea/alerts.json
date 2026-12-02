@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02T23:01:06.270787+00:00",
+"updated": "2026-12-02T23:03:24.772140+00:00",
 "errors": [],
 "events": [
 {
@@ -2412,7 +2412,7 @@
 },
 "사고": {
 "n30": 1,
-"base": 0.7,
+"base": 0.8,
 "spike": false
 },
 "실종": {
@@ -2658,14 +2658,14 @@
 "n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-02T23:01:06.270787+00:00"
+"since": "2026-12-02T23:03:24.772140+00:00"
 },
 {
 "term": "속보",
 "n30": 7,
 "base": 0.2,
 "spike": true,
-"since": "2026-12-02T23:01:06.270787+00:00"
+"since": "2026-12-02T23:03:24.772140+00:00"
 }
 ],
 "baseline": {
@@ -2677,9 +2677,9 @@
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.18,
-"지하철": 0.64,
-"사고": 0.76,
+"속보": 0.16,
+"지하철": 0.68,
+"사고": 0.78,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2882,6 +2882,96 @@
 },
 "trends": [
 {
+"term": "필라델피아 반도체 지수",
+"traffic": "500+",
+"time": "2026-12-02T22:00:00+00:00",
+"news": [
+{
+"title": "AI주 반등에 나스닥 상승, 국제유가 4%대 급등",
+"source": "네이버페이 머니스토리",
+"link": "https://story.pay.naver.com/content/4111_2_C1"
+},
+{
+"title": "뉴욕증시, AI 관련주 매도세에 혼조 출발",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261203000600009"
+}
+],
+"new": false
+},
+{
+"term": "전력",
+"traffic": "200+",
+"time": "2026-12-02T22:00:00+00:00",
+"news": [
+{
+"title": "미 ‘AI 데이터센터 건설’ 바람 타고…지난해 전력기기 수출 날개 달았다",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612022037005"
+},
+{
+"title": "韓수출 새 효자 전력기기..영업익 1조 시대 눈앞",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/industry/2026/12/03/2026120214030655914"
+}
+],
+"new": true
+},
+{
+"term": "코모 대 크레모네세",
+"traffic": "200+",
+"time": "2026-12-02T22:00:00+00:00",
+"news": [
+{
+"title": "Heidi Smith hits the shot vs. Louisiana Ragin' Cajuns",
+"source": "ESPN",
+"link": "https://www.espn.com/video/clip/_/id/50668114/heidi-smith-hits-shot-vs-louisiana-ragin-cajuns"
+},
+{
+"title": "NFL Live - Wild, Wild, Week 13",
+"source": "ESPN",
+"link": "https://www.espn.com/radio/play/_/id/50667734"
+}
+],
+"new": true
+},
+{
+"term": "세스타오 대 비야레알",
+"traffic": "200+",
+"time": "2026-12-02T22:00:00+00:00",
+"news": [
+{
+"title": "Sestao vs. Villarreal - Game Highlights",
+"source": "ESPN",
+"link": "https://www.espn.com/video/clip/_/id/50667641/sestao-vs-villarreal-game-highlights"
+},
+{
+"title": "Sestao River vs Villarreal: Copa del Rey stats & head-to-head",
+"source": "BBC",
+"link": "https://www.bbc.com/sport/football/live/cv8e0xrjd141t"
+}
+],
+"new": true
+},
+{
+"term": "chelsea vs palace",
+"traffic": "100+",
+"time": "2026-12-02T22:00:00+00:00",
+"news": [
+{
+"title": "Chelsea strike twice in stoppage time to secure dramatic win against Palace",
+"source": "BBC",
+"link": "https://www.bbc.com/sport/football/live/cqn0drl8yezzt"
+},
+{
+"title": "Chelsea rally late to beat Palace and keep Manchester United from last place",
+"source": "Chosunbiz",
+"link": "https://biz.chosun.com/en/en-sports/2026/12/03/6MNQMDLPCFCEZOAH7V2TBNZXV4/"
+}
+],
+"new": true
+},
+{
 "term": "เบรนต์ฟอร์ด พบ อาร์เซนอล",
 "traffic": "100+",
 "time": "2026-12-02T21:50:00+00:00",
@@ -2967,96 +3057,6 @@
 "title": "Погода в Якутии 3 декабря: морозы усилятся до -48 градусов",
 "source": "Yakutia-Daily.ru",
 "link": "https://yakutia-daily.ru/pogoda-v-yakutii-3-dekabrya-morozy-usilyatsya-do-48-gradusov/"
-}
-],
-"new": true
-},
-{
-"term": "머무르",
-"traffic": "200+",
-"time": "2026-12-02T21:20:00+00:00",
-"news": [
-{
-"title": "'인기가요' 측, AI 활용 머무르 1위에 \"특정 음원 제외 못해\"",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261201179400005"
-},
-{
-"title": "AI 노래 최초 ‘음방 1위’ 머물러...“AI한테 느낀 위기감, AI로 돌파했죠.”",
-"source": "조선일보",
-"link": "https://www.chosun.com/culture-life/culture_general/2026/12/03/G5XB3MCB5RBR3OE4LVNWLCEGQA/"
-}
-],
-"new": true
-},
-{
-"term": "예산",
-"traffic": "200+",
-"time": "2026-12-02T21:20:00+00:00",
-"news": [
-{
-"title": "중기부 내년 예산 18조3천억원…국가 프로젝트 中企 참여 강화",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261203001400030"
-},
-{
-"title": "내년 산업부 예산 역대 최대인 13.4조 확정…제조 AI 전환·메가프로젝트 속도",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/economy/2026/12/03/2026120307273816232"
-}
-],
-"new": true
-},
-{
-"term": "이소나",
-"traffic": "500+",
-"time": "2026-12-02T21:10:00+00:00",
-"news": [
-{
-"title": "[TV조선] 비밀 병기들의 대결",
-"source": "조선일보",
-"link": "https://www.chosun.com/culture-life/culture_general/2026/12/03/BO6ABHLDKNDI5KSTY3ICUL4HWA/"
-},
-{
-"title": "“교도소 드나들어” 이소나 비밀 병기 누군데? (미스트롯 포유)",
-"source": "스포츠동아",
-"link": "https://sports.donga.com/ent/article/all/20261202/135127490/1"
-}
-],
-"new": true
-},
-{
-"term": "치어리더",
-"traffic": "500+",
-"time": "2026-12-02T21:10:00+00:00",
-"news": [
-{
-"title": "'5연패' 친정팀 응원하러 김연경이 오자…눈빛부터 달라진(?) 흥국생명 선수들",
-"source": "SBS 뉴스",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873997"
-},
-{
-"title": "흥국생명, '킨델란 시프트'로 연패 끊었지만…여전한 중앙 고민",
-"source": "뉴스1",
-"link": "https://www.news1.kr/sports/volleyball/6374064"
-}
-],
-"new": true
-},
-{
-"term": "real sociedad vs real madrid standings",
-"traffic": "200+",
-"time": "2026-12-02T21:10:00+00:00",
-"news": [
-{
-"title": "Real Sociedad 0-4 Real Madrid: Los Blancos cruise despite Jude Bellingham's absence",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/c62klnj3x7v1t"
-},
-{
-"title": "European football: Real Madrid bounce back with second-half blitz at Real Sociedad",
-"source": "The Guardian",
-"link": "https://www.theguardian.com/football/2026/dec/02/european-football-real-madrid-sociedad-barcelona-atletico-la-liga"
 }
 ],
 "new": true
