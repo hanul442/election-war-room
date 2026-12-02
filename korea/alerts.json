@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02T00:02:50.532540+00:00",
+"updated": "2026-12-02T00:05:07.473279+00:00",
 "errors": [],
 "events": [
 {
@@ -3544,7 +3544,7 @@
 },
 "폭발": {
 "n30": 7,
-"base": 0.3,
+"base": 0.5,
 "spike": true
 },
 "붕괴": {
@@ -3564,7 +3564,7 @@
 },
 "속보": {
 "n30": 10,
-"base": 1.5,
+"base": 1.4,
 "spike": true
 },
 "지하철": {
@@ -3574,7 +3574,7 @@
 },
 "사고": {
 "n30": 2,
-"base": 0.8,
+"base": 1.0,
 "spike": false
 },
 "실종": {
@@ -3830,16 +3830,16 @@
 {
 "term": "폭발",
 "n30": 7,
-"base": 0.3,
+"base": 0.5,
 "spike": true,
-"since": "2026-12-02T00:02:50.532540+00:00"
+"since": "2026-12-02T00:05:07.473279+00:00"
 },
 {
 "term": "속보",
 "n30": 10,
-"base": 1.5,
+"base": 1.4,
 "spike": true,
-"since": "2026-12-02T00:02:50.532540+00:00"
+"since": "2026-12-02T00:05:07.473279+00:00"
 }
 ],
 "baseline": {
@@ -3847,13 +3847,13 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.52,
+"폭발": 0.67,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 1.42,
+"속보": 1.38,
 "지하철": 0.05,
-"사고": 0.97,
+"사고": 1.07,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4038,19 +4038,109 @@
 },
 "trends": [
 {
+"term": "워렌버핏",
+"traffic": "10000+",
+"time": "2026-12-01T23:00:00+00:00",
+"news": [
+{
+"title": "[속보] '60년 가치투자의 전설' 워런 버핏 96세로 별세",
+"source": "한국경제",
+"link": "https://www.hankyung.com/article/202612023363i"
+},
+{
+"title": "[속보] ’전설적 투자자’ 워런 버핏 별세…향년 96세",
+"source": "연합뉴스TV",
+"link": "https://www.yonhapnewstv.co.kr/news/AKR20261202081140iGw"
+}
+],
+"new": true
+},
+{
+"term": "warren buffett",
+"traffic": "1000+",
+"time": "2026-12-01T23:00:00+00:00",
+"news": [
+{
+"title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+"source": "CNBC",
+"link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+},
+{
+"title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
+"source": "The New York Times",
+"link": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html"
+}
+],
+"new": true
+},
+{
+"term": "cnn",
+"traffic": "100+",
+"time": "2026-12-01T23:00:00+00:00",
+"news": [
+{
+"title": "Los Angeles braces for flash flooding as torrential rainstorm hits",
+"source": "BBC",
+"link": "https://www.bbc.com/news/live/cx62plj5rl7vt"
+},
+{
+"title": "Disneyland to close early as powerful storm continues to move across Southern California",
+"source": "KTLA",
+"link": "https://ktla.com/news/disneyland-early-closure-southern-california-storm/"
+}
+],
+"new": true
+},
+{
+"term": "laes",
+"traffic": "100+",
+"time": "2026-12-01T23:00:00+00:00",
+"news": [
+{
+"title": "Share P/L",
+"source": "Moomoo",
+"link": "https://www.moomoo.com/community/feed/share-p-l-117713614798853"
+},
+{
+"title": "Dec 1 (Reuters) - Google:Google - Introducing",
+"source": "Moomoo",
+"link": "https://www.moomoo.com/news/flash/1006316803/google-cellgemma-released-under-open-apache-2-0-license-for"
+}
+],
+"new": true
+},
+{
 "term": "백신",
 "traffic": "200+",
 "time": "2026-12-01T22:50:00+00:00",
 "news": [
 {
-"title": "독감 입원 970명...환자 수, 유행 기준보다 3.2배↑",
-"source": "YTN 사이언스",
-"link": "https://m.science.ytn.co.kr/program/view.php?s_mcd=0082&key=202611301600264977"
+"title": "세바, 튀르키예 반추동물 백신 선도기업 돌벳과 손잡아",
+"source": "서프라이즈뉴스",
+"link": "https://www.surprisenews.kr/news/articleView.html?idxno=734698"
 },
 {
-"title": "진주시, ‘겨울철 감염병 확산 방지’ 총력…예방관리 강화",
-"source": "브릿지경제",
-"link": "https://www.viva100.com/article/20261201500425"
+"title": "Vaxcyte 주가, 오늘 급락한 이유는?",
+"source": "Investing.com 한국어",
+"link": "https://kr.investing.com/news/stock-market-news/article-93CH-2194910"
+}
+],
+"new": true
+},
+{
+"term": "조운파",
+"traffic": "100+",
+"time": "2026-12-01T22:50:00+00:00",
+"news": [
+{
+"title": "‘칠갑산’ ‘빈 잔’ ‘옥경이’ 노랫말 쓴 조운파 별세",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612012058001"
+},
+{
+"title": "’칠갑산’·’옥경이’ 작사가 조운파 별세…향년 83세",
+"source": "연합뉴스TV",
+"link": "https://www.yonhapnewstv.co.kr/news/AKR202612020732025kW"
 }
 ],
 "new": true
@@ -4123,96 +4213,6 @@
 "title": "What Is The Biggest Threat To IonQ Stock Now?",
 "source": "Trefis",
 "link": "https://www.trefis.com/stock/ionq/articles/630157/what-is-the-biggest-threat-to-ionq-stock-now/2026-12-01"
-}
-],
-"new": true
-},
-{
-"term": "사형",
-"traffic": "200+",
-"time": "2026-12-01T22:20:00+00:00",
-"news": [
-{
-"title": "트럼프가 승인한 81년 만의 미군 총살형…법원, 집행 사흘 전 중단시켜",
-"source": "한겨레",
-"link": "https://www.hani.co.kr/arti/international/international_general/1290044.html"
-},
-{
-"title": "81년만의 미군 총살형 '제동'…13명 살해한 군의관 사형 미뤘다",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/world/2026/12/01/2026120114294885530"
-}
-],
-"new": true
-},
-{
-"term": "상어",
-"traffic": "200+",
-"time": "2026-12-01T22:20:00+00:00",
-"news": [
-{
-"title": "'부캉이' 차단 그물 철거...\"해양생물 이동 고려\"",
-"source": "YTN",
-"link": "https://www.ytn.co.kr/_ln/0115_202612012306246322"
-},
-{
-"title": "'부캉이의 추억'…북항친수공원에 여정 담은 포토 존 조성",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261202_0003891692"
-}
-],
-"new": true
-},
-{
-"term": "김천시",
-"traffic": "200+",
-"time": "2026-12-01T22:20:00+00:00",
-"news": [
-{
-"title": "지장협 김천시지회, 행복가득 김장 나눔",
-"source": "김천인터넷뉴스",
-"link": "http://gcinews.com/front/news/view.do?articleId=ARTICLE_00065128"
-},
-{
-"title": "에코프로, 포항 이웃에 김장김치 725포기",
-"source": "경북매일",
-"link": "https://www.kbmaeil.com/article/20261126500689"
-}
-],
-"new": true
-},
-{
-"term": "김동아",
-"traffic": "1000+",
-"time": "2026-12-01T22:20:00+00:00",
-"news": [
-{
-"title": "與추진단 “조희대 탄핵안 마무리” 연내 처리 열어둬",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Politics/article/all/20261202/135126359/2"
-},
-{
-"title": "\"선택적 사법 독립 모순\"‥\"탄핵 즉각 멈추라\"",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/replay/2026/nwtoday/article/6870226_37012.html"
-}
-],
-"new": true
-},
-{
-"term": "skhy",
-"traffic": "200+",
-"time": "2026-12-01T22:20:00+00:00",
-"news": [
-{
-"title": "SK Hynix Called the Nvidia of the Reinforcement Learning Era",
-"source": "조선일보",
-"link": "https://www.chosun.com/english/industry-en/2026/12/01/OR3XT3DLJVCZTCPBG645UW6FAA/"
-},
-{
-"title": "SK hynix Jumps 11% but Remains 59% Below June Peak",
-"source": "Seoul Economic Daily",
-"link": "https://en.sedaily.com/market/2026/12/01/sk-hynix-jumps-11-percent-but-remains-59-percent-below-june"
 }
 ],
 "new": true
