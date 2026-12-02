@@ -1,7 +1,42 @@
 {
-"updated": "2026-12-02T10:06:21.187619+00:00",
+"updated": "2026-12-02T10:08:35.881422+00:00",
 "errors": [],
 "events": [
+{
+"id": "ZFZGdMWWlTbHBVM241Q0Uoc51003",
+"first": "2026-12-02T10:03:00+00:00",
+"last": "2026-12-02T10:03:00+00:00",
+"updated": "2026-12-02T10:08:35.881422+00:00",
+"headline": "4성장군 내려주고 복귀하던 육군 수리온 헬기서 부품 떨어져 경부고속도로로 낙하",
+"cat": "교통",
+"regions": [],
+"sources": [
+"국제신문"
+],
+"updates": [
+{
+"title": "[속보]4성장군 내려주고 복귀하던 육군 수리온 헬기서 부품 떨어져 경부고속도로로 낙하",
+"source": "국제신문",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYnZENWZxUlAtSklwSnhUYVdfQmNUa0JTLXNnd0ZZV3RmQ3p1RGl1TENFYWxPdGt1N3p3TFdfYVdURGlYYWJCVC1Cdk5ZaWcxUEVVdHZzMzJ1Qzd5Zl9WMTduS2E5Q3FpOFc5Qmpfenhfb2MyWk1nV19vTnNsUW5Pd29meXZFZGdMWWlTbHBVM241Q0U?oc=5",
+"time": "2026-12-02T10:03:00+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "4성장군 내려주고 복귀하던 육군 수리온 헬기서 부품 떨어져 경부고속도로로 낙하",
+"tok": [
+"4성장군",
+"경부고속도로",
+"낙하",
+"내려주고",
+"떨어져",
+"복귀하던",
+"부품",
+"수리온",
+"육군",
+"헬기서"
+]
+},
 {
 "id": "wNISX20261202_00038931910926",
 "first": "2026-12-02T09:26:50+00:00",
@@ -4390,40 +4425,6 @@
 "화재",
 "흔적"
 ]
-},
-{
-"id": "TSGEWISBEZRF3MHZD6D3TYM40707",
-"first": "2026-12-02T07:07:32+00:00",
-"last": "2026-12-02T07:07:32+00:00",
-"updated": "2026-12-02T07:11:16.601363+00:00",
-"headline": "오세훈, 李정부 안보정책에 쓴소리 내자, 유엔군사령관도 “정전은 평화 아니다”",
-"cat": "재난",
-"regions": [],
-"sources": [
-"조선일보"
-],
-"updates": [
-{
-"title": "오세훈, 李정부 안보정책에 쓴소리 내자, 유엔군사령관도 “정전은 평화 아니다”",
-"source": "조선일보",
-"link": "https://www.chosun.com/national/national_general/2026/12/02/CTTSGEWISBEZRF3MHZD6D3TYM4/",
-"time": "2026-12-02T07:07:32+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "오세훈, 李정부 안보정책에 쓴소리 내자, 유엔군사령관도 “정전은 평화 아니다”",
-"tok": [
-"李정부",
-"내자",
-"쓴소리",
-"아니다",
-"안보정책",
-"오세훈",
-"유엔군사령관",
-"정전",
-"평화"
-]
 }
 ],
 "sns": {
@@ -4450,11 +4451,11 @@
 },
 "폭발": {
 "n30": 0,
-"base": 1.1,
+"base": 1.0,
 "spike": false
 },
 "붕괴": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -4469,7 +4470,7 @@
 "spike": false
 },
 "속보": {
-"n30": 3,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
@@ -4479,7 +4480,7 @@
 "spike": false
 },
 "사고": {
-"n30": 3,
+"n30": 4,
 "base": 2.6,
 "spike": false
 },
@@ -4490,7 +4491,7 @@
 },
 "단수": {
 "n30": 1,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "통신 장애": {
@@ -4510,6 +4511,16 @@
 }
 },
 "posts": [
+{
+"text": "최종붕괴 : 동생한테는 걍 교통사고 났다고 말함",
+"handle": "within-crystal.bsky.social",
+"name": "미저씨",
+"time": "2026-12-02T10:07:19.042Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/within-crystal.bsky.social/post/3n3ojbhjmn22v",
+"term": "붕괴"
+},
 {
 "platform": "YouTube",
 "text": "[🔴속보] 한동훈, '국힘 제명 징계' 불복…가처분·무효확인소송 제기 / 연합뉴스TV(YonhapnewsTV)",
@@ -4710,15 +4721,15 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.01,
-"붕괴": 0.05,
+"폭발": 0.91,
+"붕괴": 0.15,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 2.63,
+"사고": 2.77,
 "실종": 0.05,
-"단수": 0.56,
+"단수": 0.6,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
@@ -5044,9 +5055,9 @@
 "link": "https://www.chosun.com/sports/world-baseball/2026/12/02/VYDDOTTMLNEDDHDTDLEUW73AKE/"
 },
 {
-"title": "'9년 6055억 계약' 스쿠발, 메츠 공식 입단…\"여기서 은퇴하겠다\"",
-"source": "뉴스1",
-"link": "https://www.news1.kr/sports/overseas-baseball/6373740"
+"title": "‘선수 사진도 내려갔다’ ML 직장폐쇄→‘야구의 모든 시계가 멈췄다’",
+"source": "스포츠동아",
+"link": "https://sports.donga.com/sports/article/all/20261202/135133165/1"
 }
 ],
 "new": true
