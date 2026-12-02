@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02T14:53:11.366015+00:00",
+"updated": "2026-12-02T14:55:29.440701+00:00",
 "errors": [],
 "events": [
 {
@@ -501,12 +501,13 @@
 {
 "id": "hDZm5mSzZkT0J1WFQ3OFkoc51247",
 "first": "2026-12-02T12:47:59+00:00",
-"last": "2026-12-02T14:40:00+00:00",
-"updated": "2026-12-02T14:46:19.640052+00:00",
+"last": "2026-12-02T14:41:27+00:00",
+"updated": "2026-12-02T14:55:29.440701+00:00",
 "headline": "825조 원 규모 내년도 예산안 국회 통과",
 "cat": "정치",
 "regions": [],
 "sources": [
+"MBC 뉴스",
 "대전일보",
 "한겨레"
 ],
@@ -538,16 +539,25 @@
 "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fLWtvU2FQWUlnM1NQTDRRS1dqUUw1TXhzcUZxcFphT1U1bFZ3R1NQSDJONWJzelJfbnd3aUlweDhyMnZLUDhoWFlBTUdMVUNXUGFKdUJyZUVOWWxLSGdzUndKWldHU2NQbXVJbzJGQ0RTZw?oc=5",
 "time": "2026-12-02T14:40:00+00:00",
 "stage": "속보"
+},
+{
+"title": "[속보] 825조 규모 새해 예산안 국회 본회의 통과",
+"source": "MBC 뉴스",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsTmxDWE5Nd0tFTlA0U2ZfdFF2N2ZsTWlfRFJvU3lnZzc2NVlNdHA1ZWhZV05JNmVKZktpQkhfcHlmZk5IY2Q2N2Q0Y2x2b2RQUmRJSk9qRFpjeGNacU1qWTdEMWRGaUlranRPakFOdjRscV9jQm5iTdIBeEFVX3lxTFAzUXRJVFpJQ1R6ci13MEtmdTN2WFhMUFBkLU9fUG5CSGVHRDhIYTBQSFg2YmVqSF9lX29mSmU5ZnFlaUZQTGtrUmFKQjRkN0ZUTXVpczEwa0kyVi1MTW5tRFdTd01NUm1Ubm40bVlvTXJxSmJuc3ZWSg?oc=5",
+"time": "2026-12-02T14:41:27+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
-"latest": "‘825조 예산안’ 국회 의결…10.3조원 증액 ‘서민·소상공인·취약계층’ 지원",
+"latest": "825조 규모 새해 예산안 국회 본회의 통과",
 "tok": [
 "3조원",
 "825조",
 "국회",
 "규모",
 "내년",
+"본회",
+"새해",
 "서민",
 "소상공인",
 "예산안",
@@ -4740,12 +4750,12 @@
 },
 "폭발": {
 "n30": 7,
-"base": 0.6,
+"base": 0.7,
 "spike": true
 },
 "붕괴": {
 "n30": 0,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "대피": {
@@ -4754,7 +4764,7 @@
 "spike": false
 },
 "미사일": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -4765,12 +4775,12 @@
 },
 "지하철": {
 "n30": 1,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "사고": {
 "n30": 3,
-"base": 2.2,
+"base": 2.3,
 "spike": false
 },
 "실종": {
@@ -4779,8 +4789,8 @@
 "spike": false
 },
 "단수": {
-"n30": 1,
-"base": 0.7,
+"n30": 0,
+"base": 0.8,
 "spike": false
 },
 "통신 장애": {
@@ -4958,16 +4968,6 @@
 "url": "https://www.youtube.com/watch?v=Mc5g_yhOCxQ"
 },
 {
-"text": "아니 분명히 5초 전까지 단수링이 내 눈앞에 있었는데",
-"handle": "within-crystal.bsky.social",
-"name": "미저씨",
-"time": "2026-12-02T14:23:25.250Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/within-crystal.bsky.social/post/3n3oxletvmc24",
-"term": "단수"
-},
-{
 "platform": "YouTube",
 "text": "All ah Dem - Zumba Soca Choreography | 땀 폭발 신나는 줌바댄스",
 "handle": "UC2PkiRL5FaVJvbw04roZEIA",
@@ -5035,9 +5035,9 @@
 {
 "term": "폭발",
 "n30": 7,
-"base": 0.6,
+"base": 0.7,
 "spike": true,
-"since": "2026-12-02T14:53:11.366015+00:00"
+"since": "2026-12-02T14:55:29.440701+00:00"
 }
 ],
 "baseline": {
@@ -5045,15 +5045,15 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.65,
-"붕괴": 0.41,
+"폭발": 0.69,
+"붕괴": 0.37,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.62,
-"사고": 2.31,
+"지하철": 0.56,
+"사고": 2.38,
 "실종": 0.05,
-"단수": 0.77,
+"단수": 0.69,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
@@ -5246,7 +5246,7 @@
 "trends": [
 {
 "term": "삼성디스플레이",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-02T13:40:00+00:00",
 "news": [
 {
@@ -5281,6 +5281,24 @@
 "new": true
 },
 {
+"term": "파울루 벤투",
+"traffic": "200+",
+"time": "2026-12-02T12:40:00+00:00",
+"news": [
+{
+"title": "“국내 감독 갈 자리가 없다” 한탄…벤투·카사스까지 뛰어들 K리그1 외인 대전",
+"source": "스포츠경향",
+"link": "https://sports.khan.co.kr/article/202612021115003"
+},
+{
+"title": "韓 축구 역사상 최초의 사건 벌어지나…'日 역대 최고 승률 명장' 모리야스, K리그 부임설 속 직접 입 열었다 \"여러 곳에서 문의 주고 계셔\"",
+"source": "SPOTV NEWS",
+"link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1022664"
+}
+],
+"new": false
+},
+{
 "term": "베스티",
 "traffic": "1000+",
 "time": "2026-12-02T12:40:00+00:00",
@@ -5297,24 +5315,6 @@
 }
 ],
 "new": true
-},
-{
-"term": "파울루 벤투",
-"traffic": "100+",
-"time": "2026-12-02T12:40:00+00:00",
-"news": [
-{
-"title": "“국내 감독 갈 자리가 없다” 한탄…벤투·카사스까지 뛰어들 K리그1 외인 대전",
-"source": "스포츠경향",
-"link": "https://sports.khan.co.kr/article/202612021115003"
-},
-{
-"title": "韓 축구 역사상 최초의 사건 벌어지나…'日 역대 최고 승률 명장' 모리야스, K리그 부임설 속 직접 입 열었다 \"여러 곳에서 문의 주고 계셔\"",
-"source": "SPOTV NEWS",
-"link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1022664"
-}
-],
-"new": false
 },
 {
 "term": "박윤영",
