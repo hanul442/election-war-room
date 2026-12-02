@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02T22:31:11.404715+00:00",
+"updated": "2026-12-02T22:33:29.555852+00:00",
 "errors": [],
 "events": [
 {
@@ -2237,12 +2237,12 @@
 "spike": false
 },
 "폭발": {
-"n30": 4,
+"n30": 3,
 "base": 0.1,
 "spike": false
 },
 "붕괴": {
-"n30": 4,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
@@ -2252,18 +2252,18 @@
 "spike": false
 },
 "미사일": {
-"n30": 3,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
 "속보": {
 "n30": 4,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "지하철": {
 "n30": 5,
-"base": 0.8,
+"base": 0.7,
 "spike": true
 },
 "사고": {
@@ -2529,9 +2529,9 @@
 {
 "term": "지하철",
 "n30": 5,
-"base": 0.8,
+"base": 0.7,
 "spike": true,
-"since": "2026-12-02T22:31:11.404715+00:00"
+"since": "2026-12-02T22:33:29.555852+00:00"
 }
 ],
 "baseline": {
@@ -2543,9 +2543,9 @@
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.69,
-"지하철": 0.69,
-"사고": 0.53,
+"속보": 0.62,
+"지하철": 0.62,
+"사고": 0.58,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2775,6 +2775,42 @@
 },
 "trends": [
 {
+"term": "brentford vs arsenal",
+"traffic": "200+",
+"time": "2026-12-02T21:30:00+00:00",
+"news": [
+{
+"title": "Brentford 1-1 Arsenal: Dango Ouattara cancels out Eberechi Eze opener",
+"source": "BBC",
+"link": "https://www.bbc.com/sport/football/live/cw7v215qdq8yt"
+},
+{
+"title": "Licensable picture: Premier League - Brentford v Arsenal",
+"source": "Reuters Connect",
+"link": "https://www.reutersconnect.com/item/premier-league-brentford-v-arsenal/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQzIxSjJJR1U"
+}
+],
+"new": true
+},
+{
+"term": "아스날",
+"traffic": "200+",
+"time": "2026-12-02T21:30:00+00:00",
+"news": [
+{
+"title": "브렌트포드 vs 아스널 프리뷰: 선두 경쟁의 뜨거운 승부",
+"source": "Vietnam.vn",
+"link": "https://www.vietnam.vn/ko/nhan-dinh-brentford-vs-arsenal-diem-nong-cuoc-dua-top-dau"
+},
+{
+"title": "Nhận định, dự đoán trận đấu Brentford vs Arsenal: Đại chiến giữa tham vọng và bản lĩnh",
+"source": "Vietnam.vn",
+"link": "https://www.vietnam.vn/ko/nhan-dinh-du-doan-tran-dau-brentford-vs-arsenal-dai-chien-giua-tham-vong-va-ban-linh"
+}
+],
+"new": true
+},
+{
 "term": "배드민턴",
 "traffic": "1000+",
 "time": "2026-12-02T21:20:00+00:00",
@@ -2811,19 +2847,19 @@
 "new": true
 },
 {
-"term": "天气",
-"traffic": "500+",
+"term": "머무르",
+"traffic": "200+",
 "time": "2026-12-02T21:20:00+00:00",
 "news": [
 {
-"title": "冬日夏装登场",
-"source": "韩联社",
-"link": "https://cn.yna.co.kr/view/PYH20261201139300881"
+"title": "멜론 이어 음악방송까지 1위 휩쓴 AI 음악 창조자들",
+"source": "조선일보",
+"link": "https://www.chosun.com/entertainments/music/2026/12/03/AJJUIBNMOZCD5PDIBXS5D3WDXU/"
 },
 {
-"title": "“这样下去冬季庆典就办不成了”……58年来最热的12月将至",
+"title": "“꿈꾸던 어른이 되었나요?”라는 노래에 ‘뭉클’ … ‘AI 예술’ 어디까지 발전할까",
 "source": "매일경제",
-"link": "https://www.mk.co.kr/cn/society/12223436"
+"link": "https://www.mk.co.kr/news/culture/12224029"
 }
 ],
 "new": true
@@ -2842,24 +2878,6 @@
 "title": "이란 공격에 드러난 미국의 호르무즈 해협 통제 한계 — NYT",
 "source": "Investing.com 한국어",
 "link": "https://kr.investing.com/news/economy-news/article-2197116"
-}
-],
-"new": true
-},
-{
-"term": "머무르",
-"traffic": "100+",
-"time": "2026-12-02T21:20:00+00:00",
-"news": [
-{
-"title": "멜론 이어 음악방송까지 1위 휩쓴 AI 음악 창조자들",
-"source": "조선일보",
-"link": "https://www.chosun.com/entertainments/music/2026/12/03/AJJUIBNMOZCD5PDIBXS5D3WDXU/"
-},
-{
-"title": "“꿈꾸던 어른이 되었나요?”라는 노래에 ‘뭉클’ … ‘AI 예술’ 어디까지 발전할까",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/culture/12224029"
 }
 ],
 "new": true
@@ -2893,9 +2911,9 @@
 "link": "https://www.bbc.com/sport/football/live/c62klnj3x7v1t"
 },
 {
-"title": "European football: Real Madrid bounce back with second-half blitz at Real Sociedad",
-"source": "The Guardian",
-"link": "https://www.theguardian.com/football/2026/dec/02/european-football-real-madrid-sociedad-barcelona-atletico-la-liga"
+"title": "Real Sociedad 0-4 Real Madrid (Dec 2, 2026) Game Analysis",
+"source": "ESPN",
+"link": "https://www.espn.com/soccer/report/_/gameId/401882698"
 }
 ],
 "new": true
@@ -2935,24 +2953,6 @@
 }
 ],
 "new": false
-},
-{
-"term": "레버리지",
-"traffic": "200+",
-"time": "2026-12-02T21:10:00+00:00",
-"news": [
-{
-"title": "증시 회복하는데 주식 팔아치우는 개미들...나흘 동안 7조원 내던졌다",
-"source": "조선일보",
-"link": "https://www.chosun.com/economy/money/2026/12/02/ZB2ULWAZDRFSXNOLURZT367IZQ/"
-},
-{
-"title": "증시 반등에 엇갈린 매수 행보…개미는 인버스, 외인은 레버리지",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261202082100008"
-}
-],
-"new": true
 }
 ],
 "trendSeen": [
