@@ -1,7 +1,58 @@
 {
-"updated": "2026-12-02T16:59:17.258076+00:00",
+"updated": "2026-12-02T17:01:36.088105+00:00",
 "errors": [],
 "events": [
+{
+"id": "2o2alRxMUFNVktDd1pvSwoc51439",
+"first": "2026-12-02T14:39:36+00:00",
+"last": "2026-12-02T17:00:00+00:00",
+"updated": "2026-12-02T17:01:36.088105+00:00",
+"headline": "여야, 825조원 규모 내년 예산안 처리…총지출 올해보다 13.3% 늘어",
+"cat": "기타",
+"regions": [
+"전북"
+],
+"sources": [
+"경향신문",
+"아시아경제"
+],
+"updates": [
+{
+"title": "[속보]여야, 825조원 규모 내년 예산안 처리…총지출 올해보다 13.3% 늘어",
+"source": "아시아경제",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvMDlzaC1YR1R2TEE4SkYxZldPcTZyLTNGcmJxTHNEYVdzRlRDWmk1QkFUVkg2RmdjLWZmbjUteEtETm9MU1BXcENVRTgyMWtzM2o2alRxMUFNVktDd1pvSw?oc=5",
+"time": "2026-12-02T14:39:36+00:00",
+"stage": "얼럿"
+},
+{
+"title": "여야, 내년도 예산안 합의…정부안 대비 4.1조 증액한 ‘825조원’·미래대응기금 200조원 규모",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612030200001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+"time": "2026-12-02T17:00:00+00:00",
+"stage": "후속"
+}
+],
+"level": "URGENT",
+"latest": "여야, 내년도 예산안 합의…정부안 대비 4.1조 증액한 ‘825조원’·미래대응기금 200조원 규모",
+"tok": [
+"1조",
+"200조원",
+"825조원",
+"규모",
+"내년",
+"늘어",
+"대비",
+"미래대응기금",
+"여야",
+"예산안",
+"올해보다",
+"정부안",
+"증액한",
+"처리",
+"총지출",
+"합의"
+]
+},
 {
 "id": "nkRSSLINKcooperRSSREADER1127",
 "first": "2026-12-02T11:27:20+00:00",
@@ -1760,40 +1811,6 @@
 "추가",
 "통과",
 "확정"
-]
-},
-{
-"id": "2o2alRxMUFNVktDd1pvSwoc51439",
-"first": "2026-12-02T14:39:36+00:00",
-"last": "2026-12-02T14:39:36+00:00",
-"updated": "2026-12-02T14:44:03.119417+00:00",
-"headline": "여야, 825조원 규모 내년 예산안 처리…총지출 올해보다 13.3% 늘어",
-"cat": "기타",
-"regions": [],
-"sources": [
-"아시아경제"
-],
-"updates": [
-{
-"title": "[속보]여야, 825조원 규모 내년 예산안 처리…총지출 올해보다 13.3% 늘어",
-"source": "아시아경제",
-"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvMDlzaC1YR1R2TEE4SkYxZldPcTZyLTNGcmJxTHNEYVdzRlRDWmk1QkFUVkg2RmdjLWZmbjUteEtETm9MU1BXcENVRTgyMWtzM2o2alRxMUFNVktDd1pvSw?oc=5",
-"time": "2026-12-02T14:39:36+00:00",
-"stage": "얼럿"
-}
-],
-"level": "URGENT",
-"latest": "여야, 825조원 규모 내년 예산안 처리…총지출 올해보다 13.3% 늘어",
-"tok": [
-"825조원",
-"규모",
-"내년",
-"늘어",
-"여야",
-"예산안",
-"올해보다",
-"처리",
-"총지출"
 ]
 },
 {
@@ -3795,7 +3812,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 3,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
@@ -3815,12 +3832,12 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 1,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -3846,7 +3863,7 @@
 },
 "먹통": {
 "n30": 0,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "산불": {
@@ -4056,15 +4073,7 @@
 "url": "https://www.youtube.com/watch?v=1Y-ocjPxYPs"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-02T16:59:17.258076+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
@@ -4076,11 +4085,11 @@
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 0.85,
+"사고": 0.86,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.5,
+"먹통": 0.45,
 "산불": 0.05
 },
 "errors": [],
@@ -4415,9 +4424,9 @@
 "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8728243"
 },
 {
-"title": "박보검 항공편·숙소 정보까지 돈 받고 판다고?…결국 직접 나서 경고",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/entertainment/2026/12/02/2026120216412683448"
+"title": "‘박보검 항공편 정보 팔아요~’에 본인 등판 “즉시 중단하라”",
+"source": "한겨레",
+"link": "https://www.hani.co.kr/arti/society/society_general/1290188.html"
 }
 ],
 "new": true
