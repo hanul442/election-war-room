@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02T05:22:57.884758+00:00",
+"updated": "2026-12-02T05:25:13.248527+00:00",
 "errors": [],
 "events": [
 {
@@ -4398,7 +4398,7 @@
 },
 "폭발": {
 "n30": 6,
-"base": 0.7,
+"base": 0.6,
 "spike": true
 },
 "붕괴": {
@@ -4408,7 +4408,7 @@
 },
 "대피": {
 "n30": 1,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "미사일": {
@@ -4428,7 +4428,7 @@
 },
 "사고": {
 "n30": 1,
-"base": 3.8,
+"base": 3.5,
 "spike": false
 },
 "실종": {
@@ -4702,34 +4702,34 @@
 {
 "term": "폭발",
 "n30": 6,
-"base": 0.7,
+"base": 0.6,
 "spike": true,
-"since": "2026-12-02T05:22:57.884758+00:00"
+"since": "2026-12-02T05:25:13.248527+00:00"
 },
 {
 "term": "속보",
 "n30": 9,
 "base": 0.6,
 "spike": true,
-"since": "2026-12-02T05:22:57.884758+00:00"
+"since": "2026-12-02T05:25:13.248527+00:00"
 }
 ],
 "baseline": {
-"지진": 0.15,
-"화재": 0.2,
+"지진": 0.24,
+"화재": 0.18,
 "불났": 0.05,
-"정전": 0.06,
-"폭발": 0.62,
-"붕괴": 0.27,
-"대피": 0.22,
-"미사일": 0.09,
-"속보": 0.56,
-"지하철": 0.1,
-"사고": 3.53,
-"실종": 0.15,
+"정전": 0.05,
+"폭발": 0.56,
+"붕괴": 0.24,
+"대피": 0.3,
+"미사일": 0.08,
+"속보": 0.5,
+"지하철": 0.09,
+"사고": 3.28,
+"실종": 0.24,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.64,
+"먹통": 0.68,
 "산불": 0.05
 },
 "errors": [],
@@ -4928,8 +4928,26 @@
 },
 "trends": [
 {
+"term": "이상화",
+"traffic": "5000+",
+"time": "2026-12-02T04:20:00+00:00",
+"news": [
+{
+"title": "\"눈치 볼 수밖에\" 강남, 이상화와 결혼 7년만 합의서...왜?",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/entertainment/2026/12/02/2026120205445064373"
+},
+{
+"title": "\"장인어른 불편\"…강남, 결혼 8년 차 고충 [소셜in]",
+"source": "iMBC 연예",
+"link": "https://enews.imbc.com/News/RetrieveNewsInfo/526528"
+}
+],
+"new": true
+},
+{
 "term": "일본",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-02T04:10:00+00:00",
 "news": [
 {
@@ -4947,7 +4965,7 @@
 },
 {
 "term": "구직",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-02T04:10:00+00:00",
 "news": [
 {
@@ -4983,18 +5001,18 @@
 },
 {
 "term": "스포츠",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-02T03:40:00+00:00",
 "news": [
 {
-"title": "학교체육 디지털 전환 앞장선 에어패스, 스포츠산업대상 수상",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261201025400007"
+"title": "서동원 바른세상병원장, ‘한국 사회공헌 스포츠 대상’ 수상",
+"source": "에너지경제신문",
+"link": "https://www.ekn.kr/web/view.php?key=20261202023357666"
 },
 {
-"title": "(주)에어패스, 제22회 대한민국 스포츠산업대상 ‘대통령 표창’ 수상",
-"source": "Chosunbiz",
-"link": "https://biz.chosun.com/industry/business_info/2026/12/02/Z44QOWXKHZFWBPNC4OH5U7CV7I/"
+"title": "바른세상병원 서동원 원장, 한국 사회공헌 스포츠 대상 수상",
+"source": "이데일리",
+"link": "https://www.edaily.co.kr/News/Read?newsId=03116006645674584&mediaCodeNo=257"
 }
 ],
 "new": true
@@ -5077,32 +5095,14 @@
 "time": "2026-12-02T03:30:00+00:00",
 "news": [
 {
-"title": "한화 화끈 타선의 양면성···페라자가 OPS&출루율 1위였다",
-"source": "스포츠경향",
-"link": "https://sports.khan.co.kr/article/202612021204003"
+"title": "삼진에 발목 잡힌 노시환 MLB행…한화와 11년 최대 307억 계약 ‘그대로’",
+"source": "한겨레",
+"link": "https://www.hani.co.kr/arti/sports/baseball/1290111.html"
 },
 {
-"title": "한화 대형 FA급 전력 보강 호재 나오나… 류현진 덕인가, 모두가 놀란 기적의 회복 속도",
-"source": "SPOTV NEWS",
-"link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1022937"
-}
-],
-"new": true
-},
-{
-"term": "인천항",
-"traffic": "100+",
-"time": "2026-12-02T03:30:00+00:00",
-"news": [
-{
-"title": "[현장속으로] 세계 1위 항만으로 한걸음 더…국내 첫 자동화항만 부산항 신항7부두 가보니",
-"source": "동아비즈니스리뷰",
-"link": "https://dbr.donga.com/kfocus/view/article_no/4051"
-},
-{
-"title": "인천항 ‘AI 선박 도착 예측 시간 서비스’ 도입…예측 오차 76% 줄었다",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202612021132001"
+"title": "대충격 반전! STL 노시환이 아니었다 → 버저비터는 세이브투수 페어뱅크스",
+"source": "조선일보",
+"link": "https://www.chosun.com/sports/world-baseball/2026/12/02/MJRGINBUMNSDEYJXG43GGMZUHA/"
 }
 ],
 "new": true
