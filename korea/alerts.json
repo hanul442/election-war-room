@@ -1,7 +1,41 @@
 {
-"updated": "2026-12-02T22:33:29.555852+00:00",
+"updated": "2026-12-02T22:35:48.173145+00:00",
 "errors": [],
 "events": [
+{
+"id": "STGNBRGE2GMNBTMFTGCOBSGA2230",
+"first": "2026-12-02T22:30:00+00:00",
+"last": "2026-12-02T22:30:00+00:00",
+"updated": "2026-12-02T22:35:48.173145+00:00",
+"headline": "시청률 36.9% 조합 뭉쳤다..김하늘, 차태현·장혁과 27년만 재회 '런 투게더'",
+"cat": "기타",
+"regions": [],
+"sources": [
+"조선일보"
+],
+"updates": [
+{
+"title": "[단독] 시청률 36.9% 조합 뭉쳤다..김하늘, 차태현·장혁과 27년만 재회 '런 투게더'",
+"source": "조선일보",
+"link": "https://www.chosun.com/entertainments/broadcast/2026/12/03/GBSTGNBRGE2GMNBTMFTGCOBSGA/",
+"time": "2026-12-02T22:30:00+00:00",
+"stage": "단독"
+}
+],
+"level": "URGENT",
+"latest": "시청률 36.9% 조합 뭉쳤다..김하늘, 차태현·장혁과 27년만 재회 '런 투게더'",
+"tok": [
+"27년",
+"김하늘",
+"뭉쳤다",
+"시청률",
+"장혁",
+"재회",
+"조합",
+"차태현",
+"투게더"
+]
+},
 {
 "id": "mdGJyTmpMQ2lIMEtrVy1Soc52104",
 "first": "2026-12-02T21:04:00+00:00",
@@ -2252,23 +2286,23 @@
 "spike": false
 },
 "미사일": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 4,
-"base": 0.7,
+"n30": 3,
+"base": 0.6,
 "spike": false
 },
 "지하철": {
 "n30": 5,
-"base": 0.7,
+"base": 0.6,
 "spike": true
 },
 "사고": {
 "n30": 2,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "실종": {
@@ -2529,9 +2563,9 @@
 {
 "term": "지하철",
 "n30": 5,
-"base": 0.7,
+"base": 0.6,
 "spike": true,
-"since": "2026-12-02T22:33:29.555852+00:00"
+"since": "2026-12-02T22:35:48.173145+00:00"
 }
 ],
 "baseline": {
@@ -2543,9 +2577,9 @@
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.62,
-"지하철": 0.62,
-"사고": 0.58,
+"속보": 0.56,
+"지하철": 0.56,
+"사고": 0.62,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2793,24 +2827,6 @@
 "new": true
 },
 {
-"term": "아스날",
-"traffic": "200+",
-"time": "2026-12-02T21:30:00+00:00",
-"news": [
-{
-"title": "브렌트포드 vs 아스널 프리뷰: 선두 경쟁의 뜨거운 승부",
-"source": "Vietnam.vn",
-"link": "https://www.vietnam.vn/ko/nhan-dinh-brentford-vs-arsenal-diem-nong-cuoc-dua-top-dau"
-},
-{
-"title": "Nhận định, dự đoán trận đấu Brentford vs Arsenal: Đại chiến giữa tham vọng và bản lĩnh",
-"source": "Vietnam.vn",
-"link": "https://www.vietnam.vn/ko/nhan-dinh-du-doan-tran-dau-brentford-vs-arsenal-dai-chien-giua-tham-vong-va-ban-linh"
-}
-],
-"new": true
-},
-{
 "term": "배드민턴",
 "traffic": "1000+",
 "time": "2026-12-02T21:20:00+00:00",
@@ -2827,6 +2843,24 @@
 }
 ],
 "new": true
+},
+{
+"term": "프리미어리그 순위",
+"traffic": "500+",
+"time": "2026-12-02T21:20:00+00:00",
+"news": [
+{
+"title": "브렌트포드 vs 아스널 프리뷰: 선두 경쟁의 뜨거운 승부",
+"source": "Vietnam.vn",
+"link": "https://www.vietnam.vn/ko/nhan-dinh-brentford-vs-arsenal-diem-nong-cuoc-dua-top-dau"
+},
+{
+"title": "Nhận định, dự đoán trận đấu Brentford vs Arsenal: Đại chiến giữa tham vọng và bản lĩnh",
+"source": "Vietnam.vn",
+"link": "https://www.vietnam.vn/ko/nhan-dinh-du-doan-tran-dau-brentford-vs-arsenal-dai-chien-giua-tham-vong-va-ban-linh"
+}
+],
+"new": false
 },
 {
 "term": "погода",
@@ -2865,19 +2899,37 @@
 "new": true
 },
 {
+"term": "liverpool vs sunderland",
+"traffic": "200+",
+"time": "2026-12-02T21:20:00+00:00",
+"news": [
+{
+"title": "Brentford 1-1 Arsenal, Aston Villa 2-1 Everton, Chelsea 2-1 C Palace and more: Premier League – live",
+"source": "The Guardian",
+"link": "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live"
+},
+{
+"title": "Live: Wednesday's Premier League updates",
+"source": "RTE.ie",
+"link": "https://www.rte.ie/sport/soccer/2026/1202/1601464-wednesdays-premier-league-updates/"
+}
+],
+"new": true
+},
+{
 "term": "예산",
 "traffic": "100+",
 "time": "2026-12-02T21:20:00+00:00",
 "news": [
 {
-"title": "트럼프 \"1.5조달러 국방예산 삭감 불가…中 군사비는 4조달러\"",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261203013800071"
+"title": "중기부, 내년 예산 18.3조…\"성장·양극화 해소 주력\"",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261203_0003893377"
 },
 {
-"title": "이란 공격에 드러난 미국의 호르무즈 해협 통제 한계 — NYT",
-"source": "Investing.com 한국어",
-"link": "https://kr.investing.com/news/economy-news/article-2197116"
+"title": "중기부 예산 18.2조원 확정...코스닥 상장 지원·소상공인 금융 부담 완화 반영",
+"source": "아주경제",
+"link": "https://www.ajunews.com/view/20261203071317008"
 }
 ],
 "new": true
@@ -2901,24 +2953,6 @@
 "new": true
 },
 {
-"term": "real sociedad vs real madrid standings",
-"traffic": "500+",
-"time": "2026-12-02T21:10:00+00:00",
-"news": [
-{
-"title": "Real Sociedad 0-4 Real Madrid: Los Blancos cruise despite Jude Bellingham's absence",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/c62klnj3x7v1t"
-},
-{
-"title": "Real Sociedad 0-4 Real Madrid (Dec 2, 2026) Game Analysis",
-"source": "ESPN",
-"link": "https://www.espn.com/soccer/report/_/gameId/401882698"
-}
-],
-"new": true
-},
-{
 "term": "치어리더",
 "traffic": "500+",
 "time": "2026-12-02T21:10:00+00:00",
@@ -2937,22 +2971,22 @@
 "new": true
 },
 {
-"term": "한일전",
-"traffic": "1000+",
+"term": "real sociedad vs real madrid standings",
+"traffic": "200+",
 "time": "2026-12-02T21:10:00+00:00",
 "news": [
 {
-"title": "韓 U-17 대표팀, ‘숙적’ 日에 0-3 완패…17세 이하 월드컵 16강행 무산",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Sports/article/all/20261202/135127493/1"
+"title": "Real Sociedad 0-4 Real Madrid: Los Blancos cruise despite Jude Bellingham's absence",
+"source": "BBC",
+"link": "https://www.bbc.com/sport/football/live/c62klnj3x7v1t"
 },
 {
-"title": "U-17 축구대표팀, 월드컵 32강전서 일본에 0 대 3 완패",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/news/2026/sports/article/6870163_36946.html"
+"title": "Real Sociedad 0-4 Real Madrid (Dec 2, 2026) Game Analysis",
+"source": "ESPN",
+"link": "https://www.espn.com/soccer/report/_/gameId/401882698"
 }
 ],
-"new": false
+"new": true
 }
 ],
 "trendSeen": [
