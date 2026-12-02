@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02T16:22:35.585476+00:00",
+"updated": "2026-12-02T16:24:56.444032+00:00",
 "errors": [],
 "events": [
 {
@@ -4251,7 +4251,7 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -4271,9 +4271,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 4,
 "base": 0.2,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 0,
@@ -4302,7 +4302,7 @@
 },
 "사고": {
 "n30": 0,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "실종": {
@@ -4552,36 +4552,29 @@
 ],
 "spikes": [
 {
-"term": "폭발",
-"n30": 5,
-"base": 0.2,
-"spike": true,
-"since": "2026-12-02T16:22:35.585476+00:00"
-},
-{
 "term": "속보",
 "n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-02T16:22:35.585476+00:00"
+"since": "2026-12-02T16:24:56.444032+00:00"
 }
 ],
 "baseline": {
-"지진": 0.09,
+"지진": 0.08,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.2,
-"붕괴": 0.12,
+"폭발": 0.18,
+"붕괴": 0.11,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.17,
-"사고": 0.69,
+"지하철": 0.15,
+"사고": 0.62,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.15,
+"먹통": 0.24,
 "산불": 0.05
 },
 "errors": [],
@@ -4798,6 +4791,24 @@
 },
 "trends": [
 {
+"term": "박재현",
+"traffic": "200+",
+"time": "2026-12-02T15:20:00+00:00",
+"news": [
+{
+"title": "'서프라이즈 간판' 박재현 \"月수입 150만원\" 이혼 생활고... 은퇴→베트남 카페서 50살에 '새 시작'",
+"source": "조선일보",
+"link": "https://www.chosun.com/entertainments/broadcast/2026/11/29/HFRDIMBWMJRDIYRRMZTDIYRXHE/"
+},
+{
+"title": "양육비 못 준 적도...'서프라이즈 장동건' 베트남서 새출발",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/entertainment/2026/11/29/2026112908235282855"
+}
+],
+"new": true
+},
+{
 "term": "서울지하철",
 "traffic": "500+",
 "time": "2026-12-02T14:10:00+00:00",
@@ -4817,7 +4828,7 @@
 },
 {
 "term": "박수홍",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-02T14:10:00+00:00",
 "news": [
 {
@@ -4835,7 +4846,7 @@
 },
 {
 "term": "선박",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-02T14:10:00+00:00",
 "news": [
 {
@@ -4907,7 +4918,7 @@
 },
 {
 "term": "파울루 벤투",
-"traffic": "500+",
+"traffic": "1000+",
 "time": "2026-12-02T12:40:00+00:00",
 "news": [
 {
@@ -4955,24 +4966,6 @@
 "title": "박윤영 KT, 4일 임원 인사…상무보 승진 없애고 젊은 조직으로",
 "source": "이데일리",
 "link": "https://www.edaily.co.kr/News/Read?newsId=04352566645674584&mediaCodeNo=257"
-}
-],
-"new": true
-},
-{
-"term": "spotify wrapped",
-"traffic": "500+",
-"time": "2026-12-02T12:20:00+00:00",
-"news": [
-{
-"title": "The Top Artists, Songwriters, Producers, Songs, Albums, Podcasts, and Audiobooks of 2026",
-"source": "Spotify",
-"link": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-top-artists-songs-albums-podcasts-audiobooks/"
-},
-{
-"title": "Spotify Wrapped 2026 has been released. What listeners should know.",
-"source": "The Des Moines Register",
-"link": "https://www.desmoinesregister.com/story/entertainment/music/2026/12/02/spotify-wrapped-2026/93049881007/"
 }
 ],
 "new": true
