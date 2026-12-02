@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02T20:51:47.730523+00:00",
+"updated": "2026-12-02T20:54:08.274647+00:00",
 "errors": [],
 "events": [
 {
@@ -2201,7 +2201,7 @@
 "terms": {
 "지진": {
 "n30": 0,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "화재": {
@@ -2491,7 +2491,7 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.5,
+"지진": 0.45,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
@@ -2722,6 +2722,24 @@
 },
 "trends": [
 {
+"term": "대치동은마아파트",
+"traffic": "200+",
+"time": "2026-12-02T19:50:00+00:00",
+"news": [
+{
+"title": "방화2구역 시공사 확정, 방화동 84㎡도 10억 원대로 (서울 상승률이 +0.18%로 낮아진 11월, 강서는 +0.67%)",
+"source": "네이버 프리미엄콘텐츠",
+"link": "https://contents.premium.naver.com/plaform/bg/contents/261202171724001ud"
+},
+{
+"title": "대치 은마, 상가에 또 재건축 발목…\"1.5조 더 낼 수도\" 무슨 일?",
+"source": "땅집고",
+"link": "https://realty.chosun.com/site/data/html_dir/2026/12/02/2026120202352.html"
+}
+],
+"new": true
+},
+{
 "term": "바르셀로나 대 아틀레티코",
 "traffic": "5000+",
 "time": "2026-12-02T19:40:00+00:00",
@@ -2741,7 +2759,7 @@
 },
 {
 "term": "브렌트퍼드 대 아스널",
-"traffic": "500+",
+"traffic": "1000+",
 "time": "2026-12-02T19:30:00+00:00",
 "news": [
 {
@@ -2781,14 +2799,32 @@
 "time": "2026-12-02T19:20:00+00:00",
 "news": [
 {
+"title": "‘포체티노 체제 2패 0-8’ 맨유, 꼴찌 추락 위기 벗어날까‘ 승리 절실’",
+"source": "스포츠동아",
+"link": "https://sports.donga.com/sports/article/all/20261202/135133451/1"
+},
+{
 "title": "EPL 맨유의 몰락…원인은?",
 "source": "아시아투데이",
 "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261201010000432"
+}
+],
+"new": true
 },
 {
-"title": "끝내 손흥민 또 찾아내기로 작정했다...맨체스터 유나이티드 파격 계획, '제2의 SON' 발굴 위해 포체티노 단짝 디렉터 선임 계획",
-"source": "스포츠조선",
-"link": "https://www.sportschosun.com/football/2026-12-02/202612020100013220000591"
+"term": "레알마드리드",
+"traffic": "100+",
+"time": "2026-12-02T19:20:00+00:00",
+"news": [
+{
+"title": "12월 2일 이적 소식: 맨유, 말렌 영입, 레알 마드리드, 체르키 영입.",
+"source": "Vietnam.vn",
+"link": "https://www.vietnam.vn/ko/tin-tuc-ve-chuyen-nhuong-2-12-mu-ky-malen-real-madrid-mua-cherki"
+},
+{
+"title": "[오피셜] ‘라리가 양대산맥’ 바르셀로나 플릭-레알 무리뉴가 ‘승격팀 돌풍’에 밀렸다...라싱 감독, 라리가 11월 이달의 감독 선정",
+"source": "포포투",
+"link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=101679"
 }
 ],
 "new": true
@@ -2830,26 +2866,8 @@
 "new": true
 },
 {
-"term": "리버풀 대 선덜랜드",
-"traffic": "2000+",
-"time": "2026-12-02T18:40:00+00:00",
-"news": [
-{
-"title": "이라올라: 에버튼전 승리 못해 승점 2점 잃은 기분이지만, 승점 1점도 최악은 아니다",
-"source": "懂球帝",
-"link": "https://m.dongqiudi.com/ko/article/100070957"
-},
-{
-"title": "프리미어 리그 13라운드 경기 일정: 리버풀과 맨시티의 경기, 맨유는 어려움에 직면.",
-"source": "Vietnam.vn",
-"link": "https://www.vietnam.vn/ko/lich-thi-dau-ngoai-hang-anh-vong-13-liverpool-man-city-ra-san-mu-gap-kho"
-}
-],
-"new": true
-},
-{
 "term": "맨 시티 대 리즈 유나이티드",
-"traffic": "1000+",
+"traffic": "2000+",
 "time": "2026-12-02T18:40:00+00:00",
 "news": [
 {
@@ -2866,37 +2884,19 @@
 "new": true
 },
 {
-"term": "첼시 대 크리스털 팰리스",
-"traffic": "1000+",
+"term": "리버풀 대 선덜랜드",
+"traffic": "2000+",
 "time": "2026-12-02T18:40:00+00:00",
 "news": [
 {
-"title": "성적 부진에 선수단 ‘불화설’까지…첼시 출신 프티 “엉망진창. 어린 선수들이 베테랑 존중하지 않아”",
-"source": "스포츠경향",
-"link": "https://sports.khan.co.kr/article/202612020919023"
+"title": "이라올라: 에버튼전 승리 못해 승점 2점 잃은 기분이지만, 승점 1점도 최악은 아니다",
+"source": "懂球帝",
+"link": "https://m.dongqiudi.com/ko/article/100070957"
 },
 {
-"title": "'리그 3연패' 첼시 11위 추락...알론소 경질 위기! 英 매체 \"감독 교체가 최선의 희망일 수도\", 팰리스-리버풀-맨시티-빌라 '운명의 4연전' 시작",
-"source": "마이데일리",
-"link": "https://mydaily.co.kr/page/view/2026120212145885872"
-}
-],
-"new": true
-},
-{
-"term": "관광객",
-"traffic": "200+",
-"time": "2026-12-02T18:40:00+00:00",
-"news": [
-{
-"title": "서울 방문 외국인 관광객 열달만에 1480만 명…역대 최다",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/view.do?ncd=8728081"
-},
-{
-"title": "[박동흠의 생활 속 회계이야기]한복 입고 지갑 여는 외국인들…관광대국이 수출강국 만든다",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202612012019005"
+"title": "프리미어 리그 13라운드 경기 일정: 리버풀과 맨시티의 경기, 맨유는 어려움에 직면.",
+"source": "Vietnam.vn",
+"link": "https://www.vietnam.vn/ko/lich-thi-dau-ngoai-hang-anh-vong-13-liverpool-man-city-ra-san-mu-gap-kho"
 }
 ],
 "new": true
