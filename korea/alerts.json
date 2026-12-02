@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02T19:32:08.039328+00:00",
+"updated": "2026-12-02T19:34:40.043692+00:00",
 "errors": [],
 "events": [
 {
@@ -2654,7 +2654,7 @@
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.3,
+"base": 0.4,
 "spike": false
 },
 "화재": {
@@ -2693,9 +2693,9 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 3,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 2,
@@ -2967,18 +2967,11 @@
 "n30": 8,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-02T19:32:08.039328+00:00"
-},
-{
-"term": "속보",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-02T19:32:08.039328+00:00"
+"since": "2026-12-02T19:34:40.043692+00:00"
 }
 ],
 "baseline": {
-"지진": 0.39,
+"지진": 0.45,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
@@ -3218,6 +3211,24 @@
 },
 "trends": [
 {
+"term": "검사",
+"traffic": "200+",
+"time": "2026-12-02T18:30:00+00:00",
+"news": [
+{
+"title": "법무부, 박상용 검사에 10일 검사징계위 출석 통보",
+"source": "YTN",
+"link": "https://www.ytn.co.kr/_ln/0103_202612021603259506"
+},
+{
+"title": "법무부, 오는 10일 '대북송금 수사' 박상용 검사 징계위",
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/news/2026/society/article/6870417_36918.html"
+}
+],
+"new": true
+},
+{
 "term": "real sociedad vs real madrid",
 "traffic": "200+",
 "time": "2026-12-02T17:50:00+00:00",
@@ -3266,9 +3277,9 @@
 "time": "2026-12-02T15:40:00+00:00",
 "news": [
 {
-"title": "Nvidia’s Jensen Huang Tells Congress He Doesn’t Think He Revealed Secrets During Affair",
-"source": "The New York Times",
-"link": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html"
+"title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
+"source": "CNBC",
+"link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html"
 },
 {
 "title": "Nvidia's Jensen Huang faces a widening probe as livid lawmakers demand answers",
@@ -3338,14 +3349,14 @@
 "time": "2026-12-02T14:10:00+00:00",
 "news": [
 {
-"title": "AI로 인천항 선박 도착시간 예측…오차 76% 줄어",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261202070200065"
+"title": "인천항 선박 도착 예측 인공지능 활용 ‘오차 76% 감소’",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8727995"
 },
 {
-"title": "부산신항 입주기업 창고 자동화에 국비 51억 투입된다",
-"source": "아시아투데이",
-"link": "https://www.asiatoday.co.kr/kn/view.php?key=20261202010000810"
+"title": "[현장속으로] 세계 1위 항만으로 한걸음 더…국내 첫 자동화항만 부산항 신항7부두 가보니",
+"source": "동아비즈니스리뷰",
+"link": "https://dbr.donga.com/kfocus/view/article_no/4051"
 }
 ],
 "new": true
@@ -3356,32 +3367,14 @@
 "time": "2026-12-02T14:00:00+00:00",
 "news": [
 {
-"title": "Justin and Hailey Bieber Can’t Keep Their Hands off Each Other in Sweet Vacation Photos",
-"source": "People.com",
-"link": "https://people.com/justin-and-hailey-bieber-cant-keep-hands-off-each-other-sweet-photos-her-30th-birthday-the-bahamas-12288555"
+"title": "Justin Bieber’s SKYLRK Audio Lands At Target",
+"source": "Forbes",
+"link": "https://www.forbes.com/sites/tanyaakim/2026/12/02/justin-biebers-skylrk-audio-lands-at-target/"
 },
 {
-"title": "#TSRBaeWatch: #JustinBieber on the gram showing his wifey some loveeee 💗! ✍🏾: #TSRStaffST",
-"source": "Instagram",
-"link": "https://www.instagram.com/p/DgWBoOtjGbG/"
-}
-],
-"new": true
-},
-{
-"term": "삼성디스플레이",
-"traffic": "200+",
-"time": "2026-12-02T13:40:00+00:00",
-"news": [
-{
-"title": "삼성디스플레이, 日 명품 모니터에 QD올레드 공급",
-"source": "조선일보",
-"link": "https://www.chosun.com/economy/tech_it/2026/12/02/AEJFWPF56ZFBZDBWXR5XUEJ534/"
-},
-{
-"title": "삼성, 오스카 품은 日 에이조에 ‘QD-OLED’ 공급",
-"source": "국민일보",
-"link": "https://www.kmib.co.kr/article/20261201502158"
+"title": "Justin Bieber's SKYLRK AUDIO Is Officially Launching Nationwide",
+"source": "Hypebeast",
+"link": "https://hypebeast.com/2026/12/justin-bieber-skylrk-audio-officially-launching-nationwide-target-partnership-release-info"
 }
 ],
 "new": true
