@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02T20:42:15.391109+00:00",
+"updated": "2026-12-02T20:44:34.709465+00:00",
 "errors": [],
 "events": [
 {
@@ -2254,9 +2254,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 0,
@@ -2523,17 +2523,9 @@
 "url": "https://www.youtube.com/watch?v=3LlDRCvU6ng"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-02T20:42:15.391109+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.76,
+"지진": 0.68,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
@@ -2764,26 +2756,44 @@
 },
 "trends": [
 {
+"term": "바르셀로나 대 아틀레티코",
+"traffic": "5000+",
+"time": "2026-12-02T19:40:00+00:00",
+"news": [
+{
+"title": "이강인 또 투톱 출격! 바르셀로나전 알바레스와 최전방... 2경기 연속골 정조준",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/sports/2026/12/03/2026120305204538014"
+},
+{
+"title": "'이강인이 바르셀로나 격침 선봉에 선다' 시메오네의 선택은 투톱, 알바레스와 호흡...야말·하피냐와 정면충돌",
+"source": "조선일보",
+"link": "https://www.chosun.com/sports/world-football/2026/12/03/GE3TGZTCGA2DQODBMRSDOZBTGQ/"
+}
+],
+"new": true
+},
+{
 "term": "브렌트퍼드 대 아스널",
 "traffic": "500+",
 "time": "2026-12-02T19:30:00+00:00",
 "news": [
 {
-"title": "브렌트포드 vs 아스널 프리뷰: 선두 경쟁의 뜨거운 승부",
-"source": "Vietnam.vn",
-"link": "https://www.vietnam.vn/ko/nhan-dinh-brentford-vs-arsenal-diem-nong-cuoc-dua-top-dau"
+"title": "마레스카, \"프리미어리그의 수준은 해마다 올라간다\"",
+"source": "Manchester City FC",
+"link": "https://kr.mancity.com/news/mens/enzo-maresca-leeds-preview-december-2026-63931742"
 },
 {
-"title": "Nhận định, dự đoán trận đấu Brentford vs Arsenal: Đại chiến giữa tham vọng và bản lĩnh",
-"source": "Vietnam.vn",
-"link": "https://www.vietnam.vn/ko/nhan-dinh-du-doan-tran-dau-brentford-vs-arsenal-dai-chien-giua-tham-vong-va-ban-linh"
+"title": "\"심판 수준은 오히려 퇴보했다\" 前 PL 주심의 충격적인 내부 비판...아스날-맨시티전 판정은 '중대한 오심'",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/sports/2026/12/01/202612011222777301O"
 }
 ],
 "new": true
 },
 {
 "term": "첼시",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-02T19:30:00+00:00",
 "news": [
 {
@@ -2836,24 +2846,6 @@
 "new": false
 },
 {
-"term": "원태인",
-"traffic": "1000+",
-"time": "2026-12-02T19:00:00+00:00",
-"news": [
-{
-"title": "만약 NC가 원태인 잡으면, 두산-SSG 초대형 재앙… 사생결단 돌입, 시간 싸움 시작됐다",
-"source": "SPOTV NEWS",
-"link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023196"
-},
-{
-"title": "3년간 FA 외부 영입 없었던 NC, 원태인 잡을까",
-"source": "경남도민일보",
-"link": "https://www.idomin.com/news/articleView.html?idxno=2020903"
-}
-],
-"new": true
-},
-{
 "term": "블루 아카이브",
 "traffic": "200+",
 "time": "2026-12-02T18:50:00+00:00",
@@ -2873,7 +2865,7 @@
 },
 {
 "term": "리버풀 대 선덜랜드",
-"traffic": "1000+",
+"traffic": "2000+",
 "time": "2026-12-02T18:40:00+00:00",
 "news": [
 {
@@ -2895,14 +2887,14 @@
 "time": "2026-12-02T18:40:00+00:00",
 "news": [
 {
-"title": "Manchester City vs Leeds United: Premier League preview, team news, stats & head-to-head",
+"title": "Premier League: Man City and Everton lead, Palace ahead at Chelsea",
 "source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/cmlyw1l747jgt"
+"link": "https://www.bbc.com/sport/football/live/ckwy9x2ywvxpt"
 },
 {
-"title": "Man City vs Leeds LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
-"source": "Sky Sports",
-"link": "https://www.skysports.com/football/live-blog/13618419/man-city-vs-leeds-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream"
+"title": "Premier League live: Liverpool vs Sunderland, Man City vs Leeds, Chelsea vs Crystal Palace",
+"source": "The Telegraph",
+"link": "https://www.telegraph.co.uk/football/2026/12/02/premier-league-live-scores-latest-updates-watch/"
 }
 ],
 "new": true
