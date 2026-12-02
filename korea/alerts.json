@@ -1,7 +1,40 @@
 {
-"updated": "2026-12-02T04:30:54.101024+00:00",
+"updated": "2026-12-02T04:33:09.125925+00:00",
 "errors": [],
 "events": [
+{
+"id": "wNISX20261202_00038924360431",
+"first": "2026-12-02T04:31:32+00:00",
+"last": "2026-12-02T04:31:32+00:00",
+"updated": "2026-12-02T04:33:09.125925+00:00",
+"headline": "용산문화재단, 공익법인 이어 서울시 전문예술법인 지정",
+"cat": "재난",
+"regions": [
+"서울"
+],
+"sources": [
+"뉴시스"
+],
+"updates": [
+{
+"title": "용산문화재단, 공익법인 이어 서울시 전문예술법인 지정",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261202_0003892436",
+"time": "2026-12-02T04:31:32+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "용산문화재단, 공익법인 이어 서울시 전문예술법인 지정",
+"tok": [
+"공익법인",
+"서울시",
+"용산문화재단",
+"이어",
+"전문예술법인",
+"지정"
+]
+},
 {
 "id": "1lWOFh4M2JuUmNfcWM2Zwoc50245",
 "first": "2026-12-02T02:45:36+00:00",
@@ -4690,57 +4723,6 @@
 "합류",
 "흔들린다"
 ]
-},
-{
-"id": "ROF9TU3RfWFRYR19Ta2F3oc50103",
-"first": "2026-12-02T01:03:00+00:00",
-"last": "2026-12-02T01:24:00+00:00",
-"updated": "2026-12-02T01:43:26.525944+00:00",
-"headline": "코스피 3% 급등 '20만 전자', '130만 닉스' 회복",
-"cat": "경제",
-"regions": [],
-"sources": [
-"아주경제",
-"연합뉴스TV",
-"이코노미스트"
-],
-"updates": [
-{
-"title": "[속보] 코스피 3% 급등 '20만 전자', '130만 닉스' 회복",
-"source": "이코노미스트",
-"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2VmxFZi1meFBvOGdkVDdzSjZPd2xxbFBmSlE5RFFPZUhUWnhuX00wLWtxQ2FJTk54TGhxQ0xZX3RKSUpxSTVabkt1YzlITU5NdzJROF9TU3RfWFRYR19Ta2F3?oc=5",
-"time": "2026-12-02T01:03:00+00:00",
-"stage": "얼럿"
-},
-{
-"title": "[속보] 코스피, 외인 매수에 장중 3%대 급등…20만 전자·130만 닉스 회복",
-"source": "아주경제",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UVUdYU01TdEFsaVRCbXktOVFiZ1N5czhmMXYzQVUtaGR4clI3RjNxM0NxY1c0YkViS1JmcHlfS2FmVTVZS2F0cVNkdUNYRTZqUHBXYmhyb25xZ9IBWEFVX3lxTE5rdXpEcmZQdFdCR2QxRm1iNkNuS1dfSVBBcmNYNkd4ZElKTGZtYllJYnJUdVR2bnZ5NVk3MTVxN1Zzak5hNUtKNTU5aUFvQmFIUHRuTVpyOF8?oc=5",
-"time": "2026-12-02T01:18:19+00:00",
-"stage": "속보"
-},
-{
-"title": "코스피, 美 훈풍에 3% 급등…5,400선 회복",
-"source": "연합뉴스TV",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAyMXNRU09obXYtUHRkaTIzWmtnOHhfSmNDSnFhVmFSc2NWUDJaYUNGd3JVa0JmVEhpZ3VsczVvV2g0RmxIQVVPUVlCLThGbENESElsZEgtd2RuSXZRb3NFTmZtVjRiaGM?oc=5",
-"time": "2026-12-02T01:24:00+00:00",
-"stage": "후속"
-}
-],
-"level": "URGENT",
-"latest": "코스피, 美 훈풍에 3% 급등…5,400선 회복",
-"tok": [
-"400선",
-"급등",
-"닉스",
-"매수",
-"외인",
-"장중",
-"전자",
-"코스피",
-"회복",
-"훈풍"
-]
 }
 ],
 "sns": {
@@ -4752,7 +4734,7 @@
 },
 "화재": {
 "n30": 1,
-"base": 1.9,
+"base": 1.8,
 "spike": false
 },
 "불났": {
@@ -4762,16 +4744,16 @@
 },
 "정전": {
 "n30": 0,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "폭발": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "붕괴": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -4792,12 +4774,12 @@
 },
 "지하철": {
 "n30": 2,
-"base": 1.1,
+"base": 1.0,
 "spike": false
 },
 "사고": {
-"n30": 4,
-"base": 5.0,
+"n30": 3,
+"base": 4.9,
 "spike": false
 },
 "실종": {
@@ -4827,6 +4809,16 @@
 }
 },
 "posts": [
+{
+"text": "러, 대낮에 우크라 공습‥다리 붕괴·민간인 사망 (2026.12.2/뉴스투데이/MBC)\n\n주님, 세상을 떠난 이들에게 영원한 안식을 주소서.\n위령기도 전문은 아래 글에서 함께 기도하실 수 있습니다.",
+"handle": "jspenzer14.bsky.social",
+"name": "jspenzer14.bsky.social",
+"time": "2026-12-02T04:32:20.648Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/jspenzer14.bsky.social/post/3n3nwkgbhatsf",
+"term": "붕괴"
+},
 {
 "text": "@anonymousbird.bsky.social 구구님, 112에 신고해주시고 신경써주셔서 감사합니다. 다만 제가 그걸 안해본 게 아니어서 경찰분들은 물리적으로 막으려고 할뿐, 결국 자살사고가 사라지는 건 아니었습니다. 속된 말로 쪽팔림만 기다립니다. 더 힘들어지더궅요. 어쨌든 감사합니다.",
 "handle": "dodo.wisdomcandle.com",
@@ -4913,16 +4905,6 @@
 "time": "2026-12-02T04:01:16Z",
 "term": "폭발",
 "url": "https://www.youtube.com/watch?v=PuJlcuqwy_s"
-},
-{
-"text": "발매 전: 사람들이 디지털인데도 무슨 프리미엄 에디션이 있고 비싸다고 투덜거림, 퍼센트 채워서 영국에서 노조로 인정받기 직전이었는데 디스코드 서버 메세지로 직원들이 잘려서 소송 중임(PMG)\n발매 후: 이상하게 업데이트가 느려진 기분이에요 당하기 전에 선제적으로 저희 GTA 하러 갑니다 하는 개발진, Avila 비디오 에세이, 퍼리는 금지되었고, 좌파퀴어악당이 우파 히어로를 털고 있으며, z",
-"handle": "onseamil.bsky.social",
-"name": "온새밀 🆓️🇵🇸",
-"time": "2026-12-02T04:01:10.644Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/onseamil.bsky.social/post/3n3nusp7los2r",
-"term": "사고"
 },
 {
 "platform": "YouTube",
@@ -5081,16 +5063,16 @@
 "spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 1.84,
+"화재": 1.76,
 "불났": 0.05,
-"정전": 0.69,
+"정전": 0.62,
 "폭발": 0.05,
-"붕괴": 0.08,
-"대피": 1.21,
-"미사일": 0.71,
+"붕괴": 0.17,
+"대피": 1.19,
+"미사일": 0.74,
 "속보": 0.05,
-"지하철": 1.02,
-"사고": 4.91,
+"지하철": 0.92,
+"사고": 4.72,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -5284,6 +5266,114 @@
 },
 "trends": [
 {
+"term": "영동고속도로",
+"traffic": "1000+",
+"time": "2026-12-02T03:30:00+00:00",
+"news": [
+{
+"title": "고속도로 잘못 진입한 승용차 역주행…버스 충돌해 80대 부부 사망",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Society/article/all/20261202/135126727/2"
+},
+{
+"title": "영동고속도로서 역주행 2명 사망‥보행자 사고 잇따라",
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/replay/2026/nwtoday/article/6870185_37012.html"
+}
+],
+"new": true
+},
+{
+"term": "엔비디아",
+"traffic": "2000+",
+"time": "2026-12-02T03:30:00+00:00",
+"news": [
+{
+"title": "'4조 GPU 중국으로 밀수'...앨리스 황 추적",
+"source": "네이버페이 머니스토리",
+"link": "https://story.pay.naver.com/content/4073"
+},
+{
+"title": "\"젠슨 황, 거래 금지 뒤에도 앨리스 황 만난 듯\"-NYT",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261202_0003891934"
+}
+],
+"new": true
+},
+{
+"term": "열차",
+"traffic": "1000+",
+"time": "2026-12-02T03:30:00+00:00",
+"news": [
+{
+"title": "방중 둘쨋날 김정은 일정은? 추가 회담 할까?",
+"source": "YTN",
+"link": "https://www.ytn.co.kr/_cs/_ln_0104_202612020935479385_005.html"
+},
+{
+"title": "김정은, '국빈 방중' 이틀째…추가 정상회담·경제 시찰 가능성",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261202100500083"
+}
+],
+"new": true
+},
+{
+"term": "육군사관학교",
+"traffic": "200+",
+"time": "2026-12-02T03:30:00+00:00",
+"news": [
+{
+"title": "육사·해사·공사 통폐합…국민 10명 중 6명 이상 유지 원해",
+"source": "경기일보",
+"link": "https://www.kyeonggi.com/article/20261201580177"
+},
+{
+"title": "국민 66.6% “현행 사관학교 유지”…생도들에겐 통합 찬반 안 물은 국방부",
+"source": "이데일리",
+"link": "https://www.edaily.co.kr/News/Read?newsId=02912646645674256&mediaCodeNo=257"
+}
+],
+"new": true
+},
+{
+"term": "류현진",
+"traffic": "100+",
+"time": "2026-12-02T03:30:00+00:00",
+"news": [
+{
+"title": "한화 화끈 타선의 양면성···페라자가 OPS&출루율 1위였다",
+"source": "스포츠경향",
+"link": "https://sports.khan.co.kr/article/202612021204003"
+},
+{
+"title": "한화 대형 FA급 전력 보강 호재 나오나… 류현진 덕인가, 모두가 놀란 기적의 회복 속도",
+"source": "SPOTV NEWS",
+"link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1022937"
+}
+],
+"new": true
+},
+{
+"term": "인천항",
+"traffic": "100+",
+"time": "2026-12-02T03:30:00+00:00",
+"news": [
+{
+"title": "[현장속으로] 세계 1위 항만으로 한걸음 더…국내 첫 자동화항만 부산항 신항7부두 가보니",
+"source": "동아비즈니스리뷰",
+"link": "https://dbr.donga.com/kfocus/view/article_no/4051"
+},
+{
+"title": "인천항 ‘AI 선박 도착 예측 시간 서비스’ 도입…예측 오차 76% 줄었다",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612021132001"
+}
+],
+"new": true
+},
+{
 "term": "샌디에이고 파드리스",
 "traffic": "200+",
 "time": "2026-12-02T03:20:00+00:00",
@@ -5294,9 +5384,9 @@
 "link": "https://www.newsis.com/view/NISX20261202_0003891613"
 },
 {
-"title": "샌디에이고, 보스턴에서 올스타 외야수 제이렌 듀란 영입",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/sports/12223751"
+"title": "MLB 샌디에이고, 마무리 메이슨 밀러와 '6년 1100억'에 계약",
+"source": "뉴스1",
+"link": "https://www.news1.kr/sports/overseas-baseball/6373173"
 }
 ],
 "new": true
@@ -5353,103 +5443,6 @@
 "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870937"
 }
 ],
-"new": true
-},
-{
-"term": "중국",
-"traffic": "500+",
-"time": "2026-12-02T03:00:00+00:00",
-"news": [
-{
-"title": "방중 둘쨋날 김정은 일정은? 추가 회담 할까?",
-"source": "YTN",
-"link": "https://www.ytn.co.kr/_cs/_ln_0104_202612020935479385_005.html"
-},
-{
-"title": "김정은, '국빈 방중' 이틀째…추가 정상회담·경제 시찰 가능성",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261202100500083"
-}
-],
-"new": true
-},
-{
-"term": "더불어민주당",
-"traffic": "200+",
-"time": "2026-12-02T03:00:00+00:00",
-"news": [
-{
-"title": "민주 정년연장특위 마지막 회의…최종 담판 결과는?",
-"source": "YTN",
-"link": "https://www.ytn.co.kr/replay/view.php?idx=21&key=202612021156461626"
-},
-{
-"title": "더불어민주당 회복과 성장을 위한 정년연장특별위원회 본위원회의",
-"source": "뉴시스",
-"link": "https://mobile.newsis.com/photo/NISI20261202_0021552815"
-}
-],
-"new": true
-},
-{
-"term": "일본 환율",
-"traffic": "100+",
-"time": "2026-12-02T02:50:00+00:00",
-"news": [
-{
-"title": "[외환] 美 '빅스텝' 경계보다 수급에 상승폭 축소…한때 하락 반전",
-"source": "연합인포맥스",
-"link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447642"
-},
-{
-"title": "환시에도 산타 올까…달러-원, 12월마다 어디로 향했나",
-"source": "연합인포맥스",
-"link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447618"
-}
-],
-"new": true
-},
-{
-"term": "주주",
-"traffic": "2000+",
-"time": "2026-12-02T02:40:00+00:00",
-"news": [
-{
-"title": "한컴, '역대 최대' 주주환원…자사주 200억 소각",
-"source": "전자신문",
-"link": "https://www.etnews.com/20261201000440"
-},
-{
-"title": "“시가총액의 10%, 주주께 돌려드립니다”…역대급 주주환원책 발표한 한컴",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/it/12223441"
-}
-],
-"new": true
-},
-{
-"term": "남도일보",
-"traffic": "200+",
-"time": "2026-12-02T02:40:00+00:00",
-"news": [
-{
-"title": "호남 반도체 산단에 필요한 물···전남광주, 하루 30만t ‘하수’로 확보한다",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202612011534001"
-},
-{
-"title": "민형배 전남광주시장 \"호남 반도체 붐업에 지역 역량 총결집\"",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261202067500054"
-}
-],
-"new": true
-},
-{
-"term": "hd한국조선해양",
-"traffic": "100+",
-"time": "2026-12-02T02:40:00+00:00",
-"news": [],
 "new": true
 }
 ],
