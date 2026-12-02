@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-02T12:46:05.127103+00:00",
+"updated": "2026-12-02T12:48:39.398487+00:00",
 "errors": [],
 "events": [
 {
 "id": "wNISX20261202_00038932881229",
 "first": "2026-12-02T12:29:59+00:00",
 "last": "2026-12-02T12:40:49+00:00",
-"updated": "2026-12-02T12:46:05.127103+00:00",
+"updated": "2026-12-02T12:48:39.398487+00:00",
 "headline": "종부세법 개정안 본회의 통과…실거주 1주택 공제 12억→14억",
 "cat": "기타",
 "regions": [],
@@ -15,7 +15,8 @@
 "뉴시스",
 "아시아경제",
 "연합뉴스",
-"파이낸셜뉴스"
+"파이낸셜뉴스",
+"헤럴드경제"
 ],
 "updates": [
 {
@@ -58,6 +59,13 @@
 "source": "KBS 뉴스",
 "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jOWtRRlUtRng2QnVSak5jaTdkT1YxeVFmNnlGSE9iX0M1Mkp2VHdaMG5qTlV0TXpacWtlUUsxVExZTkpNeTVqRjZtRHB2ZDBxZFFlNFFaUUkyNGM?oc=5",
 "time": "2026-12-02T12:35:00+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보] ‘거주 14억·비거주 12억’ 법안 본회의 통과, 1주택 종부세 공제",
+"source": "헤럴드경제",
+"link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXNXhOY3BiTDdidm5ab196bEZGZ2wwN05SZ1RrbTBDWVhjY3BnbGUzamxFWV8tcUpBTmpFUUh0SVc4TjNBRWxNZko1MVFjOFhkOWh3SlFZMA?oc=5",
+"time": "2026-12-02T12:37:11+00:00",
 "stage": "속보"
 },
 {
@@ -4390,7 +4398,7 @@
 },
 "정전": {
 "n30": 1,
-"base": 0.2,
+"base": 0.3,
 "spike": false
 },
 "폭발": {
@@ -4400,7 +4408,7 @@
 },
 "붕괴": {
 "n30": 0,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "대피": {
@@ -4414,9 +4422,9 @@
 "spike": false
 },
 "속보": {
-"n30": 7,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 3,
@@ -4425,7 +4433,7 @@
 },
 "사고": {
 "n30": 3,
-"base": 1.6,
+"base": 1.7,
 "spike": false
 },
 "실종": {
@@ -4641,31 +4649,23 @@
 "url": "https://www.youtube.com/watch?v=OofukUvXPAk"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 7,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-02T12:46:05.127103+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.32,
-"폭발": 0.84,
-"붕괴": 0.63,
+"정전": 0.39,
+"폭발": 0.86,
+"붕괴": 0.57,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.13,
-"사고": 1.74,
+"지하철": 0.12,
+"사고": 1.87,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.1,
+"먹통": 0.09,
 "산불": 0.05
 },
 "errors": [],
@@ -4953,9 +4953,9 @@
 "link": "https://www.mk.co.kr/news/business/12224361"
 },
 {
-"title": "'테이블 주문 1위' 티오더 해킹…손님 번호에 식당·방문 시간까지 샜다",
-"source": "뉴스핌",
-"link": "https://www.newspim.com/news/view/20261202001337"
+"title": "테이블오더 1위 티오더 해킹... 점주 계정·고객 번호 유출",
+"source": "보안뉴스",
+"link": "https://www.boannews.com/news/articleView.html?idxno=147722"
 }
 ],
 "new": false
