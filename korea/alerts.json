@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02T03:27:25.834633+00:00",
+"updated": "2026-12-02T03:29:39.169164+00:00",
 "errors": [],
 "events": [
 {
@@ -70,11 +70,12 @@
 "id": "TVvZDJvaGFyZDJSeW1Wdwoc50240",
 "first": "2026-12-02T02:40:21+00:00",
 "last": "2026-12-02T03:22:29+00:00",
-"updated": "2026-12-02T03:27:25.834633+00:00",
+"updated": "2026-12-02T03:29:39.169164+00:00",
 "headline": "수업 중인 숭실대 강의실서 여학생 폭행한 남학생 현행범 체포",
 "cat": "기타",
 "regions": [],
 "sources": [
+"뉴시스",
 "매일신문",
 "부산일보"
 ],
@@ -87,6 +88,13 @@
 "stage": "얼럿"
 },
 {
+"title": "숭실대 강의 중 여학생 폭행한 20대 남성 체포…스토킹 정황도 확보",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261202_0003892355",
+"time": "2026-12-02T03:16:57+00:00",
+"stage": "후속"
+},
+{
 "title": "[속보] 수업중 숭실대 강의실서 여학생 머리 잡아 `퍽`…스토킹 혐의 남학생 체포",
 "source": "매일신문",
 "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90cWtybzhKOG5sWHVFenBkUFlmNjlveGdfN3l4eTNVSW5RNTI3T1V6Nng2M2JrZjlPdWNiazVFZkstTGVlNEJUaUhmWkY5dlMwMWF1ZkNDWWlid2VMSWdROGtB?oc=5",
@@ -97,7 +105,10 @@
 "level": "URGENT",
 "latest": "수업중 숭실대 강의실서 여학생 머리 잡아 `퍽`…스토킹 혐의 남학생 체포",
 "tok": [
+"20대",
+"강의",
 "강의실서",
+"남성",
 "남학생",
 "머리",
 "수업",
@@ -106,11 +117,13 @@
 "스토킹",
 "여학생",
 "잡아",
+"정황",
 "중인",
 "체포",
 "폭행한",
 "현행범",
-"혐의"
+"혐의",
+"확보"
 ]
 },
 {
@@ -4620,7 +4633,7 @@
 },
 "붕괴": {
 "n30": 1,
-"base": 0.6,
+"base": 0.7,
 "spike": false
 },
 "대피": {
@@ -4644,8 +4657,8 @@
 "spike": false
 },
 "사고": {
-"n30": 4,
-"base": 2.9,
+"n30": 3,
+"base": 3.0,
 "spike": false
 },
 "실종": {
@@ -4680,7 +4693,7 @@
 "handle": "jinnys0.bsky.social",
 "name": "이진서🕯️",
 "time": "2026-12-02T03:15:12.949Z",
-"likes": 0,
+"likes": 1,
 "reposts": 0,
 "url": "https://bsky.app/profile/jinnys0.bsky.social/post/3n3nsakv2j22i",
 "term": "사고"
@@ -4887,16 +4900,6 @@
 "url": "https://www.youtube.com/watch?v=vRQyhl_pH5g"
 },
 {
-"text": "이게 맞죠.\n\n이 사고방식이 꼴리는 이유: 선은 많이 모이면 면이 됨.\n\n그래서 시간이란 게 선이 아니라 \"한 폭의 면\"이 되는 거임.\n↳말 좀 저급하게 하지 마!",
-"handle": "tsuta.bsky.social",
-"name": "츠타蔦_漸龑",
-"time": "2026-12-02T02:58:49.241Z",
-"likes": 1,
-"reposts": 0,
-"url": "https://bsky.app/profile/tsuta.bsky.social/post/3n3nrdb4yp222",
-"term": "사고"
-},
-{
 "platform": "YouTube",
 "text": "[🔴이슈를 켜라] [LIVE] [속보] 김정은 움직이자 美 해군 무인정찰기 서해 떴다 / 채널A",
 "handle": "UCfq4V1DAuaojnr2ryvWNysw",
@@ -4912,7 +4915,7 @@
 "n30": 6,
 "base": 0.6,
 "spike": true,
-"since": "2026-12-02T03:27:25.834633+00:00"
+"since": "2026-12-02T03:29:39.169164+00:00"
 }
 ],
 "baseline": {
@@ -4920,14 +4923,14 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.58,
-"붕괴": 0.66,
+"폭발": 0.52,
+"붕괴": 0.69,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.39,
+"지하철": 0.35,
 "사고": 2.98,
-"실종": 0.11,
+"실종": 0.1,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
