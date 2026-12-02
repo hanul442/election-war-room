@@ -1,7 +1,52 @@
 {
-"updated": "2026-12-02T15:11:24.480630+00:00",
+"updated": "2026-12-02T15:13:42.022185+00:00",
 "errors": [],
 "events": [
+{
+"id": "wNISX20261202_00038933471433",
+"first": "2026-12-02T14:33:48+00:00",
+"last": "2026-12-02T15:08:58+00:00",
+"updated": "2026-12-02T15:13:42.022185+00:00",
+"headline": "뉴욕증시 혼조 출발…젠슨 황 의회 증언 여파에 AI주 약세",
+"cat": "경제",
+"regions": [],
+"sources": [
+"뉴시스",
+"연합뉴스"
+],
+"updates": [
+{
+"title": "[속보]뉴욕증시 혼조 출발…젠슨 황 의회 증언 여파에 AI주 약세",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261202_0003893347",
+"time": "2026-12-02T14:33:48+00:00",
+"stage": "얼럿"
+},
+{
+"title": "뉴욕증시, AI 관련주 매도세에 혼조 출발",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261203000600009",
+"time": "2026-12-02T15:08:58+00:00",
+"stage": "후속"
+}
+],
+"level": "URGENT",
+"latest": "뉴욕증시, AI 관련주 매도세에 혼조 출발",
+"tok": [
+"AI",
+"AI주",
+"관련주",
+"뉴욕증시",
+"매도세",
+"약세",
+"여파",
+"의회",
+"젠슨",
+"증언",
+"출발",
+"혼조"
+]
+},
 {
 "id": "5MX0l5RUFJVVBhcjZKQ3Moc51505",
 "first": "2026-12-02T15:05:00+00:00",
@@ -939,40 +984,6 @@
 "올해보다",
 "처리",
 "총지출"
-]
-},
-{
-"id": "wNISX20261202_00038933471433",
-"first": "2026-12-02T14:33:48+00:00",
-"last": "2026-12-02T14:33:48+00:00",
-"updated": "2026-12-02T14:34:56.238770+00:00",
-"headline": "뉴욕증시 혼조 출발…젠슨 황 의회 증언 여파에 AI주 약세",
-"cat": "경제",
-"regions": [],
-"sources": [
-"뉴시스"
-],
-"updates": [
-{
-"title": "[속보]뉴욕증시 혼조 출발…젠슨 황 의회 증언 여파에 AI주 약세",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261202_0003893347",
-"time": "2026-12-02T14:33:48+00:00",
-"stage": "얼럿"
-}
-],
-"level": "URGENT",
-"latest": "뉴욕증시 혼조 출발…젠슨 황 의회 증언 여파에 AI주 약세",
-"tok": [
-"AI주",
-"뉴욕증시",
-"약세",
-"여파",
-"의회",
-"젠슨",
-"증언",
-"출발",
-"혼조"
 ]
 },
 {
@@ -4670,7 +4681,7 @@
 "terms": {
 "지진": {
 "n30": 2,
-"base": 0.2,
+"base": 0.3,
 "spike": false
 },
 "화재": {
@@ -4690,12 +4701,12 @@
 },
 "폭발": {
 "n30": 5,
-"base": 0.8,
+"base": 0.9,
 "spike": true
 },
 "붕괴": {
 "n30": 1,
-"base": 0.2,
+"base": 0.3,
 "spike": false
 },
 "대피": {
@@ -4715,7 +4726,7 @@
 },
 "지하철": {
 "n30": 7,
-"base": 0.7,
+"base": 0.9,
 "spike": true
 },
 "사고": {
@@ -4730,7 +4741,7 @@
 },
 "단수": {
 "n30": 0,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "통신 장애": {
@@ -4968,32 +4979,32 @@
 {
 "term": "폭발",
 "n30": 5,
-"base": 0.8,
+"base": 0.9,
 "spike": true,
-"since": "2026-12-02T15:11:24.480630+00:00"
+"since": "2026-12-02T15:13:42.022185+00:00"
 },
 {
 "term": "지하철",
 "n30": 7,
-"base": 0.7,
+"base": 0.9,
 "spike": true,
-"since": "2026-12-02T15:11:24.480630+00:00"
+"since": "2026-12-02T15:13:42.022185+00:00"
 }
 ],
 "baseline": {
-"지진": 0.32,
+"지진": 0.39,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.86,
-"붕괴": 0.28,
+"폭발": 0.87,
+"붕괴": 0.35,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.87,
-"사고": 2.26,
+"지하철": 0.98,
+"사고": 2.23,
 "실종": 0.05,
-"단수": 0.33,
+"단수": 0.3,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
@@ -5158,6 +5169,60 @@
 },
 "trends": [
 {
+"term": "서울지하철",
+"traffic": "200+",
+"time": "2026-12-02T14:10:00+00:00",
+"news": [
+{
+"title": "지하철역 물품보관함 이용해 배송 서비스…주중 건당 7천400원",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261201083200004"
+},
+{
+"title": "서울교통공사, 지하철 물품보관함 활용 당일 배송",
+"source": "서울경제",
+"link": "https://www.sedaily.com/article/20121529"
+}
+],
+"new": true
+},
+{
+"term": "박수홍",
+"traffic": "100+",
+"time": "2026-12-02T14:10:00+00:00",
+"news": [
+{
+"title": "박수홍, 친형 부부 상대 '98억 손배소' 1심 패소에 항소",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261202_0003892274"
+},
+{
+"title": "박수홍, 친형 부부 상대 '98억 소송' 끝까지 간다…1심 패소에 결국 항소",
+"source": "조선일보",
+"link": "https://www.chosun.com/entertainments/enter_general/2026/12/02/GEZWKNRSGEZWMNJWME2DIZDDMI/"
+}
+],
+"new": true
+},
+{
+"term": "선박",
+"traffic": "200+",
+"time": "2026-12-02T14:10:00+00:00",
+"news": [
+{
+"title": "인천항 선박 도착 예측 인공지능 활용 ‘오차 76% 감소’",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8727995"
+},
+{
+"title": "[현장속으로] 세계 1위 항만으로 한걸음 더…국내 첫 자동화항만 부산항 신항7부두 가보니",
+"source": "동아비즈니스리뷰",
+"link": "https://dbr.donga.com/kfocus/view/article_no/4051"
+}
+],
+"new": true
+},
+{
 "term": "삼성디스플레이",
 "traffic": "200+",
 "time": "2026-12-02T13:40:00+00:00",
@@ -5235,14 +5300,14 @@
 "time": "2026-12-02T12:40:00+00:00",
 "news": [
 {
-"title": "(단독)박윤영 KT 대표, 인적 쇄신…1년도 안돼 임원 퇴임 통보",
-"source": "뉴스토마토",
-"link": "https://www.newstomato.com/ReadNews.aspx?no=1322785"
+"title": "전국 식당 주문 태블릿에 ‘KT 저격’ 호소문… 티오더와 KT, 무슨 일이",
+"source": "조선일보",
+"link": "https://www.chosun.com/economy/tech_it/2026/11/26/H4M2FOZAQJGCDBEUGKZJZVFYSA/"
 },
 {
-"title": "[단독] KT 40년 넘게 유지해온 '상무보' 직급 폐지, 박윤영 임원 감축 넘어 인사체계 손질",
-"source": "비즈니스포스트",
-"link": "https://www.businesspost.co.kr/BP?command=article_view&num=453471"
+"title": "테이블오더에 KT 비판 기사…박윤영 대표 호소문 게재 : 기업·산업",
+"source": "재경일보",
+"link": "https://news.jkn.co.kr/post/1141112"
 }
 ],
 "new": true
@@ -5279,60 +5344,6 @@
 "title": "충남대-공주대 통합, 충남대 구성원 찬반 재투표서 가결",
 "source": "연합뉴스",
 "link": "https://www.yna.co.kr/view/AKR20261202178700063"
-}
-],
-"new": true
-},
-{
-"term": "fc 서울 대 멜버른 빅토리 순위",
-"traffic": "10000+",
-"time": "2026-12-02T12:00:00+00:00",
-"news": [
-{
-"title": "FC서울, 멜버른 FC와 2-2 무승부",
-"source": "뉴시스",
-"link": "https://mobile.newsis.com/photo/NISI20261202_0021553501"
-},
-{
-"title": "[포토] 역전골 서울 정현우, 해결사",
-"source": "조선일보",
-"link": "https://www.chosun.com/sports/sports_photo/2026/12/02/MNQTIM3EGA2WKZBSHFRTOMBUGI/"
-}
-],
-"new": true
-},
-{
-"term": "안젤리나 졸리",
-"traffic": "2000+",
-"time": "2026-12-02T11:30:00+00:00",
-"news": [
-{
-"title": "헐렁한 청바지 말고, 안젤리나 졸리처럼 우아하게 입고 싶어요",
-"source": "Vogue korea",
-"link": "https://www.vogue.co.kr/2026/12/02/%ED%97%90%EB%A0%81%ED%95%9C-%EC%B2%AD%EB%B0%94%EC%A7%80-%EB%A7%90%EA%B3%A0-%EC%95%88%EC%A0%A4%EB%A6%AC%EB%82%98-%EC%A1%B8%EB%A6%AC%EC%B2%98%EB%9F%BC-%EC%9A%B0%EC%95%84%ED%95%98%EA%B2%8C-%EC%9E%85/"
-},
-{
-"title": "Angelina Jolie gặp lại 2 chồng cũ",
-"source": "Vietnam.vn",
-"link": "https://www.vietnam.vn/ko/angelina-jolie-gap-lai-2-chong-cu"
-}
-],
-"new": true
-},
-{
-"term": "acl two",
-"traffic": "200+",
-"time": "2026-12-02T11:00:00+00:00",
-"news": [
-{
-"title": "Persib Bandung target sixth straight ACL 2 win at Viettel FC in Group E finale",
-"source": "懂球帝",
-"link": "https://m.dongqiudi.com/en/news/304092"
-},
-{
-"title": "AFC Champions League Two - Group E: The Cong - Viettel FC (VIE) 0-1 Persib Bandung (IDN)",
-"source": "The AFC",
-"link": "https://www.the-afc.com/en/club/afc_champions_league_two.html/news/group-e-the-cong-viettel-fc-vie-0-1-persib-bandung-idn"
 }
 ],
 "new": true
