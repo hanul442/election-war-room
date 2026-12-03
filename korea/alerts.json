@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-03T08:52:46.662244+00:00",
+"updated": "2026-12-03T08:55:01.671702+00:00",
 "errors": [],
 "events": [
 {
 "id": "quake20261203T0401",
 "first": "2026-12-03T04:01:48.513000+00:00",
 "last": "2026-12-03T04:01:48.513000+00:00",
-"updated": "2026-12-03T08:52:46.662244+00:00",
+"updated": "2026-12-03T08:55:01.671702+00:00",
 "headline": "규모 4.4 지진 · 0 km SSE of Honmachi, Japan",
 "latest": "규모 4.4 지진 · 0 km SSE of Honmachi, Japan",
 "cat": "재난",
@@ -3937,7 +3937,7 @@
 "terms": {
 "지진": {
 "n30": 2,
-"base": 1.3,
+"base": 1.2,
 "spike": false
 },
 "화재": {
@@ -3982,12 +3982,12 @@
 },
 "지하철": {
 "n30": 4,
-"base": 1.2,
+"base": 1.3,
 "spike": false
 },
 "사고": {
-"n30": 6,
-"base": 5.2,
+"n30": 4,
+"base": 5.3,
 "spike": false
 },
 "실종": {
@@ -4303,28 +4303,28 @@
 "n30": 6,
 "base": 0.4,
 "spike": true,
-"since": "2026-12-03T08:52:46.662244+00:00"
+"since": "2026-12-03T08:55:01.671702+00:00"
 },
 {
 "term": "속보",
 "n30": 12,
 "base": 0.7,
 "spike": true,
-"since": "2026-12-03T08:52:46.662244+00:00"
+"since": "2026-12-03T08:55:01.671702+00:00"
 }
 ],
 "baseline": {
-"지진": 1.23,
+"지진": 1.21,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.37,
+"폭발": 0.33,
 "붕괴": 1.04,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.71,
-"지하철": 1.31,
-"사고": 5.31,
+"속보": 0.74,
+"지하철": 1.38,
+"사고": 5.18,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4527,6 +4527,24 @@
 },
 "trends": [
 {
+"term": "lg tv 사업부 매각",
+"traffic": "2000+",
+"time": "2026-12-03T07:50:00+00:00",
+"news": [
+{
+"title": "[단독]LG전자 TV사업 재편 추진..中업체 LCD TV 외주 확대 검토",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/industry/2026/12/03/2026120313490312921"
+},
+{
+"title": "LG전자, 中 BOE와 TV사업 매각 협상설에 \"사실무근\"",
+"source": "FETV",
+"link": "https://www.fetv.co.kr/news/articleView.html?idxno=314759"
+}
+],
+"new": true
+},
+{
 "term": "항소",
 "traffic": "5000+",
 "time": "2026-12-03T07:30:00+00:00",
@@ -4550,14 +4568,32 @@
 "time": "2026-12-03T07:20:00+00:00",
 "news": [
 {
-"title": "울산 ‘트램’ 1호선 사업, 국비 일부 확보…시 “내년 공사 차질 없어”",
+"title": "‘조희대 탄핵 반대’ 김상욱 “민주, 정계은퇴 정도 책임질 각오로 신중해야”",
 "source": "한겨레",
-"link": "https://www.hani.co.kr/arti/area/yeongnam/1290403.html"
+"link": "https://www.hani.co.kr/arti/politics/politics_general/1290309.html"
 },
 {
-"title": "울산 내년 국가예산 사상 첫 3조 원 시대 열었다",
-"source": "국제신문",
-"link": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261203.99099001093"
+"title": "곽상언 “많은 사람들이 노무현 좋아한다며 정반대로···모욕하는 것”",
+"source": "주간경향",
+"link": "https://weekly.khan.co.kr/article/202611281305001"
+}
+],
+"new": true
+},
+{
+"term": "박용택",
+"traffic": "200+",
+"time": "2026-12-03T07:10:00+00:00",
+"news": [
+{
+"title": "‘존경 받는 선배’와 ‘아는 형님’의 차이 [김대호의 야구생각]",
+"source": "더팩트",
+"link": "https://news.tf.co.kr/read/column/2396270.htm"
+},
+{
+"title": "‘자선 행사’도 아닌 ‘예능 프로그램’에 골절 부상 선수까지 참가하다니…롯데팬 단단히 뿔났다",
+"source": "조선일보",
+"link": "https://www.chosun.com/sports/baseball/2026/11/30/GM4WKNBUGMYTQYTEMM2DCYZSGU/"
 }
 ],
 "new": true
@@ -4582,7 +4618,7 @@
 },
 {
 "term": "비트코인 시세",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-03T06:40:00+00:00",
 "news": [
 {
@@ -4612,24 +4648,6 @@
 "title": "베트남 첫번째 고속철 밑그림 한국이 짠다",
 "source": "매일경제",
 "link": "https://www.mk.co.kr/news/society/12224196"
-}
-],
-"new": true
-},
-{
-"term": "lg tv 매각",
-"traffic": "1000+",
-"time": "2026-12-03T06:30:00+00:00",
-"news": [
-{
-"title": "[단독]LG전자 TV사업 재편 추진..中업체 LCD TV 외주 확대 검토",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/industry/2026/12/03/2026120313490312921"
-},
-{
-"title": "LG전자, 中 BOE와 TV사업 매각 협상설에 \"사실무근\"",
-"source": "FETV",
-"link": "https://www.fetv.co.kr/news/articleView.html?idxno=314759"
 }
 ],
 "new": true
@@ -4675,24 +4693,6 @@
 "traffic": "200+",
 "time": "2026-12-03T06:20:00+00:00",
 "news": [],
-"new": true
-},
-{
-"term": "최형우",
-"traffic": "200+",
-"time": "2026-12-03T06:20:00+00:00",
-"news": [
-{
-"title": "'이럴수가' 12년 만에 우승했는데 왕조 꿈 물거품되나…'300억썰까지' 삼성, '구원 듀오' 지킬 수 있을까",
-"source": "조선일보",
-"link": "https://www.chosun.com/sports/baseball/2026/12/03/MJRWKNJQG5SDCMRUGU3TENZQGA/"
-},
-{
-"title": "\"자욱아… 태인아… 보고 있겠지?\" 박진만 감독의 절절한 외침, 구자욱 어떤 대답 남겼나",
-"source": "SPOTV NEWS",
-"link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023316"
-}
-],
 "new": true
 }
 ],
