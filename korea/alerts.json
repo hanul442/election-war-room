@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-03T16:51:53.462115+00:00",
+"updated": "2026-12-03T16:54:10.863572+00:00",
 "errors": [],
 "events": [
 {
@@ -2946,14 +2946,14 @@
 "spike": false
 },
 "정전": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 0,
@@ -2971,17 +2971,17 @@
 "spike": false
 },
 "속보": {
-"n30": 6,
+"n30": 5,
 "base": 0.1,
 "spike": true
 },
 "지하철": {
 "n30": 2,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "사고": {
-"n30": 3,
+"n30": 2,
 "base": 2.9,
 "spike": false
 },
@@ -2992,7 +2992,7 @@
 },
 "단수": {
 "n30": 0,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "통신 장애": {
@@ -3160,16 +3160,6 @@
 "url": "https://www.youtube.com/watch?v=n5uEosio2aA"
 },
 {
-"text": "바닐라집은 리프튼집이 젤 좋은듯 낚시도 할 수 있고 집에서 바로 도시 밖으로 나갈 수도 이꼬 예쁘고\n그치만 내 아들은 상남자라서 화이트런이나 윈드헬름에 집 사고 가구 하나도 구매 안 한 흉가에서 살아야됨",
-"handle": "jazasleepmon.bsky.social",
-"name": "어서쟈자",
-"time": "2026-12-03T16:22:42.745Z",
-"likes": 1,
-"reposts": 0,
-"url": "https://bsky.app/profile/jazasleepmon.bsky.social/post/3n3ropnbvtc2p",
-"term": "사고"
-},
-{
 "platform": "YouTube",
 "text": "왜 이제 샀을까! 후기 폭발 어린이 멀티비타민 젤리 꿀조합: 100g·로로벨·와와치약 총정리",
 "handle": "UCYRw9a8m5hF9MdflfoFnmrw",
@@ -3217,18 +3207,11 @@
 ],
 "spikes": [
 {
-"term": "폭발",
+"term": "속보",
 "n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-03T16:51:53.462115+00:00"
-},
-{
-"term": "속보",
-"n30": 6,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-03T16:51:53.462115+00:00"
+"since": "2026-12-03T16:54:10.863572+00:00"
 }
 ],
 "baseline": {
@@ -3241,10 +3224,10 @@
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.24,
-"사고": 2.87,
+"지하철": 0.32,
+"사고": 2.78,
 "실종": 0.05,
-"단수": 0.33,
+"단수": 0.3,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
@@ -3508,6 +3491,24 @@
 "new": true
 },
 {
+"term": "양자내성암호",
+"traffic": "100+",
+"time": "2026-12-03T12:50:00+00:00",
+"news": [
+{
+"title": "미국 NSA “양자내성암호 전환 서둘러야”... 국가안보시스템 운영자·납품업체에 권고",
+"source": "보안뉴스",
+"link": "https://www.boannews.com/news/articleView.html?idxno=147740"
+},
+{
+"title": "양자컴퓨팅주 동반 랠리…美 정부 사이버 보안 위험 경고",
+"source": "마켓인",
+"link": "https://marketin.edaily.co.kr/News/ReadE?newsId=01105366645675240"
+}
+],
+"new": true
+},
+{
 "term": "금융 포용",
 "traffic": "500+",
 "time": "2026-12-03T12:20:00+00:00",
@@ -3531,14 +3532,14 @@
 "time": "2026-12-03T12:10:00+00:00",
 "news": [
 {
-"title": "구미 금오산에 ‘하늘다리’ 열렸다",
-"source": "월간산",
-"link": "http://san.chosun.com/news/articleView.html?idxno=26367"
-},
-{
 "title": "구미 형곡전망대, 입장료·주차비 0원… 18억 원 들여 조성한 금오산 하늘다리까지 개통",
 "source": "여행레저신문",
 "link": "https://thetravelnews.co.kr/2026/11/gumi-hyeonggok-observatory-geumosan-sky-bridge/"
+},
+{
+"title": "구미 금오산 하늘다리 개통…18억 원 들여 끊어진 등산로 잇다",
+"source": "여행레저신문",
+"link": "https://thetravelnews.co.kr/2026/11/gumi-geumosan-skybridge-walking-trail/"
 }
 ],
 "new": true
@@ -3549,35 +3550,17 @@
 "time": "2026-12-03T12:10:00+00:00",
 "news": [
 {
-"title": "[무잇슈] \"올해 뚫릴 예정이였지만\"···상무지구-첨단산단 도로 2년 연장",
+"title": "상무지구~첨단산단 도로사업 기간 2년 연장···2028년 말까지",
 "source": "무등일보",
-"link": "https://m.mdilbo.com/detail/761123"
+"link": "https://mdilbo.com/detail/761099"
 },
 {
-"title": "오늘의 포토〉 상무~첨단 도로 개설사업 2년 연장",
-"source": "진일보 | 전남일보",
-"link": "https://www.jnilbo.com/news/articleView.html?idxno=90000089771"
+"title": "쓰레기에 발목 잡힌 상무~첨단 도로… 1공구 준공 22개월 지연",
+"source": "한국신용신문",
+"link": "https://www.creditnews.kr/news/articleView.html?idxno=33262"
 }
 ],
 "new": true
-},
-{
-"term": "홍신애",
-"traffic": "2000+",
-"time": "2026-12-03T12:10:00+00:00",
-"news": [
-{
-"title": "요리연구가 홍신애, 암 투병 근황…\"난 자랑스러운 생존자\"",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/entertainment/2026/12/03/2026120309213490513"
-},
-{
-"title": "’수요미식회’ 홍신애, 암 투병 근황…“나는 자랑스러운 암 생존자“",
-"source": "연합뉴스TV",
-"link": "https://www.yonhapnewstv.co.kr/news/AKR20261203100426My6"
-}
-],
-"new": false
 },
 {
 "term": "병역",
