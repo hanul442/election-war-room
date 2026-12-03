@@ -1,7 +1,64 @@
 {
-"updated": "2026-12-03T23:46:13.055336+00:00",
+"updated": "2026-12-03T23:48:26.961038+00:00",
 "errors": [],
 "events": [
+{
+"id": "yNklJWmlHUXFnVkxCem13oc52152",
+"first": "2026-12-03T21:52:28+00:00",
+"last": "2026-12-03T23:37:02+00:00",
+"updated": "2026-12-03T23:48:26.961038+00:00",
+"headline": "‘AI 보안’ 공포에 희비 엇갈린 기술주…다우 8거래일 만에 하락",
+"cat": "기타",
+"regions": [],
+"sources": [
+"SBS",
+"문화일보",
+"조선일보"
+],
+"updates": [
+{
+"title": "AI 보안 공포에…비트코인 2년 만에 최저치",
+"source": "SBS",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877064&plink=RSSLINK&cooper=RSSREADER",
+"time": "2026-12-03T21:29:27+00:00",
+"stage": "후속"
+},
+{
+"title": "[속보]‘AI 보안’ 공포에 희비 엇갈린 기술주…다우 8거래일 만에 하락",
+"source": "문화일보",
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43aXhfaVRWa3EtVFlQa2kwYU91MXRYVHV5cHVJeDBIcHNneUZaQTZ2a255aHJfaXNIYkpoQ3lTN3gyNklJWmlHUXFnVkxCem13?oc=5",
+"time": "2026-12-03T21:52:28+00:00",
+"stage": "얼럿"
+},
+{
+"title": "AI 보안 위험 경고에… 비트코인, 5만2000달러대로 ‘뚝’",
+"source": "조선일보",
+"link": "https://www.chosun.com/economy/stock-finance/2026/12/04/HA2WIZJTGQYTOOJYMUYWGNLDGY/",
+"time": "2026-12-03T23:37:02+00:00",
+"stage": "후속"
+}
+],
+"level": "URGENT",
+"latest": "AI 보안 위험 경고에… 비트코인, 5만2000달러대로 ‘뚝’",
+"tok": [
+"2년",
+"5만2000달러대",
+"8거래일",
+"AI",
+"경고",
+"공포",
+"기술주",
+"다우",
+"만에",
+"보안",
+"비트코인",
+"엇갈린",
+"위험",
+"최저치",
+"하락",
+"희비"
+]
+},
 {
 "id": "wNISX20261204_00038953892334",
 "first": "2026-12-03T23:34:59+00:00",
@@ -646,52 +703,6 @@
 "은행위원회",
 "이사회",
 "제안"
-]
-},
-{
-"id": "yNklJWmlHUXFnVkxCem13oc52152",
-"first": "2026-12-03T21:52:28+00:00",
-"last": "2026-12-03T21:52:28+00:00",
-"updated": "2026-12-03T21:56:38.817431+00:00",
-"headline": "‘AI 보안’ 공포에 희비 엇갈린 기술주…다우 8거래일 만에 하락",
-"cat": "기타",
-"regions": [],
-"sources": [
-"SBS",
-"문화일보"
-],
-"updates": [
-{
-"title": "AI 보안 공포에…비트코인 2년 만에 최저치",
-"source": "SBS",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877064&plink=RSSLINK&cooper=RSSREADER",
-"time": "2026-12-03T21:29:27+00:00",
-"stage": "후속"
-},
-{
-"title": "[속보]‘AI 보안’ 공포에 희비 엇갈린 기술주…다우 8거래일 만에 하락",
-"source": "문화일보",
-"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43aXhfaVRWa3EtVFlQa2kwYU91MXRYVHV5cHVJeDBIcHNneUZaQTZ2a255aHJfaXNIYkpoQ3lTN3gyNklJWmlHUXFnVkxCem13?oc=5",
-"time": "2026-12-03T21:52:28+00:00",
-"stage": "얼럿"
-}
-],
-"level": "URGENT",
-"latest": "‘AI 보안’ 공포에 희비 엇갈린 기술주…다우 8거래일 만에 하락",
-"tok": [
-"2년",
-"8거래일",
-"AI",
-"공포",
-"기술주",
-"다우",
-"만에",
-"보안",
-"비트코인",
-"엇갈린",
-"최저치",
-"하락",
-"희비"
 ]
 },
 {
@@ -1636,17 +1647,17 @@
 },
 "미사일": {
 "n30": 1,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "속보": {
-"n30": 6,
+"n30": 5,
 "base": 0.1,
 "spike": true
 },
 "지하철": {
-"n30": 2,
-"base": 0.3,
+"n30": 1,
+"base": 0.2,
 "spike": false
 },
 "사고": {
@@ -1865,10 +1876,10 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 6,
+"n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-03T23:46:13.055336+00:00"
+"since": "2026-12-03T23:48:26.961038+00:00"
 }
 ],
 "baseline": {
@@ -1879,12 +1890,12 @@
 "폭발": 0.05,
 "붕괴": 0.05,
 "대피": 0.05,
-"미사일": 0.5,
+"미사일": 0.45,
 "속보": 0.05,
-"지하철": 0.24,
-"사고": 0.17,
+"지하철": 0.22,
+"사고": 0.15,
 "실종": 0.05,
-"단수": 0.2,
+"단수": 0.18,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
@@ -2248,9 +2259,9 @@
 "link": "https://www.greened.kr/news/articleView.html?idxno=356407"
 },
 {
-"title": "미국인에 불고기피자 파는 백종원…LA 푸드트럭 출격",
-"source": "한국경제",
-"link": "https://www.hankyung.com/article/202612048731g"
+"title": "백종원, LA서 직접 피자 굽는다…'빽보이피자' 푸드트럭 티저 공개",
+"source": "뉴스1",
+"link": "https://www.news1.kr/industry/distribution/6375773"
 }
 ],
 "new": true
