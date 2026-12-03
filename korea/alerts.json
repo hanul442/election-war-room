@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-03T23:32:49.650212+00:00",
+"updated": "2026-12-03T23:35:03.445449+00:00",
 "errors": [],
 "events": [
 {
@@ -1581,7 +1581,7 @@
 "spike": false
 },
 "붕괴": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -1834,7 +1834,7 @@
 "n30": 8,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-03T23:32:49.650212+00:00"
+"since": "2026-12-03T23:35:03.445449+00:00"
 }
 ],
 "baseline": {
@@ -1845,12 +1845,12 @@
 "폭발": 0.05,
 "붕괴": 0.05,
 "대피": 0.05,
-"미사일": 0.71,
+"미사일": 0.74,
 "속보": 0.05,
-"지하철": 0.45,
-"사고": 0.32,
+"지하철": 0.41,
+"사고": 0.29,
 "실종": 0.05,
-"단수": 0.37,
+"단수": 0.33,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
@@ -2042,6 +2042,60 @@
 },
 "trends": [
 {
+"term": "군수산업",
+"traffic": "500+",
+"time": "2026-12-03T22:30:00+00:00",
+"news": [
+{
+"title": "[특징주] 방산주, 연말 수주확대 기대감에 강세(종합)",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261203090751008"
+},
+{
+"title": "[단독]유용원 “K-방산 수출액 11월말 기준 작년 대비 절반”…2030년 200억불 목표 달성 불투명",
+"source": "문화일보",
+"link": "https://www.munhwa.com/article/11635801"
+}
+],
+"new": true
+},
+{
+"term": "대우건설",
+"traffic": "200+",
+"time": "2026-12-03T22:30:00+00:00",
+"news": [
+{
+"title": "\"경험에 기술 전문인력까지\"… 대우건설의 '30년' 원전 저력",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/estate/2026/12/03/2026120314260646012"
+},
+{
+"title": "대우건설, 체코 원전 협약 종료에도…국내외 원전 사업 확대 추진",
+"source": "아주경제",
+"link": "https://www.ajunews.com/view/20261203174048045"
+}
+],
+"new": true
+},
+{
+"term": "엘리뇨",
+"traffic": "100+",
+"time": "2026-12-03T22:30:00+00:00",
+"news": [
+{
+"title": "1950년대 이후 '가장 강한' 엘니뇨, 내년 봄까지 영향 [지금은 기후위기]",
+"source": "아이뉴스24",
+"link": "http://www.inews24.com/view/2033412"
+},
+{
+"title": "[포토오늘] 12월의 해운대... 슈퍼 엘니뇨가 만든 풍경",
+"source": "YTN",
+"link": "https://www.ytn.co.kr/_ln/0108_202612040654039398"
+}
+],
+"new": true
+},
+{
 "term": "취소소송",
 "traffic": "2000+",
 "time": "2026-12-03T22:20:00+00:00",
@@ -2055,24 +2109,6 @@
 "title": "법원, 정유미 검사장 '강등 인사' 2심도 취소 판결",
 "source": "MBC 뉴스",
 "link": "https://imnews.imbc.com/news/2026/society/article/6870724_36918.html"
-}
-],
-"new": true
-},
-{
-"term": "날씨누리",
-"traffic": "200+",
-"time": "2026-12-03T22:20:00+00:00",
-"news": [
-{
-"title": "[오늘 날씨] 출근길 '쌀쌀' 두툼한 외투 챙기세요…일교차 15도",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/society/2026/12/04/2026120317151066773"
-},
-{
-"title": "[날씨] 아침 기온 '뚝', 한낮엔 포근...주말부터 전국 많은 비",
-"source": "YTN",
-"link": "https://www.ytn.co.kr/_ln/0108_202612040652195369"
 }
 ],
 "new": true
@@ -2114,6 +2150,24 @@
 "new": true
 },
 {
+"term": "상급종합병원",
+"traffic": "500+",
+"time": "2026-12-03T22:00:00+00:00",
+"news": [
+{
+"title": "의료질평가 13년 만에 전면 개편…상종은 중증, 종병은 지역거점으로",
+"source": "후생신보",
+"link": "http://www.whosaeng.com/175902"
+},
+{
+"title": "2028년 달라지는 병원, 노년의 진료는?",
+"source": "이투데이",
+"link": "https://bravo.etoday.co.kr/view/atc_view/20658"
+}
+],
+"new": true
+},
+{
 "term": "이민",
 "traffic": "200+",
 "time": "2026-12-03T22:00:00+00:00",
@@ -2132,37 +2186,19 @@
 "new": true
 },
 {
-"term": "상급종합병원",
-"traffic": "200+",
-"time": "2026-12-03T22:00:00+00:00",
-"news": [
-{
-"title": "의료질평가 13년 만에 전면 개편…상종은 중증, 종병은 지역거점으로",
-"source": "후생신보",
-"link": "http://www.whosaeng.com/175902"
-},
-{
-"title": "2028년 달라지는 병원, 노년의 진료는?",
-"source": "이투데이",
-"link": "https://bravo.etoday.co.kr/view/atc_view/20658"
-}
-],
-"new": true
-},
-{
 "term": "백종원",
 "traffic": "100+",
 "time": "2026-12-03T22:00:00+00:00",
 "news": [
 {
-"title": "네티즌 수백명 고소… 강공 택한 백종원의 ‘더본’[소소한 복도통신]",
-"source": "문화일보",
-"link": "https://www.munhwa.com/article/11635939"
+"title": "피자 배달하던 백종원, 이번엔 미국서 피자 굽는다…현지 검증 거쳐 국내 출시",
+"source": "녹색경제신문",
+"link": "https://www.greened.kr/news/articleView.html?idxno=356407"
 },
 {
-"title": "백종원 죽을 죄? 옛 방송까지 끌어와 조롱→커뮤니티 놀이 된 ‘백종원 까기’ [Oh!쎈 이슈]",
-"source": "조선일보",
-"link": "https://www.chosun.com/entertainments/broadcast/2026/12/03/MVTGCMTCMUZGCNZXGFRGKYZWGQ/"
+"title": "미국인에 불고기피자 파는 백종원…LA 푸드트럭 출격",
+"source": "한국경제",
+"link": "https://www.hankyung.com/article/202612048731g"
 }
 ],
 "new": true
@@ -2180,43 +2216,7 @@
 {
 "title": "젠슨 황 청문회에 뉴욕 증시·엔비디아 주가 '요동'",
 "source": "YTN",
-"link": "https://www.ytn.co.kr/_ln/0104_202612040759090136"
-}
-],
-"new": true
-},
-{
-"term": "보안 취약점",
-"traffic": "200+",
-"time": "2026-12-03T21:50:00+00:00",
-"news": [
-{
-"title": "오픈SSL 취약점 11건 공개, 최신 버전 업데이트 서둘러야",
-"source": "지디넷코리아",
-"link": "https://zdnet.co.kr/view/?no=20261203113538"
-},
-{
-"title": "AI발 보안 위협 현실화…AWS CISO \"AI 시스템 공격 800%↑\"",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261204003600017"
-}
-],
-"new": true
-},
-{
-"term": "sk바이오팜",
-"traffic": "100+",
-"time": "2026-12-03T21:50:00+00:00",
-"news": [
-{
-"title": "SK바이오팜, 뇌전증 신약 후보물질 독점권 확보…계약 마무리",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261203181900017"
-},
-{
-"title": "SK바이오팜, 오파칼림 도입 마무리…선급금 3억5000만달러 지급",
-"source": "뉴스핌",
-"link": "https://www.newspim.com/news/view/20261203001295"
+"link": "https://www.ytn.co.kr/_ln/0104_202612040553538114"
 }
 ],
 "new": true
