@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-03T12:15:04.843824+00:00",
+"updated": "2026-12-03T12:17:19.991877+00:00",
 "errors": [],
 "events": [
 {
@@ -4168,7 +4168,7 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -4188,7 +4188,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 1,
+"n30": 0,
 "base": 0.8,
 "spike": false
 },
@@ -4208,9 +4208,9 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 2,
 "base": 0.6,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 0,
@@ -4223,7 +4223,7 @@
 "spike": false
 },
 "실종": {
-"n30": 1,
+"n30": 0,
 "base": 1.1,
 "spike": false
 },
@@ -4250,6 +4250,16 @@
 },
 "posts": [
 {
+"text": "그리고 전설의 숟가락 변신씬이랑 유튜브에서 섬네일 어그로 장난 아니었던 그 에피소드가 스카이돈 에피였구나....\n그... 근데 저렇게 평화롭게 다같이 다도를 하면서 끝내도 되는거임??? 괴수가 수소 주입 당하고 터져 죽었어요??? (동공지진",
+"handle": "veritta51.bsky.social",
+"name": "Veritta51",
+"time": "2026-12-03T12:16:49.942Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/veritta51.bsky.social/post/3n3raxyomsk2p",
+"term": "지진"
+},
+{
 "text": "이야기는 아무것도 아닌 것 같지만 어떤 때는 그 서사가 전부인 것 같은 때도 있다. 요즘 어쩌다가 각기 다른 분야의 현업에 있는 분들과 만나서 이야기하다가, 그 사람들이 찾고 있던 고민의 돌파구가 실은 SF 서사였다는 사실을 깨닫는 현장을 반복적으로 목격하고 있다... 그러면서 이 나라는 SF가 지금 정도로 발전해 있어서 참 다행일 것 같다는 생각이 들었다. 그러니까 그런 구체적인 고민의 돌",
 "handle": "baemh.bsky.social",
 "name": "레드벨트",
@@ -4273,7 +4283,7 @@
 "handle": "jejuorange.bsky.social",
 "name": "[랜선효도] 제주감귤🍊",
 "time": "2026-12-03T11:49:18.244Z",
-"likes": 0,
+"likes": 1,
 "reposts": 0,
 "url": "https://bsky.app/profile/jejuorange.bsky.social/post/3n3r7gqio5s2c",
 "term": "사고"
@@ -4296,16 +4306,6 @@
 "time": "2026-12-03T11:48:37Z",
 "term": "속보",
 "url": "https://www.youtube.com/watch?v=pU66bxYj-Gs"
-},
-{
-"text": "륌첸규가 개깃털을제치고 인정한 튜슈조장감  승현옵  대체어디간거예요?  2023을 마지막으로 3년째실종중",
-"handle": "heartmindandsoul.bsky.social",
-"name": "똘기청정기",
-"time": "2026-12-03T11:46:57.246Z",
-"likes": 1,
-"reposts": 1,
-"url": "https://bsky.app/profile/heartmindandsoul.bsky.social/post/3n3r7ckzr7k2w",
-"term": "실종"
 },
 {
 "platform": "YouTube",
@@ -4461,32 +4461,24 @@
 "url": "https://www.youtube.com/watch?v=hwAwbirDtHU"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 0.6,
-"spike": true,
-"since": "2026-12-03T12:15:04.843824+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.05,
+"지진": 0.15,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.77,
-"붕괴": 0.1,
+"폭발": 0.69,
+"붕괴": 0.09,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.57,
+"속보": 0.51,
 "지하철": 0.05,
-"사고": 3.37,
-"실종": 1.12,
+"사고": 3.33,
+"실종": 1.01,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
-"산불": 0.18
+"산불": 0.16
 },
 "errors": [],
 "ytPosts": [
@@ -4671,14 +4663,14 @@
 "time": "2026-12-03T10:50:00+00:00",
 "news": [
 {
-"title": "'국민주권의 날' 첫 기념식‥시민들이 지켜낸 민주주의",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6870768_37004.html"
-},
-{
 "title": "2년 전 ‘무장한 군경’ 막으려 모여든 그곳…국힘만 빠졌다",
 "source": "JTBC",
 "link": "https://news.jtbc.co.kr/article/NB12331258"
+},
+{
+"title": "'국민주권의 날' 첫 기념식‥시민들이 지켜낸 민주주의",
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6870768_37004.html"
 }
 ],
 "new": true
@@ -4721,7 +4713,7 @@
 },
 {
 "term": "고양 소노 대 서울 sk",
-"traffic": "500+",
+"traffic": "1000+",
 "time": "2026-12-03T10:00:00+00:00",
 "news": [
 {
@@ -4757,7 +4749,7 @@
 },
 {
 "term": "agf",
-"traffic": "500+",
+"traffic": "1000+",
 "time": "2026-12-03T10:00:00+00:00",
 "news": [
 {
