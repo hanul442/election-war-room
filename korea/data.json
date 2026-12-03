@@ -1,6 +1,8 @@
 {
-"updated": "2026-12-03T10:29:15.941552+00:00",
-"errors": [],
+"updated": "2026-12-03T10:31:31.092721+00:00",
+"errors": [
+"구글뉴스: HTTPError"
+],
 "news": [
 {
 "title": "해광호 선체 수색했지만 실종자는 없었다···선체서 화재 흔적",
@@ -633,16 +635,6 @@
 "충북"
 ],
 "cat": "기타",
-"breaking": false,
-"warn": null
-},
-{
-"title": "“동료들, 위험 느껴 송곳 치웠다고”…세종 중학교 피습 유족 증언",
-"source": "한겨레",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiV1piZlB3QWdZSkZzeGoyM0cybUxqcGkwZnFYMVlMTFZ6by1VeVJrZXVLazVKWUdWQzd0WGFGbjJPQnZpZTdBLW5oWWg3eW9LbFA3SkxUak1OYnJCV3BhMEpLNHFaMi1B?oc=5",
-"time": "2026-12-03T09:55:00+00:00",
-"regions": [],
-"cat": "사회",
 "breaking": false,
 "warn": null
 },
@@ -1289,16 +1281,6 @@
 "regions": [],
 "cat": "기타",
 "breaking": false,
-"warn": null
-},
-{
-"title": "[속보]李대통령 \"다시는 12·3 내란 꿈꿀 수 없도록 …대한민국을 영원한 '빛의 나라'로\"",
-"source": "KBC광주방송",
-"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xOVlmWm1MZGVGdTNLa3dnWWotZkE5NEh4YWRIa0s5NFYxanE3cENFZDZxLVJNWjhndjlUaE1TU2xJYlZBU19JUnl4MUloSF9zOC1lTDVlSjdWakUxMkNtRg?oc=5",
-"time": "2026-12-03T09:30:05+00:00",
-"regions": [],
-"cat": "정치",
-"breaking": true,
 "warn": null
 },
 {
@@ -2280,11 +2262,34 @@
 "cat": "기타",
 "breaking": false,
 "warn": null
+},
+{
+"title": "경남·부산은행 흡수합병 시도에 '부글부글'…\"불매운동\"",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261203_0003895057",
+"time": "2026-12-03T09:05:36+00:00",
+"regions": [
+"부산",
+"경남"
+],
+"cat": "경제",
+"breaking": false,
+"warn": null
+},
+{
+"title": "최태원 SK 회장, 66번째 생일 맞아…꾸준히 축하화환 보내는 재계인맥 '눈길'",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261202_0003892885",
+"time": "2026-12-03T09:05:06+00:00",
+"regions": [],
+"cat": "경제",
+"breaking": false,
+"warn": null
 }
 ],
 "regionCounts": {
 "서울": 4,
-"부산": 2,
+"부산": 3,
 "대구": 0,
 "인천": 1,
 "광주": 2,
@@ -2298,7 +2303,7 @@
 "전북": 3,
 "전남": 6,
 "경북": 3,
-"경남": 4,
+"경남": 5,
 "제주": 2
 },
 "alerts": [
@@ -2396,11 +2401,11 @@
 ],
 "weather": {
 "서울": {
-"temp": 6.2,
-"feels": 3.2,
+"temp": 6.0,
+"feels": 3.0,
 "hum": 67,
 "rain": 0.0,
-"wind": 6.4,
+"wind": 6.1,
 "code": 0,
 "sky": "맑음",
 "max": 10.8,
@@ -2412,8 +2417,8 @@
 "pm25g": "보통"
 },
 "부산": {
-"temp": 12.5,
-"feels": 11.1,
+"temp": 12.2,
+"feels": 10.7,
 "hum": 78,
 "rain": 0.0,
 "wind": 7.5,
@@ -2428,11 +2433,11 @@
 "pm25g": "보통"
 },
 "대구": {
-"temp": 9.9,
-"feels": 7.8,
+"temp": 9.6,
+"feels": 7.5,
 "hum": 76,
 "rain": 0.0,
-"wind": 7.1,
+"wind": 6.6,
 "code": 0,
 "sky": "맑음",
 "max": 16.8,
@@ -2444,8 +2449,8 @@
 "pm25g": "나쁨"
 },
 "인천": {
-"temp": 6.0,
-"feels": 1.8,
+"temp": 5.8,
+"feels": 1.5,
 "hum": 70,
 "rain": 0.0,
 "wind": 15.5,
@@ -2460,9 +2465,9 @@
 "pm25g": "보통"
 },
 "광주": {
-"temp": 8.3,
-"feels": 6.2,
-"hum": 82,
+"temp": 8.0,
+"feels": 6.0,
+"hum": 84,
 "rain": 0.0,
 "wind": 6.3,
 "code": 0,
@@ -2477,10 +2482,10 @@
 },
 "대전": {
 "temp": 5.6,
-"feels": 3.0,
-"hum": 83,
+"feels": 3.1,
+"hum": 82,
 "rain": 0.0,
-"wind": 6.4,
+"wind": 5.4,
 "code": 0,
 "sky": "맑음",
 "max": 13.4,
@@ -2492,11 +2497,11 @@
 "pm25g": "나쁨"
 },
 "울산": {
-"temp": 11.1,
-"feels": 9.2,
+"temp": 10.8,
+"feels": 8.9,
 "hum": 80,
 "rain": 0.0,
-"wind": 8.6,
+"wind": 8.9,
 "code": 0,
 "sky": "맑음",
 "max": 19.5,
@@ -2508,11 +2513,11 @@
 "pm25g": "보통"
 },
 "세종": {
-"temp": 6.4,
-"feels": 3.5,
-"hum": 83,
+"temp": 6.2,
+"feels": 3.4,
+"hum": 84,
 "rain": 0.0,
-"wind": 9.6,
+"wind": 8.7,
 "code": 0,
 "sky": "맑음",
 "max": 12.3,
@@ -2524,9 +2529,9 @@
 "pm25g": "나쁨"
 },
 "경기": {
-"temp": 3.7,
-"feels": 0.5,
-"hum": 85,
+"temp": 3.4,
+"feels": 0.2,
+"hum": 86,
 "rain": 0.0,
 "wind": 9.2,
 "code": 0,
@@ -2540,11 +2545,11 @@
 "pm25g": "나쁨"
 },
 "강원": {
-"temp": 6.1,
-"feels": 3.7,
-"hum": 64,
+"temp": 5.7,
+"feels": 3.2,
+"hum": 66,
 "rain": 0.0,
-"wind": 1.3,
+"wind": 1.8,
 "code": 0,
 "sky": "맑음",
 "max": 13.2,
@@ -2557,10 +2562,10 @@
 },
 "충북": {
 "temp": 6.1,
-"feels": 4.1,
-"hum": 83,
+"feels": 4.2,
+"hum": 81,
 "rain": 0.0,
-"wind": 3.0,
+"wind": 2.3,
 "code": 0,
 "sky": "맑음",
 "max": 12.8,
@@ -2572,11 +2577,11 @@
 "pm25g": "나쁨"
 },
 "충남": {
-"temp": 5.0,
-"feels": 2.4,
+"temp": 4.8,
+"feels": 2.1,
 "hum": 87,
 "rain": 0.0,
-"wind": 7.2,
+"wind": 7.4,
 "code": 0,
 "sky": "맑음",
 "max": 11.5,
@@ -2588,11 +2593,11 @@
 "pm25g": "보통"
 },
 "전북": {
-"temp": 7.3,
-"feels": 5.1,
-"hum": 85,
+"temp": 6.9,
+"feels": 4.8,
+"hum": 87,
 "rain": 0.0,
-"wind": 6.7,
+"wind": 6.1,
 "code": 0,
 "sky": "맑음",
 "max": 14.6,
@@ -2605,10 +2610,10 @@
 },
 "전남": {
 "temp": 10.4,
-"feels": 6.6,
-"hum": 79,
+"feels": 6.5,
+"hum": 80,
 "rain": 0.0,
-"wind": 21.2,
+"wind": 21.1,
 "code": 0,
 "sky": "맑음",
 "max": 14.6,
@@ -2620,11 +2625,11 @@
 "pm25g": "나쁨"
 },
 "경북": {
-"temp": 6.7,
-"feels": 4.2,
+"temp": 6.4,
+"feels": 3.8,
 "hum": 83,
 "rain": 0.0,
-"wind": 7.7,
+"wind": 7.6,
 "code": 0,
 "sky": "맑음",
 "max": 13.7,
@@ -2636,11 +2641,11 @@
 "pm25g": "나쁨"
 },
 "경남": {
-"temp": 10.4,
-"feels": 8.4,
-"hum": 82,
+"temp": 10.0,
+"feels": 8.1,
+"hum": 83,
 "rain": 0.0,
-"wind": 9.0,
+"wind": 8.7,
 "code": 0,
 "sky": "맑음",
 "max": 19.1,
@@ -2652,11 +2657,11 @@
 "pm25g": "보통"
 },
 "제주": {
-"temp": 12.7,
-"feels": 10.7,
+"temp": 12.6,
+"feels": 10.5,
 "hum": 80,
 "rain": 0.0,
-"wind": 12.6,
+"wind": 12.8,
 "code": 1,
 "sky": "대체로 맑음",
 "max": 18.3,
