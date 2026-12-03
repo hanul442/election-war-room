@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-03T09:57:56.003435+00:00",
+"updated": "2026-12-03T10:00:10.475050+00:00",
 "errors": [],
 "events": [
 {
 "id": "quake20261203T0401",
 "first": "2026-12-03T04:01:48.513000+00:00",
 "last": "2026-12-03T04:01:48.513000+00:00",
-"updated": "2026-12-03T09:57:56.003435+00:00",
+"updated": "2026-12-03T10:00:10.475050+00:00",
 "headline": "규모 4.4 지진 · 0 km SSE of Honmachi, Japan",
 "latest": "규모 4.4 지진 · 0 km SSE of Honmachi, Japan",
 "cat": "재난",
@@ -3794,9 +3794,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 4,
 "base": 0.7,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 0,
@@ -3810,17 +3810,17 @@
 },
 "미사일": {
 "n30": 0,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "속보": {
-"n30": 8,
-"base": 0.6,
+"n30": 7,
+"base": 0.7,
 "spike": true
 },
 "지하철": {
-"n30": 3,
-"base": 2.6,
+"n30": 2,
+"base": 2.4,
 "spike": false
 },
 "사고": {
@@ -3908,7 +3908,7 @@
 "name": "복설 뉴스",
 "time": "2026-12-03T09:37:45.845Z",
 "likes": 0,
-"reposts": 2,
+"reposts": 5,
 "url": "https://bsky.app/profile/boknews.bsky.social/post/3n3qy3ixeyc2w",
 "term": "속보"
 },
@@ -3994,16 +3994,6 @@
 "url": "https://www.youtube.com/watch?v=qRGqKWwcxio"
 },
 {
-"text": "밖은 서늘한데 지하철은 쪄죽겟음",
-"handle": "moonwithwaves.bsky.social",
-"name": "하현",
-"time": "2026-12-03T09:29:22.341Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/moonwithwaves.bsky.social/post/3n3qxmkajuc2g",
-"term": "지하철"
-},
-{
 "platform": "YouTube",
 "text": "고양이들의 크리스마스 캐럴🎄🐱 귀여움 폭발! ❤️#크리스마스 #고양이쇼츠 #산타고양이 #ChristmasCats  #ChristmasSong #CatShorts #FunnyCats",
 "handle": "UCTbWDZKz5KnU97dytsPmBog",
@@ -4024,31 +4014,24 @@
 ],
 "spikes": [
 {
-"term": "폭발",
-"n30": 5,
+"term": "속보",
+"n30": 7,
 "base": 0.7,
 "spike": true,
-"since": "2026-12-03T09:57:56.003435+00:00"
-},
-{
-"term": "속보",
-"n30": 8,
-"base": 0.6,
-"spike": true,
-"since": "2026-12-03T09:57:56.003435+00:00"
+"since": "2026-12-03T10:00:10.475050+00:00"
 }
 ],
 "baseline": {
-"지진": 0.07,
+"지진": 0.06,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.7,
-"붕괴": 0.11,
+"폭발": 0.73,
+"붕괴": 0.1,
 "대피": 0.05,
-"미사일": 0.62,
-"속보": 0.66,
-"지하철": 2.43,
+"미사일": 0.56,
+"속보": 0.69,
+"지하철": 2.19,
 "사고": 0.97,
 "실종": 0.05,
 "단수": 0.05,
