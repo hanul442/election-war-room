@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-03T23:41:44.872359+00:00",
+"updated": "2026-12-03T23:43:59.784936+00:00",
 "errors": [],
 "events": [
 {
@@ -1635,12 +1635,12 @@
 "spike": false
 },
 "미사일": {
-"n30": 2,
-"base": 0.7,
+"n30": 1,
+"base": 0.6,
 "spike": false
 },
 "속보": {
-"n30": 7,
+"n30": 6,
 "base": 0.1,
 "spike": true
 },
@@ -1661,7 +1661,7 @@
 },
 "단수": {
 "n30": 0,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "통신 장애": {
@@ -1865,10 +1865,10 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 7,
+"n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-03T23:41:44.872359+00:00"
+"since": "2026-12-03T23:43:59.784936+00:00"
 }
 ],
 "baseline": {
@@ -1879,12 +1879,12 @@
 "폭발": 0.05,
 "붕괴": 0.05,
 "대피": 0.05,
-"미사일": 0.62,
+"미사일": 0.56,
 "속보": 0.05,
-"지하철": 0.3,
-"사고": 0.21,
+"지하철": 0.27,
+"사고": 0.19,
 "실종": 0.05,
-"단수": 0.24,
+"단수": 0.22,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
@@ -2076,8 +2076,26 @@
 },
 "trends": [
 {
-"term": "군수산업",
+"term": "기상청",
 "traffic": "500+",
+"time": "2026-12-03T22:40:00+00:00",
+"news": [
+{
+"title": "[오늘 날씨] 출근길 '쌀쌀' 두툼한 외투 챙기세요…일교차 15도",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/society/2026/12/04/2026120317151066773"
+},
+{
+"title": "[출근길 YTN 날씨 12/4] 출근길 '아침 추위'·큰 일교차...주말 전국 많은 비",
+"source": "YTN",
+"link": "https://www.ytn.co.kr/_ln/0108_202612040731191594"
+}
+],
+"new": true
+},
+{
+"term": "군수산업",
+"traffic": "1000+",
 "time": "2026-12-03T22:30:00+00:00",
 "news": [
 {
@@ -2112,19 +2130,19 @@
 "new": true
 },
 {
-"term": "엘리뇨",
+"term": "mstr",
 "traffic": "100+",
 "time": "2026-12-03T22:30:00+00:00",
 "news": [
 {
-"title": "1950년대 이후 '가장 강한' 엘니뇨, 내년 봄까지 영향 [지금은 기후위기]",
-"source": "아이뉴스24",
-"link": "http://www.inews24.com/view/2033412"
+"title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
+"source": "CNBC",
+"link": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html"
 },
 {
-"title": "[포토오늘] 12월의 해운대... 슈퍼 엘니뇨가 만든 풍경",
-"source": "YTN",
-"link": "https://www.ytn.co.kr/_ln/0108_202612040654039398"
+"title": "Strategy’s STRC slides 6.8% below par, erases half a year of dividends",
+"source": "Protos | Informed crypto news",
+"link": "https://protos.com/strategys-strc-slides-6-8-below-par-erases-half-a-year-of-dividends/"
 }
 ],
 "new": true
@@ -2233,24 +2251,6 @@
 "title": "미국인에 불고기피자 파는 백종원…LA 푸드트럭 출격",
 "source": "한국경제",
 "link": "https://www.hankyung.com/article/202612048731g"
-}
-],
-"new": true
-},
-{
-"term": "나스닥 100",
-"traffic": "1000+",
-"time": "2026-12-03T21:50:00+00:00",
-"news": [
-{
-"title": "美 \"암호 체계 바꿔라\" 경고에 보안주 14% 급등… 다우는 8거래일 만에 하락",
-"source": "조선일보",
-"link": "https://www.chosun.com/economy/int_economy/2026/12/04/LYAYD765ZRDIPABJC2LGGW7CWY/"
-},
-{
-"title": "젠슨 황 청문회에 뉴욕 증시·엔비디아 주가 '요동'",
-"source": "YTN",
-"link": "https://www.ytn.co.kr/_ln/0104_202612040553538114"
 }
 ],
 "new": true
