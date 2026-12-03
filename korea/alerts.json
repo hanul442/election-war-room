@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-03T20:01:49.236929+00:00",
+"updated": "2026-12-03T20:04:04.370880+00:00",
 "errors": [],
 "events": [
 {
@@ -1530,7 +1530,7 @@
 "terms": {
 "지진": {
 "n30": 2,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "화재": {
@@ -1549,7 +1549,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 4,
+"n30": 3,
 "base": 0.1,
 "spike": false
 },
@@ -1580,7 +1580,7 @@
 },
 "사고": {
 "n30": 0,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "실종": {
@@ -1848,7 +1848,7 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.24,
+"지진": 0.32,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
@@ -1858,7 +1858,7 @@
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 0.24,
+"사고": 0.22,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2097,26 +2097,44 @@
 },
 "trends": [
 {
+"term": "탄핵",
+"traffic": "200+",
+"time": "2026-12-03T19:00:00+00:00",
+"news": [
+{
+"title": "조희대 탄핵에 무게 싣는 민주당…당내 회의론도 꿈틀",
+"source": "한겨레",
+"link": "https://www.hani.co.kr/arti/politics/politics_general/1290464.html"
+},
+{
+"title": "오늘 전국법원장회의·7일 서울중앙지법 회의...'조희대 탄핵' 논의",
+"source": "YTN",
+"link": "https://www.ytn.co.kr/_ln/0103_202612040231464777"
+}
+],
+"new": true
+},
+{
 "term": "젠슨 황",
 "traffic": "10000+",
 "time": "2026-12-03T18:30:00+00:00",
 "news": [
 {
-"title": "한국선 의원들 공방만 몇 시간... 젠슨 황 청문회로 본 美 국회",
-"source": "조선일보",
-"link": "https://www.chosun.com/international/international_general/2026/12/04/UX7CNWK7VZFWFOFEA5KXJGVAZU/"
+"title": "젠슨황 \"앨리스황과 올해초까지 성관계…사랑한 사이 아니었다\"(종합)",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261204002851071"
 },
 {
-"title": "\"트럼프, 中 칩 판매수익 절반 요구\" 엔비디아 의회 증언 파장",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/world/2026/12/04/2026120320044232296"
+"title": "젠슨 황, 엔비디아칩 중국 밀반입 공개 인정‥의혹 대부분은 부인",
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/news/2026/world/article/6870832_36925.html"
 }
 ],
 "new": true
 },
 {
 "term": "조명우",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-03T18:00:00+00:00",
 "news": [
 {
@@ -2134,7 +2152,7 @@
 },
 {
 "term": "슈퍼맨이 돌아왔다",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-03T17:50:00+00:00",
 "news": [
 {
@@ -2243,24 +2261,6 @@
 "title": "'집순이' 연우, 쇼트트랙 실력 급성장…김동현 \"국대 선수 같다\" (무쇠소녀단3)",
 "source": "iMBC 연예",
 "link": "https://enews.imbc.com/News/RetrieveNewsInfo/526898"
-}
-],
-"new": true
-},
-{
-"term": "이기인",
-"traffic": "200+",
-"time": "2026-12-03T13:00:00+00:00",
-"news": [
-{
-"title": "이기인 \"대법원장 탄핵 반대해달라\" 요구에 李대통령 \"이런 데서 하는 얘기 아냐\"",
-"source": "조선일보",
-"link": "https://www.chosun.com/politics/politics_general/2026/12/03/LPOEWA2IUFBRDNDQ2AMZVJCIOI/"
-},
-{
-"title": "국민주권의 날 기념식 사전행사 발언하는 이기인 비대위원장",
-"source": "뉴시스",
-"link": "https://mobile.newsis.com/photo/NISI20261203_0021555161"
 }
 ],
 "new": true
