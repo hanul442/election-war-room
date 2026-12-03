@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-03T23:01:27.532503+00:00",
+"updated": "2026-12-03T23:03:40.690991+00:00",
 "errors": [],
 "events": [
 {
@@ -1484,38 +1484,6 @@
 "즉보할",
 "회사"
 ]
-},
-{
-"id": "pkdEtLLXBGR3lQOTRYZlYoc51702",
-"first": "2026-12-03T17:02:53+00:00",
-"last": "2026-12-03T17:02:53+00:00",
-"updated": "2026-12-03T17:42:41.628705+00:00",
-"headline": "젠은 황 \"중국 공산당이 국가안보 위협을 초래한다고 생각해\"",
-"cat": "국제",
-"regions": [],
-"sources": [
-"블록미디어"
-],
-"updates": [
-{
-"title": "[속보] 젠은 황 \"중국 공산당이 국가안보 위협을 초래한다고 생각해\"",
-"source": "블록미디어",
-"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxXzZ6TjJqWHBNWi1BandtR2d6WnFsVjdOYjlidTdOTF9kOHpWSGgtSHJ4NVdDSHB5d2szYUQ4bXVrQlZhMldfUHpkdEtLLXBGR3lQOTRYZlY?oc=5",
-"time": "2026-12-03T17:02:53+00:00",
-"stage": "얼럿"
-}
-],
-"level": "URGENT",
-"latest": "젠은 황 \"중국 공산당이 국가안보 위협을 초래한다고 생각해\"",
-"tok": [
-"공산당",
-"국가안보",
-"생각해",
-"위협",
-"젠은",
-"중국",
-"초래한다고"
-]
 }
 ],
 "sns": {
@@ -1546,7 +1514,7 @@
 "spike": false
 },
 "붕괴": {
-"n30": 3,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
@@ -1561,18 +1529,18 @@
 "spike": false
 },
 "속보": {
-"n30": 11,
+"n30": 9,
 "base": 0.1,
 "spike": true
 },
 "지하철": {
 "n30": 3,
-"base": 0.3,
+"base": 0.4,
 "spike": false
 },
 "사고": {
 "n30": 1,
-"base": 0.6,
+"base": 0.7,
 "spike": false
 },
 "실종": {
@@ -1807,10 +1775,10 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 11,
+"n30": 9,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-03T23:01:27.532503+00:00"
+"since": "2026-12-03T23:03:40.690991+00:00"
 }
 ],
 "baseline": {
@@ -1823,10 +1791,10 @@
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.39,
-"사고": 0.65,
+"지하철": 0.45,
+"사고": 0.69,
 "실종": 0.05,
-"단수": 0.51,
+"단수": 0.56,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
@@ -2009,6 +1977,78 @@
 },
 "trends": [
 {
+"term": "네팔",
+"traffic": "200+",
+"time": "2026-12-03T22:00:00+00:00",
+"news": [
+{
+"title": "네팔, 대홍수 실종자 3천915명 사망 판정‥한국인 9명 포함",
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/news/2026/world/article/6870737_36925.html"
+},
+{
+"title": "네팔 정부, 대홍수 실종자 3,915명 사망자로 판정…99일 만",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8729522"
+}
+],
+"new": true
+},
+{
+"term": "필라델피아 반도체 지수",
+"traffic": "500+",
+"time": "2026-12-03T22:00:00+00:00",
+"news": [
+{
+"title": "번스타인, 반도체 매도세 바겐세일 기회",
+"source": "연합인포맥스",
+"link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447693"
+},
+{
+"title": "[속보]필라델피아 반도체지수 2.59% 급락…4거래일 만에 하락",
+"source": "뉴스1",
+"link": "https://www.news1.kr/world/international-economy/6374159"
+}
+],
+"new": false
+},
+{
+"term": "상급종합병원",
+"traffic": "200+",
+"time": "2026-12-03T22:00:00+00:00",
+"news": [
+{
+"title": "의료질평가 13년 만에 전면 개편…상종은 중증, 종병은 지역거점으로",
+"source": "후생신보",
+"link": "http://www.whosaeng.com/175902"
+},
+{
+"title": "2028년 달라지는 병원, 노년의 진료는?",
+"source": "이투데이",
+"link": "https://bravo.etoday.co.kr/view/atc_view/20658"
+}
+],
+"new": true
+},
+{
+"term": "이민",
+"traffic": "100+",
+"time": "2026-12-03T22:00:00+00:00",
+"news": [
+{
+"title": "美인구 236년 만에 처음으로 감소 전망…反이민 강경책에 이민자 급감",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Inter/article/all/20261203/135129485/1"
+},
+{
+"title": "대공황·세계대전 때도 없던 일, 트럼프가 해냈다…美인구 역사상 첫 ‘감소’",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/world/12224569"
+}
+],
+"new": true
+},
+{
 "term": "나스닥 100",
 "traffic": "200+",
 "time": "2026-12-03T21:50:00+00:00",
@@ -2028,7 +2068,7 @@
 },
 {
 "term": "보안 취약점",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-03T21:50:00+00:00",
 "news": [
 {
@@ -2040,24 +2080,6 @@
 "title": "AI발 보안 위협 현실화…AWS CISO \"AI 시스템 공격 800%↑\"",
 "source": "연합뉴스",
 "link": "https://www.yna.co.kr/view/AKR20261204003600017"
-}
-],
-"new": true
-},
-{
-"term": "mu",
-"traffic": "200+",
-"time": "2026-12-03T21:50:00+00:00",
-"news": [
-{
-"title": "[News] Micron Echoes Analyst’s View of 2–3-Node DRAM Lead Over China; Construction to Near Half of FY27 CapEx",
-"source": "TrendForce",
-"link": "https://www.trendforce.com/news/2026/12/02/news-micron-claims-2-3-node-dram-and-nand-lead-over-chinese-rivals-construction-to-near-half-of-fy27-capex/"
-},
-{
-"title": "Micron’s stock is now a ‘buy’ — and more of Goldman Sachs’s new calls on the chip sector",
-"source": "MarketWatch",
-"link": "https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6"
 }
 ],
 "new": true
@@ -2076,6 +2098,24 @@
 "title": "젠슨 황 청문회에 뉴욕 증시 혼조 마감...엔비디아 주가 -0.76% 하락",
 "source": "YTN",
 "link": "https://www.ytn.co.kr/_ln/0104_202612040639112528"
+}
+],
+"new": true
+},
+{
+"term": "mu",
+"traffic": "200+",
+"time": "2026-12-03T21:50:00+00:00",
+"news": [
+{
+"title": "[News] Micron Echoes Analyst’s View of 2–3-Node DRAM Lead Over China; Construction to Near Half of FY27 CapEx",
+"source": "TrendForce",
+"link": "https://www.trendforce.com/news/2026/12/02/news-micron-claims-2-3-node-dram-and-nand-lead-over-chinese-rivals-construction-to-near-half-of-fy27-capex/"
+},
+{
+"title": "Micron’s stock is now a ‘buy’ — and more of Goldman Sachs’s new calls on the chip sector",
+"source": "MarketWatch",
+"link": "https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6"
 }
 ],
 "new": true
@@ -2112,78 +2152,6 @@
 "title": "IonQ Revenue Surges 336%. Has The Quantum Computing Revolution Arrived?",
 "source": "24/7 Wall St.",
 "link": "https://247wallst.com/investing/2026/11/29/ionq-revenue-surges-336-has-the-quantum-computing-revolution-arrived/"
-}
-],
-"new": true
-},
-{
-"term": "의정부 경전철",
-"traffic": "100+",
-"time": "2026-12-03T21:30:00+00:00",
-"news": [
-{
-"title": "노후화된 '의정부경전철', 새로운 운영 방안 찾을까?",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261202_0003892926"
-},
-{
-"title": "의정부시, 경전철 노후화·시스템 단종 대응…중장기 운영전략 모색",
-"source": "경기일보",
-"link": "https://www.kyeonggi.com/article/20261202580266"
-}
-],
-"new": true
-},
-{
-"term": "spurs vs fulham",
-"traffic": "200+",
-"time": "2026-12-03T21:20:00+00:00",
-"news": [
-{
-"title": "Tottenham 1-1 Fulham: Spurs come from behind to draw at home",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/cmkgkq10klqlt"
-},
-{
-"title": "Tottenham Hotspur v Fulham: Premier League – live",
-"source": "The Guardian",
-"link": "https://www.theguardian.com/football/live/2026/dec/03/tottenham-hotspur-v-fulham-premier-league-live-score-updates"
-}
-],
-"new": true
-},
-{
-"term": "สเปอร์ส พบ ฟูลัม",
-"traffic": "200+",
-"time": "2026-12-03T21:20:00+00:00",
-"news": [
-{
-"title": "ชี้ 4 ตัวเต็งบอลน่าเชียร์ 3 ธ.ค. 69 : ทีเด็ดบอลวันนี้ ฟันธง สเปอร์ส, ยูเวนตุส สุดจัด!",
-"source": "Siamsport",
-"link": "https://www.siamsport.co.th/football-international/premierleague/112872/"
-},
-{
-"title": "การทำนายผลการแข่งขันระหว่างท็อตแนมกับฟูแล่ม: หัวข้อร้อนแรงในการแย่งชิงตำแหน่งสูงสุด",
-"source": "Vietnam.vn",
-"link": "https://www.vietnam.vn/th/nhan-dinh-tottenham-vs-fulham-diem-nong-cuoc-dua-top-dau"
-}
-],
-"new": true
-},
-{
-"term": "장례",
-"traffic": "1000+",
-"time": "2026-12-03T21:10:00+00:00",
-"news": [
-{
-"title": "장례식 공식 깨졌다…내 마지막도 내 뜻대로 [이코노픽]",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/view.do?ncd=8729540"
-},
-{
-"title": "이제 ‘빈소 없는 장례’ 미리 정한다…무빈소 장례 4년 새 60% 늘어",
-"source": "세계일보",
-"link": "https://www.segye.com/newsView/20261128504437"
 }
 ],
 "new": true
