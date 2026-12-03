@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-03T23:50:42.061018+00:00",
+"updated": "2026-12-03T23:52:54.869504+00:00",
 "errors": [],
 "events": [
 {
@@ -1602,42 +1602,6 @@
 "젠슨",
 "조사받"
 ]
-},
-{
-"id": "YtSHpnU3p4STUxeWM4d2Yoc51750",
-"first": "2026-12-03T17:50:46+00:00",
-"last": "2026-12-03T17:50:46+00:00",
-"updated": "2026-12-03T18:28:23.502474+00:00",
-"headline": "젠슨 황 \"우리의 사이버보안을 강화하게 나에게 즉보할 보안책임자를 임명했다. 회사를 새롭게 만들 것\"",
-"cat": "기타",
-"regions": [],
-"sources": [
-"블록미디어"
-],
-"updates": [
-{
-"title": "[속보] 젠슨 황 \"우리의 사이버보안을 강화하게 나에게 즉보할 보안책임자를 임명했다. 회사를 새롭게 만들 것\"",
-"source": "블록미디어",
-"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XSklpMzlKenJIRUF1dE42UkRFYk5YOUI3ZlBpZVF1ekRFTVRzWVd5dHlVRjVER1pGUGNkb0ZEdHJkdGw5VVN2YWYtSHpnU3p4STUxeWM4d2Y?oc=5",
-"time": "2026-12-03T17:50:46+00:00",
-"stage": "얼럿"
-}
-],
-"level": "URGENT",
-"latest": "젠슨 황 \"우리의 사이버보안을 강화하게 나에게 즉보할 보안책임자를 임명했다. 회사를 새롭게 만들 것\"",
-"tok": [
-"강화하게",
-"나에게",
-"만들",
-"보안책임자",
-"사이버보안",
-"새롭게",
-"우리",
-"임명했다",
-"젠슨",
-"즉보할",
-"회사"
-]
 }
 ],
 "sns": {
@@ -1663,12 +1627,12 @@
 "spike": false
 },
 "폭발": {
-"n30": 1,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
 "붕괴": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -1679,11 +1643,11 @@
 },
 "미사일": {
 "n30": 1,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "속보": {
-"n30": 4,
+"n30": 3,
 "base": 0.1,
 "spike": false
 },
@@ -1693,7 +1657,7 @@
 "spike": false
 },
 "사고": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -1724,6 +1688,26 @@
 }
 },
 "posts": [
+{
+"text": "가족에게 도구를 먼저 깔아주고 '어떻게 쓸지'를 함께 익히는 순서가 정확한 것 같아요. 출처 확인, 맹신 금지, 내 사고는 내가 하기 — 그 세 줄이 사실 AI 시대 교육의 핵심이더라고요. 이제 학교도 이걸 기본으로 가르쳐야 하는 단계에 왔습니다.",
+"handle": "eduinsightkr.bsky.social",
+"name": "교육 인사이트 노트",
+"time": "2026-12-03T23:51:40.849Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/eduinsightkr.bsky.social/post/3n3shsh7gcc25",
+"term": "사고"
+},
+{
+"text": "'인구 폭발이 문제가 아니었다'는 말이 '미국인들이 과소비를 더 많이 해도 된다'는 뜻은 아닙니다. (미국인은 세상에 너무 많은 것이 맞습니다.)",
+"handle": "catbirdmeows.bsky.social",
+"name": "Catbird / 뱃살마귀님의 발을 닦는 야옹새",
+"time": "2026-12-03T23:51:12.251Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/catbirdmeows.bsky.social/post/3n3shrmtpbk2c",
+"term": "폭발"
+},
 {
 "text": "내가 보기에 네 연구 설계에는 이런 문제가 있다, 라는 걸 이해시키는 데 한 달 걸림. 한 달 내내 똑같은 얘기를 표현 바꿔서 이렇게도 해보고 저렇게도 해보고 질문의 단계를 쪼개고 쪼개고 쪼개고.... \n\n....진짜 스트레스받은 것 같음. 친구가 나한테 지연된 스트레스가 폭발할 거라고 예고했는데 진짜 그런 듯. 뒤늦게 화가 계속 나고 그 상황의 뭐가 문제였는지 계속 떠오름.",
 "handle": "sp-alcoholfree.bsky.social",
@@ -1921,15 +1905,15 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.15,
+"폭발": 0.34,
 "붕괴": 0.05,
 "대피": 0.05,
-"미사일": 0.41,
+"미사일": 0.37,
 "속보": 0.05,
-"지하철": 0.2,
-"사고": 0.14,
+"지하철": 0.18,
+"사고": 0.23,
 "실종": 0.05,
-"단수": 0.16,
+"단수": 0.14,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
@@ -2121,6 +2105,42 @@
 },
 "trends": [
 {
+"term": "차두리",
+"traffic": "200+",
+"time": "2026-12-03T22:50:00+00:00",
+"news": [
+{
+"title": "이랜드 첫 승격이냐, 대구의 복귀냐…5일 K리그1 직행 걸고 격돌",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261203101000007"
+},
+{
+"title": "준 PO 탈락에도 박수갈채... '차두리볼' 단 2년 만에 K리그2 뒤흔들었다",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/sports/2026/12/04/2026120221074231349"
+}
+],
+"new": true
+},
+{
+"term": "서울 지하철 5호선",
+"traffic": "100+",
+"time": "2026-12-03T22:50:00+00:00",
+"news": [
+{
+"title": "[단독] ‘서울지하철 5호선 김포 직결하라’…김포아라 공공주택지구로 B/C값 충분",
+"source": "경기일보",
+"link": "https://www.kyeonggi.com/article/20261203580304"
+},
+{
+"title": "이기형 김포시장 “입주 전에 교통망부터”…국토부에 4대 대책 건의",
+"source": "아시아경제",
+"link": "https://view.asiae.co.kr/article/2026120407573009240"
+}
+],
+"new": true
+},
+{
 "term": "기상청",
 "traffic": "500+",
 "time": "2026-12-03T22:40:00+00:00",
@@ -2260,42 +2280,6 @@
 "title": "2028년 달라지는 병원, 노년의 진료는?",
 "source": "이투데이",
 "link": "https://bravo.etoday.co.kr/view/atc_view/20658"
-}
-],
-"new": true
-},
-{
-"term": "이민",
-"traffic": "200+",
-"time": "2026-12-03T22:00:00+00:00",
-"news": [
-{
-"title": "美인구 236년 만에 처음으로 감소 전망…反이민 강경책에 이민자 급감",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Inter/article/all/20261203/135129485/1"
-},
-{
-"title": "대공황·세계대전 때도 없던 일, 트럼프가 해냈다…美인구 역사상 첫 ‘감소’",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/world/12224569"
-}
-],
-"new": true
-},
-{
-"term": "백종원",
-"traffic": "100+",
-"time": "2026-12-03T22:00:00+00:00",
-"news": [
-{
-"title": "피자 배달하던 백종원, 이번엔 미국서 피자 굽는다…현지 검증 거쳐 국내 출시",
-"source": "녹색경제신문",
-"link": "https://www.greened.kr/news/articleView.html?idxno=356407"
-},
-{
-"title": "백종원, LA서 직접 피자 굽는다…'빽보이피자' 푸드트럭 티저 공개",
-"source": "뉴스1",
-"link": "https://www.news1.kr/industry/distribution/6375773"
 }
 ],
 "new": true
