@@ -1,7 +1,75 @@
 {
-"updated": "2026-12-03T00:01:25.077542+00:00",
+"updated": "2026-12-03T00:03:42.452551+00:00",
 "errors": [],
 "events": [
+{
+"id": "wNISX20261203_00038936060001",
+"first": "2026-12-03T00:01:02+00:00",
+"last": "2026-12-03T00:01:41+00:00",
+"updated": "2026-12-03T00:03:42.452551+00:00",
+"headline": "코스피, 6.68포인트(0.12%) 오른 5355.54 개장",
+"cat": "경제",
+"regions": [],
+"sources": [
+"뉴시스"
+],
+"updates": [
+{
+"title": "[속보]코스피, 6.68포인트(0.12%) 오른 5355.54 개장",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261203_0003893606",
+"time": "2026-12-03T00:01:02+00:00",
+"stage": "얼럿"
+},
+{
+"title": "[속보]코스닥, 2.87포인트(0.39%) 오른 735.07 개장",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261203_0003893609",
+"time": "2026-12-03T00:01:41+00:00",
+"stage": "속보"
+}
+],
+"level": "URGENT",
+"latest": "코스닥, 2.87포인트(0.39%) 오른 735.07 개장",
+"tok": [
+"68포인트",
+"87포인트",
+"개장",
+"오른",
+"코스닥",
+"코스피"
+]
+},
+{
+"id": "ktFakR3cXhiRnFrNHE3OQoc52339",
+"first": "2026-12-02T23:39:00+00:00",
+"last": "2026-12-02T23:39:00+00:00",
+"updated": "2026-12-03T00:03:42.452551+00:00",
+"headline": "외환보유액, 4년 7개월 만에 최대",
+"cat": "기타",
+"regions": [],
+"sources": [
+"한경매거진"
+],
+"updates": [
+{
+"title": "[속보]외환보유액, 4년 7개월 만에 최대",
+"source": "한경매거진",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jN1hHZnVEdGdlOG1xVFc1MGl2MmRza0RqeThJUzhHd0Q2OFpIOHJacjVUMlg2eWxIbE9TS2xxRUlwNWV4VkZjQV93YXVxQjBVTHhuQTdCNU16WEdmbktFakR3cXhiRnFrNHE3OQ?oc=5",
+"time": "2026-12-02T23:39:00+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "외환보유액, 4년 7개월 만에 최대",
+"tok": [
+"4년",
+"7개월",
+"만에",
+"외환보유액",
+"최대"
+]
+},
 {
 "id": "HMyX3pUVDNubzhRUkEyQQoc52335",
 "first": "2026-12-02T23:35:43+00:00",
@@ -2472,7 +2540,7 @@
 },
 "화재": {
 "n30": 0,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "불났": {
@@ -2487,7 +2555,7 @@
 },
 "폭발": {
 "n30": 4,
-"base": 1.1,
+"base": 1.0,
 "spike": false
 },
 "붕괴": {
@@ -2512,11 +2580,11 @@
 },
 "지하철": {
 "n30": 8,
-"base": 1.3,
+"base": 1.4,
 "spike": true
 },
 "사고": {
-"n30": 0,
+"n30": 1,
 "base": 0.6,
 "spike": false
 },
@@ -2547,6 +2615,16 @@
 }
 },
 "posts": [
+{
+"text": "쩝 오늘부터 도아니티 그만 봐야겠다\n볼 때마다 자꾸 야금야금 뭘 사고 있는 나를 발견함",
+"handle": "knnut.bsky.social",
+"name": "넛뜨",
+"time": "2026-12-03T00:02:14.345Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/knnut.bsky.social/post/3n3pxwgq4as2j",
+"term": "사고"
+},
 {
 "text": "오늘 국회에서 뭐한다해서 지하철에 사람 이렇게 많나.. 다 죽여버리고 싶네...",
 "handle": "dooree.bsky.social",
@@ -2800,28 +2878,28 @@
 "n30": 13,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-03T00:01:25.077542+00:00"
+"since": "2026-12-03T00:03:42.452551+00:00"
 },
 {
 "term": "지하철",
 "n30": 8,
-"base": 1.3,
+"base": 1.4,
 "spike": true,
-"since": "2026-12-03T00:01:25.077542+00:00"
+"since": "2026-12-03T00:03:42.452551+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 0.6,
+"화재": 0.54,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.0,
+"폭발": 0.9,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 1.43,
-"사고": 0.56,
+"지하철": 1.59,
+"사고": 0.6,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3051,6 +3129,24 @@
 },
 "trends": [
 {
+"term": "별자리",
+"traffic": "500+",
+"time": "2026-12-02T23:00:00+00:00",
+"news": [
+{
+"title": "[오늘의 운세] 2026년 12월 03일 별자리 운세",
+"source": "YTN",
+"link": "https://m.ytn.co.kr/news_view.amp.php?param=0121_202612030000000002"
+},
+{
+"title": "[오늘의 운세] 12월 3일 목요일 (음력 10월 25일 辛亥)",
+"source": "조선일보",
+"link": "https://www.chosun.com/national/national_general/2026/12/02/JDDTUSXHMRCLDDSIDX3BJUCXCE/"
+}
+],
+"new": true
+},
+{
 "term": "구룡마을",
 "traffic": "2000+",
 "time": "2026-12-02T22:50:00+00:00",
@@ -3197,24 +3293,6 @@
 "title": "Rayo Majadahonda vs Mallorca Predictions, Picks & Odds – 02/12/2026",
 "source": "ToffeeWeb",
 "link": "https://www.toffeeweb.com/int/rayo-majadahonda-vs-mallorca-predictions-picks-odds-02-12-2026/"
-}
-],
-"new": true
-},
-{
-"term": "보훔 대 아우크스부르크",
-"traffic": "200+",
-"time": "2026-12-02T22:10:00+00:00",
-"news": [
-{
-"title": "Bochum vs Augsburg: German DFB Pokal stats & head-to-head",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/crgj31v02z7jt"
-},
-{
-"title": "Licensable picture: VfL Bochum - FC Augsburg",
-"source": "Reuters Connect",
-"link": "https://www.reutersconnect.com/item/vfl-bochum-fc-augsburg/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUREUE1FREREUDI5OTk3MDIx"
 }
 ],
 "new": true
