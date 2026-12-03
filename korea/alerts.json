@@ -1,17 +1,19 @@
 {
-"updated": "2026-12-03T00:33:35.110621+00:00",
+"updated": "2026-12-03T00:35:52.239527+00:00",
 "errors": [],
 "events": [
 {
 "id": "kgtRXBYWnNJMF9zaUZaeQoc50025",
 "first": "2026-12-03T00:25:31+00:00",
-"last": "2026-12-03T00:25:31+00:00",
-"updated": "2026-12-03T00:33:35.110621+00:00",
+"last": "2026-12-03T00:27:00+00:00",
+"updated": "2026-12-03T00:35:52.239527+00:00",
 "headline": "'심야 호출·폭언' 논란, DL이앤씨 \"회장 직접 지시 제한\"...회장 사과는 없어",
 "cat": "기타",
 "regions": [],
 "sources": [
 "KBC광주방송",
+"경향신문",
+"국민일보",
 "조선일보"
 ],
 "updates": [
@@ -23,23 +25,42 @@
 "stage": "후속"
 },
 {
+"title": "[속보] ‘심야 호출’ 논란 DL이앤씨⋯회장 직접 업무지시 막는다",
+"source": "국민일보",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vSDNXSmt4ZE5pSE94cERJVWREdEpsOG9ab3UzX1U5N2g4MHlqTG9tdUNZR0NEeEhoaW9tcUtJSEl6VEdIa0VESVpqWl9lemFxX0xYNWFYTFA?oc=5",
+"time": "2026-12-03T00:19:44+00:00",
+"stage": "속보"
+},
+{
 "title": "[속보]'심야 호출·폭언' 논란, DL이앤씨 \"회장 직접 지시 제한\"...회장 사과는 없어",
 "source": "KBC광주방송",
 "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5iWXFJZDFBbHl1Tl9PYTJ4TVMwTzlqaUFQYzRpdFpEWGhGbDlEcW5YaHRVUFV0Z2lzczVsb05TSUloNzhvQWtZc3UxOTRQend3WkgtRXBYWnNJMF9zaUZaeQ?oc=5",
 "time": "2026-12-03T00:25:31+00:00",
 "stage": "얼럿"
+},
+{
+"title": "DL이앤씨, 이해욱 회장 직접 업무지시·회의소집 막는다···이사회 결정",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612030927001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+"time": "2026-12-03T00:27:00+00:00",
+"stage": "후속"
 }
 ],
 "level": "URGENT",
-"latest": "'심야 호출·폭언' 논란, DL이앤씨 \"회장 직접 지시 제한\"...회장 사과는 없어",
+"latest": "DL이앤씨, 이해욱 회장 직접 업무지시·회의소집 막는다···이사회 결정",
 "tok": [
 "400명",
 "DL이앤씨",
+"결정",
+"막는다",
 "사과",
 "손보고",
 "심야",
+"업무지시",
 "없어",
 "외부",
+"이사회",
+"이해욱",
 "제한",
 "조직",
 "지시",
@@ -48,6 +69,7 @@
 "체계",
 "폭언",
 "호출",
+"회의소집",
 "회장",
 "후폭풍"
 ]
@@ -3062,7 +3084,7 @@
 },
 "폭발": {
 "n30": 4,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "붕괴": {
@@ -3081,23 +3103,23 @@
 "spike": false
 },
 "속보": {
-"n30": 13,
+"n30": 11,
 "base": 0.1,
 "spike": true
 },
 "지하철": {
 "n30": 4,
-"base": 2.6,
+"base": 2.8,
 "spike": false
 },
 "사고": {
 "n30": 3,
-"base": 1.9,
+"base": 2.0,
 "spike": false
 },
 "실종": {
 "n30": 1,
-"base": 0.2,
+"base": 0.3,
 "spike": false
 },
 "단수": {
@@ -3192,7 +3214,7 @@
 "handle": "heartmindandsoul.bsky.social",
 "name": "현재 지구4218 거주중",
 "time": "2026-12-03T00:26:38.143Z",
-"likes": 0,
+"likes": 1,
 "reposts": 0,
 "url": "https://bsky.app/profile/heartmindandsoul.bsky.social/post/3n3pzbypjqs2q",
 "term": "실종"
@@ -3386,25 +3408,25 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 13,
+"n30": 11,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-03T00:33:35.110621+00:00"
+"since": "2026-12-03T00:35:52.239527+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 0.14,
+"화재": 0.13,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.23,
+"폭발": 0.21,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 2.76,
-"사고": 1.98,
-"실종": 0.32,
+"지하철": 2.88,
+"사고": 2.08,
+"실종": 0.39,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -3602,14 +3624,14 @@
 "time": "2026-12-02T23:30:00+00:00",
 "news": [
 {
-"title": "Apple Faces Shortages of iPhone Duo Screens and Other Repair Parts Amid Cracks",
-"source": "Bloomberg.com",
-"link": "https://www.bloomberg.com/news/articles/2026-12-02/apple-faces-shortages-of-iphone-duo-screens-and-other-repair-parts-amid-cracks"
+"title": "With the New Apple Watch, Everyone Will Record What Everyone Says, All of the Time",
+"source": "404 Media",
+"link": "https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/"
 },
 {
-"title": "The iPhone Duo might have more hinge issues",
-"source": "The Verge",
-"link": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs"
+"title": "I let Siri listen to my conversations for weeks. Here’s what it got right — and very wrong",
+"source": "CNN",
+"link": "https://www.cnn.com/2026/11/27/tech/apple-watch-siri-recap"
 }
 ],
 "new": true
