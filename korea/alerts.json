@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-03T13:02:06.280589+00:00",
+"updated": "2026-12-03T13:04:20.032017+00:00",
 "errors": [],
 "events": [
 {
@@ -4195,7 +4195,7 @@
 "terms": {
 "지진": {
 "n30": 0,
-"base": 1.0,
+"base": 0.9,
 "spike": false
 },
 "화재": {
@@ -4215,7 +4215,7 @@
 },
 "폭발": {
 "n30": 7,
-"base": 1.3,
+"base": 1.4,
 "spike": true
 },
 "붕괴": {
@@ -4230,7 +4230,7 @@
 },
 "미사일": {
 "n30": 4,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "속보": {
@@ -4245,7 +4245,7 @@
 },
 "사고": {
 "n30": 5,
-"base": 3.7,
+"base": 3.9,
 "spike": false
 },
 "실종": {
@@ -4512,31 +4512,31 @@
 {
 "term": "폭발",
 "n30": 7,
-"base": 1.3,
+"base": 1.4,
 "spike": true,
-"since": "2026-12-03T13:02:06.280589+00:00"
+"since": "2026-12-03T13:04:20.032017+00:00"
 },
 {
 "term": "속보",
 "n30": 7,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-03T13:02:06.280589+00:00"
+"since": "2026-12-03T13:04:20.032017+00:00"
 }
 ],
 "baseline": {
-"지진": 0.94,
+"지진": 0.85,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.38,
+"폭발": 1.44,
 "붕괴": 0.05,
 "대피": 0.05,
-"미사일": 0.62,
-"속보": 0.06,
-"지하철": 0.64,
-"사고": 3.86,
-"실종": 0.13,
+"미사일": 0.56,
+"속보": 0.05,
+"지하철": 0.68,
+"사고": 3.97,
+"실종": 0.12,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -4711,6 +4711,42 @@
 },
 "trends": [
 {
+"term": "한준호",
+"traffic": "2000+",
+"time": "2026-12-03T12:00:00+00:00",
+"news": [
+{
+"title": "‘연세대 졸업’만 기재한 한준호, 학력 정정…“편입 전 원광보건대 졸업”",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Politics/article/all/20261203/135139775/1"
+},
+{
+"title": "한준호 “연세대 편입 전, 원광보건대 졸업 학력 누락”···청문회 앞두고 사과",
+"source": "주간경향",
+"link": "https://weekly.khan.co.kr/article/202612031811001"
+}
+],
+"new": true
+},
+{
+"term": "인수 합병",
+"traffic": "200+",
+"time": "2026-12-03T12:00:00+00:00",
+"news": [
+{
+"title": "두 가지 인수합병 통제 메커니즘은 상호 작용이 부족하여 기업들이 거래 과정에서 어려움을 겪는다.",
+"source": "Vietnam.vn",
+"link": "https://www.vietnam.vn/ko/hai-co-che-kiem-soat-m-a-con-thieu-lien-thong-doanh-nghiep-gap-kho-khi-giao-dich"
+},
+{
+"title": "실질적인 현금 흐름의 시대.",
+"source": "Vietnam.vn",
+"link": "https://www.vietnam.vn/ko/thoi-cua-dong-tien-thuc"
+}
+],
+"new": true
+},
+{
 "term": "프놈펜 크라운 fc 대 강원",
 "traffic": "2000+",
 "time": "2026-12-03T11:40:00+00:00",
@@ -4731,6 +4767,24 @@
 "title": "인천·시흥 등 수도권 공공택지 ‘청약 미달’…높아진 분양가 발목",
 "source": "한겨레",
 "link": "https://www.hani.co.kr/arti/economy/property/1290198.html"
+}
+],
+"new": true
+},
+{
+"term": "음악",
+"traffic": "2000+",
+"time": "2026-12-03T11:40:00+00:00",
+"news": [
+{
+"title": "멜론 이어 음악방송까지 1위 휩쓴 AI 음악 창조자들",
+"source": "조선일보",
+"link": "https://www.chosun.com/entertainments/music/2026/12/03/AJJUIBNMOZCD5PDIBXS5D3WDXU/"
+},
+{
+"title": "‘이야기와 응답도 결국 사람의 몫’…AI 노래 ‘음방 1위’ 머무르 제작자",
+"source": "한겨레",
+"link": "https://www.hani.co.kr/arti/culture/music/1290180.html"
 }
 ],
 "new": true
@@ -4791,7 +4845,7 @@
 },
 {
 "term": "bitcoin",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-03T10:30:00+00:00",
 "news": [
 {
@@ -4824,64 +4878,9 @@
 }
 ],
 "new": true
-},
-{
-"term": "박민영",
-"traffic": "100+",
-"time": "2026-12-03T10:20:00+00:00",
-"news": [
-{
-"title": "박민영, 액션배우 故 김현이 추모 \"다시 만나자… R.I.P.\"",
-"source": "뉴스1",
-"link": "https://www.news1.kr/entertain/celebrity-topic/6374408"
-},
-{
-"title": "박민영, 마지막 촬영 회상하며 故 김현이 추모 “나의 예쁜 현이, 다시 만나자”",
-"source": "스포츠경향",
-"link": "https://sports.khan.co.kr/article/202612031015003"
-}
-],
-"new": true
-},
-{
-"term": "고양 소노 대 서울 sk",
-"traffic": "1000+",
-"time": "2026-12-03T10:00:00+00:00",
-"news": [
-{
-"title": "[사진] 리드, 가공할 높이",
-"source": "조선일보",
-"link": "https://www.chosun.com/sports/sports_photo/2026/12/03/HEYWCZLBMU2TOOJZGQ2DQZLBGE/"
-},
-{
-"title": "[핌in창원] 적지에서 7연승 도전, 정관장 유도훈 감독 \"변준형 출전, 아반도는 아직\"",
-"source": "뉴스핌",
-"link": "https://www.newspim.com/news/view/20261203001377"
-}
-],
-"new": true
-},
-{
-"term": "창원 lg 대 안양 정관장",
-"traffic": "2000+",
-"time": "2026-12-03T10:00:00+00:00",
-"news": [
-{
-"title": "이정현 빠진 프로농구 소노, 안영준 없는 SK 연장서 잡고 4연승",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261203195100007"
-},
-{
-"title": "[사진]자니 '연장으로 이어지는 파울'",
-"source": "조선일보",
-"link": "https://www.chosun.com/sports/sports_photo/2026/12/03/GVRGCNBTHAZDKMTFGM4WINZXGM/"
-}
-],
-"new": true
 }
 ],
 "trendSeen": [
-"파라타항공",
 "파산",
 "파업",
 "파운드리",
@@ -5039,6 +5038,7 @@
 "한일전",
 "한전",
 "한전on",
+"한준호",
 "한지민",
 "한진그룹",
 "한진칼",
