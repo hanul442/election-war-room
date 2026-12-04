@@ -1,40 +1,68 @@
 {
-"updated": "2026-12-04T04:44:48.070666+00:00",
+"updated": "2026-12-04T04:47:00.422787+00:00",
 "errors": [],
 "events": [
 {
 "id": "nkRSSLINKcooperRSSREADER0442",
 "first": "2026-12-04T04:42:32+00:00",
-"last": "2026-12-04T04:42:32+00:00",
-"updated": "2026-12-04T04:44:48.070666+00:00",
+"last": "2026-12-04T04:44:44+00:00",
+"updated": "2026-12-04T04:47:00.422787+00:00",
 "headline": "서울 서초구 상가 건물 화재로 21명 대피…1명 경상",
 "cat": "재난",
 "regions": [
 "서울"
 ],
 "sources": [
-"SBS"
+"SBS",
+"뉴시스",
+"아이뉴스24",
+"연합뉴스"
 ],
 "updates": [
+{
+"title": "서울 서초구 방배동 상가 건물에 불…21명 옥상 대피",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261204085600004",
+"time": "2026-12-04T03:50:29+00:00",
+"stage": "후속"
+},
+{
+"title": "서초구 방배동 5층 상가 건물서 불…21명 옥상 대피",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261204_0003896032",
+"time": "2026-12-04T04:38:13+00:00",
+"stage": "후속"
+},
 {
 "title": "서울 서초구 상가 건물 화재로 21명 대피…1명 경상",
 "source": "SBS",
 "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877882&plink=RSSLINK&cooper=RSSREADER",
 "time": "2026-12-04T04:42:32+00:00",
 "stage": "1보"
+},
+{
+"title": "[속보] 서울 서초구 방배동 상가 건물에 불…21명 옥상 대피·1명 경상",
+"source": "아이뉴스24",
+"link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5LdTBEMUFGcTE3d1RrVS1qZVcxUFBWLU1mRk5kX2ZEU1hRVEpHUmZZckZEQmdPTlgtcUxBN3IxemJKdEdtdmp3MTN4V3U?oc=5",
+"time": "2026-12-04T04:44:44+00:00",
+"stage": "속보"
 }
 ],
-"level": "ALERT",
-"latest": "서울 서초구 상가 건물 화재로 21명 대피…1명 경상",
+"level": "URGENT",
+"latest": "서울 서초구 방배동 상가 건물에 불…21명 옥상 대피·1명 경상",
 "tok": [
 "1명",
 "21명",
+"5층",
 "건물",
+"건물서",
 "경상",
 "대피",
+"방배동",
 "상가",
 "서울",
 "서초구",
+"옥상",
 "화재"
 ]
 },
@@ -3563,12 +3591,12 @@
 "spike": false
 },
 "폭발": {
-"n30": 8,
+"n30": 6,
 "base": 2.0,
 "spike": true
 },
 "붕괴": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -3599,7 +3627,7 @@
 },
 "실종": {
 "n30": 0,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "단수": {
@@ -3827,16 +3855,6 @@
 "url": "https://www.youtube.com/watch?v=k7zjQI5nT7Q"
 },
 {
-"text": "#육덕 #유부녀 #초대남\n\n초대남에게 먼저 가슴 부터 물려주는 아내\n초대남에 속옷 위에 ㅂㅈ를 비벼대는 아내\n\n같이 침대에 누워있을때부터\n\n내 ㅈㅈ는 폭발 직전….\n\n이때 도파민에 중독이 되는듯 하다\n\n#육아부부 #강원영동",
-"handle": "blackpepper84.bsky.social",
-"name": "❤️후추 부부👌",
-"time": "2026-12-04T04:15:42.847Z",
-"likes": 18,
-"reposts": 0,
-"url": "https://bsky.app/profile/blackpepper84.bsky.social/post/3n3swkkk5gk2m",
-"term": "폭발"
-},
-{
 "platform": "YouTube",
 "text": "10층 빌딩도 붕괴시키는 이상해꽃의 모든 모습",
 "handle": "UCP5NfSc5sby4YfKqmIlDnRQ",
@@ -3858,17 +3876,17 @@
 "spikes": [
 {
 "term": "폭발",
-"n30": 8,
+"n30": 6,
 "base": 2.0,
 "spike": true,
-"since": "2026-12-04T04:44:48.070666+00:00"
+"since": "2026-12-04T04:47:00.422787+00:00"
 },
 {
 "term": "속보",
 "n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-04T04:44:48.070666+00:00"
+"since": "2026-12-04T04:47:00.422787+00:00"
 }
 ],
 "baseline": {
@@ -3876,14 +3894,14 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 2.04,
+"폭발": 1.94,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.08,
-"사고": 2.69,
-"실종": 0.71,
+"지하철": 0.07,
+"사고": 2.72,
+"실종": 0.64,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
