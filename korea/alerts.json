@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-04T03:40:46.887517+00:00",
+"updated": "2026-12-04T03:42:59.851800+00:00",
 "errors": [],
 "events": [
 {
 "id": "W1KWksybUJVWFF6REZkUQoc50205",
 "first": "2026-12-04T02:05:13+00:00",
 "last": "2026-12-04T03:35:07+00:00",
-"updated": "2026-12-04T03:40:46.887517+00:00",
+"updated": "2026-12-04T03:42:59.851800+00:00",
 "headline": "호남고속도로 화물 화재사고 처리중",
 "cat": "재난",
 "regions": [
@@ -35,6 +35,13 @@
 "title": "[속보] 순천완주고속도로 화재사고 처리중",
 "source": "스페셜타임스",
 "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8ySzNFOHFHRlNua1dzRkp5WFVlT2swbkY1MjVrYkhmdW9DZEdoZG5xM0xRcTdWVVhtU3lHVkpseHRBZGEwWVhYWE1uV2FmWUU3Q210OVU0Y0F5Y0M4eFhTU0ZpSEkzVWhOdERjMlMxYko3UQ?oc=5",
+"time": "2026-12-04T03:35:07+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보] 순천완주고속도로 화재사고 처리중",
+"source": "스페셜타임스",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAtT0lIRjhFb3JOeExueEMzNTdSVDdXdFNKbGQyVFc2M0JaeTZMbEJNVkNkUllkdEdCZk5teWxvak03dDVLUG13Mm8yZ3BqUjFzWTBxY3BJQUtoOWhreGhiUXFBeW9QMlVsTnZSSzBfYi1CYXM?oc=5",
 "time": "2026-12-04T03:35:07+00:00",
 "stage": "속보"
 }
@@ -3459,9 +3466,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 4,
+"n30": 5,
 "base": 0.6,
-"spike": false
+"spike": true
 },
 "붕괴": {
 "n30": 1,
@@ -3490,7 +3497,7 @@
 },
 "사고": {
 "n30": 0,
-"base": 1.1,
+"base": 1.0,
 "spike": false
 },
 "실종": {
@@ -3520,6 +3527,16 @@
 }
 },
 "posts": [
+{
+"text": "로스릭이 로리안한테 부활 시전하고 있을 때가 로스릭을 때릴 수 있는 딜탐이긴한데, \n아주 사악한 게임답게 부활 시전 끝나면 로스릭 주변에 빛폭발 대미지가 크게 일어나서 딜욕심내다가 바로 화톳불로 돌아가는 플레이어가 엄청많다...\n\n진짜 탐욕을 경계하게 만드는 게임임..",
+"handle": "spr1110.bsky.social",
+"name": " 겜덕 TB 🎲🎮🔞",
+"time": "2026-12-04T03:40:35.850Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/spr1110.bsky.social/post/3n3sulsv6ks2n",
+"term": "폭발"
+},
 {
 "platform": "YouTube",
 "text": "[🔴LIVE] (속보)\"한준호, 2009년 멘사 테스트 통과자 명단에 없어\" '학력 은폐' 논란도 | 대법 한방에 무너진 '김성태 공소기각' 꼼수 | 조희대 탄핵안 해부 [판읽기]",
@@ -3697,25 +3714,32 @@
 ],
 "spikes": [
 {
+"term": "폭발",
+"n30": 5,
+"base": 0.6,
+"spike": true,
+"since": "2026-12-04T03:42:59.851800+00:00"
+},
+{
 "term": "속보",
 "n30": 7,
 "base": 0.5,
 "spike": true,
-"since": "2026-12-04T03:40:46.887517+00:00"
+"since": "2026-12-04T03:42:59.851800+00:00"
 }
 ],
 "baseline": {
-"지진": 0.3,
+"지진": 0.27,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.63,
-"붕괴": 0.79,
+"폭발": 0.77,
+"붕괴": 0.81,
 "대피": 0.05,
-"미사일": 0.22,
-"속보": 0.45,
-"지하철": 0.6,
-"사고": 1.03,
+"미사일": 0.2,
+"속보": 0.41,
+"지하철": 0.64,
+"사고": 0.93,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3872,6 +3896,24 @@
 "ytAt": "2026-12-04T03:40:46.887517+00:00"
 },
 "trends": [
+{
+"term": "nep vs ita",
+"traffic": "500+",
+"time": "2026-12-04T02:40:00+00:00",
+"news": [
+{
+"title": "Eight teams, four spots: road to 2027 World Cup begins with qualifier playoff",
+"source": "Cricinfo",
+"link": "https://www.cricinfo.com/story/eight-teams-four-spots-road-to-2027-world-cup-begins-with-qualifier-playoff-1565492"
+},
+{
+"title": "Nepal aiming high at Cricket World Cup Qualifier Playoff",
+"source": "ICC",
+"link": "https://www.icc-cricket.com/news/nepal-aiming-high-at-cricket-world-cup-qualifier-playoff"
+}
+],
+"new": true
+},
 {
 "term": "한화에어로스페이스",
 "traffic": "200+",
@@ -4030,24 +4072,6 @@
 "title": "'FA 관심폭발' 인터뷰 고사한 구자욱…이종열 단장은 \"자욱아, 내년에도 같이 해보자\" 열렬한 구애",
 "source": "조선일보",
 "link": "https://www.chosun.com/sports/baseball/2026/12/03/HE3DSMRXMFTDMMTEMRTDEZLFGA/"
-}
-],
-"new": true
-},
-{
-"term": "100 일 의 거짓말",
-"traffic": "100+",
-"time": "2026-12-04T00:20:00+00:00",
-"news": [
-{
-"title": "해외서도 “대한독립만세”…‘100일의 거짓말’ 독립 관련 영상만 2626만회",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/hot-issues/12225241"
-},
-{
-"title": "의상 바뀔 때마다 두 팔 번쩍…김유정이 남긴 '100일의 거짓말' 여운",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/entertainment/2026/12/04/2026120410593032169"
 }
 ],
 "new": true
