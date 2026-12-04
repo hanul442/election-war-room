@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-04T06:12:06.886544+00:00",
+"updated": "2026-12-04T06:14:48.848203+00:00",
 "errors": [],
 "events": [
 {
@@ -3984,7 +3984,7 @@
 "terms": {
 "지진": {
 "n30": 2,
-"base": 0.6,
+"base": 0.7,
 "spike": false
 },
 "화재": {
@@ -4029,12 +4029,12 @@
 },
 "지하철": {
 "n30": 1,
-"base": 1.1,
+"base": 1.0,
 "spike": false
 },
 "사고": {
 "n30": 1,
-"base": 1.9,
+"base": 1.8,
 "spike": false
 },
 "실종": {
@@ -4296,19 +4296,19 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.73,
+"지진": 0.86,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.13,
-"붕괴": 0.64,
+"폭발": 0.12,
+"붕괴": 0.68,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.17,
-"지하철": 0.96,
-"사고": 1.84,
+"속보": 0.15,
+"지하철": 0.86,
+"사고": 1.76,
 "실종": 0.05,
-"단수": 0.31,
+"단수": 0.28,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
@@ -4509,6 +4509,42 @@
 },
 "trends": [
 {
+"term": "판결",
+"traffic": "200+",
+"time": "2026-12-04T05:10:00+00:00",
+"news": [
+{
+"title": "서울버스 통상임금 기준 ‘209시간’ 인정…기사 1인당 2776만원 추가지급",
+"source": "JTBC",
+"link": "https://news.jtbc.co.kr/article/NB12331335"
+},
+{
+"title": "서울버스 통상임금 기준 209시간…1인당 2천776만원 추가지급(종합2보)",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261204052253004"
+}
+],
+"new": false
+},
+{
+"term": "미국 항공 우주국",
+"traffic": "100+",
+"time": "2026-12-04T05:10:00+00:00",
+"news": [
+{
+"title": "미 NASA 달 탐사차 바퀴 중고장터 올렸다 덜미···전직 공군, 절도 혐의 인정",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612041122011"
+},
+{
+"title": "NASA 전 직원, 달 탐사 로버 바퀴 훔쳐 페이스북서 팔려다 덜미",
+"source": "뉴스웍스",
+"link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905658"
+}
+],
+"new": true
+},
+{
 "term": "qwen4",
 "traffic": "100+",
 "time": "2026-12-04T04:40:00+00:00",
@@ -4537,9 +4573,27 @@
 "link": "https://www.hankyung.com/article/202612037928g"
 },
 {
-"title": "롯데하이마트, 400억 물량 투입한 10년만 ’역대급 세일’…이틀간 모바일 매출 약 40%↑ By 알파경제 alphabiz",
-"source": "Investing.com 한국어",
-"link": "https://kr.investing.com/news/stock-market-news/article-2199145"
+"title": "롯데하이마트, 10년 만에 '모바일 대전'…400억원 물량 할인",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261203157500030"
+}
+],
+"new": true
+},
+{
+"term": "킨텍스",
+"traffic": "500+",
+"time": "2026-12-04T04:30:00+00:00",
+"news": [
+{
+"title": "일러스트 화집 살펴보는 관람객들",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISI20261204_0021555893"
+},
+{
+"title": "'아스트라에 오라티오' 개발진 \"내년 전세계 동시 출시 목표\"",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261204083800017"
 }
 ],
 "new": true
@@ -4591,9 +4645,9 @@
 "link": "https://www.hankyung.com/article/202612048845i"
 },
 {
-"title": "김창수 F&F의 테일러메이드 인수 셈법 복잡, 기업가치 낮아져도 인수대금 마련 부담",
-"source": "비즈니스포스트",
-"link": "https://www.businesspost.co.kr/BP?command=article_view&num=453629"
+"title": "예상 밖 톈진 장기체류‥김정은 뭘 보고 갔나?",
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/replay/2026/nwtoday/article/6870885_37012.html"
 }
 ],
 "new": false
@@ -4630,60 +4684,6 @@
 "title": "Stocks Slump on AI Revenue Concerns, Bitcoin Falls: Markets Wrap",
 "source": "Bloomberg.com",
 "link": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates"
-}
-],
-"new": true
-},
-{
-"term": "장윤정",
-"traffic": "5000+",
-"time": "2026-12-04T03:30:00+00:00",
-"news": [
-{
-"title": "“네 노래냐?”…장윤정, 선배 곡 ‘자기 노래’처럼 부르는 후배들에 일침",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/hot-issues/12225848"
-},
-{
-"title": "\"선배 노래가 네 거야?\" 장윤정, 트로트 후배들에 일침",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/entertainment/2026/12/04/2026120407000850582"
-}
-],
-"new": true
-},
-{
-"term": "강재준",
-"traffic": "200+",
-"time": "2026-12-04T03:30:00+00:00",
-"news": [
-{
-"title": "’영포티 금지 목록 돌파’ 강재준...“이렇게 입으면 안 되나“",
-"source": "연합뉴스TV",
-"link": "https://www.yonhapnewstv.co.kr/news/AKR20261203091732ZEY"
-},
-{
-"title": "수천만원 들여도 '영포티룩' 왜?…'금지 목록' 연예계까지 불똥",
-"source": "이코노미스트",
-"link": "https://economist.co.kr/article/view/ecn202612030044"
-}
-],
-"new": true
-},
-{
-"term": "과천시",
-"traffic": "1000+",
-"time": "2026-12-04T03:10:00+00:00",
-"news": [
-{
-"title": "과천시, 국회자살예방대상 우수 지방자치단체 4년 연속 선정",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/RPR20261204005700353"
-},
-{
-"title": "연천군 국회자살예방대상, 시상식에서 우수지방자치 단체 선정",
-"source": "인천일보",
-"link": "http://www.incheonilbo.com/news/articleView.html?idxno=1338601"
 }
 ],
 "new": true
