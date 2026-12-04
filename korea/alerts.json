@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-04T03:45:12.695558+00:00",
+"updated": "2026-12-04T03:47:25.888521+00:00",
 "errors": [],
 "events": [
 {
@@ -3447,7 +3447,7 @@
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "화재": {
@@ -3466,13 +3466,13 @@
 "spike": false
 },
 "폭발": {
-"n30": 6,
-"base": 0.8,
-"spike": true
+"n30": 4,
+"base": 1.0,
+"spike": false
 },
 "붕괴": {
 "n30": 0,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "대피": {
@@ -3486,18 +3486,18 @@
 "spike": false
 },
 "속보": {
-"n30": 7,
+"n30": 6,
 "base": 0.4,
 "spike": true
 },
 "지하철": {
 "n30": 3,
-"base": 0.6,
+"base": 0.7,
 "spike": false
 },
 "사고": {
 "n30": 0,
-"base": 0.9,
+"base": 0.8,
 "spike": false
 },
 "실종": {
@@ -3714,32 +3714,25 @@
 ],
 "spikes": [
 {
-"term": "폭발",
-"n30": 6,
-"base": 0.8,
-"spike": true,
-"since": "2026-12-04T03:45:12.695558+00:00"
-},
-{
 "term": "속보",
-"n30": 7,
+"n30": 6,
 "base": 0.4,
 "spike": true,
-"since": "2026-12-04T03:45:12.695558+00:00"
+"since": "2026-12-04T03:47:25.888521+00:00"
 }
 ],
 "baseline": {
-"지진": 0.24,
+"지진": 0.22,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.99,
-"붕괴": 0.73,
+"폭발": 1.19,
+"붕괴": 0.66,
 "대피": 0.05,
-"미사일": 0.18,
-"속보": 0.37,
-"지하철": 0.68,
-"사고": 0.84,
+"미사일": 0.16,
+"속보": 0.33,
+"지하철": 0.71,
+"사고": 0.76,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3902,14 +3895,14 @@
 "time": "2026-12-04T02:40:00+00:00",
 "news": [
 {
-"title": "Nepal aiming high at Cricket World Cup Qualifier Playoff",
-"source": "ICC",
-"link": "https://www.icc-cricket.com/news/nepal-aiming-high-at-cricket-world-cup-qualifier-playoff"
-},
-{
 "title": "Eight teams, four spots: road to 2027 World Cup begins with qualifier playoff",
 "source": "Cricinfo",
 "link": "https://www.cricinfo.com/story/eight-teams-four-spots-road-to-2027-world-cup-begins-with-qualifier-playoff-1565492"
+},
+{
+"title": "Nepal aiming high at Cricket World Cup Qualifier Playoff",
+"source": "ICC",
+"link": "https://www.icc-cricket.com/news/nepal-aiming-high-at-cricket-world-cup-qualifier-playoff"
 }
 ],
 "new": true
