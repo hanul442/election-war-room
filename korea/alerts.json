@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-04T21:31:43.961164+00:00",
+"updated": "2026-12-04T21:33:57.667527+00:00",
 "errors": [],
 "events": [
 {
@@ -1446,7 +1446,7 @@
 "spike": false
 },
 "화재": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -1466,9 +1466,9 @@
 "spike": false
 },
 "붕괴": {
-"n30": 5,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "대피": {
 "n30": 0,
@@ -1481,8 +1481,8 @@
 "spike": false
 },
 "속보": {
-"n30": 9,
-"base": 1.3,
+"n30": 8,
+"base": 1.4,
 "spike": true
 },
 "지하철": {
@@ -1492,7 +1492,7 @@
 },
 "사고": {
 "n30": 1,
-"base": 0.6,
+"base": 0.7,
 "spike": false
 },
 "실종": {
@@ -1744,18 +1744,11 @@
 ],
 "spikes": [
 {
-"term": "붕괴",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-04T21:31:43.961164+00:00"
-},
-{
 "term": "속보",
-"n30": 9,
-"base": 1.3,
+"n30": 8,
+"base": 1.4,
 "spike": true,
-"since": "2026-12-04T21:31:43.961164+00:00"
+"since": "2026-12-04T21:33:57.667527+00:00"
 }
 ],
 "baseline": {
@@ -1763,13 +1756,13 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.12,
+"폭발": 0.11,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 1.39,
+"속보": 1.45,
 "지하철": 0.05,
-"사고": 0.67,
+"사고": 0.7,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -1990,6 +1983,42 @@
 "new": false
 },
 {
+"term": "테니스",
+"traffic": "100+",
+"time": "2026-12-04T20:20:00+00:00",
+"news": [
+{
+"title": "평창군 테니스 동호인들, 평창 인재 육성 장학금 200만원 기탁…대회 수익금 모아",
+"source": "국제뉴스",
+"link": "https://www.gukjenews.com/news/articleView.html?idxno=3772916"
+},
+{
+"title": "한국부인회 평창군지회, 지역인재 육성 장학금 100만 원 기탁",
+"source": "영서신문",
+"link": "https://www.ysshinmun.com/news/articleView.html?idxno=13854"
+}
+],
+"new": true
+},
+{
+"term": "psg",
+"traffic": "100+",
+"time": "2026-12-04T20:10:00+00:00",
+"news": [
+{
+"title": "Le PSG sans Fabian Ruiz, mais avec Achraf Hakimi dans le groupe pour affronter Toulouse en Ligue 1 ?",
+"source": "L'Équipe",
+"link": "https://www.lequipe.fr/Football/Actualites/Le-psg-sans-fabian-ruiz-mais-avec-achraf-hakimi-dans-le-groupe-pour-affronter-toulouse-en-ligue-1/1748211"
+},
+{
+"title": "Pronostic Toulouse - Paris Saint-Germain : Un choc au sommet",
+"source": "Vietnam.vn",
+"link": "https://www.vietnam.vn/fr/nhan-dinh-toulouse-vs-paris-saint-germain-diem-nong-cuoc-dua-top-dau"
+}
+],
+"new": true
+},
+{
 "term": "김주애",
 "traffic": "100+",
 "time": "2026-12-04T20:00:00+00:00",
@@ -2026,26 +2055,26 @@
 "new": true
 },
 {
-"term": "대공황",
-"traffic": "200+",
-"time": "2026-12-04T19:30:00+00:00",
+"term": "아시안 게임",
+"traffic": "1000+",
+"time": "2026-12-04T19:50:00+00:00",
 "news": [
 {
-"title": "AI發 암호 위협에 빅테크 경고…정부 \"PQC전환 가이드라인 준비\"(종합)",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261204120551017"
+"title": "[단독] 아시안게임 병역특례 '제외' 권고‥올림픽 3위 기준은 유지",
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6870796_37004.html"
 },
 {
-"title": "비트코인 '7000만원 붕괴' 뜻밖의 이유 보니…'섬뜩한 경고'",
-"source": "한국경제",
-"link": "https://www.hankyung.com/article/2026120406011"
+"title": "‘전역모 세레모니’ 영향 미쳤나…AG 金 병특 폐지, 올림픽은 유지",
+"source": "미주중앙일보",
+"link": "https://www.koreadaily.com/article/20261203011810854"
 }
 ],
 "new": true
 },
 {
 "term": "툴루즈 대 psg",
-"traffic": "1000+",
+"traffic": "2000+",
 "time": "2026-12-04T19:10:00+00:00",
 "news": [
 {
@@ -2080,6 +2109,24 @@
 "new": true
 },
 {
+"term": "보안",
+"traffic": "500+",
+"time": "2026-12-04T18:50:00+00:00",
+"news": [
+{
+"title": "AI發 암호 위협에 빅테크 경고…정부 \"PQC전환 가이드라인 준비\"(종합)",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261204120551017"
+},
+{
+"title": "비트코인 '7000만원 붕괴' 뜻밖의 이유 보니…'섬뜩한 경고'",
+"source": "한국경제",
+"link": "https://www.hankyung.com/article/2026120406011"
+}
+],
+"new": true
+},
+{
 "term": "정찰위성",
 "traffic": "200+",
 "time": "2026-12-04T18:50:00+00:00",
@@ -2093,60 +2140,6 @@
 "title": "[단독] 군 정찰위성 가동 또 ‘실패’…내년 4월 보상 일정 나왔다",
 "source": "KBS 뉴스",
 "link": "https://news.kbs.co.kr/news/view.do?ncd=8730367"
-}
-],
-"new": true
-},
-{
-"term": "바이에른 대 파더보른",
-"traffic": "5000+",
-"time": "2026-12-04T18:40:00+00:00",
-"news": [
-{
-"title": "경기 프리뷰: 바이에른 뮌헨 vs 파더보른, 12월 5일 새벽 2시 30분: 역경을 극복하고 승리를 거머쥐다.",
-"source": "Vietnam.vn",
-"link": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-bayern-munich-vs-paderborn-2h30-ngay-5-12-vuot-kho-don-niem-vui"
-},
-{
-"title": "황희찬에게 1-8 대굴욕 선사한 파더보른, 콤파니도 경계한다...\"조직적이고 언제든 위협할 수 있는 팀...반드시 승리하고파\"",
-"source": "인터풋볼",
-"link": "https://www.interfootball.co.kr/news/articleView.html?idxno=699936"
-}
-],
-"new": true
-},
-{
-"term": "철도망",
-"traffic": "1000+",
-"time": "2026-12-04T18:40:00+00:00",
-"news": [
-{
-"title": "인천공항서 KTX 바로 탄다… 부산까지 2시간 30분",
-"source": "조선일보",
-"link": "https://www.chosun.com/national/transport-environment/2026/12/05/UUKM25MLZNBAZMKQQA3TWPZBBE/"
-},
-{
-"title": "서울 지하철 2호선 김포까지 연장…6호선 남양주·위례선 하남 연장",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261204_0003896448"
-}
-],
-"new": true
-},
-{
-"term": "전북 현대 모터스 fc",
-"traffic": "200+",
-"time": "2026-12-04T18:40:00+00:00",
-"news": [
-{
-"title": "'손끝으로 빚어낸 세상' 전북현대, 전북맹아학교 미술전시회 '도마뱀이 된 코끼리' 후원",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/sports/2026/12/04/202612041410773032O"
-},
-{
-"title": "전북현대가 후원한 전북맹아학교 100명·140점 전시, 따뜻한 울림",
-"source": "스페셜타임스",
-"link": "https://www.specialtimes.co.kr/news/articleView.html?idxno=494180"
 }
 ],
 "new": true
