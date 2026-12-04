@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-04T22:32:18.123418+00:00",
+"updated": "2026-12-04T22:34:33.669893+00:00",
 "errors": [],
 "events": [
 {
@@ -1492,7 +1492,7 @@
 },
 "속보": {
 "n30": 5,
-"base": 0.8,
+"base": 0.9,
 "spike": true
 },
 "지하철": {
@@ -1700,9 +1700,9 @@
 {
 "term": "속보",
 "n30": 5,
-"base": 0.8,
+"base": 0.9,
 "spike": true,
-"since": "2026-12-04T22:32:18.123418+00:00"
+"since": "2026-12-04T22:34:33.669893+00:00"
 }
 ],
 "baseline": {
@@ -1714,9 +1714,9 @@
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.86,
+"속보": 0.87,
 "지하철": 0.05,
-"사고": 0.1,
+"사고": 0.09,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -1883,6 +1883,114 @@
 },
 "trends": [
 {
+"term": "thời tiết",
+"traffic": "2000+",
+"time": "2026-12-04T21:30:00+00:00",
+"news": [
+{
+"title": "Dự báo thời tiết đêm 4 và ngày 5/12",
+"source": "Báo Lào Cai điện tử",
+"link": "https://baolaocai.vn/du-bao-thoi-tiet-dem-4-va-ngay-512-post916175.html"
+},
+{
+"title": "Thời tiết hôm nay 3/12: Cao Bằng, Thái Nguyên có mưa, miền Trung đề phòng dông mạnh",
+"source": "Báo Công Lý",
+"link": "https://doanhnhan.congly.vn/thoi-tiet-hom-nay-3-12-cao-bang-thai-nguyen-co-mua-mien-trung-de-phong-dong-manh.html"
+}
+],
+"new": true
+},
+{
+"term": "สภาพอากาศ",
+"traffic": "1000+",
+"time": "2026-12-04T21:30:00+00:00",
+"news": [
+{
+"title": "มาแล้ว! กรมอุตุฯ คาดหมายอากาศ 7 วันข้างหน้า ตั้งแต่ 4 -10 ธ.ค.69",
+"source": "แนวหน้า",
+"link": "https://www.naewna.com/n/national-news/228086/"
+},
+{
+"title": "ประจำวันที่ 4 ธันวาคม 2569 05.00 น.",
+"source": "กรมอุตุนิยมวิทยา",
+"link": "https://www.tmd.go.th/forecast/daily/041220260600"
+}
+],
+"new": true
+},
+{
+"term": "погода",
+"traffic": "500+",
+"time": "2026-12-04T21:30:00+00:00",
+"news": [
+{
+"title": "Прогноз погоды в Комсомольске-на-Амуре на субботу, 5 декабря",
+"source": "Новости Хабаровска",
+"link": "https://www.dvnovosti.ru/komsomolsk/2026/12/05/200061/"
+},
+{
+"title": "Прогноз погоды для Нгеана на сегодня, 5 декабря 2026 года: туман утром, солнечно днем, 28°C, значительное уменьшение количества осадков.",
+"source": "Vietnam.vn",
+"link": "https://www.vietnam.vn/ru/thoi-tiet-nghe-an-hom-nay-5-12-2026-sang-co-suong-mu-chieu-hung-nang-28c-mua-giam-manh"
+}
+],
+"new": true
+},
+{
+"term": "신상출시 편스토랑",
+"traffic": "100+",
+"time": "2026-12-04T21:30:00+00:00",
+"news": [
+{
+"title": "“김장 400포기” 황윤성 가족 총출동…이찬원까지",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Entertainment/article/all/20261204/135141582/1"
+},
+{
+"title": "이찬원, 싱그러운 자연 속 훈훈한 미소…‘편스토랑’ 또셰프 출격",
+"source": "제민일보",
+"link": "http://www.jemin.com/news/articleView.html?idxno=849654"
+}
+],
+"new": true
+},
+{
+"term": "toulouse vs psg",
+"traffic": "100+",
+"time": "2026-12-04T21:30:00+00:00",
+"news": [
+{
+"title": "Licensable picture: Ligue 1 - Toulouse v Paris St Germain",
+"source": "Reuters Connect",
+"link": "https://www.reutersconnect.com/item/ligue-1-toulouse-v-paris-st-germain/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQzQxTVU5TFI"
+},
+{
+"title": "Nuno Mendes back in PSG squad for Toulouse after injury",
+"source": "Tu Futbolero",
+"link": "https://www.tufutbolero.com/en/news/nuno-mendes-back-in-psg-squad-for-toulouse-after-injury-8b4b76"
+}
+],
+"new": true
+},
+{
+"term": "반도체 산업",
+"traffic": "100+",
+"time": "2026-12-04T21:30:00+00:00",
+"news": [
+{
+"title": "\"중국이 제일 무서워요\"…잘나가던 K반도체에 켜진 경고등 [분석+]",
+"source": "한국경제",
+"link": "https://www.hankyung.com/article/202612040042g"
+},
+{
+"title": "반도체 예산 2.5배 늘었지만…中企 \"인력·설비 지원 절실\"",
+"source": "마켓인",
+"link": "https://marketin.edaily.co.kr/News/ReadE?newsId=02624006645675240"
+}
+],
+"new": true
+},
+{
 "term": "天气",
 "traffic": "500+",
 "time": "2026-12-04T21:20:00+00:00",
@@ -1950,114 +2058,6 @@
 "title": "\"계엄용 도발 유도\"…'북한 무인기' 2심 징역 23년",
 "source": "news.sbs.co.kr",
 "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878649&plink=PLAY&cooper=RSS&autoplay=Y"
-}
-],
-"new": true
-},
-{
-"term": "현대건설",
-"traffic": "100+",
-"time": "2026-12-04T20:50:00+00:00",
-"news": [
-{
-"title": "현대건설, ’5.5조원 규모’ 압구정3구역 재건축 본격화",
-"source": "연합뉴스TV",
-"link": "https://www.yonhapnewstv.co.kr/news/AKR20261204154209L3D"
-},
-{
-"title": "현대건설, 5.5조 압구정3구역 본계약…‘압구정 현대’ 10조 재건축 본궤도",
-"source": "조선일보",
-"link": "https://www.chosun.com/economy/real_estate/2026/12/04/IRTXJORUFBHILJZEO6GBPUB6IQ/"
-}
-],
-"new": false
-},
-{
-"term": "폐암",
-"traffic": "500+",
-"time": "2026-12-04T20:20:00+00:00",
-"news": [
-{
-"title": "장기 흡연자 소세포폐암 위험 54배···그래도 흡연과 폐암의 인과관계 입증 어렵다고?",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202612041321001"
-},
-{
-"title": "WHO FCTC 수장 \"한국, '로고 없는' 표준담뱃갑 도입할 때…판촉도 막아야\"",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/thebio/2026/12/04/2026120411071824909"
-}
-],
-"new": false
-},
-{
-"term": "테니스",
-"traffic": "100+",
-"time": "2026-12-04T20:20:00+00:00",
-"news": [
-{
-"title": "평창군 테니스 동호인들, 평창 인재 육성 장학금 200만원 기탁…대회 수익금 모아",
-"source": "국제뉴스",
-"link": "https://www.gukjenews.com/news/articleView.html?idxno=3772916"
-},
-{
-"title": "한국부인회 평창군지회, 지역인재 육성 장학금 100만 원 기탁",
-"source": "영서신문",
-"link": "https://www.ysshinmun.com/news/articleView.html?idxno=13854"
-}
-],
-"new": true
-},
-{
-"term": "코인판",
-"traffic": "100+",
-"time": "2026-12-04T20:20:00+00:00",
-"news": [
-{
-"title": "[위클리크립토] 디지털자산법안 논쟁 확산, 거래소 지분 제한 위헌 공방 外",
-"source": "동아일보",
-"link": "https://www.donga.com/news/It/article/all/20261204/135145834/1"
-},
-{
-"title": "\"금융위원회는 심도있는 논의와 검토를 거쳐 「디지털산업의 혁신과 이용자 보호에 관한 법률안」 입법 지원 방안을 마련하였습니다\"",
-"source": "대한민국 정책브리핑",
-"link": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977060"
-}
-],
-"new": true
-},
-{
-"term": "psg",
-"traffic": "100+",
-"time": "2026-12-04T20:10:00+00:00",
-"news": [
-{
-"title": "PSG : la réaction à chaud de Ferran Torres",
-"source": "Foot Mercato",
-"link": "https://www.footmercato.net/a8464208369149593985-psg-la-reaction-a-chaud-de-ferran-torres"
-},
-{
-"title": "« Vous aurez toujours une place spéciale dans mon cœur » : les adieux de McKenzie aux Toulousains",
-"source": "LesViolets.Com",
-"link": "https://www.lesviolets.com/actu/vous-aurez-toujours-une-place-speciale-dans-mon-coeur-les-adieux-de-mckenzie-aux-toulousains,85405.html"
-}
-],
-"new": true
-},
-{
-"term": "김주애",
-"traffic": "200+",
-"time": "2026-12-04T20:00:00+00:00",
-"news": [
-{
-"title": "국정원 \"북한 김주애 오빠 있어도 후계자 될 상황 아냐\"",
-"source": "YTN",
-"link": "https://www.ytn.co.kr/_cs/_ln_0101_202612042303434809_005.html"
-},
-{
-"title": "국정원 \"김주애 오빠 있더라도 김정은 후계자 될 수 없는 상황\"",
-"source": "주간조선",
-"link": "https://weekly.chosun.com/news/articleView.html?idxno=60455"
 }
 ],
 "new": true
