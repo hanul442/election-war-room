@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-04T09:18:32.412422+00:00",
+"updated": "2026-12-04T09:20:46.234600+00:00",
 "errors": [],
 "events": [
 {
@@ -100,8 +100,8 @@
 {
 "id": "EyZVVZMzRtOW8tVmd1U2coc50637",
 "first": "2026-12-04T06:37:00+00:00",
-"last": "2026-12-04T09:09:42+00:00",
-"updated": "2026-12-04T09:18:32.412422+00:00",
+"last": "2026-12-04T09:10:30+00:00",
+"updated": "2026-12-04T09:20:46.234600+00:00",
 "headline": "세종 중학교 흉기피습 피의자 얼굴 공개된다…경찰 심의 의결",
 "cat": "사회",
 "regions": [
@@ -120,7 +120,9 @@
 "서울신문",
 "아이뉴스24",
 "연합뉴스",
+"연합뉴스TV",
 "티제이비",
+"파이낸셜뉴스",
 "한국경제"
 ],
 "updates": [
@@ -277,10 +279,24 @@
 "link": "https://www.newsis.com/view/NISX20261204_0003896709",
 "time": "2026-12-04T09:09:42+00:00",
 "stage": "속보"
+},
+{
+"title": "[속보] 세종 중학교 흉기난동 피의자, 35세 김건학",
+"source": "연합뉴스TV",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtYVJ6cEhqbDZheURuREVRc2Y5OUhWMjk5MzBiSW9naVVNUm1ENk13TjdnOGNrc3I2MXRua3pteFBQNk9wRkh3MFBLRzE2SndrT2RvdUxPSWllS09vWWpQQnczRHJ5Y2M?oc=5",
+"time": "2026-12-04T09:10:00+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보]세종시 중학교 흉기 살인 피의자 35세 김건학 신상공개",
+"source": "파이낸셜뉴스",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42NTVTRjltRGRPRFhqa3JFTnhjbV9mTmp6dTlYUzEtUUc1VFlIMXVsOU9oWkNnRUg0VnNDejFzQm15dE50ZEpQMDdQYVZfTmxfdzBpbEhVR0ctZw?oc=5",
+"time": "2026-12-04T09:10:30+00:00",
+"stage": "속보"
 }
 ],
 "level": "BULLETIN",
-"latest": "세종 중학교 흉기 난동범은 '35세 김건학'",
+"latest": "세종시 중학교 흉기 살인 피의자 35세 김건학 신상공개",
 "tok": [
 "2명",
 "30대男",
@@ -4590,7 +4606,7 @@
 "terms": {
 "지진": {
 "n30": 0,
-"base": 1.1,
+"base": 1.0,
 "spike": false
 },
 "화재": {
@@ -4605,7 +4621,7 @@
 },
 "정전": {
 "n30": 0,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "폭발": {
@@ -4619,8 +4635,8 @@
 "spike": false
 },
 "대피": {
-"n30": 1,
-"base": 0.7,
+"n30": 0,
+"base": 0.8,
 "spike": false
 },
 "미사일": {
@@ -4629,17 +4645,17 @@
 "spike": false
 },
 "속보": {
-"n30": 3,
-"base": 2.7,
+"n30": 2,
+"base": 2.6,
 "spike": false
 },
 "지하철": {
-"n30": 1,
-"base": 0.4,
+"n30": 0,
+"base": 0.3,
 "spike": false
 },
 "사고": {
-"n30": 3,
+"n30": 2,
 "base": 3.6,
 "spike": false
 },
@@ -4711,16 +4727,6 @@
 "term": "속보"
 },
 {
-"text": "오늘가서 도시여자대피소 보고 또 재재랑 유리사 누나 포커 하는 거 볼거야",
-"handle": "muljong.bsky.social",
-"name": "물정",
-"time": "2026-12-04T08:49:43.041Z",
-"likes": 1,
-"reposts": 0,
-"url": "https://bsky.app/profile/muljong.bsky.social/post/3n3tfukp4wc2y",
-"term": "대피"
-},
-{
 "platform": "YouTube",
 "text": "지하철 승강장 바닥 번호 '4-1'의 진짜 숨은 기능 #Shorts",
 "handle": "UCxm92RqT347kXtaRLRZBXiQ",
@@ -4737,16 +4743,6 @@
 "time": "2026-12-04T08:49:24Z",
 "term": "속보",
 "url": "https://www.youtube.com/watch?v=HWUsyYY4bto"
-},
-{
-"text": "평양냉면 먹고 마그네틱 키보드 사고 싶어요. (이미 스위치 지른 건 오전에 월급 받으며 교체함)",
-"handle": "penryn.bsky.social",
-"name": "김펜린",
-"time": "2026-12-04T08:48:49.747Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/penryn.bsky.social/post/3n3tfsxeans2q",
-"term": "사고"
 },
 {
 "platform": "YouTube",
@@ -4895,21 +4891,21 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 1.0,
+"지진": 0.9,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.69,
-"폭발": 0.27,
+"정전": 0.62,
+"폭발": 0.24,
 "붕괴": 0.05,
-"대피": 0.77,
+"대피": 0.69,
 "미사일": 0.05,
-"속보": 2.59,
-"지하철": 0.34,
-"사고": 3.58,
-"실종": 0.3,
+"속보": 2.53,
+"지하철": 0.31,
+"사고": 3.42,
+"실종": 0.27,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.09,
+"먹통": 0.08,
 "산불": 0.05
 },
 "errors": [],
