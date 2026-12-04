@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-04T22:21:12.866914+00:00",
+"updated": "2026-12-04T22:23:25.361526+00:00",
 "errors": [],
 "events": [
 {
@@ -1427,7 +1427,7 @@
 },
 "속보": {
 "n30": 2,
-"base": 0.7,
+"base": 0.8,
 "spike": false
 },
 "지하철": {
@@ -1437,7 +1437,7 @@
 },
 "사고": {
 "n30": 0,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "실종": {
@@ -1700,14 +1700,14 @@
 "n30": 7,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-04T22:21:12.866914+00:00"
+"since": "2026-12-04T22:23:25.361526+00:00"
 },
 {
 "term": "지하철",
 "n30": 7,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-04T22:21:12.866914+00:00"
+"since": "2026-12-04T22:23:25.361526+00:00"
 }
 ],
 "baseline": {
@@ -1719,9 +1719,9 @@
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.75,
+"속보": 0.78,
 "지하철": 0.05,
-"사고": 0.15,
+"사고": 0.14,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -1951,6 +1951,24 @@
 },
 "trends": [
 {
+"term": "天气",
+"traffic": "500+",
+"time": "2026-12-04T21:20:00+00:00",
+"news": [
+{
+"title": "造天气、当气象主播？大邱国立大邱气象科学馆",
+"source": "www.famtimes.co.kr",
+"link": "https://www.famtimes.co.kr/zh/news/articleView.html?idxno=706179"
+},
+{
+"title": "韩多地最高气温超20℃ 釜山创近122年同月最高值",
+"source": "韩联社",
+"link": "https://cn.yna.co.kr/view/ACK20261203002900881"
+}
+],
+"new": true
+},
+{
 "term": "셰필드 유나이티드 대 웨스트 햄",
 "traffic": "200+",
 "time": "2026-12-04T20:50:00+00:00",
@@ -2069,9 +2087,9 @@
 "link": "https://www.footmercato.net/a8464208369149593985-psg-la-reaction-a-chaud-de-ferran-torres"
 },
 {
-"title": "L1 : Toulouse 0-2 Paris SG (fini)",
-"source": "Maxifoot",
-"link": "https://news.maxifoot.fr/ligue-1/toulouse-0-2-paris-sg-fini-foot-468919.htm"
+"title": "« Vous aurez toujours une place spéciale dans mon cœur » : les adieux de McKenzie aux Toulousains",
+"source": "LesViolets.Com",
+"link": "https://www.lesviolets.com/actu/vous-aurez-toujours-une-place-speciale-dans-mon-coeur-les-adieux-de-mckenzie-aux-toulousains,85405.html"
 }
 ],
 "new": true
@@ -2108,24 +2126,6 @@
 "title": "프로농구 삼성, KCC에 25점 뒤지다 역전승…2연승+선두 질주",
 "source": "동아일보",
 "link": "https://www.donga.com/news/Sports/article/all/20261205/135147257/1"
-}
-],
-"new": true
-},
-{
-"term": "아시안 게임",
-"traffic": "1000+",
-"time": "2026-12-04T19:50:00+00:00",
-"news": [
-{
-"title": "[단독] 아시안게임 병역특례 '제외' 권고‥올림픽 3위 기준은 유지",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6870796_37004.html"
-},
-{
-"title": "‘전역모 세레모니’ 영향 미쳤나…AG 金 병특 폐지, 올림픽은 유지",
-"source": "미주중앙일보",
-"link": "https://www.koreadaily.com/article/20261203011810854"
 }
 ],
 "new": true
