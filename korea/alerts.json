@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-04T10:14:45.872286+00:00",
+"updated": "2026-12-04T10:16:59.229473+00:00",
 "errors": [],
 "events": [
 {
@@ -1600,11 +1600,12 @@
 "id": "wNISX20261204_00038965280921",
 "first": "2026-12-04T09:21:55+00:00",
 "last": "2026-12-04T09:38:52+00:00",
-"updated": "2026-12-04T09:48:03.198949+00:00",
+"updated": "2026-12-04T10:16:59.229473+00:00",
 "headline": "이 대통령, 내란 특수본 방문…\"누구도 감히 내란 꿈꿀 수 없도록 철저히 수사\"",
 "cat": "정치",
 "regions": [],
 "sources": [
+"KBS 뉴스",
 "www.edaily.co.kr",
 "경향신문",
 "뉴시스",
@@ -1656,6 +1657,13 @@
 "stage": "후속"
 },
 {
+"title": "내란 특수본 찾은 이 대통령 “누구도 다시는 내란 꿈꿀 수 없도록 수사해야…의문 가진 국민 많아”",
+"source": "KBS 뉴스",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qSlExVXotbmM0dlJWeFdMUFliS2lJSTZWT1czQlpZU2xSNl9JTWh3UmRfWTBvQ29rX3NLQjlYblVaRWdNMV9VZGIweFNDVVlBS01Lc21MN2NwWFk?oc=5",
+"time": "2026-12-04T09:36:00+00:00",
+"stage": "후속"
+},
+{
 "title": "李대통령, 내란특수본 방문…\"누구도 내란 꿈꿀 수 없도록 수사\"",
 "source": "연합뉴스",
 "link": "https://www.yna.co.kr/view/AKR20261204163100001",
@@ -1667,9 +1675,11 @@
 "latest": "李대통령, 내란특수본 방문…\"누구도 내란 꿈꿀 수 없도록 수사\"",
 "tok": [
 "李대통령",
+"가진",
 "각오",
 "감히",
 "격려",
+"국민",
 "꿈꾸지",
 "꿈꿀",
 "내란",
@@ -1678,12 +1688,16 @@
 "다시",
 "다져",
 "대통령",
+"많아",
 "못하도록",
 "방문",
 "방문한",
 "수사",
 "수사하라",
+"수사해야",
 "없도록",
+"의문",
+"찾은",
 "철저",
 "철저히",
 "특수본",
@@ -5053,7 +5067,7 @@
 "spike": false
 },
 "붕괴": {
-"n30": 1,
+"n30": 2,
 "base": 0.5,
 "spike": false
 },
@@ -5068,18 +5082,18 @@
 "spike": false
 },
 "속보": {
-"n30": 2,
+"n30": 0,
 "base": 0.3,
 "spike": false
 },
 "지하철": {
-"n30": 4,
+"n30": 3,
 "base": 2.8,
 "spike": false
 },
 "사고": {
-"n30": 2,
-"base": 1.0,
+"n30": 3,
+"base": 1.1,
 "spike": false
 },
 "실종": {
@@ -5109,6 +5123,26 @@
 }
 },
 "posts": [
+{
+"text": "부모한테 손 안벌리고 사고 안치고 평범하게(?) 사라가서 괜찮은 자식이라는게 넘 웃기다 굳이 따지면 결혼안하는거 정도가 폐급일까ㅏ",
+"handle": "otakupang.bsky.social",
+"name": "팥붕어빵",
+"time": "2026-12-04T10:15:42.647Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/otakupang.bsky.social/post/3n3tkodfkrk2i",
+"term": "사고"
+},
+{
+"text": "- 현재 사용 중인 RSA나 타원곡선암호(ECC)가 당장 붕괴되는 즉각적인 위기 상황은 아니지만, AI 및 양자 기술의 발전으로 Q-데이 도래가 앞당겨지고 있어 과도한 공포 없이 전략적으로 대비를 서둘러야 함\n\n- 웹사이트 운영자는 TLS 1.3과 PQC 암호 스위트를 적용해 조속히 대비해야 하며, 일반 사용자는 PQC 지원이 포함된 소프트웨어 업데이트를 적시에 설치하는 것이 중요함 (🧵2/",
+"handle": "lunamothryu.bsky.social",
+"name": "lunamoth",
+"time": "2026-12-04T10:14:37.649Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/lunamothryu.bsky.social/post/3n3tkmemdu22p",
+"term": "붕괴"
+},
 {
 "text": "이거 그건가\n광고에서 형이 죽었다.\n마차사고로 죽기에는 똑똑한 사람이었는데.. 하는 그거",
 "handle": "donottrythisarhome.bsky.social",
@@ -5145,7 +5179,7 @@
 "name": "lunamoth",
 "time": "2026-12-04T10:01:19.242Z",
 "likes": 0,
-"reposts": 1,
+"reposts": 2,
 "url": "https://bsky.app/profile/lunamoth.bsky.social/post/3n3tjulcgsd2h",
 "term": "붕괴"
 },
@@ -5355,16 +5389,16 @@
 "spikes": [],
 "baseline": {
 "지진": 1.05,
-"화재": 0.51,
+"화재": 0.56,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.51,
+"붕괴": 0.66,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.27,
-"지하철": 2.8,
-"사고": 1.11,
+"속보": 0.24,
+"지하철": 2.82,
+"사고": 1.3,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -5611,9 +5645,9 @@
 "link": "https://www.mt.co.kr/stock/2026/12/04/2026120416220724557"
 },
 {
-"title": "코스피 장중 5% 가까이 하락‥코스닥과 동반 '매도 사이드카'",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/news/2026/econo/article/6870993_36932.html"
+"title": "코스피 5% 급락해 5,241.55에 장 마감…코스닥 5.92% 하락",
+"source": "연합뉴스TV",
+"link": "https://www.yonhapnewstv.co.kr/news/AKR20261204153843gg8"
 }
 ],
 "new": true
@@ -5647,9 +5681,9 @@
 "link": "https://www.khan.co.kr/article/202612041554001"
 },
 {
-"title": "尹 ’평양 무인기’ 2심 징역 23년…1심보다 7년 줄어",
-"source": "연합뉴스TV",
-"link": "https://www.yonhapnewstv.co.kr/news/MYH20261204185500qRP"
+"title": "‘평양 무인기’ 윤석열·김용현 나란히 30년→23년…여인형·김용대도 감형",
+"source": "JTBC",
+"link": "https://news.jtbc.co.kr/article/NB12331394"
 }
 ],
 "new": true
