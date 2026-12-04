@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-04T02:58:34.045561+00:00",
+"updated": "2026-12-04T03:00:46.973552+00:00",
 "errors": [],
 "events": [
 {
@@ -1419,13 +1419,14 @@
 "id": "SMmhNeXBaWHRZTW1yRzZBoc50103",
 "first": "2026-12-04T01:03:18+00:00",
 "last": "2026-12-04T02:21:33+00:00",
-"updated": "2026-12-04T02:27:35.017009+00:00",
+"updated": "2026-12-04T03:00:46.973552+00:00",
 "headline": "이 대통령 지지율 40%…8주째 횡보 [한국갤럽]",
 "cat": "정치",
 "regions": [
 "전북"
 ],
 "sources": [
+"경기일보",
 "경향신문",
 "뉴스1",
 "뉴시스",
@@ -1514,6 +1515,13 @@
 "stage": "후속"
 },
 {
+"title": "李대통령 국정 지지도 40%…전주 대비 1%p 하락 [한국갤럽]",
+"source": "경기일보",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yOTVFLThFY05nX09hOGZQaDRhQTJ0ZkFoSThVRUVKd2R2UW5qMUp2RVM1VnpfelVNQV8tZVlBNFdqOHJkYTU4dndiSm55SGRFVHNJSDdPbU9tVmc?oc=5",
+"time": "2026-12-04T02:19:13+00:00",
+"stage": "후속"
+},
+{
 "title": "한동훈 10% 오세훈 8%, 조국 6%, 김민석·장동혁 4% [한국갤럽]",
 "source": "조선일보",
 "link": "https://www.chosun.com/politics/politics_general/2026/12/04/5OODW42HKFGYTLJQW3DMLZAJT4/",
@@ -1549,6 +1557,7 @@
 "조국",
 "조국順",
 "지도자",
+"지지",
 "지지율",
 "차기",
 "하락",
@@ -3523,7 +3532,7 @@
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.2,
+"base": 0.3,
 "spike": false
 },
 "화재": {
@@ -3542,13 +3551,13 @@
 "spike": false
 },
 "폭발": {
-"n30": 2,
-"base": 0.7,
+"n30": 0,
+"base": 0.8,
 "spike": false
 },
 "붕괴": {
-"n30": 3,
-"base": 0.4,
+"n30": 0,
+"base": 0.3,
 "spike": false
 },
 "대피": {
@@ -3562,18 +3571,18 @@
 "spike": false
 },
 "속보": {
-"n30": 4,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "지하철": {
-"n30": 1,
+"n30": 0,
 "base": 0.2,
 "spike": false
 },
 "사고": {
 "n30": 1,
-"base": 2.0,
+"base": 1.9,
 "spike": false
 },
 "실종": {
@@ -3715,16 +3724,6 @@
 "url": "https://www.youtube.com/watch?v=23vQLOfmTQw"
 },
 {
-"text": "Good Partner 2: 장나라와 김혜윤, 폭발적인 가족 사건에 휘말리다\n\n#good-partner-2-2 #jang-nara #ji-seung-hyun #kim-hye-yoon #lee-hang-na",
-"handle": "mworago-ko.bsky.social",
-"name": "Mworago",
-"time": "2026-12-04T02:29:32.552Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/mworago-ko.bsky.social/post/3n3sqmqpels2f",
-"term": "폭발"
-},
-{
 "platform": "YouTube",
 "text": "등굣길이 통째로 폭발했습니다…지하 30센티미터에 묻힌 가스관 #shorts",
 "handle": "UCWBOfh7mUArti4PToXdgk3Q",
@@ -3817,17 +3816,17 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.32,
+"지진": 0.39,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.77,
-"붕괴": 0.32,
-"대피": 0.26,
-"미사일": 0.51,
+"폭발": 0.69,
+"붕괴": 0.29,
+"대피": 0.23,
+"미사일": 0.56,
 "속보": 0.05,
-"지하철": 0.17,
-"사고": 1.86,
+"지하철": 0.15,
+"사고": 1.77,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
