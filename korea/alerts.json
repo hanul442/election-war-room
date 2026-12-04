@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-04T23:42:20.025378+00:00",
+"updated": "2026-12-04T23:44:57.028986+00:00",
 "errors": [],
 "events": [
 {
@@ -1755,7 +1755,7 @@
 },
 "폭발": {
 "n30": 5,
-"base": 1.1,
+"base": 0.9,
 "spike": true
 },
 "붕괴": {
@@ -1774,8 +1774,8 @@
 "spike": false
 },
 "속보": {
-"n30": 7,
-"base": 0.6,
+"n30": 6,
+"base": 0.7,
 "spike": true
 },
 "지하철": {
@@ -1785,7 +1785,7 @@
 },
 "사고": {
 "n30": 0,
-"base": 2.4,
+"base": 2.1,
 "spike": false
 },
 "실종": {
@@ -2002,16 +2002,16 @@
 {
 "term": "폭발",
 "n30": 5,
-"base": 1.1,
+"base": 0.9,
 "spike": true,
-"since": "2026-12-04T23:42:20.025378+00:00"
+"since": "2026-12-04T23:44:57.028986+00:00"
 },
 {
 "term": "속보",
-"n30": 7,
-"base": 0.6,
+"n30": 6,
+"base": 0.7,
 "spike": true,
-"since": "2026-12-04T23:42:20.025378+00:00"
+"since": "2026-12-04T23:44:57.028986+00:00"
 }
 ],
 "baseline": {
@@ -2019,13 +2019,13 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.95,
+"폭발": 0.85,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.66,
+"속보": 0.69,
 "지하철": 1.01,
-"사고": 2.12,
+"사고": 1.91,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2201,6 +2201,60 @@
 },
 "trends": [
 {
+"term": "김호령",
+"traffic": "2000+",
+"time": "2026-12-04T22:40:00+00:00",
+"news": [
+{
+"title": "[태평로] MLB에서 외면당한 300억 야구 스타들",
+"source": "조선일보",
+"link": "https://www.chosun.com/opinion/taepyeongro/2026/12/04/UIZY2F2AX5F35JI34SE6WQYLEU/"
+},
+{
+"title": "포스팅 실패를 기회로 바꾸는 길···노시환, 단장과 만나고 감독과 통화했다",
+"source": "스포츠경향",
+"link": "https://sports.khan.co.kr/article/202612041423003"
+}
+],
+"new": true
+},
+{
+"term": "필라델피아 반도체 지수",
+"traffic": "500+",
+"time": "2026-12-04T22:40:00+00:00",
+"news": [
+{
+"title": "Direxion Daily Semiconductor Bull 3X Shares, 오늘 급락한 이유는?",
+"source": "Investing.com 한국어",
+"link": "https://kr.investing.com/news/stock-market-news/article-93CH-2199688"
+},
+{
+"title": "[속보]필라델피아 반도체지수 2.59% 급락…4거래일 만에 하락",
+"source": "뉴스1",
+"link": "https://www.news1.kr/world/international-economy/6374159"
+}
+],
+"new": false
+},
+{
+"term": "ionq",
+"traffic": "100+",
+"time": "2026-12-04T22:40:00+00:00",
+"news": [
+{
+"title": "IonQ & C-DAC Sign MoU to Expand Quantum Access via Qniverse",
+"source": "IonQ",
+"link": "https://www.ionq.com/news/ionq-and-c-dac-sign-memorandum-of-understanding-to-advance-quantum-technologies-in-india"
+},
+{
+"title": "IonQ Stock Rises 20.3% on US Agency Encryption Push (Dec 3)",
+"source": "Gotrade",
+"link": "https://www.heygotrade.com/en/news/ionq-ionq-stock-news-december-4-2026/"
+}
+],
+"new": true
+},
+{
 "term": "nvda",
 "traffic": "200+",
 "time": "2026-12-04T22:20:00+00:00",
@@ -2256,7 +2310,7 @@
 },
 {
 "term": "cj그룹",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-04T22:10:00+00:00",
 "news": [
 {
@@ -2278,14 +2332,14 @@
 "time": "2026-12-04T21:50:00+00:00",
 "news": [
 {
-"title": "今日5日(土)も昼間は晴れて暖かい 九州では20℃超える予想も",
-"source": "ウェザーニュース",
-"link": "https://weathernews.jp/news/202612/050061/"
+"title": "明日6日～8日は九州北部～北陸で警報級の大雨 総雨量が200ミリ超の所も(気象予報士 牧 良幸 2026年12月05日)",
+"source": "tenki.jp",
+"link": "https://tenki.jp/forecaster/y_maki/2026/12/05/41541.html"
 },
 {
-"title": "ひと目でわかる今日の傘マップ 12月5日(土)",
-"source": "au Webポータル",
-"link": "https://article.auone.jp/4153eebb-379a-4d67-9709-59d889680348"
+"title": "【気象解説動画】季節外れの大雨に注意",
+"source": "NHKニュース",
+"link": "https://news.web.nhk/newsweb/na/nd-20261205de86680"
 }
 ],
 "new": true
@@ -2314,68 +2368,14 @@
 "time": "2026-12-04T21:40:00+00:00",
 "news": [
 {
-"title": "Heavy snow is coming to Colorado tonight, bringing up to 10 inches across the mountains",
-"source": "Colorado Public Radio",
-"link": "https://www.cpr.org/2026/12/04/heavy-snow-colorado-tonight/"
+"title": "Weather Alert: Potential storms threaten Central Ohio Sunday",
+"source": "WSYX",
+"link": "https://abc6onyourside.com/news/local/weather-alert-potential-storm-threatens-central-ohio-sunday-temperatures-meteorologist-toys-for-tots-saturday-high-winds-dry-dew-points-moisture-surge-low-pressure-system-cold-front"
 },
 {
-"title": "Denver weather: Pinpoint Weather Alert Days for another weekend snowstorm",
-"source": "KDVR",
-"link": "https://kdvr.com/weather/weather-forecast/denver-weather-pinpoint-weather-alert-days-for-another-weekend-snowstorm/"
-}
-],
-"new": true
-},
-{
-"term": "국가보훈부",
-"traffic": "100+",
-"time": "2026-12-04T21:40:00+00:00",
-"news": [
-{
-"title": "보훈부, 보훈대상자 주거 개선 원스톱 지원…관계기관 업무협약",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/view.do?ncd=8730115"
-},
-{
-"title": "보훈대상 가구 겨울철 주택 안전점검…전기·가스 점검 뒤 보수 연계",
-"source": "제민일보",
-"link": "https://www.jemin.com/news/articleView.html?idxno=850015"
-}
-],
-"new": true
-},
-{
-"term": "สภาพอากาศ",
-"traffic": "2000+",
-"time": "2026-12-04T21:30:00+00:00",
-"news": [
-{
-"title": "อุตุฯ เตือน 5 จังหวัดใต้ยังมีฝนหนัก เหนือหนาว ยอดดอยต่ำสุด 7 องศา",
-"source": "thaipost.net",
-"link": "https://www.thaipost.net/hi-light/1122074/"
-},
-{
-"title": "กรมอุตุนิยมวิทยา. . รายการอากาศบ้านเรา ประจำวันที่ 4 ธันวาคม 2569 เวลา 12.30-13.00 น. วิทยากร : สุรพงษ์ สารปะ ผู้ดำเนินรายการ : ชยาภรณ์ เฉลิมแสน ผู้ควบคุมเสียง : อำนาจ จินดาพรหม/รสปิยา โลนุชิต ผู้ควบคุม Facebook Live : สุพัตรา โคตรสวรรค์/กมลลักษณ์ เจริญเอนกกุล",
-"source": "Facebook",
-"link": "https://www.facebook.com/tmd.go.th/videos/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AD%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A8%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B9%80%E0%B8%A3%E0%B8%B2-%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%88%E0%B9%8D%E0%B8%B2%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88-4-%E0%B8%98%E0%B8%B1%E0%B8%99%E0%B8%A7%E0%B8%B2%E0%B8%84%E0%B8%A1-2569/1612619614236231/"
-}
-],
-"new": true
-},
-{
-"term": "thời tiết",
-"traffic": "5000+",
-"time": "2026-12-04T21:30:00+00:00",
-"news": [
-{
-"title": "[Video] Dự báo thời tiết ngày 5/12/2026: Ngày cuối tuần cả nước đón nắng trên diện rộng",
-"source": "Báo Nhân Dân điện tử",
-"link": "https://nhandan.vn/video-du-bao-thoi-tiet-ngay-5122026-ngay-cuoi-tuan-ca-nuoc-don-nang-tren-dien-rong-post1007555.html"
-},
-{
-"title": "Dự báo thời tiết đêm 4 và ngày 5/12",
-"source": "Báo Lào Cai điện tử",
-"link": "https://baolaocai.vn/du-bao-thoi-tiet-dem-4-va-ngay-512-post916175.html"
+"title": "Warm weekend brings fog, showers and a Sunday storm threat",
+"source": "Fox 10 News",
+"link": "https://www.fox10tv.com/2026/12/04/warm-weekend-brings-fog-showers-sunday-storm-threat/"
 }
 ],
 "new": true
