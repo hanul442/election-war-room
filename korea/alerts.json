@@ -1,7 +1,41 @@
 {
-"updated": "2026-12-04T05:28:46.732206+00:00",
+"updated": "2026-12-04T05:31:31.185132+00:00",
 "errors": [],
 "events": [
+{
+"id": "wNISX20261204_00038961510528",
+"first": "2026-12-04T05:28:48+00:00",
+"last": "2026-12-04T05:28:48+00:00",
+"updated": "2026-12-04T05:31:31.185132+00:00",
+"headline": "'어린이 찾는 횡성한우체험관'…횡성군, 화재 대비 합동훈련",
+"cat": "재난",
+"regions": [
+"강원"
+],
+"sources": [
+"뉴시스"
+],
+"updates": [
+{
+"title": "'어린이 찾는 횡성한우체험관'…횡성군, 화재 대비 합동훈련",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261204_0003896151",
+"time": "2026-12-04T05:28:48+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "'어린이 찾는 횡성한우체험관'…횡성군, 화재 대비 합동훈련",
+"tok": [
+"대비",
+"어린",
+"찾는",
+"합동훈련",
+"화재",
+"횡성군",
+"횡성한우체험관"
+]
+},
 {
 "id": "nkRSSLINKcooperRSSREADER0431",
 "first": "2026-12-04T04:31:34+00:00",
@@ -3758,38 +3792,6 @@
 "초선",
 "특보"
 ]
-},
-{
-"id": "viewAKR202612040755000620216",
-"first": "2026-12-04T02:16:21+00:00",
-"last": "2026-12-04T02:16:21+00:00",
-"updated": "2026-12-04T02:23:06.438216+00:00",
-"headline": "횡성문화관광재단, 겨울철 화재 대비 합동소방훈련",
-"cat": "재난",
-"regions": [
-"강원"
-],
-"sources": [
-"연합뉴스"
-],
-"updates": [
-{
-"title": "횡성문화관광재단, 겨울철 화재 대비 합동소방훈련",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261204075500062",
-"time": "2026-12-04T02:16:21+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "횡성문화관광재단, 겨울철 화재 대비 합동소방훈련",
-"tok": [
-"겨울철",
-"대비",
-"합동소방훈련",
-"화재",
-"횡성문화관광재단"
-]
 }
 ],
 "sns": {
@@ -3800,7 +3802,7 @@
 "spike": false
 },
 "화재": {
-"n30": 4,
+"n30": 3,
 "base": 0.1,
 "spike": false
 },
@@ -3810,13 +3812,13 @@
 "spike": false
 },
 "정전": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "폭발": {
-"n30": 7,
-"base": 0.8,
+"n30": 5,
+"base": 0.7,
 "spike": true
 },
 "붕괴": {
@@ -3835,18 +3837,18 @@
 "spike": false
 },
 "속보": {
-"n30": 4,
-"base": 0.6,
+"n30": 1,
+"base": 0.7,
 "spike": false
 },
 "지하철": {
-"n30": 3,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "사고": {
-"n30": 3,
-"base": 2.0,
+"n30": 4,
+"base": 2.1,
 "spike": false
 },
 "실종": {
@@ -3856,7 +3858,7 @@
 },
 "단수": {
 "n30": 1,
-"base": 0.2,
+"base": 0.3,
 "spike": false
 },
 "통신 장애": {
@@ -3876,6 +3878,16 @@
 }
 },
 "posts": [
+{
+"text": "그거 사고 남았죠",
+"handle": "mingddong.bsky.social",
+"name": "치와툴루밍🐙",
+"time": "2026-12-04T05:29:46.548Z",
+"likes": 1,
+"reposts": 0,
+"url": "https://bsky.app/profile/mingddong.bsky.social/post/3n3t2ozliq22z",
+"term": "사고"
+},
 {
 "text": "막탄섬(라푸라푸·코르도바) 12/2~5 최대 81시간 단수 우려 💧 식수·생활용수 미리 받아두고 MCWD 공지 확인하세요.\nhttps://philcok.online/p/865\n💬 오픈채팅: https://open.kakao.com/o/gtd2YcYi\n👥 페북 그룹 32만 명: https://www.facebook.com/groups/325070250083184/",
 "handle": "philcok.bsky.social",
@@ -4101,10 +4113,10 @@
 "spikes": [
 {
 "term": "폭발",
-"n30": 7,
-"base": 0.8,
+"n30": 5,
+"base": 0.7,
 "spike": true,
-"since": "2026-12-04T05:28:46.732206+00:00"
+"since": "2026-12-04T05:31:31.185132+00:00"
 }
 ],
 "baseline": {
@@ -4112,15 +4124,15 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.69,
+"폭발": 0.62,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.68,
+"속보": 0.71,
 "지하철": 0.05,
-"사고": 2.07,
-"실종": 0.11,
-"단수": 0.32,
+"사고": 2.26,
+"실종": 0.1,
+"단수": 0.39,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
@@ -4313,9 +4325,9 @@
 "link": "https://www.krcom.co.kr/news/articleView.html?idxno=287417"
 },
 {
-"title": "주말부터 사흘간 전국에 많은 비",
-"source": "YTN",
-"link": "https://www.ytn.co.kr/_ln/0108_202612041149150087"
+"title": "주말 전국에 돌풍·번개 동반한 강한 비…평년 3배 쏟아질 듯",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Society/article/all/20261204/135142489/1"
 }
 ],
 "new": true
@@ -4403,9 +4415,9 @@
 "link": "https://www.technologyreview.kr/%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD-%EC%96%91%EC%9E%90%EB%82%B4%EC%84%B1%EC%95%94%ED%98%B8-%EC%97%B0%EA%B5%AC%EC%84%9C-%EC%9D%B4%EB%A1%A0%EC%A0%81-%EB%8F%8C%ED%8C%8C%EA%B5%AC/"
 },
 {
-"title": "AI발 암호화 취약성 우려에 아시아 사이버보안주 상승",
+"title": "[테마시황] AI발 암호체계 위협 부각…양자컴퓨팅·보안주 강세, 가상화폐 테마 약세 By 인포스탁데일리",
 "source": "Investing.com 한국어",
-"link": "https://kr.investing.com/news/stock-market-news/article-2199154"
+"link": "https://kr.investing.com/news/stock-market-news/article-2199160"
 }
 ],
 "new": true
