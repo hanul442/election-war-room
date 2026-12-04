@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-04T16:59:04.830070+00:00",
+"updated": "2026-12-04T17:01:21.579173+00:00",
 "errors": [],
 "events": [
 {
@@ -3754,8 +3754,8 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 1,
-"base": 0.7,
+"n30": 0,
+"base": 0.8,
 "spike": false
 },
 "화재": {
@@ -3774,13 +3774,13 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 4,
 "base": 0.5,
-"spike": true
+"spike": false
 },
 "붕괴": {
-"n30": 2,
-"base": 0.6,
+"n30": 1,
+"base": 0.5,
 "spike": false
 },
 "대피": {
@@ -3794,18 +3794,18 @@
 "spike": false
 },
 "속보": {
-"n30": 4,
-"base": 0.3,
+"n30": 1,
+"base": 0.2,
 "spike": false
 },
 "지하철": {
 "n30": 0,
-"base": 1.1,
+"base": 1.0,
 "spike": false
 },
 "사고": {
 "n30": 1,
-"base": 1.7,
+"base": 1.6,
 "spike": false
 },
 "실종": {
@@ -3917,16 +3917,6 @@
 "time": "2026-12-04T16:31:00Z",
 "term": "폭발",
 "url": "https://www.youtube.com/watch?v=BbB66XuYWjw"
-},
-{
-"text": "【지진 정보】일본 시간 12월 5일 01:25경\n진원: Northern Ibaraki Prefecture (M3.7, 깊이 약 60km)\n최대 진도: 2\n진도 2: 후쿠시마현, 이바라키현, 도치기현\n진도 1: 군마현, 사이타마현, 지바현\n이 지진으로 인한 쓰나미 걱정은 없습니다.\n(일본 기상청 발표)\n#일본 #지진 #방재",
-"handle": "ko.soramoyou.yk-planning.jp",
-"name": "Soramoyou 한국어",
-"time": "2026-12-04T16:30:32.553Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/ko.soramoyou.yk-planning.jp/post/3n3u7mljk7k2k",
-"term": "지진"
 },
 {
 "platform": "YouTube",
@@ -4073,27 +4063,19 @@
 "url": "https://www.youtube.com/watch?v=lmwTW7T759o"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 5,
-"base": 0.5,
-"spike": true,
-"since": "2026-12-04T16:59:04.830070+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.77,
+"지진": 0.69,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.54,
-"붕괴": 0.5,
+"폭발": 0.59,
+"붕괴": 0.45,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.24,
-"지하철": 1.02,
-"사고": 1.59,
+"속보": 0.22,
+"지하철": 0.92,
+"사고": 1.53,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4396,9 +4378,9 @@
 "link": "https://www.khan.co.kr/article/202612041022001"
 },
 {
-"title": "비트코인 하루 새 14% 폭락…AI가 불러온 새로운 공포",
-"source": "주간조선",
-"link": "https://weekly.chosun.com/news/articleView.html?idxno=60452"
+"title": "\"비트코인 암호 풀리나?\" 5만달러 주르륵…관전포인트는",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/stock/2026/12/04/2026120415514567929"
 }
 ],
 "new": true
