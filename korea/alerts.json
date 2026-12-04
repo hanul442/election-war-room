@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-04T13:39:47.718097+00:00",
+"updated": "2026-12-04T13:42:03.254366+00:00",
 "errors": [],
 "events": [
 {
@@ -539,8 +539,8 @@
 {
 "id": "wNISX20261204_00038968231331",
 "first": "2026-12-04T13:31:33+00:00",
-"last": "2026-12-04T13:36:24+00:00",
-"updated": "2026-12-04T13:39:47.718097+00:00",
+"last": "2026-12-04T13:36:44+00:00",
+"updated": "2026-12-04T13:42:03.254366+00:00",
 "headline": "미국 11월 사업체 일자리 6000개 '감소' …실업률 4.0%로 ↓",
 "cat": "국제",
 "regions": [],
@@ -552,6 +552,7 @@
 "블록미디어",
 "연합뉴스",
 "이데일리",
+"조선일보",
 "파이낸셜뉴스",
 "한국경제"
 ],
@@ -625,20 +626,30 @@
 "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEQmI1emVPUzJDZmZ4QmgzTUFiY1FHX05ydFNhczkwWlZUa0hsU2Rnejk2eXMtaC1Md1JyRG04MVRtaldIMXRMYkp3cV9YTGhwaldVejNPYUlYQQ?oc=5",
 "time": "2026-12-04T13:36:24+00:00",
 "stage": "속보"
+},
+{
+"title": "@[속보] 美 11월 일자리 6000개 감소… 8만6000개 증가 예상 뒤집어/뉴욕",
+"source": "조선일보",
+"link": "https://www.chosun.com/economy/int_economy/2026/12/04/HL3QW3LVRBB3FJRCBATDPQOHQY/",
+"time": "2026-12-04T13:36:44+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
-"latest": "美 11월 비농업 고용 6000명 감소, 예상치 크게 하회…실업률 4.0%",
+"latest": "@ 美 11월 일자리 6000개 감소… 8만6000개 증가 예상 뒤집어/뉴욕",
 "tok": [
 "11월",
 "6000개",
 "6000명",
 "6천명",
+"8만6000개",
 "9만명",
 "감소",
 "고용",
 "금리",
+"뉴욕",
 "되나",
+"뒤집어",
 "뒤집혀",
 "미국",
 "변수",
@@ -4866,7 +4877,7 @@
 "terms": {
 "지진": {
 "n30": 3,
-"base": 0.2,
+"base": 0.3,
 "spike": false
 },
 "화재": {
@@ -4891,12 +4902,12 @@
 },
 "붕괴": {
 "n30": 2,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "대피": {
-"n30": 1,
-"base": 0.5,
+"n30": 0,
+"base": 0.4,
 "spike": false
 },
 "미사일": {
@@ -4911,12 +4922,12 @@
 },
 "지하철": {
 "n30": 1,
-"base": 0.9,
+"base": 0.8,
 "spike": false
 },
 "사고": {
 "n30": 5,
-"base": 2.6,
+"base": 2.9,
 "spike": false
 },
 "실종": {
@@ -5183,28 +5194,28 @@
 "n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-04T13:39:47.718097+00:00"
+"since": "2026-12-04T13:42:03.254366+00:00"
 },
 {
 "term": "속보",
 "n30": 8,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-04T13:39:47.718097+00:00"
+"since": "2026-12-04T13:42:03.254366+00:00"
 }
 ],
 "baseline": {
-"지진": 0.32,
+"지진": 0.39,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.56,
-"대피": 0.44,
+"붕괴": 0.6,
+"대피": 0.4,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.85,
-"사고": 2.88,
+"지하철": 0.77,
+"사고": 3.09,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -5554,7 +5565,7 @@
 {
 "title": "Soaking rain moves in as temperatures remain mild",
 "source": "WLUK",
-"link": "https://fox11online.com/weather/weather-stories/soaking-rain-moves-in-as-temperatures-remain-mild"
+"link": "http://fox11online.com/weather/weather-stories/soaking-rain-moves-in-as-temperatures-remain-mild"
 }
 ],
 "new": true
