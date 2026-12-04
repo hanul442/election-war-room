@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-04T23:21:35.520745+00:00",
+"updated": "2026-12-04T23:23:48.276593+00:00",
 "errors": [],
 "events": [
 {
@@ -1710,17 +1710,17 @@
 },
 "속보": {
 "n30": 6,
-"base": 0.1,
+"base": 0.2,
 "spike": true
 },
 "지하철": {
 "n30": 3,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "사고": {
 "n30": 4,
-"base": 2.1,
+"base": 2.3,
 "spike": false
 },
 "실종": {
@@ -1997,14 +1997,14 @@
 "n30": 10,
 "base": 1.1,
 "spike": true,
-"since": "2026-12-04T23:21:35.520745+00:00"
+"since": "2026-12-04T23:23:48.276593+00:00"
 },
 {
 "term": "속보",
 "n30": 6,
-"base": 0.1,
+"base": 0.2,
 "spike": true,
-"since": "2026-12-04T23:21:35.520745+00:00"
+"since": "2026-12-04T23:23:48.276593+00:00"
 }
 ],
 "baseline": {
@@ -2012,13 +2012,13 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.09,
+"폭발": 1.08,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.2,
-"지하철": 0.45,
-"사고": 2.33,
+"속보": 0.28,
+"지하철": 0.51,
+"사고": 2.5,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2212,19 +2212,55 @@
 },
 "trends": [
 {
+"term": "nvda",
+"traffic": "200+",
+"time": "2026-12-04T22:20:00+00:00",
+"news": [
+{
+"title": "Stock Market Today: Bitcoin Falls Below $50,000 as Nvidia Leads Tech Stock Slide",
+"source": "WSJ",
+"link": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026"
+},
+{
+"title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+"source": "CNBC",
+"link": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+}
+],
+"new": true
+},
+{
+"term": "s&p 500",
+"traffic": "1000+",
+"time": "2026-12-04T22:20:00+00:00",
+"news": [
+{
+"title": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
+"source": "WSJ",
+"link": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56"
+},
+{
+"title": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off",
+"source": "CNBC",
+"link": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+}
+],
+"new": true
+},
+{
 "term": "이다해",
 "traffic": "500+",
 "time": "2026-12-04T22:10:00+00:00",
 "news": [
 {
-"title": "\"중국 조리원이 더 좋아\" 극찬했던 이다해...결혼 3년만에 득녀",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/entertainment/2026/12/04/2026120405110937658"
-},
-{
 "title": "‘득녀’ 이다해, ♥세븐 편지에 눈물…“딸바보 이미 확정”",
 "source": "매일경제",
 "link": "https://www.mk.co.kr/news/hot-issues/12225069"
+},
+{
+"title": "\"중국 조리원이 더 좋아\" 극찬했던 이다해...결혼 3년만에 득녀",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/entertainment/2026/12/04/2026120405110937658"
 }
 ],
 "new": true
@@ -2351,42 +2387,6 @@
 "title": "ประจำวันที่ 4 ธันวาคม 2569 05.00 น.",
 "source": "กรมอุตุนิยมวิทยา",
 "link": "https://www.tmd.go.th/forecast/daily/041220260600"
-}
-],
-"new": true
-},
-{
-"term": "thời tiết",
-"traffic": "5000+",
-"time": "2026-12-04T21:30:00+00:00",
-"news": [
-{
-"title": "[Video] Dự báo thời tiết ngày 5/12/2026: Ngày cuối tuần cả nước đón nắng trên diện rộng",
-"source": "Báo Nhân Dân điện tử",
-"link": "https://nhandan.vn/video-du-bao-thoi-tiet-ngay-5122026-ngay-cuoi-tuan-ca-nuoc-don-nang-tren-dien-rong-post1007555.html"
-},
-{
-"title": "Dự báo thời tiết đêm 4 và ngày 5/12",
-"source": "Báo Lào Cai điện tử",
-"link": "https://baolaocai.vn/du-bao-thoi-tiet-dem-4-va-ngay-512-post916175.html"
-}
-],
-"new": true
-},
-{
-"term": "신상출시 편스토랑",
-"traffic": "200+",
-"time": "2026-12-04T21:30:00+00:00",
-"news": [
-{
-"title": "“김장 400포기” 황윤성 가족 총출동…이찬원까지",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Entertainment/article/all/20261204/135141582/1"
-},
-{
-"title": "이찬원, 싱그러운 자연 속 훈훈한 미소…‘편스토랑’ 또셰프 출격",
-"source": "제민일보",
-"link": "http://www.jemin.com/news/articleView.html?idxno=849654"
 }
 ],
 "new": true
