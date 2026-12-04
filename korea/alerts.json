@@ -1,7 +1,42 @@
 {
-"updated": "2026-12-04T04:51:24.413790+00:00",
+"updated": "2026-12-04T04:53:37.059728+00:00",
 "errors": [],
 "events": [
+{
+"id": "wNISX20261204_00038960780450",
+"first": "2026-12-04T04:50:25+00:00",
+"last": "2026-12-04T04:50:25+00:00",
+"updated": "2026-12-04T04:53:37.059728+00:00",
+"headline": "금정산국립공원 양산분소 개소…산불 예방·탐방객 안내 맡는다",
+"cat": "재난",
+"regions": [
+"부산"
+],
+"sources": [
+"뉴시스"
+],
+"updates": [
+{
+"title": "금정산국립공원 양산분소 개소…산불 예방·탐방객 안내 맡는다",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261204_0003896078",
+"time": "2026-12-04T04:50:25+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "금정산국립공원 양산분소 개소…산불 예방·탐방객 안내 맡는다",
+"tok": [
+"개소",
+"금정산국립공원",
+"맡는다",
+"산불",
+"안내",
+"양산분소",
+"예방",
+"탐방객"
+]
+},
 {
 "id": "wNISX20261204_00038959500252",
 "first": "2026-12-04T02:52:01+00:00",
@@ -3533,41 +3568,6 @@
 "집중",
 "해외"
 ]
-},
-{
-"id": "wNISX20261204_00038957060129",
-"first": "2026-12-04T01:29:21+00:00",
-"last": "2026-12-04T01:29:21+00:00",
-"updated": "2026-12-04T01:31:49.900823+00:00",
-"headline": "이 대통령 \"모두의 성장으로 대전환…수출길 지키고 수출기회 확장\"",
-"cat": "정치",
-"regions": [
-"대전"
-],
-"sources": [
-"뉴시스"
-],
-"updates": [
-{
-"title": "[속보]이 대통령 \"모두의 성장으로 대전환…수출길 지키고 수출기회 확장\"",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261204_0003895706",
-"time": "2026-12-04T01:29:21+00:00",
-"stage": "얼럿"
-}
-],
-"level": "URGENT",
-"latest": "이 대통령 \"모두의 성장으로 대전환…수출길 지키고 수출기회 확장\"",
-"tok": [
-"대전환",
-"대통령",
-"모두",
-"성장으",
-"수출기회",
-"수출길",
-"지키고",
-"확장"
-]
 }
 ],
 "sns": {
@@ -3594,7 +3594,7 @@
 },
 "폭발": {
 "n30": 4,
-"base": 1.9,
+"base": 1.8,
 "spike": false
 },
 "붕괴": {
@@ -3613,23 +3613,23 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
-"n30": 3,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
 "사고": {
-"n30": 2,
-"base": 2.8,
+"n30": 1,
+"base": 2.7,
 "spike": false
 },
 "실종": {
 "n30": 0,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "단수": {
@@ -3783,16 +3783,6 @@
 "url": "https://www.youtube.com/watch?v=svRYDlyVZXo"
 },
 {
-"text": "나최근알아낸게잇음\n나르시시스트적 사고를 가진사람은\n대화를 둘이서하는데\n내가하는 말 안읽고 안들음\n아예",
-"handle": "nanhah7.bsky.social",
-"name": "난하",
-"time": "2026-12-04T04:21:59.141Z",
-"likes": 2,
-"reposts": 0,
-"url": "https://bsky.app/profile/nanhah7.bsky.social/post/3n3swvt3xfc2y",
-"term": "사고"
-},
-{
 "platform": "YouTube",
 "text": "#속보, 1조 수출의날(李대통령)//울분 토하는 이대통령, 연설에\"울컥\"//#신라젠 vik 대표, 중수청에 추가고발 됐다",
 "handle": "UCeT0GkyO7uZ2q1osAaEv8Pw",
@@ -3865,28 +3855,20 @@
 "url": "https://www.youtube.com/watch?v=84T-9O-uCfY"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-04T04:51:24.413790+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.77,
+"폭발": 1.69,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 2.68,
-"실종": 0.52,
+"사고": 2.51,
+"실종": 0.47,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -4079,6 +4061,24 @@
 },
 "trends": [
 {
+"term": "보안",
+"traffic": "1000+",
+"time": "2026-12-04T03:50:00+00:00",
+"news": [
+{
+"title": "소문 무성했던 ‘AI발 암호 붕괴설’…앤트로픽 발표에 한숨 돌렸다",
+"source": "MIT 테크놀로지 리뷰",
+"link": "https://www.technologyreview.kr/%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD-%EC%96%91%EC%9E%90%EB%82%B4%EC%84%B1%EC%95%94%ED%98%B8-%EC%97%B0%EA%B5%AC%EC%84%9C-%EC%9D%B4%EB%A1%A0%EC%A0%81-%EB%8F%8C%ED%8C%8C%EA%B5%AC/"
+},
+{
+"title": "AI발 암호화 취약성 우려에 아시아 사이버보안주 상승",
+"source": "Investing.com 한국어",
+"link": "https://kr.investing.com/news/stock-market-news/article-2199154"
+}
+],
+"new": true
+},
+{
 "term": "open ai",
 "traffic": "200+",
 "time": "2026-12-04T03:40:00+00:00",
@@ -4236,24 +4236,6 @@
 "title": "Muhammad Waseem to keep full $210,000 ILT20 salary after being overlooked for UAE tour to Nepal",
 "source": "The National",
 "link": "https://www.thenationalnews.com/sport/cricket/2026/11/29/muhammad-waseem-to-keep-full-210000-ilt20-salary-after-being-overlooked-for-uae-tour-to-nepal/"
-}
-],
-"new": true
-},
-{
-"term": "대한노인회",
-"traffic": "100+",
-"time": "2026-12-04T02:40:00+00:00",
-"news": [
-{
-"title": "[대한노인회 이중근]⑤ ‘일자리 발굴부터 권익 보호까지’ 대한노인회의 과제",
-"source": "이투데이",
-"link": "https://bravo.etoday.co.kr/view/atc_view/20522"
-},
-{
-"title": "서민의 주거사다리 역할… 지금까지 1조2200억 기부",
-"source": "조선일보",
-"link": "https://www.chosun.com/special/special_section/2026/11/26/N3ACK2ESKBFP3ERZCDIFVBDJAY/"
 }
 ],
 "new": true
