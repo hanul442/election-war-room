@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T08:32:07.472157+00:00",
+"updated": "2026-12-05T08:34:24.781501+00:00",
 "errors": [],
 "events": [
 {
@@ -3816,7 +3816,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 10,
+"n30": 9,
 "base": 0.6,
 "spike": true
 },
@@ -3836,14 +3836,14 @@
 "spike": false
 },
 "속보": {
-"n30": 4,
+"n30": 3,
 "base": 0.1,
 "spike": false
 },
 "지하철": {
-"n30": 4,
+"n30": 5,
 "base": 1.2,
-"spike": false
+"spike": true
 },
 "사고": {
 "n30": 7,
@@ -3877,6 +3877,16 @@
 }
 },
 "posts": [
+{
+"text": "애이 씨발 비 존나 개처와서 씨발 뭘 보지도못하고샹지하철만존나게탓네이런개씹새끼들의도시씨발",
+"handle": "ockockock.bsky.social",
+"name": "옥🔒",
+"time": "2026-12-05T08:33:57.240Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/ockockock.bsky.social/post/3n3vvhc27cc24",
+"term": "지하철"
+},
 {
 "text": "퀘스트하고, 키캡 수령하고, 코스어님들한테 명함 받으러 돌아다니고, 중간중간 다른 부스 구경하고, 포카 42종을 다 뽑으려고 5장씩 뽑고 줄서기 도르마무를 해도 나름 남아있던 체력이 지하철 가는 길에 고갈됨",
 "handle": "juby313.bsky.social",
@@ -4130,10 +4140,17 @@
 "spikes": [
 {
 "term": "폭발",
-"n30": 10,
+"n30": 9,
 "base": 0.6,
 "spike": true,
-"since": "2026-12-05T08:32:07.472157+00:00"
+"since": "2026-12-05T08:34:24.781501+00:00"
+},
+{
+"term": "지하철",
+"n30": 5,
+"base": 1.2,
+"spike": true,
+"since": "2026-12-05T08:34:24.781501+00:00"
 }
 ],
 "baseline": {
@@ -4141,13 +4158,13 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.62,
-"붕괴": 0.08,
+"폭발": 0.66,
+"붕괴": 0.07,
 "대피": 0.05,
-"미사일": 0.26,
+"미사일": 0.23,
 "속보": 0.05,
-"지하철": 1.21,
-"사고": 6.25,
+"지하철": 1.29,
+"사고": 6.33,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4350,6 +4367,24 @@
 },
 "trends": [
 {
+"term": "원주 db 대 서울 sk",
+"traffic": "500+",
+"time": "2026-12-05T07:30:00+00:00",
+"news": [
+{
+"title": "[AI프리뷰] 5일 KBL 원주 DB-서울 SK전, 엘런슨과 워니의 화력 대결",
+"source": "뉴스핌",
+"link": "https://www.newspim.com/news/view/20261204001157"
+},
+{
+"title": "[웜업터뷰] ′신인 이채형 선발 출전!′ 이규섭 감독 ＂우리 팀에 가장 잘 맞는 선수가 왔다＂",
+"source": "점프볼",
+"link": "https://jumpball.co.kr/news/newsview.php?ncode=1065597210579475"
+}
+],
+"new": true
+},
+{
 "term": "파산",
 "traffic": "500+",
 "time": "2026-12-05T07:20:00+00:00",
@@ -4381,6 +4416,24 @@
 "title": "21차 유네스코 무형유산위원회 폐막…‘北 태권도’ 단독 등재",
 "source": "동아일보",
 "link": "https://www.donga.com/news/Politics/article/all/20261205/135147865/1"
+}
+],
+"new": true
+},
+{
+"term": "서호정",
+"traffic": "100+",
+"time": "2026-12-05T07:20:00+00:00",
+"news": [
+{
+"title": "아빠에게 주식 302억 어치 증여받은 딸부부",
+"source": "문화일보",
+"link": "https://www.munhwa.com/article/11636393"
+},
+{
+"title": "'아모레' 서경배 지분 50% 아래로…차녀 부부에 홀딩스 주식 증여",
+"source": "뉴스핌",
+"link": "https://www.newspim.com/news/view/20261204000459"
 }
 ],
 "new": true
@@ -4450,9 +4503,9 @@
 "link": "https://biz.chosun.com/en/en-photo-ent/2026/12/04/JOXAGW5AUJEW7B4IN6H234A3LY/"
 },
 {
-"title": "[Photo] RESCENE’s Woni flashes a cute Charmander smile",
+"title": "[Photo] RESCENE departs for AAA, promising a spectacular performance",
 "source": "Chosunbiz",
-"link": "https://biz.chosun.com/en/en-photo-ent/2026/12/03/DH5UJFKL5VAD5CYNW2255RWU6U/"
+"link": "https://biz.chosun.com/en/en-photo-ent/2026/12/03/M3JSIN2AJZG57IU6I5IPRC7QYU/"
 }
 ],
 "new": true
@@ -4468,9 +4521,9 @@
 "link": "https://www.mt.co.kr/sports/2026/12/05/202612051512772388O"
 },
 {
-"title": "서울E 오고 3년째 PO 무대, 간절한 김도균 감독 \"오늘이 마지막이 됐으면 좋겠다\"[현장 인터뷰]",
-"source": "조선일보",
-"link": "https://www.chosun.com/sports/football/2026/12/05/GFQTCZDDHE2TGZJXMNQTIMBXGI/"
+"title": "\"하기 싫어요, 진짜 하기 싫어요\" 김도균 감독의 솔직한 고백...3년 연속 PO, 이제는 승격으로 끝내고 싶다 [현장 인터뷰]",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/sports/2026/12/05/202612051559777924O"
 }
 ],
 "new": true
@@ -4489,42 +4542,6 @@
 "title": "무엇이든 해줄지니 - 비서진 : 이서진, ‘my 스타’ 화사의 안무 수발 요청에 인간 리프트로 연습 안무 지원",
 "source": "programs.sbs.co.kr",
 "link": "https://programs.sbs.co.kr/enter/mygeniesecretary/clip/90105/OC484555910"
-}
-],
-"new": true
-},
-{
-"term": "억만장자",
-"traffic": "500+",
-"time": "2026-12-05T06:20:00+00:00",
-"news": [
-{
-"title": "재산 1조3000억원 넘는 억만장자, 전세계 3302명.. 한국인은 몇 명?",
-"source": "조선일보",
-"link": "https://www.chosun.com/international/international_general/2026/12/05/LEQEOYSJ7VGYFEMCDDFVS5B5DQ/"
-},
-{
-"title": "전 세계 억만장자 ‘3000명’ 넘겨 사상 최다···한국은 몇 명?",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202612041556001"
-}
-],
-"new": true
-},
-{
-"term": "김보민",
-"traffic": "500+",
-"time": "2026-12-05T06:20:00+00:00",
-"news": [
-{
-"title": "김남일♥김보민, 샹들리에·벽난로 갖춘 저택 공개",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261205_0003896967"
-},
-{
-"title": "김남일, ♥김보민 퇴근 기다리는 백수 됐다..\"아내 출근복 다림질\"(살림남)",
-"source": "조선일보",
-"link": "https://www.chosun.com/entertainments/broadcast/2026/12/05/MQYWIMRXMZTDSNDBG44GCNJYG4/"
 }
 ],
 "new": true
