@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T04:50:15.458102+00:00",
+"updated": "2026-12-05T04:52:57.711777+00:00",
 "errors": [],
 "events": [
 {
@@ -2956,7 +2956,7 @@
 "spike": false
 },
 "화재": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -2971,7 +2971,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 4,
+"n30": 3,
 "base": 1.1,
 "spike": false
 },
@@ -2986,14 +2986,14 @@
 "spike": false
 },
 "미사일": {
-"n30": 1,
+"n30": 0,
 "base": 0.7,
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 3,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 4,
@@ -3001,8 +3001,8 @@
 "spike": false
 },
 "사고": {
-"n30": 1,
-"base": 1.9,
+"n30": 2,
+"base": 1.8,
 "spike": false
 },
 "실종": {
@@ -3032,6 +3032,26 @@
 }
 },
 "posts": [
+{
+"text": "30 되기 전에 의도치않게 풀려서 세번째 토끼 얻어버리는 사고가 발생했는데 의외로 누끼가 제일 이뻐라해줘서 안도하는 옷날쀼 안녕 나는 미누끼 누나야 누나라고 불러봐 장난감 흔들어줘도 아기는 장난감보다도 누나 얼굴 만지는 걸 더 좋아해 어른스러운 누끼지만 가끔 아기 들여다보면서 부럽다 제 동생은 아빠 둘이 모두 함께 있네요 ...하기 때문에 미누끼는 아빠가 셋이잖아 네가 이겼어 미누끼사랑해타임",
+"handle": "dongsa87.bsky.social",
+"name": "동사",
+"time": "2026-12-05T04:52:34.642Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/dongsa87.bsky.social/post/3n3vj3faqmk2q",
+"term": "사고"
+},
+{
+"text": "요즘 피클이 워낙 화재라 VC 취재를 하고 싶은 유명 일간지 기자의 문자를 오랜만에 받음. 그래서 저런 분야에 난 투자를 하지 않아서 별 관심이 없고, VC들은 오랜만에 신이 난 분위기로 알고 있다고 했더니, 그 VC들이 누군지 꼬치꼬치 물어보더라. 일단 누군지는 내가 알 수 없다고 했더니, 일언반구 없이 뚝 문자가 끊겼음. 원래도 싸가지 없단 느낌이기도 했던 터라 바로 연락처 차단함.",
+"handle": "nobodycares.bsky.social",
+"name": "nobodycares",
+"time": "2026-12-05T04:51:41.344Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/nobodycares.bsky.social/post/3n3viztoopk2m",
+"term": "화재"
+},
 {
 "platform": "YouTube",
 "text": "#뉴스 #속보 #세종흉기난동범 #신상공개",
@@ -3162,16 +3182,6 @@
 "term": "폭발"
 },
 {
-"text": "아니 방금 천둥번개 뭐임;;; 미사일 떨어진 거 아니지? ㄷㅋㅋㅋㅋㅋ",
-"handle": "twomothersuns.bsky.social",
-"name": "찬 Chan",
-"time": "2026-12-05T04:21:52.143Z",
-"likes": 1,
-"reposts": 0,
-"url": "https://bsky.app/profile/twomothersuns.bsky.social/post/3n3vhej5y7222",
-"term": "미사일"
-},
-{
 "platform": "YouTube",
 "text": "[삼성전자 주가 전망]*3분전추가속보* 토요일 오후 미국발 특급 속보 입수. 다음주 월요일 개장하자마자 \"이 가격\" 바로 갑니다. #삼성전자 #삼성전자주가전망",
 "handle": "UC_iKDexgW2sJ6Ly8p6dCEIg",
@@ -3235,27 +3245,19 @@
 "url": "https://www.youtube.com/watch?v=9Rz3NIjwLFY"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-05T04:50:15.458102+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.05,
+"화재": 0.15,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.08,
+"폭발": 1.07,
 "붕괴": 0.05,
 "대피": 0.05,
-"미사일": 0.74,
+"미사일": 0.67,
 "속보": 0.05,
-"지하철": 0.54,
-"사고": 1.8,
+"지하철": 0.59,
+"사고": 1.82,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3459,9 +3461,9 @@
 "link": "https://www.edaily.co.kr/News/Read?newsId=01886006645675568&mediaCodeNo=257"
 },
 {
-"title": "[단독] 상가 빼고 9000가구 재건축?…39년 전 문서에 담긴 올림픽선수촌의 쟁점",
-"source": "에너지경제신문",
-"link": "https://m.ekn.kr/view.php?key=20261204027468703"
+"title": "[단독] 9년 준비한 올림픽선수촌 재건축 ‘흔들’… 법정단체도 아닌 상가, 22일 총회 열고 통합 참여 ‘몽니’",
+"source": "Chosunbiz",
+"link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/04/B62QFZOINFHDHOJ3IRF7OXSRTE/"
 }
 ],
 "new": true
