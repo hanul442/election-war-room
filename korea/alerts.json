@@ -1,7 +1,49 @@
 {
-"updated": "2026-12-05T15:23:04.853894+00:00",
+"updated": "2026-12-05T15:25:23.108349+00:00",
 "errors": [],
 "events": [
+{
+"id": "viewAKR202612050551005271500",
+"first": "2026-12-05T15:00:10+00:00",
+"last": "2026-12-05T15:17:40+00:00",
+"updated": "2026-12-05T15:25:23.108349+00:00",
+"headline": "전북 장수에 호우주의보…무주에 호우주의보 유지",
+"cat": "재난",
+"regions": [
+"전북"
+],
+"sources": [
+"연합뉴스"
+],
+"updates": [
+{
+"title": "전북 장수에 호우주의보…무주에 호우주의보 유지",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261205055100527",
+"time": "2026-12-05T15:00:10+00:00",
+"stage": "1보"
+},
+{
+"title": "전북 무주에 6일 0시 호우주의보 해제…장수에 호우주의보 유지",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261206000200527",
+"time": "2026-12-05T15:17:40+00:00",
+"stage": "후속"
+}
+],
+"level": "ALERT",
+"latest": "전북 무주에 6일 0시 호우주의보 해제…장수에 호우주의보 유지",
+"tok": [
+"0시",
+"6일",
+"무주",
+"유지",
+"장수",
+"전북",
+"해제",
+"호우주의보"
+]
+},
 {
 "id": "ZzbVJ4S3lsdUROS0M5TlEoc51514",
 "first": "2026-12-05T15:14:23+00:00",
@@ -154,38 +196,6 @@
 "재난안전대책본부",
 "폭우",
 "호우경보",
-"호우주의보"
-]
-},
-{
-"id": "viewAKR202612050551005271500",
-"first": "2026-12-05T15:00:10+00:00",
-"last": "2026-12-05T15:00:10+00:00",
-"updated": "2026-12-05T15:07:05.228281+00:00",
-"headline": "전북 장수에 호우주의보…무주에 호우주의보 유지",
-"cat": "재난",
-"regions": [
-"전북"
-],
-"sources": [
-"연합뉴스"
-],
-"updates": [
-{
-"title": "전북 장수에 호우주의보…무주에 호우주의보 유지",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261205055100527",
-"time": "2026-12-05T15:00:10+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "전북 장수에 호우주의보…무주에 호우주의보 유지",
-"tok": [
-"무주",
-"유지",
-"장수",
-"전북",
 "호우주의보"
 ]
 },
@@ -4099,7 +4109,7 @@
 },
 "폭발": {
 "n30": 7,
-"base": 0.4,
+"base": 0.3,
 "spike": true
 },
 "붕괴": {
@@ -4128,8 +4138,8 @@
 "spike": true
 },
 "사고": {
-"n30": 1,
-"base": 2.4,
+"n30": 0,
+"base": 2.3,
 "spike": false
 },
 "실종": {
@@ -4348,48 +4358,38 @@
 "time": "2026-12-05T15:00:02Z",
 "term": "화재",
 "url": "https://www.youtube.com/watch?v=HgIxIwiCwV4"
-},
-{
-"text": "2026년 12월 5일(토) / 연이은 비소식이 있던 아침, 대충 끼니 때우고는 딸내미 눈뜨자마자 징징거리는 것 달래서 스타필드 고양으로. 버거로 2차 조식을 해결하고는 알찬 쇼핑을 했다. 쇼핑 끝내고 나왔는데, 비가 꽤 많이 내리더라. 회룡역 가서 과일 좀 사고 귀가해서 그렇게 뒹굴거리다가 하루가 갔다. 빗물세차 해 주고, 차 2대 모두 에어컨 필터 교체했다. 특별할 것 없는 비 내리는 주",
-"handle": "paran-haneul.bsky.social",
-"name": "천달록",
-"time": "2026-12-05T14:54:46.748Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/paran-haneul.bsky.social/post/3n3wkqaav4s26",
-"term": "사고"
 }
 ],
 "spikes": [
 {
 "term": "폭발",
 "n30": 7,
-"base": 0.4,
+"base": 0.3,
 "spike": true,
-"since": "2026-12-05T15:23:04.853894+00:00"
+"since": "2026-12-05T15:25:23.108349+00:00"
 },
 {
 "term": "지하철",
 "n30": 7,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-05T15:23:04.853894+00:00"
+"since": "2026-12-05T15:25:23.108349+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 0.37,
+"화재": 0.33,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.33,
-"붕괴": 0.08,
+"폭발": 0.3,
+"붕괴": 0.07,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 2.28,
+"사고": 2.05,
 "실종": 0.05,
-"단수": 0.64,
+"단수": 0.68,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
@@ -4617,24 +4617,6 @@
 "new": true
 },
 {
-"term": "아우크스부르크 대 쾰른",
-"traffic": "200+",
-"time": "2026-12-05T14:20:00+00:00",
-"news": [
-{
-"title": "Augsburg vs Köln: German Bundesliga stats & head-to-head",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/cjx2rdwr0eqpt"
-},
-{
-"title": "Leverkusen vs Gladbach Live Stream, TV Channel, Kick-off & Line-ups (Bundesliga) | All Football",
-"source": "懂球帝",
-"link": "https://m.dongqiudi.com/en/live/leverkusen-vs-gladbach/50000806-50000814"
-}
-],
-"new": true
-},
-{
 "term": "맨유 경기",
 "traffic": "200+",
 "time": "2026-12-05T14:20:00+00:00",
@@ -4653,8 +4635,26 @@
 "new": true
 },
 {
+"term": "아우크스부르크 대 쾰른",
+"traffic": "200+",
+"time": "2026-12-05T14:20:00+00:00",
+"news": [
+{
+"title": "Augsburg vs Köln: German Bundesliga stats & head-to-head",
+"source": "BBC",
+"link": "https://www.bbc.com/sport/football/live/cjx2rdwr0eqpt"
+},
+{
+"title": "Leverkusen vs Gladbach Live Stream, TV Channel, Kick-off & Line-ups (Bundesliga) | All Football",
+"source": "懂球帝",
+"link": "https://m.dongqiudi.com/en/live/leverkusen-vs-gladbach/50000806-50000814"
+}
+],
+"new": true
+},
+{
 "term": "애스턴 빌라 대 크리스털 팰리스",
-"traffic": "500+",
+"traffic": "1000+",
 "time": "2026-12-05T14:10:00+00:00",
 "news": [
 {
@@ -4672,36 +4672,18 @@
 },
 {
 "term": "man utd vs coventry",
-"traffic": "500+",
+"traffic": "1000+",
 "time": "2026-12-05T14:10:00+00:00",
 "news": [
 {
-"title": "Club statement: United v Coventry City",
-"source": "Manchester United",
-"link": "https://www.manutd.com/en/news/club-statement-united-v-coventry-city"
-},
-{
-"title": "Will Man Utd be relegated? Opta and Sky Sports supercomputers rate probability of going down before Coventry clash",
-"source": "Sky Sports",
-"link": "https://www.skysports.com/football/news/13619517/will-man-utd-be-relegated-opta-and-sky-sports-supercomputers-rate-probability-of-going-down-before-coventry-clash"
-}
-],
-"new": true
-},
-{
-"term": "liverpool",
-"traffic": "100+",
-"time": "2026-12-05T14:10:00+00:00",
-"news": [
-{
-"title": "Premier League: Calvert-Lewin puts Leeds in front as three games under way",
+"title": "Man Utd protest LIVE: Updates as team bus blocked from leaving training ground",
 "source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/cm20q6y5w9nnt"
+"link": "https://www.bbc.com/sport/football/live/cmgqxgndg93gt"
 },
 {
-"title": "Chelsea 3-0 Liverpool: Moses Caicedo sets up victory as Bradley Barcola sent off",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/c51k90y9wp8et"
+"title": "Manchester United players blocked from leaving training ground before game",
+"source": "The Guardian",
+"link": "https://www.theguardian.com/football/2026/dec/05/manchester-united-players-blocked-from-leaving-training-ground-before-coventry-game-protest"
 }
 ],
 "new": true
@@ -4756,6 +4738,24 @@
 "title": "\"후반 추가시간 5분 바르콜라 극장골\"…리버풀, 선덜랜드 2-1 꺾고 3위 도약",
 "source": "국제뉴스",
 "link": "https://www.gukjenews.com/news/articleView.html?idxno=3772111"
+}
+],
+"new": true
+},
+{
+"term": "엄지원",
+"traffic": "100+",
+"time": "2026-12-05T13:30:00+00:00",
+"news": [
+{
+"title": "“구자욱 선수와 밥도 먹었다”…엄지원, 삼성 12년 만의 우승 뒤풀이 참석 인증 (아는형님)",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/broadcasting-service/12225896"
+},
+{
+"title": "'엄흥도 후손' 엄지원, 장항준에 귀여운 항의…\"왜 나를 캐스팅 안 했나\"",
+"source": "뉴스1",
+"link": "https://www.news1.kr/entertain/broadcast-tv/6377283"
 }
 ],
 "new": true
