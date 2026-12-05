@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T18:02:57.666212+00:00",
+"updated": "2026-12-05T18:05:12.560477+00:00",
 "errors": [],
 "events": [
 {
@@ -2864,7 +2864,7 @@
 "terms": {
 "지진": {
 "n30": 2,
-"base": 1.0,
+"base": 1.1,
 "spike": false
 },
 "화재": {
@@ -2903,12 +2903,12 @@
 "spike": false
 },
 "속보": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "지하철": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -3139,18 +3139,18 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 1.07,
+"지진": 1.16,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.21,
+"폭발": 0.19,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 0.92,
-"실종": 0.09,
+"사고": 0.93,
+"실종": 0.08,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -3326,7 +3326,7 @@
 "trends": [
 {
 "term": "프로시노네 대 인테르",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-05T16:50:00+00:00",
 "news": [
 {
@@ -3341,6 +3341,24 @@
 }
 ],
 "new": false
+},
+{
+"term": "mu vs",
+"traffic": "100+",
+"time": "2026-12-05T16:40:00+00:00",
+"news": [
+{
+"title": "Premier League: Man Utd 3-1 up against Coventry as Nottm Forest v Brighton also under way",
+"source": "BBC",
+"link": "https://www.bbc.com/sport/football/live/cm20q6y5w9nnt"
+},
+{
+"title": "Club statement: United v Coventry City",
+"source": "Manchester United",
+"link": "https://www.manutd.com/en/news/club-statement-united-v-coventry-city"
+}
+],
+"new": true
 },
 {
 "term": "liga inggris",
@@ -3471,24 +3489,6 @@
 "title": "별세 전날에도 무대 지킨 원로배우 이호재…향년 85세",
 "source": "뉴시스",
 "link": "https://www.newsis.com/view/NISX20261206_0003897220"
-}
-],
-"new": true
-},
-{
-"term": "사업",
-"traffic": "5000+",
-"time": "2026-12-05T14:50:00+00:00",
-"news": [
-{
-"title": "제5차 국가철도망 계획안 공개…GTX-D·E·F 구축 등 103조 6000억 규모",
-"source": "대한민국 정책브리핑",
-"link": "https://www.korea.kr/news/policyNewsView.do?newsId=148977224"
-},
-{
-"title": "인천공항서 KTX 바로 탄다… 부산까지 2시간 30분",
-"source": "조선일보",
-"link": "https://www.chosun.com/national/transport-environment/2026/12/05/UUKM25MLZNBAZMKQQA3TWPZBBE/"
 }
 ],
 "new": true
