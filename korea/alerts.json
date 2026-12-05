@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T23:11:05.353384+00:00",
+"updated": "2026-12-05T23:13:20.443210+00:00",
 "errors": [],
 "events": [
 {
@@ -1271,7 +1271,7 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -1301,8 +1301,8 @@
 "spike": false
 },
 "대피": {
-"n30": 3,
-"base": 1.4,
+"n30": 2,
+"base": 1.5,
 "spike": false
 },
 "미사일": {
@@ -1316,9 +1316,9 @@
 "spike": false
 },
 "지하철": {
-"n30": 4,
+"n30": 5,
 "base": 0.1,
-"spike": false
+"spike": true
 },
 "사고": {
 "n30": 1,
@@ -1352,6 +1352,26 @@
 }
 },
 "posts": [
+{
+"text": "【지진 정보】일본 시간 12월 6일 08:08경\n진원: Kumamoto Region, Kumamoto Prefecture (M3.4, 매우 얕음)\n최대 진도: 2\n진도 2: 구마모토현\n진도 1: 나가사키현\n이 지진으로 인한 쓰나미 걱정은 없습니다.\n(일본 기상청 발표)\n#일본 #지진 #방재",
+"handle": "ko.soramoyou.yk-planning.jp",
+"name": "Soramoyou 한국어",
+"time": "2026-12-05T23:12:33.841Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/ko.soramoyou.yk-planning.jp/post/3n3xgkeu3v72i",
+"term": "지진"
+},
+{
+"text": "아내한테 이혼당해서 밥차려줄 사람이 없다고 지하철에 방화할라는 새끼도 어케 선해해주고 착즙해줄지 보자",
+"handle": "k9758898.bsky.social",
+"name": "Bookstoremaster🐰",
+"time": "2026-12-05T23:12:15.640Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/k9758898.bsky.social/post/3n3xgjswj422b",
+"term": "지하철"
+},
 {
 "text": "【위험경보】일본 기상청 발표 (일본 시간 12월 6일 08:06 기준)\n사가현: Kiyama Town (호우)\n위험한 곳에 있는 분은 대피하세요.\n#일본 #위험경보 #방재",
 "handle": "ko.soramoyou.yk-planning.jp",
@@ -1542,16 +1562,6 @@
 "reposts": 0,
 "url": "https://bsky.app/profile/nepu47.bsky.social/post/3n3xf3mewwc2n",
 "term": "사고"
-},
-{
-"text": "【위험경보】일본 기상청 발표 (일본 시간 12월 6일 07:42 기준)\n후쿠오카현: Asakura City, Tachiarai Town, Kawasaki Town 외 3곳 (호우・토사재해)\n위험한 곳에 있는 분은 대피하세요.\n#일본 #위험경보 #방재",
-"handle": "ko.soramoyou.yk-planning.jp",
-"name": "Soramoyou 한국어",
-"time": "2026-12-05T22:42:33.350Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/ko.soramoyou.yk-planning.jp/post/3n3xeuplveg2s",
-"term": "대피"
 }
 ],
 "spikes": [
@@ -1560,21 +1570,28 @@
 "n30": 7,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-05T23:11:05.353384+00:00"
+"since": "2026-12-05T23:13:20.443210+00:00"
+},
+{
+"term": "지하철",
+"n30": 5,
+"base": 0.1,
+"spike": true,
+"since": "2026-12-05T23:13:20.443210+00:00"
 }
 ],
 "baseline": {
-"지진": 0.05,
+"지진": 0.15,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
 "붕괴": 0.05,
-"대피": 1.46,
+"대피": 1.41,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.05,
-"사고": 0.8,
+"지하철": 0.15,
+"사고": 0.82,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -1759,6 +1776,24 @@
 },
 "trends": [
 {
+"term": "bwf 월드투어 파이널",
+"traffic": "200+",
+"time": "2026-12-05T22:10:00+00:00",
+"news": [
+{
+"title": "배드민턴 월드투어 파이널스 2026: 안세영, B조에서 왕즈이, 미야자키, 인타논 상대 - 경기 일정 및 조별 리그 대진",
+"source": "Olympic Channel",
+"link": "https://www.olympics.com/ko/news/team-korea-preview-schedule-badminton-bwf-world-tour-finals-2026"
+},
+{
+"title": "[속보] '71승 1패' 안세영에게 패배 안긴 지구상 유일한 선수와 격돌한다...왕중왕전 조 추첨 완료, 60연승 역사 도전",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/sports/2026/12/05/202612050859779084O"
+}
+],
+"new": true
+},
+{
 "term": "옥주현",
 "traffic": "500+",
 "time": "2026-12-05T21:40:00+00:00",
@@ -1916,24 +1951,6 @@
 "title": "이현재 발품 행정, 하남 철도 지도 바꿔",
 "source": "하남일보",
 "link": "http://www.hanamilbo.net/news/articleView.html?idxno=12861"
-}
-],
-"new": true
-},
-{
-"term": "barcelona vs celta",
-"traffic": "1000+",
-"time": "2026-12-05T20:10:00+00:00",
-"news": [
-{
-"title": "Barcelona 4-1 Celta: Diferencia con el Real Madrid en La Liga tras la goleada azulgrana",
-"source": "شبكة تواصل الإخبارية",
-"link": "https://twaslnews1.twaslnews.com/8928311/"
-},
-{
-"title": "Gavi abre con un golazo: ¡el Barça suma sin apuros su 8.ª victoria seguida!",
-"source": "OneFootball",
-"link": "https://onefootball.com/es/noticias/gavi-abre-con-un-golazo-el-barca-suma-sin-apuros-su-8-victoria-seguida-43905977"
 }
 ],
 "new": true
