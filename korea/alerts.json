@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-05T17:29:32.152497+00:00",
+"updated": "2026-12-05T17:31:46.080813+00:00",
 "errors": [],
 "events": [
 {
 "id": "viewAKR202612050518005271155",
 "first": "2026-12-05T11:55:24+00:00",
-"last": "2026-12-05T17:04:49+00:00",
-"updated": "2026-12-05T17:11:38.768269+00:00",
+"last": "2026-12-05T17:25:07+00:00",
+"updated": "2026-12-05T17:31:46.080813+00:00",
 "headline": "경북 울릉도·독도에 호우주의보",
 "cat": "재난",
 "regions": [
@@ -66,10 +66,17 @@
 "link": "https://www.yna.co.kr/view/AKR20261206001400527",
 "time": "2026-12-05T17:04:49+00:00",
 "stage": "후속"
+},
+{
+"title": "경북 경주중북부에 호우주의보 해제",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261206001600527",
+"time": "2026-12-05T17:25:07+00:00",
+"stage": "후속"
 }
 ],
 "level": "BULLETIN",
-"latest": "경북 울릉도·독도에 호우주의보 해제",
+"latest": "경북 경주중북부에 호우주의보 해제",
 "tok": [
 "경북",
 "경주중북부",
@@ -3023,49 +3030,13 @@
 "환자",
 "환자들"
 ]
-},
-{
-"id": "VBwM3poaTloMlV4QzY5QQoc51130",
-"first": "2026-12-05T11:30:00+00:00",
-"last": "2026-12-05T11:30:00+00:00",
-"updated": "2026-12-05T11:36:07.458899+00:00",
-"headline": "11월 5일 축구 속보: 맨유, 브루노 페르난데스 대체자로 니코 파즈 영입 목표",
-"cat": "기타",
-"regions": [],
-"sources": [
-"Laodong.vn"
-],
-"updates": [
-{
-"title": "11월 5일 축구 속보: 맨유, 브루노 페르난데스 대체자로 니코 파즈 영입 목표",
-"source": "Laodong.vn",
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaGpJdkpmRmVCTVFYLVhveUZiQVdrWThHUl9LVWt3eVVFMGozWXB1U0hPVU4wOTA2MlNFNkVsQWFKUDUzdXJwNjFHME5GX2hzNVJxcjZUR2s3bFA5TFZ1LWxJeGNFdlV6TTNSRGczcDNUaWE0ckJaRDZZdTB2R2lNUVphRDNLNFEtVFRYVjU1X0JVeXJjQmtfWF80VDdxTG5HM3dPVVFtLVBwM3poaTloMlV4QzY5QQ?oc=5",
-"time": "2026-12-05T11:30:00+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "11월 5일 축구 속보: 맨유, 브루노 페르난데스 대체자로 니코 파즈 영입 목표",
-"tok": [
-"11월",
-"5일",
-"니코",
-"대체자",
-"맨유",
-"목표",
-"브루노",
-"영입",
-"축구",
-"파즈",
-"페르난데스"
-]
 }
 ],
 "sns": {
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "화재": {
@@ -3104,23 +3075,23 @@
 "spike": false
 },
 "속보": {
-"n30": 11,
+"n30": 2,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "사고": {
 "n30": 1,
-"base": 2.0,
+"base": 1.9,
 "spike": false
 },
 "실종": {
 "n30": 0,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "단수": {
@@ -3398,29 +3369,22 @@
 "n30": 5,
 "base": 0.7,
 "spike": true,
-"since": "2026-12-05T17:29:32.152497+00:00"
-},
-{
-"term": "속보",
-"n30": 11,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-05T17:29:32.152497+00:00"
+"since": "2026-12-05T17:31:46.080813+00:00"
 }
 ],
 "baseline": {
-"지진": 0.59,
+"지진": 0.63,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.74,
-"붕괴": 0.16,
+"폭발": 0.77,
+"붕괴": 0.14,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 1.92,
-"실종": 0.41,
+"사고": 1.83,
+"실종": 0.37,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -3780,14 +3744,14 @@
 "time": "2026-12-05T14:50:00+00:00",
 "news": [
 {
-"title": "인천공항서 KTX 바로 탄다… 부산까지 2시간 30분",
-"source": "조선일보",
-"link": "https://www.chosun.com/national/transport-environment/2026/12/05/UUKM25MLZNBAZMKQQA3TWPZBBE/"
-},
-{
 "title": "제5차 국가철도망 계획안 공개…GTX-D·E·F 구축 등 103조 6000억 규모",
 "source": "대한민국 정책브리핑",
 "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148977224"
+},
+{
+"title": "인천공항서 KTX 바로 탄다… 부산까지 2시간 30분",
+"source": "조선일보",
+"link": "https://www.chosun.com/national/transport-environment/2026/12/05/UUKM25MLZNBAZMKQQA3TWPZBBE/"
 }
 ],
 "new": true
