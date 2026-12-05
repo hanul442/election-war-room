@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T03:02:29.987309+00:00",
+"updated": "2026-12-05T03:04:45.144389+00:00",
 "errors": [],
 "events": [
 {
@@ -2818,7 +2818,7 @@
 },
 "화재": {
 "n30": 0,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "불났": {
@@ -2863,7 +2863,7 @@
 },
 "사고": {
 "n30": 3,
-"base": 1.4,
+"base": 1.6,
 "spike": false
 },
 "실종": {
@@ -3129,17 +3129,17 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.09,
-"화재": 0.69,
+"지진": 0.08,
+"화재": 0.62,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.64,
+"폭발": 0.68,
 "붕괴": 0.05,
 "대피": 0.05,
-"미사일": 0.6,
-"속보": 0.15,
-"지하철": 1.71,
-"사고": 1.57,
+"미사일": 0.64,
+"속보": 0.24,
+"지하철": 1.74,
+"사고": 1.71,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3306,6 +3306,60 @@
 },
 "trends": [
 {
+"term": "로봇",
+"traffic": "1000+",
+"time": "2026-12-05T02:00:00+00:00",
+"news": [
+{
+"title": "“포복하고 로봇늑대 지휘”…中, 휴머노이드 병사 첫 공개",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Inter/article/all/20261204/135145099/2"
+},
+{
+"title": "[이 시각 세계] 사람 없는 전쟁터?‥중국의 '로봇 군단'",
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/replay/2026/nwtoday/article/6870887_37012.html"
+}
+],
+"new": true
+},
+{
+"term": "삼성바이오로직스",
+"traffic": "100+",
+"time": "2026-12-05T02:00:00+00:00",
+"news": [
+{
+"title": "삼성바이오로직스, 알테오젠 '아이럭스비' 원료 위탁생산",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261204145600017"
+},
+{
+"title": "삼성바이오, 알테오젠 ‘아이럭스비’ 생산 수주…글로벌 공급망 확대",
+"source": "산경투데이",
+"link": "https://www.sankyungtoday.com/news/articleView.html?idxno=64615"
+}
+],
+"new": true
+},
+{
+"term": "김병만",
+"traffic": "500+",
+"time": "2026-12-05T02:00:00+00:00",
+"news": [
+{
+"title": "김병만 \"뉴질랜드 땅 45만평 2억원에 100년 장기임대\"",
+"source": "파이낸셜뉴스",
+"link": "https://www.fnnews.com/news/202612010759333876"
+},
+{
+"title": "김병만 “집에서는 내가 막내”…두 아이와 친구처럼 지내는 이유",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Culture/article/all/20261201/135120355/2"
+}
+],
+"new": true
+},
+{
 "term": "단체교섭",
 "traffic": "200+",
 "time": "2026-12-05T01:40:00+00:00",
@@ -3427,60 +3481,6 @@
 "title": "“돈 한 푼 안 쓸 것”이라더니…이혜영, 루이비통 VIP룸서 ‘2000만 원’ 즉석 플렉스",
 "source": "스포츠경향",
 "link": "https://sports.khan.co.kr/article/202612031953003"
-}
-],
-"new": true
-},
-{
-"term": "영공",
-"traffic": "100+",
-"time": "2026-12-05T00:40:00+00:00",
-"news": [
-{
-"title": "안전지대 사라진 유럽...폴란드 주장에 발끈한 크렘린궁 [자막뉴스]",
-"source": "YTN",
-"link": "https://www.ytn.co.kr/_ln/0134_202612040856421584"
-},
-{
-"title": "\"美국무 '러, 평화 협상에 진지하지 않아'…트럼프와 엇박자\"",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261204005800071"
-}
-],
-"new": true
-},
-{
-"term": "킨텍스",
-"traffic": "100+",
-"time": "2026-12-05T00:40:00+00:00",
-"news": [
-{
-"title": "국내 최대 애니메이션·게임 축제 'AGF 2026' 개막",
-"source": "뉴스타운",
-"link": "https://www.newstown.co.kr/news/articleView.html?idxno=724583"
-},
-{
-"title": "넥슨, '파레이돌리아'·'아주르 프로밀리아'로 AGF 서브컬처 팬덤 확장",
-"source": "전자신문",
-"link": "https://www.etnews.com/20261205000045"
-}
-],
-"new": true
-},
-{
-"term": "방어",
-"traffic": "1000+",
-"time": "2026-12-05T00:30:00+00:00",
-"news": [
-{
-"title": "도루묵·양미리 어획량 급감…“자원 회복 대책 시급”",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/view.do?ncd=8724866"
-},
-{
-"title": "불판엔 도루묵·덕장엔 청어…강원 동해안 '겨울 별미' 희비",
-"source": "뉴스1",
-"link": "https://www.news1.kr/local/kangwon/6377085"
 }
 ],
 "new": true
