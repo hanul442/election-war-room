@@ -1,7 +1,39 @@
 {
-"updated": "2026-12-05T04:04:56.207353+00:00",
+"updated": "2026-12-05T04:07:10.626783+00:00",
 "errors": [],
 "events": [
+{
+"id": "viewAKR202612050329000630403",
+"first": "2026-12-05T04:03:12+00:00",
+"last": "2026-12-05T04:03:12+00:00",
+"updated": "2026-12-05T04:07:10.626783+00:00",
+"headline": "승용차 신호등 기둥 충돌 후 화재…\"음주 운전\"",
+"cat": "재난",
+"regions": [],
+"sources": [
+"연합뉴스"
+],
+"updates": [
+{
+"title": "승용차 신호등 기둥 충돌 후 화재…\"음주 운전\"",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261205032900063",
+"time": "2026-12-05T04:03:12+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "승용차 신호등 기둥 충돌 후 화재…\"음주 운전\"",
+"tok": [
+"기둥",
+"승용차",
+"신호등",
+"운전",
+"음주",
+"충돌",
+"화재"
+]
+},
 {
 "id": "wNISX20261205_00038969940401",
 "first": "2026-12-05T04:01:00+00:00",
@@ -75,7 +107,7 @@
 "id": "6SlNqS1lSd2ZrR0NpWGhNoc50358",
 "first": "2026-12-05T03:58:00+00:00",
 "last": "2026-12-05T03:58:00+00:00",
-"updated": "2026-12-05T04:02:44.207294+00:00",
+"updated": "2026-12-05T04:07:10.626783+00:00",
 "headline": "'71승 1패' 안세영에게 패배 안긴 지구상 유일한 선수와 격돌한다...왕중왕전 조 추첨 완료, 60연승 역사 도전",
 "cat": "기타",
 "regions": [],
@@ -89,6 +121,13 @@
 "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05VDZfcUFtaUJyR3RNSzJuQ0tqNHlDZm12VTRITVdOWGhyRVplckZQX2hRSEY5WFNQN2xDQ1FqUV9xWDl6SlNqS1lSd2ZrR0NpWGhN?oc=5",
 "time": "2026-12-05T03:58:00+00:00",
 "stage": "얼럿"
+},
+{
+"title": "[속보] '71승 1패' 안세영에게 패배 안긴 지구상 유일한 선수와 격돌한다...왕중왕전 조 추첨 완료, 60연승 역사 도전",
+"source": "OSEN",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0yZHd5OGthdXQwUXRfN1RTc01kaTZGZ0F4elJWX2dFQ2M0RUtlTE9POWVBTFRWa0owR2FsNmxnZUIwczl1cEJnNW1iOXJnVlcyNlFnSg?oc=5",
+"time": "2026-12-05T03:58:00+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
@@ -2881,11 +2920,11 @@
 },
 "폭발": {
 "n30": 1,
-"base": 0.2,
+"base": 0.3,
 "spike": false
 },
 "붕괴": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -2901,17 +2940,17 @@
 },
 "속보": {
 "n30": 2,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "지하철": {
-"n30": 1,
-"base": 1.5,
+"n30": 0,
+"base": 1.4,
 "spike": false
 },
 "사고": {
 "n30": 2,
-"base": 1.3,
+"base": 1.4,
 "spike": false
 },
 "실종": {
@@ -2988,16 +3027,6 @@
 "time": "2026-12-05T03:39:40Z",
 "term": "속보",
 "url": "https://www.youtube.com/watch?v=KlcEWWjdgQU"
-},
-{
-"text": "와 레전드 한국 온지 얼마나 됐다고 지하철 화장실에서 폰 두고올 뻔하다",
-"handle": "byulyoda.bsky.social",
-"name": "☆YOだ - 신곡 매직 메이드 -",
-"time": "2026-12-05T03:37:04.649Z",
-"likes": 3,
-"reposts": 0,
-"url": "https://bsky.app/profile/byulyoda.bsky.social/post/3n3veugxktk2x",
-"term": "지하철"
 },
 {
 "platform": "YouTube",
@@ -3132,13 +3161,13 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.27,
+"폭발": 0.34,
 "붕괴": 0.05,
 "대피": 0.05,
-"미사일": 0.07,
-"속보": 0.14,
-"지하철": 1.41,
-"사고": 1.39,
+"미사일": 0.06,
+"속보": 0.13,
+"지하철": 1.27,
+"사고": 1.45,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
