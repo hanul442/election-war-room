@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T23:40:42.692252+00:00",
+"updated": "2026-12-05T23:42:58.350553+00:00",
 "errors": [],
 "events": [
 {
@@ -672,6 +672,42 @@
 ]
 },
 {
+"id": "3F5RkpETWxkV0dvd3ZEYwoc52200",
+"first": "2026-12-05T22:00:00+00:00",
+"last": "2026-12-05T22:00:00+00:00",
+"updated": "2026-12-05T23:42:58.350553+00:00",
+"headline": "엘니뇨에 포근하고 건조한 겨울…강릉 할퀸 '겨울산불' 시작일 뿐?",
+"cat": "재난",
+"regions": [
+"울산",
+"강원"
+],
+"sources": [
+"뉴스1"
+],
+"updates": [
+{
+"title": "엘니뇨에 포근하고 건조한 겨울…강릉 할퀸 '겨울산불' 시작일 뿐?",
+"source": "뉴스1",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxQTYwOF9hNkZVVGpxdnREYVhOTWhyUGRlRmlQenFjRlVpTVJ4VkI0RW9SbnMwaGhEdU94cnRzRVN5RE5GX3F5RkpETWxkV0dvd3ZEYw?oc=5",
+"time": "2026-12-05T22:00:00+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "엘니뇨에 포근하고 건조한 겨울…강릉 할퀸 '겨울산불' 시작일 뿐?",
+"tok": [
+"강릉",
+"건조한",
+"겨울",
+"겨울산불",
+"시작일",
+"엘니뇨",
+"포근하고",
+"할퀸"
+]
+},
+{
 "id": "5UnBlcW45ZDF3Q3BmWU5Roc52159",
 "first": "2026-12-05T21:59:34+00:00",
 "last": "2026-12-05T21:59:34+00:00",
@@ -1305,8 +1341,8 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 1,
-"base": 0.7,
+"n30": 0,
+"base": 0.8,
 "spike": false
 },
 "화재": {
@@ -1325,7 +1361,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 4,
+"n30": 3,
 "base": 0.1,
 "spike": false
 },
@@ -1336,7 +1372,7 @@
 },
 "대피": {
 "n30": 0,
-"base": 1.0,
+"base": 0.9,
 "spike": false
 },
 "미사일": {
@@ -1350,9 +1386,9 @@
 "spike": true
 },
 "지하철": {
-"n30": 5,
-"base": 0.7,
-"spike": true
+"n30": 4,
+"base": 0.8,
+"spike": false
 },
 "사고": {
 "n30": 1,
@@ -1577,26 +1613,6 @@
 "url": "https://www.youtube.com/watch?v=mkNYe88Vwe8"
 },
 {
-"text": "【지진 정보】일본 시간 12월 6일 08:08경\n진원: Kumamoto Region, Kumamoto Prefecture (M3.4, 매우 얕음)\n최대 진도: 2\n진도 2: 구마모토현\n진도 1: 나가사키현\n이 지진으로 인한 쓰나미 걱정은 없습니다.\n(일본 기상청 발표)\n#일본 #지진 #방재",
-"handle": "ko.soramoyou.yk-planning.jp",
-"name": "Soramoyou 한국어",
-"time": "2026-12-05T23:12:33.841Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/ko.soramoyou.yk-planning.jp/post/3n3xgkeu3v72i",
-"term": "지진"
-},
-{
-"text": "아내한테 이혼당해서 밥차려줄 사람이 없다고 지하철에 방화할라는 새끼도 어케 선해해주고 착즙해줄지 보자",
-"handle": "k9758898.bsky.social",
-"name": "Bookstoremaster🐰",
-"time": "2026-12-05T23:12:15.640Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/k9758898.bsky.social/post/3n3xgjswj422b",
-"term": "지하철"
-},
-{
 "platform": "YouTube",
 "text": "왜 이제 샀을까! 후기 폭발 차량용 무선충전기 펠티어 비교 꿀조합: 무선·차량용·나튜버 총정리",
 "handle": "UCYp-etihxrKNY65O2_-5FdQ",
@@ -1621,28 +1637,21 @@
 "n30": 7,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-05T23:40:42.692252+00:00"
-},
-{
-"term": "지하철",
-"n30": 5,
-"base": 0.7,
-"spike": true,
-"since": "2026-12-05T23:40:42.692252+00:00"
+"since": "2026-12-05T23:42:58.350553+00:00"
 }
 ],
 "baseline": {
-"지진": 0.77,
+"지진": 0.69,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
 "붕괴": 0.05,
-"대피": 0.93,
+"대피": 0.84,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.77,
-"사고": 0.87,
+"지하철": 0.69,
+"사고": 0.88,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -1854,6 +1863,24 @@
 },
 "trends": [
 {
+"term": "배구",
+"traffic": "500+",
+"time": "2026-12-05T22:40:00+00:00",
+"news": [
+{
+"title": "비예나 합류 후 다시 시작된 ‘박철우 매직’",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8731041"
+},
+{
+"title": "우리카드, OK에 진땀승…'돌아온 정지윤' 앞세운 현대건설 완승(종합)",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261205042451007"
+}
+],
+"new": true
+},
+{
 "term": "天气",
 "traffic": "500+",
 "time": "2026-12-05T22:30:00+00:00",
@@ -1944,6 +1971,24 @@
 "new": true
 },
 {
+"term": "비트",
+"traffic": "200+",
+"time": "2026-12-05T22:20:00+00:00",
+"news": [
+{
+"title": "비트코인이 급락한 이유, AI가 암호 뚫을 수도 있어서라고?",
+"source": "네이버페이 머니스토리",
+"link": "https://story.pay.naver.com/content/4137"
+},
+{
+"title": "비트코인 4만달러 선까지 급락…AI·양자 공포에 한달만에 반토막",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8731118"
+}
+],
+"new": true
+},
+{
 "term": "bwf 월드투어 파이널",
 "traffic": "500+",
 "time": "2026-12-05T22:10:00+00:00",
@@ -1972,9 +2017,9 @@
 "link": "https://www.mt.co.kr/entertainment/2026/12/04/2026120417151332484"
 },
 {
-"title": "“옥주현 비난 성명 배우들 남경주엔 가만 있나”…뮤지컬계에 ‘남경주 인맥’ 불똥 튀었다",
-"source": "헤럴드경제",
-"link": "https://biz.heraldcorp.com/article/10959684"
+"title": "'탄원서' 쓰는 한국 vs '도덕성 조항' 꺼내는 영미… 공연계 위기 대응의 온도차 [박지현의 아트월드]",
+"source": "파이낸셜뉴스",
+"link": "https://www.fnnews.com/news/202612050214269159"
 }
 ],
 "new": true
@@ -1985,50 +2030,14 @@
 "time": "2026-12-05T21:40:00+00:00",
 "news": [
 {
+"title": "‘바람, 심상치 않다’…부산 강풍주의보로 격상, 서울 일강수량 역대 3위 기록",
+"source": "문화일보",
+"link": "https://www.munhwa.com/article/11636512"
+},
+{
 "title": "경남에 최고 96㎜ 비…나무 쓰러지고 낙뢰로 507가구 한때 정전",
 "source": "연합뉴스",
 "link": "https://www.yna.co.kr/view/AKR20261206006900052"
-},
-{
-"title": "부산, 흐리고 비…예상강수량 5~40㎜",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261206_0003897238"
-}
-],
-"new": true
-},
-{
-"term": "적금",
-"traffic": "500+",
-"time": "2026-12-05T21:10:00+00:00",
-"news": [
-{
-"title": "청년미래적금 2차 모집 41만 명 가입‥내년 1분기 3차 모집",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/news/2026/econo/article/6870744_36932.html"
-},
-{
-"title": "청년미래적금 2차, 41.4만명 계좌 개설…\"내년 1분기에 3차 실시\"",
-"source": "마켓인",
-"link": "https://marketin.edaily.co.kr/News/ReadE?newsId=03949126645674912"
-}
-],
-"new": true
-},
-{
-"term": "예방 접종",
-"traffic": "1000+",
-"time": "2026-12-05T20:50:00+00:00",
-"news": [
-{
-"title": "어르신에겐 고면역 백신…내년 국가예방접종 뭐가 달라지나",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/view.do?ncd=8731027"
-},
-{
-"title": "내년 12∼26세 여성 HPV 무료접종…질병청 예산 1조5천억원",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261203147500530"
 }
 ],
 "new": true
