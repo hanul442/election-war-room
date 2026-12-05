@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T19:14:14.872673+00:00",
+"updated": "2026-12-05T19:16:33.380120+00:00",
 "errors": [],
 "events": [
 {
@@ -1564,7 +1564,7 @@
 },
 "붕괴": {
 "n30": 0,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "대피": {
@@ -1579,7 +1579,7 @@
 },
 "속보": {
 "n30": 1,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "지하철": {
@@ -1589,7 +1589,7 @@
 },
 "사고": {
 "n30": 1,
-"base": 0.3,
+"base": 0.4,
 "spike": false
 },
 "실종": {
@@ -1849,17 +1849,17 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.16,
+"지진": 0.14,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.41,
+"붕괴": 0.37,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.56,
+"속보": 0.6,
 "지하철": 0.05,
-"사고": 0.38,
+"사고": 0.44,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2116,6 +2116,24 @@
 "new": true
 },
 {
+"term": "축구중계",
+"traffic": "200+",
+"time": "2026-12-05T17:00:00+00:00",
+"news": [
+{
+"title": "축구도 AI는 피할 수 없다",
+"source": "주간조선",
+"link": "https://weekly.chosun.com/news/articleView.html?idxno=60412"
+},
+{
+"title": "[스포츠&라이프] 야구·축구, 이제는 `크리에이티브`하게 즐긴다",
+"source": "매일신문",
+"link": "https://www.imaeil.com/page/view/2026120114265858904"
+}
+],
+"new": true
+},
+{
 "term": "프로시노네 대 인테르",
 "traffic": "500+",
 "time": "2026-12-05T16:50:00+00:00",
@@ -2228,24 +2246,6 @@
 "traffic": "100+",
 "time": "2026-12-05T15:40:00+00:00",
 "news": [],
-"new": true
-},
-{
-"term": "aston villa vs palace",
-"traffic": "200+",
-"time": "2026-12-05T15:30:00+00:00",
-"news": [
-{
-"title": "Aston Villa 3-3 Crystal Palace: Villa come from 3-0 down to rescue a draw",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/crjwj9gj7yqyt"
-},
-{
-"title": "Aston Villa vs Crystal Palace Confirmed Lineups",
-"source": "WhoScored.com",
-"link": "https://www.whoscored.com/news/YjdUO9CaeUSzujWBxHL7hg/show/cng112-20261205-aston-villa-vs-crystal-palace-confirmed-lineup-1796479073"
-}
-],
 "new": true
 }
 ],
