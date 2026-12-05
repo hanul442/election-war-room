@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-05T23:22:30.060351+00:00",
+"updated": "2026-12-05T23:24:45.332322+00:00",
 "errors": [],
 "events": [
 {
 "id": "JFTldlQVBnYnpLYk5HaDUoc51927",
 "first": "2026-12-05T19:27:15+00:00",
-"last": "2026-12-05T23:13:24+00:00",
-"updated": "2026-12-05T23:20:11.002197+00:00",
+"last": "2026-12-05T23:23:37+00:00",
+"updated": "2026-12-05T23:24:45.332322+00:00",
 "headline": "미군, 81년 만의 총살형 집행…포트후드 총기 난사범 사형",
 "cat": "기타",
 "regions": [
@@ -97,10 +97,17 @@
 "link": "https://www.chosun.com/international/international_general/2026/12/06/OSD3GR6JD5DFPIYTHZBBWMO43U/",
 "time": "2026-12-05T23:13:24+00:00",
 "stage": "후속"
+},
+{
+"title": "2차 세계대전 이후 처음…두건 씌우고 총살형",
+"source": "SBS",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879490&plink=RSSLINK&cooper=RSSREADER",
+"time": "2026-12-05T23:23:37+00:00",
+"stage": "후속"
 }
 ],
 "level": "BULLETIN",
-"latest": "트럼프, 군인 13명 동원해 81년 만의 총살형 집행",
+"latest": "2차 세계대전 이후 처음…두건 씌우고 총살형",
 "tok": [
 "13명",
 "2009년",
@@ -115,10 +122,12 @@
 "난사범",
 "니달",
 "동원해",
+"두건",
 "만의",
 "미군",
 "사형",
 "세계대전",
+"씌우고",
 "이후",
 "종합2보",
 "집행",
@@ -1316,7 +1325,7 @@
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "화재": {
@@ -1361,7 +1370,7 @@
 },
 "지하철": {
 "n30": 5,
-"base": 0.4,
+"base": 0.5,
 "spike": true
 },
 "사고": {
@@ -1614,28 +1623,28 @@
 "n30": 7,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-05T23:22:30.060351+00:00"
+"since": "2026-12-05T23:24:45.332322+00:00"
 },
 {
 "term": "지하철",
 "n30": 5,
-"base": 0.4,
+"base": 0.5,
 "spike": true,
-"since": "2026-12-05T23:22:30.060351+00:00"
+"since": "2026-12-05T23:24:45.332322+00:00"
 }
 ],
 "baseline": {
-"지진": 0.45,
+"지진": 0.51,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
 "붕괴": 0.05,
-"대피": 1.27,
+"대피": 1.24,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.45,
-"사고": 0.71,
+"지하철": 0.51,
+"사고": 0.74,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -1820,8 +1829,80 @@
 },
 "trends": [
 {
-"term": "bwf 월드투어 파이널",
+"term": "날씨",
+"traffic": "100000+",
+"time": "2026-12-05T22:20:00+00:00",
+"news": [
+{
+"title": "[오늘 날씨] 일요일 전국 흐리고 비…시속 70㎞ 강풍 주의해야",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/society/2026/12/06/2026120515412636923"
+},
+{
+"title": "오늘도 전국에 겨울비…낮 최고 20도 ‘포근’",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8731113"
+}
+],
+"new": true
+},
+{
+"term": "강남구",
+"traffic": "500+",
+"time": "2026-12-05T22:20:00+00:00",
+"news": [
+{
+"title": "“2022년과는 다르다”…강남 집값 빠져도 대세 하락 아닌 이유",
+"source": "문화일보",
+"link": "https://www.munhwa.com/article/11636518"
+},
+{
+"title": "\"너무 올랐나\" 서울 집값 떠받친 강북, 매수심리 식는다",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/estate/2026/12/06/2026120415080198991"
+}
+],
+"new": true
+},
+{
+"term": "버크셔 해서웨이",
 "traffic": "200+",
+"time": "2026-12-05T22:20:00+00:00",
+"news": [
+{
+"title": "[잇슈 컬처] ‘투자 귀재’ 워런 버핏 도서 판매량 급증",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8729889"
+},
+{
+"title": "209조원 남긴 버핏, 마지막 길도 조촐했다…고향 오마하서 가족장",
+"source": "조선일보",
+"link": "https://www.chosun.com/international/international_general/2026/12/06/ISAIMXGWRRBYZKRTUAPFB7SDTA/"
+}
+],
+"new": true
+},
+{
+"term": "비트",
+"traffic": "200+",
+"time": "2026-12-05T22:20:00+00:00",
+"news": [
+{
+"title": "비트코인이 급락한 이유, AI가 암호 뚫을 수도 있어서라고?",
+"source": "네이버페이 머니스토리",
+"link": "https://story.pay.naver.com/content/4137"
+},
+{
+"title": "비트코인 4만달러 선까지 급락…AI·양자 공포에 한달만에 반토막",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8731118"
+}
+],
+"new": true
+},
+{
+"term": "bwf 월드투어 파이널",
+"traffic": "500+",
 "time": "2026-12-05T22:10:00+00:00",
 "news": [
 {
@@ -1839,7 +1920,7 @@
 },
 {
 "term": "옥주현",
-"traffic": "500+",
+"traffic": "1000+",
 "time": "2026-12-05T21:40:00+00:00",
 "news": [
 {
@@ -1893,7 +1974,7 @@
 },
 {
 "term": "예방 접종",
-"traffic": "500+",
+"traffic": "1000+",
 "time": "2026-12-05T20:50:00+00:00",
 "news": [
 {
@@ -1923,78 +2004,6 @@
 "title": "김혜수, '소년범 은퇴' 조진웅 탓 6개월 꾹 참았다..이틀간 쏟아낸 '시그널2'·19장 [Oh!쎈 이슈]",
 "source": "조선일보",
 "link": "https://www.chosun.com/entertainments/broadcast/2026/12/05/G43DOY3BGI3WIYZVG4ZGKMJQMM/"
-}
-],
-"new": true
-},
-{
-"term": "맨시티",
-"traffic": "200+",
-"time": "2026-12-05T20:50:00+00:00",
-"news": [
-{
-"title": "홀란드, 프리미어리그 통산 득점 단독 20위 등극",
-"source": "Manchester City FC",
-"link": "https://kr.mancity.com/news/mens/erling-haaland-premier-league-scoring-chart-63932106"
-},
-{
-"title": "\"마음 따뜻한 바이킹\"…골보다 빛난 엘링 홀란의 인성, 팬들 감동",
-"source": "스포츠조선",
-"link": "https://www.sportschosun.com/football/2026-12-05/202612050100032250002288"
-}
-],
-"new": true
-},
-{
-"term": "이적",
-"traffic": "2000+",
-"time": "2026-12-05T20:40:00+00:00",
-"news": [
-{
-"title": "대구 지하철엔 다 구자욱이었는데...SSG 이적→강민호로 모델 교체",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/sports/2026/12/05/2026120521425833173"
-},
-{
-"title": "'308억' 구자욱의 유탄? '셀프 방출→고향 컴백' 김재환에게 향하나…20인 보호명단 풀릴까",
-"source": "조선일보",
-"link": "https://www.chosun.com/sports/baseball/2026/12/06/GVTGGYTEGI3TOZDGGIZDEMRUHA/"
-}
-],
-"new": true
-},
-{
-"term": "지도",
-"traffic": "100+",
-"time": "2026-12-05T20:40:00+00:00",
-"news": [
-{
-"title": "정병용 하남시의장 \"신도시 교통 불편 반복 안 돼…교통 대책 먼저\"",
-"source": "뉴스1",
-"link": "https://www.news1.kr/local/gyeonggi/6376335"
-},
-{
-"title": "이현재 발품 행정, 하남 철도 지도 바꿔",
-"source": "하남일보",
-"link": "http://www.hanamilbo.net/news/articleView.html?idxno=12861"
-}
-],
-"new": true
-},
-{
-"term": "barcelona vs celta",
-"traffic": "1000+",
-"time": "2026-12-05T20:10:00+00:00",
-"news": [
-{
-"title": "Barcelona 4-1 Celta: Diferencia con el Real Madrid en La Liga tras la goleada azulgrana",
-"source": "شبكة تواصل الإخبارية",
-"link": "https://twaslnews1.twaslnews.com/8928311/"
-},
-{
-"title": "Flick: “Desde mi primer día en el Barça vi que Raphinha era un jugador especial”",
-"source": "La Vanguardia",
-"link": "https://www.lavanguardia.com/deportes/fc-barcelona/20261206/11701891/flick-mi-primer-dia-barca-vi-raphinha-jugador-especial.html"
 }
 ],
 "new": true
