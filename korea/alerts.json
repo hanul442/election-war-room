@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T16:31:20.210737+00:00",
+"updated": "2026-12-05T16:33:34.889774+00:00",
 "errors": [],
 "events": [
 {
@@ -3686,7 +3686,7 @@
 "terms": {
 "지진": {
 "n30": 2,
-"base": 1.1,
+"base": 1.2,
 "spike": false
 },
 "화재": {
@@ -3705,13 +3705,13 @@
 "spike": false
 },
 "폭발": {
-"n30": 4,
+"n30": 2,
 "base": 0.3,
 "spike": false
 },
 "붕괴": {
 "n30": 1,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "대피": {
@@ -3730,13 +3730,13 @@
 "spike": false
 },
 "지하철": {
-"n30": 1,
-"base": 1.0,
+"n30": 0,
+"base": 0.9,
 "spike": false
 },
 "사고": {
 "n30": 1,
-"base": 1.8,
+"base": 1.7,
 "spike": false
 },
 "실종": {
@@ -3971,19 +3971,19 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 1.16,
+"지진": 1.24,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.31,
-"붕괴": 0.24,
+"폭발": 0.28,
+"붕괴": 0.32,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.86,
-"사고": 1.73,
+"지하철": 0.77,
+"사고": 1.66,
 "실종": 0.05,
-"단수": 0.06,
+"단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
@@ -4157,6 +4157,42 @@
 },
 "trends": [
 {
+"term": "ngoại hạng anh",
+"traffic": "500+",
+"time": "2026-12-05T15:30:00+00:00",
+"news": [
+{
+"title": "Kết quả bóng đá Chelsea - Liverpool: Phục hận bằng chiến thắng \"3 sao\" (Ngoại hạng Anh)",
+"source": "Tin tức 24h",
+"link": "https://www.24h.com.vn/bong-da/ket-qua-bong-da-chelsea-liverpool-phuc-han-3-sao-ngoai-hang-anh-c48a1816738.html"
+},
+{
+"title": "HLV Iraola dùng trợ lý giải thích lỗi cản người với trọng tài",
+"source": "bongda.com.vn",
+"link": "https://bongda.com.vn/hlv-iraola-dung-tro-ly-giai-thich-loi-can-nguoi-voi-trong-tai-d857689.html"
+}
+],
+"new": true
+},
+{
+"term": "스포츠중계",
+"traffic": "500+",
+"time": "2026-12-05T15:30:00+00:00",
+"news": [
+{
+"title": "하일성과 야구 중계 콤비…유수호 전 KBS 캐스터 별세",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612041346001"
+},
+{
+"title": "“세컨 오바, 래프트 오바” 유수호 전 KBS 캐스터 ‘하늘에서도 마이크를’",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8730430"
+}
+],
+"new": true
+},
+{
 "term": "코모",
 "traffic": "100+",
 "time": "2026-12-05T15:20:00+00:00",
@@ -4185,9 +4221,9 @@
 "link": "https://www.yna.co.kr/view/AKR20261205054400005"
 },
 {
-"title": "연극 거목 이호재, '미스터 션샤인'으로 MZ도 알아본 '조선의 어른'",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261206_0003897218"
+"title": "60년 연극 인생 이호재 별세, 향년 85세…`안티고네` 출연 중 비보, `미스터 션샤인` 고사홍 역",
+"source": "매일신문",
+"link": "https://www.imaeil.com/page/view/2026120521423076287"
 }
 ],
 "new": true
@@ -4296,42 +4332,6 @@
 "title": "How to watch Wolves vs Saints",
 "source": "Southampton FC Official Site",
 "link": "https://www.southamptonfc.com/en/news/article/how-to-watch-wolves-vs-saints-2627"
-}
-],
-"new": true
-},
-{
-"term": "레버쿠젠 대 묀헨글라트바흐",
-"traffic": "200+",
-"time": "2026-12-05T14:30:00+00:00",
-"news": [
-{
-"title": "Bayer 04 Leverkusen vs Borussia M'gladbach: German Bundesliga stats & head-to-head",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/cwvg27m29e74t"
-},
-{
-"title": "Leverkusen vs Gladbach, Rhineland derby: confirmed lineups",
-"source": "Tu Futbolero",
-"link": "https://www.tufutbolero.com/en/news/leverkusen-vs-gladbach-rhineland-derby-confirmed-lineups-654c95"
-}
-],
-"new": true
-},
-{
-"term": "리즈 유나이티드 대 입스위치",
-"traffic": "1000+",
-"time": "2026-12-05T14:20:00+00:00",
-"news": [
-{
-"title": "Leeds vs Ipswich LIVE! Premier League match updates, news and score",
-"source": "Sky Sports",
-"link": "https://www.skysports.com/football/live-blog/13619566/leeds-vs-ipswich-live-premier-league-match-updates-news-and-score"
-},
-{
-"title": "'I feel for him' - Farke reveals fresh injury blow and Leeds face Gudmundsson wait",
-"source": "Leeds United | Official Website",
-"link": "https://www.leedsunited.com/en/news/i-feel-for-him-farke-reveals-fresh-injury-blow-and-leeds-face-gudmundsson-wait"
 }
 ],
 "new": true
