@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T08:43:38.166723+00:00",
+"updated": "2026-12-05T08:45:57.451062+00:00",
 "errors": [],
 "events": [
 {
@@ -3853,12 +3853,12 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 3,
 "base": 0.8,
-"spike": true
+"spike": false
 },
 "붕괴": {
-"n30": 3,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
@@ -3868,19 +3868,19 @@
 "spike": false
 },
 "미사일": {
-"n30": 1,
-"base": 0.2,
-"spike": false
-},
-"속보": {
-"n30": 4,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
+"속보": {
+"n30": 3,
+"base": 0.2,
+"spike": false
+},
 "지하철": {
-"n30": 6,
-"base": 1.7,
-"spike": true
+"n30": 5,
+"base": 1.8,
+"spike": false
 },
 "사고": {
 "n30": 6,
@@ -3979,8 +3979,8 @@
 "handle": "juby313.bsky.social",
 "name": "퍼플박스",
 "time": "2026-12-05T08:31:30.445Z",
-"likes": 0,
-"reposts": 0,
+"likes": 1,
+"reposts": 2,
 "url": "https://bsky.app/profile/juby313.bsky.social/post/3n3vvcvq2q22k",
 "term": "지하철"
 },
@@ -4085,16 +4085,6 @@
 "url": "https://www.youtube.com/watch?v=sWLgUwhyipc"
 },
 {
-"text": "지금도 말투에서 귀여움이 느껴지는데요~ㅎㅎㅎ 실제로 만나면 애교폭발하겠어요~~ 얼마나 귀여울지 궁금해지네요~♡",
-"handle": "angelkiss66.bsky.social",
-"name": "angelkiss66.bsky.social",
-"time": "2026-12-05T08:15:47.344Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/angelkiss66.bsky.social/post/3n3vugrzxjk2x",
-"term": "폭발"
-},
-{
 "platform": "YouTube",
 "text": "미스트롯 심사위원 자격 박탈 요구? 시청자 분노 폭발한 진짜 이유 #미스트롯 #트로트 #연예이슈 #심사논란 #예능비평 #연예계 #Shorts",
 "handle": "UChhpdznZf2REakz6QeC7Ifg",
@@ -4194,34 +4184,19 @@
 "url": "https://www.youtube.com/watch?v=f3C0gwe7pqE"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 5,
-"base": 0.8,
-"spike": true,
-"since": "2026-12-05T08:43:38.166723+00:00"
-},
-{
-"term": "지하철",
-"n30": 6,
-"base": 1.7,
-"spike": true,
-"since": "2026-12-05T08:43:38.166723+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.78,
+"폭발": 0.7,
 "붕괴": 0.05,
 "대피": 0.05,
-"미사일": 0.15,
-"속보": 0.24,
-"지하철": 1.8,
-"사고": 6.29,
+"미사일": 0.14,
+"속보": 0.32,
+"지하철": 1.92,
+"사고": 6.26,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4483,32 +4458,14 @@
 "time": "2026-12-05T07:20:00+00:00",
 "news": [
 {
-"title": "빚을 못 갚으면 왜 파산을 신청할까 [이석기 변호사의 도산제도 알아보기]",
-"source": "한국경제",
-"link": "https://www.hankyung.com/article/202612040857i"
+"title": "배그의 아버지 '플레이어언노운' 개발사 파산",
+"source": "게임메카",
+"link": "https://www.gamemeca.com/view.php?gid=1784932"
 },
 {
-"title": "천만원대 채무도 개인회생 검토 가능… 소득·재산·상환 능력 살펴야",
-"source": "CWN",
-"link": "https://www.cwn.kr/news/articleView.html?idxno=63287"
-}
-],
-"new": true
-},
-{
-"term": "태권도",
-"traffic": "100+",
-"time": "2026-12-05T07:20:00+00:00",
-"news": [
-{
-"title": "SNS",
-"source": "대한민국 청와대",
-"link": "https://www.president.go.kr/social-media/Atzc25UE"
-},
-{
-"title": "21차 유네스코 무형유산위원회 폐막…‘北 태권도’ 단독 등재",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Politics/article/all/20261205/135147865/1"
+"title": "배그 아버지 스튜디오 파산...크래프톤도 10% 주주",
+"source": "게임와이",
+"link": "http://www.gamey.kr/news/articleView.html?idxno=3020201"
 }
 ],
 "new": true
@@ -4532,6 +4489,24 @@
 "new": true
 },
 {
+"term": "태권도",
+"traffic": "100+",
+"time": "2026-12-05T07:20:00+00:00",
+"news": [
+{
+"title": "SNS",
+"source": "대한민국 청와대",
+"link": "https://www.president.go.kr/social-media/Atzc25UE"
+},
+{
+"title": "21차 유네스코 무형유산위원회 폐막…‘北 태권도’ 단독 등재",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Politics/article/all/20261205/135147865/1"
+}
+],
+"new": true
+},
+{
 "term": "jersey vs uae",
 "traffic": "100+",
 "time": "2026-12-05T07:20:00+00:00",
@@ -4545,24 +4520,6 @@
 "title": "United Arab Emirates vs Jersey Preview & Prediction | ICC Men's Cricket World Cup Qualifier Play-Off | Round Robin",
 "source": "The Stats Zone",
 "link": "https://www.thestatszone.com/united-arab-emirates-vs-jersey-preview-prediction-icc-mens-cricket-world-cup-qualifier-play-off-round-robin-246464"
-}
-],
-"new": true
-},
-{
-"term": "fc 안양 대 광주 fc 순위",
-"traffic": "2000+",
-"time": "2026-12-05T07:10:00+00:00",
-"news": [
-{
-"title": "'승강 PO 확정→국대 미드필더 전역 합류' 이정규 감독 \"굉장히 놀라운 수준... 벌써 80% 적응\" [안양 현장]",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/sports/2026/12/05/2026120512445689723"
-},
-{
-"title": "승강PO 앞둔 K리그1 '꼴찌' 광주, 최종전서 안양에 0-1 석패",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261205040900007"
 }
 ],
 "new": true
@@ -4587,7 +4544,7 @@
 },
 {
 "term": "aaa 2026",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-05T07:00:00+00:00",
 "news": [
 {
@@ -4599,6 +4556,24 @@
 "title": "[Photo] RESCENE departs for AAA, promising a spectacular performance",
 "source": "Chosunbiz",
 "link": "https://biz.chosun.com/en/en-photo-ent/2026/12/03/M3JSIN2AJZG57IU6I5IPRC7QYU/"
+}
+],
+"new": true
+},
+{
+"term": "서울e 대 대구",
+"traffic": "2000+",
+"time": "2026-12-05T06:40:00+00:00",
+"news": [
+{
+"title": "'세라핌 선제골 폭발' 대구, 빗속 승격 전쟁서 1-0 리드 전반 마무리 [오!쎈 현장]",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/sports/2026/12/05/202612051606776489O"
+},
+{
+"title": "서울E 오고 3년째 PO 무대, 간절한 김도균 감독 \"오늘이 마지막이 됐으면 좋겠다\"[현장 인터뷰]",
+"source": "조선일보",
+"link": "https://www.chosun.com/sports/football/2026/12/05/GFQTCZDDHE2TGZJXMNQTIMBXGI/"
 }
 ],
 "new": true
