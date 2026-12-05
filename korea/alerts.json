@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T05:17:56.039814+00:00",
+"updated": "2026-12-05T05:20:14.968268+00:00",
 "errors": [],
 "events": [
 {
@@ -3239,45 +3239,13 @@
 "초진",
 "화재"
 ]
-},
-{
-"id": "nkRSSLINKcooperRSSREADER2319",
-"first": "2026-12-04T23:19:24+00:00",
-"last": "2026-12-04T23:19:24+00:00",
-"updated": "2026-12-04T23:26:02.327833+00:00",
-"headline": "부서진 차량 '비틀'…\"나오세요!\" 운전자 잡고 보니",
-"cat": "기타",
-"regions": [],
-"sources": [
-"SBS"
-],
-"updates": [
-{
-"title": "[단독] 부서진 차량 '비틀'…\"나오세요!\" 운전자 잡고 보니",
-"source": "SBS",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878452&plink=RSSLINK&cooper=RSSREADER",
-"time": "2026-12-04T23:19:24+00:00",
-"stage": "단독"
-}
-],
-"level": "URGENT",
-"latest": "부서진 차량 '비틀'…\"나오세요!\" 운전자 잡고 보니",
-"tok": [
-"나오세요",
-"보니",
-"부서진",
-"비틀",
-"운전자",
-"잡고",
-"차량"
-]
 }
 ],
 "sns": {
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.3,
+"base": 0.4,
 "spike": false
 },
 "화재": {
@@ -3296,7 +3264,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 7,
+"n30": 8,
 "base": 0.4,
 "spike": true
 },
@@ -3312,7 +3280,7 @@
 },
 "미사일": {
 "n30": 1,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "속보": {
@@ -3322,7 +3290,7 @@
 },
 "지하철": {
 "n30": 2,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "사고": {
@@ -3331,7 +3299,7 @@
 "spike": false
 },
 "실종": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -3357,6 +3325,26 @@
 }
 },
 "posts": [
+{
+"text": "누나 이거 장난감 반응 미쳤어요\n픽스드스타 건데 지금 집에서 실종된 장난감이 이거",
+"handle": "rang-2.bsky.social",
+"name": "맏우😶‍🌫️",
+"time": "2026-12-05T05:18:57.045Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/rang-2.bsky.social/post/3n3vkkk575s2y",
+"term": "실종"
+},
+{
+"text": "The Perfect Lie: 오늘 밤 폭발적인 최종회에서 진실이 밝혀진다\n\n#jo-young-min-2 #lim-sung-jae #seo-hyun-jin #the-perfect-lie #yoo-yeon-seok #you-and-everything-else",
+"handle": "mworago-ko.bsky.social",
+"name": "Mworago",
+"time": "2026-12-05T05:18:07.540Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/mworago-ko.bsky.social/post/3n3vkj4kozb27",
+"term": "폭발"
+},
 {
 "platform": "YouTube",
 "text": "#뉴스 #속보 #정치뉴스 #조희대 #대법원장 #탄핵반대",
@@ -3590,32 +3578,32 @@
 "spikes": [
 {
 "term": "폭발",
-"n30": 7,
+"n30": 8,
 "base": 0.4,
 "spike": true,
-"since": "2026-12-05T05:17:56.039814+00:00"
+"since": "2026-12-05T05:20:14.968268+00:00"
 },
 {
 "term": "속보",
 "n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-05T05:17:56.039814+00:00"
+"since": "2026-12-05T05:20:14.968268+00:00"
 }
 ],
 "baseline": {
-"지진": 0.39,
-"화재": 0.71,
+"지진": 0.45,
+"화재": 0.74,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.37,
+"폭발": 0.43,
 "붕괴": 0.05,
 "대피": 0.05,
-"미사일": 0.23,
+"미사일": 0.21,
 "속보": 0.05,
-"지하철": 0.51,
-"사고": 1.94,
-"실종": 0.05,
+"지하철": 0.46,
+"사고": 1.95,
+"실종": 0.15,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
