@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T14:12:44.439454+00:00",
+"updated": "2026-12-05T14:14:58.359246+00:00",
 "errors": [],
 "events": [
 {
@@ -4115,8 +4115,8 @@
 },
 "화재": {
 "n30": 5,
-"base": 1.6,
-"spike": true
+"base": 1.8,
+"spike": false
 },
 "불났": {
 "n30": 0,
@@ -4155,12 +4155,12 @@
 },
 "지하철": {
 "n30": 4,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "사고": {
 "n30": 1,
-"base": 2.4,
+"base": 2.2,
 "spike": false
 },
 "실종": {
@@ -4462,43 +4462,36 @@
 ],
 "spikes": [
 {
-"term": "화재",
-"n30": 5,
-"base": 1.6,
-"spike": true,
-"since": "2026-12-05T14:12:44.439454+00:00"
-},
-{
 "term": "폭발",
 "n30": 5,
 "base": 1.1,
 "spike": true,
-"since": "2026-12-05T14:12:44.439454+00:00"
+"since": "2026-12-05T14:14:58.359246+00:00"
 },
 {
 "term": "붕괴",
 "n30": 6,
 "base": 0.4,
 "spike": true,
-"since": "2026-12-05T14:12:44.439454+00:00"
+"since": "2026-12-05T14:14:58.359246+00:00"
 }
 ],
 "baseline": {
-"지진": 0.37,
-"화재": 1.78,
+"지진": 0.33,
+"화재": 1.9,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.13,
-"붕괴": 0.43,
-"대피": 0.16,
+"폭발": 1.12,
+"붕괴": 0.49,
+"대피": 0.14,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.56,
-"사고": 2.23,
+"지하철": 0.6,
+"사고": 2.11,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.64,
+"먹통": 0.68,
 "산불": 0.05
 },
 "errors": [],
@@ -4697,14 +4690,32 @@
 },
 "trends": [
 {
+"term": "뉴욕",
+"traffic": "200+",
+"time": "2026-12-05T13:10:00+00:00",
+"news": [
+{
+"title": "뉴욕 지하철서 10대들에 집단폭행 당한 중국계 요리사…끝내 숨져",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612051824001"
+},
+{
+"title": "뉴욕 지하철서 10대들에 집단폭행 당한 중국인 셰프 사망",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Inter/article/all/20261205/135148076/2"
+}
+],
+"new": true
+},
+{
 "term": "지예은",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-05T13:00:00+00:00",
 "news": [
 {
 "title": "지예은, 바타와 결혼 앞두고 좋은 소식 전했다… ‘올해의 인기스타상’ 수상[Oh!쎈 이슈]",
-"source": "조선일보",
-"link": "https://www.chosun.com/entertainments/broadcast/2026/12/05/MQ3WEN3DHFRTQYJVG5RDEMRUGE/"
+"source": "Chosunbiz",
+"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/05/GQZWEMBUGI4GEZBUGI3DMZLEMU/"
 },
 {
 "title": "결혼 코앞인데! 지예은♥바타, 겹경사 터졌다..2026년 제대로 꽃길 [핫피플]",
@@ -4792,14 +4803,14 @@
 "time": "2026-12-05T12:10:00+00:00",
 "news": [
 {
-"title": "‘굿파트너2’ 지승현, 두 번째 이혼 앞두고 SNS에 “파국이다” 선언",
-"source": "스포츠경향",
-"link": "https://sports.khan.co.kr/article/202612042352003"
-},
-{
 "title": "김소은 외도 충격 전개 '굿파트너2', 시청률 10.5%→시즌1 흥행 추격 [IZE 포커스]",
 "source": "머니투데이",
 "link": "https://www.mt.co.kr/entertainment/2026/12/05/2026120507047290410"
+},
+{
+"title": "굿파트너2 : [6회 예고] 장나라, 김혜윤과 함께 유나 보호하기 위해 맡은 지승현 이혼 사건",
+"source": "programs.sbs.co.kr",
+"link": "https://programs.sbs.co.kr/drama/goodpartner2/clip/88592/OC484555530?div=dramasectionmain_clip"
 }
 ],
 "new": true
@@ -4813,7 +4824,7 @@
 },
 {
 "term": "chelsea vs liverpool",
-"traffic": "1000+",
+"traffic": "2000+",
 "time": "2026-12-05T12:00:00+00:00",
 "news": [
 {
@@ -4843,24 +4854,6 @@
 "title": "ตารางการแข่งขันฟุตบอลยุโรป: เชลซี พบกับ ลิเวอร์พูล, แมนฯ ยูไนเต็ด ต้องการชัยชนะ",
 "source": "Vietnam.vn",
 "link": "https://www.vietnam.vn/th/lich-truc-tiep-bong-da-chau-au-chelsea-dai-chien-liverpool-man-united-tim-tran-thang"
-}
-],
-"new": true
-},
-{
-"term": "류효영",
-"traffic": "100+",
-"time": "2026-12-05T12:00:00+00:00",
-"news": [
-{
-"title": "이태성·류효영, 사석에서도 단둘이 만났다…“흔들리다 못해 지진 나는 중”",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Entertainment/article/all/20261205/135148031/1"
-},
-{
-"title": "“마음을 더 들킨 것 같은 느낌” 솔직하게 나눠보는 서로의 눈빛♥",
-"source": "채널A",
-"link": "https://ichannela.com/program/clip/000000563087.do"
 }
 ],
 "new": true
