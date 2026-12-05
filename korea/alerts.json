@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T15:52:33.548934+00:00",
+"updated": "2026-12-05T15:54:50.769441+00:00",
 "errors": [],
 "events": [
 {
@@ -3967,8 +3967,8 @@
 "spike": false
 },
 "폭발": {
-"n30": 6,
-"base": 0.4,
+"n30": 5,
+"base": 0.5,
 "spike": true
 },
 "붕괴": {
@@ -3998,7 +3998,7 @@
 },
 "사고": {
 "n30": 1,
-"base": 0.7,
+"base": 0.8,
 "spike": false
 },
 "실종": {
@@ -4008,7 +4008,7 @@
 },
 "단수": {
 "n30": 0,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "통신 장애": {
@@ -4033,7 +4033,7 @@
 "handle": "saladykkomkkom.bsky.social",
 "name": "다미필담🔒",
 "time": "2026-12-05T15:47:42.653Z",
-"likes": 0,
+"likes": 1,
 "reposts": 0,
 "url": "https://bsky.app/profile/saladykkomkkom.bsky.social/post/3n3wnovsczs2h",
 "term": "사고"
@@ -4233,33 +4233,33 @@
 "spikes": [
 {
 "term": "폭발",
-"n30": 6,
-"base": 0.4,
+"n30": 5,
+"base": 0.5,
 "spike": true,
-"since": "2026-12-05T15:52:33.548934+00:00"
+"since": "2026-12-05T15:54:50.769441+00:00"
 },
 {
 "term": "속보",
 "n30": 7,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-05T15:52:33.548934+00:00"
+"since": "2026-12-05T15:54:50.769441+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 0.1,
+"화재": 0.09,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.5,
+"폭발": 0.55,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.6,
-"사고": 0.77,
+"지하철": 0.64,
+"사고": 0.79,
 "실종": 0.05,
-"단수": 0.34,
+"단수": 0.31,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
@@ -4442,6 +4442,24 @@
 },
 "trends": [
 {
+"term": "사업",
+"traffic": "5000+",
+"time": "2026-12-05T14:50:00+00:00",
+"news": [
+{
+"title": "제5차 국가철도망 계획안 공개…GTX-D·E·F 구축 등 103조 6000억 규모",
+"source": "대한민국 정책브리핑",
+"link": "https://www.korea.kr/news/policyNewsView.do?newsId=148977224"
+},
+{
+"title": "인천공항서 KTX 바로 탄다… 부산까지 2시간 30분",
+"source": "조선일보",
+"link": "https://www.chosun.com/national/transport-environment/2026/12/05/UUKM25MLZNBAZMKQQA3TWPZBBE/"
+}
+],
+"new": true
+},
+{
 "term": "man utd vs coventry city",
 "traffic": "200+",
 "time": "2026-12-05T14:40:00+00:00",
@@ -4461,7 +4479,7 @@
 },
 {
 "term": "맨유",
-"traffic": "2000+",
+"traffic": "5000+",
 "time": "2026-12-05T14:30:00+00:00",
 "news": [
 {
@@ -4479,7 +4497,7 @@
 },
 {
 "term": "울브스 대 사우샘프턴",
-"traffic": "500+",
+"traffic": "1000+",
 "time": "2026-12-05T14:30:00+00:00",
 "news": [
 {
@@ -4514,24 +4532,6 @@
 "new": true
 },
 {
-"term": "리즈 유나이티드 대 입스위치",
-"traffic": "1000+",
-"time": "2026-12-05T14:20:00+00:00",
-"news": [
-{
-"title": "Leeds vs Ipswich LIVE! Premier League match updates, news and score",
-"source": "Sky Sports",
-"link": "https://www.skysports.com/football/live-blog/13619566/leeds-vs-ipswich-live-premier-league-match-updates-news-and-score"
-},
-{
-"title": "'I feel for him' - Farke reveals fresh injury blow and Leeds face Gudmundsson wait",
-"source": "Leeds United | Official Website",
-"link": "https://www.leedsunited.com/en/news/i-feel-for-him-farke-reveals-fresh-injury-blow-and-leeds-face-gudmundsson-wait"
-}
-],
-"new": true
-},
-{
 "term": "man utd đấu với coventry",
 "traffic": "500+",
 "time": "2026-12-05T14:20:00+00:00",
@@ -4555,21 +4555,21 @@
 "time": "2026-12-05T14:20:00+00:00",
 "news": [
 {
-"title": "Licensable picture: SC Freiburg vs. TSG 1899 Hoffenheim",
-"source": "Reuters Connect",
-"link": "https://www.reutersconnect.com/item/sc-freiburg-vs-tsg-1899-hoffenheim/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX0RQQUFQSVMyNjEyMDVYOTlYNDg4NDUw"
+"title": "Augsburg vs Köln: German Bundesliga stats & head-to-head",
+"source": "BBC",
+"link": "https://www.bbc.com/sport/football/live/cjx2rdwr0eqpt"
 },
 {
-"title": "Licensable picture: 1. FC Nuremberg vs. VfL Bochum",
+"title": "Licensable picture: FC Augsburg vs. 1. FC Köln",
 "source": "Reuters Connect",
-"link": "https://www.reutersconnect.com/item/1-fc-nuremberg-vs-vfl-bochum/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX0RQQUFQSVMyNjEyMDVYOTlYNDg2ODcw"
+"link": "https://www.reutersconnect.com/item/fc-augsburg-vs-1-fc-koln/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX0RQQUFQSVMyNjEyMDVYOTlYNDg4NTky"
 }
 ],
 "new": true
 },
 {
 "term": "애스턴 빌라 대 크리스털 팰리스",
-"traffic": "1000+",
+"traffic": "2000+",
 "time": "2026-12-05T14:10:00+00:00",
 "news": [
 {
@@ -4578,9 +4578,9 @@
 "link": "https://www.bbc.com/sport/football/live/cm20q6y5w9nnt"
 },
 {
-"title": "Live Commentary - Aston Villa vs C Palace | 05.12.2026",
+"title": "Aston Villa vs Crystal Palace LIVE! Premier League match updates, news and score",
 "source": "Sky Sports",
-"link": "https://www.skysports.com/football/aston-villa-vs-crystal-palace/live/559574"
+"link": "https://www.skysports.com/football/live-blog/13619580/aston-villa-vs-crystal-palace-live-premier-league-match-updates-news-and-score"
 }
 ],
 "new": true
@@ -4604,19 +4604,19 @@
 "new": true
 },
 {
-"term": "liverpool",
-"traffic": "100+",
-"time": "2026-12-05T14:10:00+00:00",
+"term": "라이프치히 대 마인츠 05",
+"traffic": "1000+",
+"time": "2026-12-05T14:00:00+00:00",
 "news": [
 {
-"title": "Premier League: Palace 3-0 up at Villa, Hull lead Bournemouth, Leeds also in front",
+"title": "RB Leipzig vs Mainz 05: German Bundesliga stats & head-to-head",
 "source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/cm20q6y5w9nnt"
+"link": "https://www.bbc.com/sport/football/live/cr1ew3ywdn6gt"
 },
 {
-"title": "Chelsea 3-0 Liverpool: Moses Caicedo sets up victory as Bradley Barcola sent off",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/c51k90y9wp8et"
+"title": "Licensable picture: GER, Leipzig, Fussball, Bundesliga, 12. Spieltag, RB Leipzig vs. 1, FSV Mainz 05",
+"source": "Reuters Connect",
+"link": "https://www.reutersconnect.com/item/ger-leipzig-fussball-bundesliga-12-spieltag-rb-leipzig-vs-1-fsv-mainz-05/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDAwNk5ZRTM"
 }
 ],
 "new": true
