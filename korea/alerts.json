@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T00:33:20.075076+00:00",
+"updated": "2026-12-06T00:35:37.461669+00:00",
 "errors": [],
 "events": [
 {
@@ -1648,12 +1648,12 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "화재": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -1679,7 +1679,7 @@
 },
 "대피": {
 "n30": 1,
-"base": 0.3,
+"base": 0.4,
 "spike": false
 },
 "미사일": {
@@ -1688,7 +1688,7 @@
 "spike": false
 },
 "속보": {
-"n30": 2,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -1729,6 +1729,16 @@
 }
 },
 "posts": [
+{
+"text": "【지진 정보】일본 시간 12월 6일 09:29경\n진원: Amakusa and Ashikita Region, Kumamoto Prefecture (M2.1, 깊이 약 10km)\n최대 진도: 1\n진도 1: 구마모토현\n이 지진으로 인한 쓰나미 걱정은 없습니다.\n(일본 기상청 발표)\n#일본 #지진 #방재",
+"handle": "ko.soramoyou.yk-planning.jp",
+"name": "Soramoyou 한국어",
+"time": "2026-12-06T00:34:34.255Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/ko.soramoyou.yk-planning.jp/post/3n3xl4yuiq72b",
+"term": "지진"
+},
 {
 "text": "【위험경보】일본 기상청 발표 (일본 시간 12월 6일 09:27 기준)\n사가현: Ureshino City, Kashima City (토사재해)\n위험한 곳에 있는 분은 대피하세요.\n#일본 #위험경보 #방재",
 "handle": "ko.soramoyou.yk-planning.jp",
@@ -1914,17 +1924,17 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.07,
+"지진": 0.16,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
 "붕괴": 0.05,
-"대피": 0.36,
+"대피": 0.42,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.07,
-"사고": 0.64,
+"지하철": 0.06,
+"사고": 0.68,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2119,7 +2129,7 @@
 },
 {
 "term": "송해",
-"traffic": "1000+",
+"traffic": "2000+",
 "time": "2026-12-05T23:00:00+00:00",
 "news": [
 {
@@ -2190,6 +2200,24 @@
 "new": true
 },
 {
+"term": "백지영",
+"traffic": "100+",
+"time": "2026-12-05T22:50:00+00:00",
+"news": [
+{
+"title": "백지영 딸 하임, 엄마 따라 패션 화보 도전",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261205_0003897086"
+},
+{
+"title": "정석원, 한 달만 맛보는 백지영 집밥에 감탄..\"감동이다, 고마워 여보\"",
+"source": "조선일보",
+"link": "https://www.chosun.com/entertainments/broadcast/2026/12/05/GVSGMNJYGBTDGMZRGEZDMNRVHA/"
+}
+],
+"new": true
+},
+{
 "term": "배구",
 "traffic": "1000+",
 "time": "2026-12-05T22:40:00+00:00",
@@ -2227,7 +2255,7 @@
 },
 {
 "term": "날씨",
-"traffic": "100000+",
+"traffic": "200000+",
 "time": "2026-12-05T22:20:00+00:00",
 "news": [
 {
@@ -2245,7 +2273,7 @@
 },
 {
 "term": "강남구",
-"traffic": "1000+",
+"traffic": "2000+",
 "time": "2026-12-05T22:20:00+00:00",
 "news": [
 {
@@ -2257,24 +2285,6 @@
 "title": "\"너무 올랐나\" 서울 집값 떠받친 강북, 매수심리 식는다",
 "source": "머니투데이",
 "link": "https://www.mt.co.kr/estate/2026/12/06/2026120415080198991"
-}
-],
-"new": true
-},
-{
-"term": "버크셔 해서웨이",
-"traffic": "500+",
-"time": "2026-12-05T22:20:00+00:00",
-"news": [
-{
-"title": "209조원 남긴 버핏, 마지막 길도 조촐했다…고향 오마하서 가족장",
-"source": "조선일보",
-"link": "https://www.chosun.com/international/international_general/2026/12/06/ISAIMXGWRRBYZKRTUAPFB7SDTA/"
-},
-{
-"title": "‘선생님’으로 기억될 워런 버핏, 그가 남긴 4가지 수업[딥다이브]",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Economy/article/all/20261204/135143191/1"
 }
 ],
 "new": true
