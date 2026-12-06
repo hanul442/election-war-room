@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T23:10:17.039369+00:00",
+"updated": "2026-12-06T23:12:31.387999+00:00",
 "errors": [],
 "events": [
 {
@@ -2280,7 +2280,7 @@
 },
 "폭발": {
 "n30": 5,
-"base": 0.2,
+"base": 0.3,
 "spike": true
 },
 "붕괴": {
@@ -2305,16 +2305,16 @@
 },
 "지하철": {
 "n30": 6,
-"base": 0.7,
+"base": 0.8,
 "spike": true
 },
 "사고": {
-"n30": 1,
+"n30": 0,
 "base": 0.8,
 "spike": false
 },
 "실종": {
-"n30": 1,
+"n30": 2,
 "base": 0.6,
 "spike": false
 },
@@ -2340,6 +2340,16 @@
 }
 },
 "posts": [
+{
+"text": "아즈미 나오키의 탐정은 바에 있다 이건 벌써 기억이 안난다 띨띨한 대학생이 의뢰한 여친 실종사건의 여친은 실종이 아니라 비밀리에 업소녀를 하고 있었음",
+"handle": "irenewaiting.bsky.social",
+"name": "한 번에 되는 마법서",
+"time": "2026-12-06T23:10:06.941Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/irenewaiting.bsky.social/post/3n3zwuuo3qk2w",
+"term": "실종"
+},
 {
 "text": "어... 여기가 어딘가요?\n...교대역? (우당탕)\n좌천역? (와장창)\n#좌천역은_부산지하철_1호선",
 "handle": "mediapark.bsky.social",
@@ -2491,7 +2501,7 @@
 "handle": "latewind0505.bsky.social",
 "name": "까&꿍이부부",
 "time": "2026-12-06T22:57:22.039Z",
-"likes": 3,
+"likes": 4,
 "reposts": 0,
 "url": "https://bsky.app/profile/latewind0505.bsky.social/post/3n3zw5zoelk27",
 "term": "지하철"
@@ -2514,32 +2524,22 @@
 "time": "2026-12-06T22:44:45Z",
 "term": "정전",
 "url": "https://www.youtube.com/watch?v=5XoEnvJidHA"
-},
-{
-"text": "나 에젶 갈 때도 버스타고 가고있는데 옆 도로에 차 사고 나서 두 차량 박살나있는거 발견했었는데... 전체적으로 차사고 많이 나는 듯..",
-"handle": "neraru.bsky.social",
-"name": "네라루",
-"time": "2026-12-06T22:40:25.946Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/neraru.bsky.social/post/3n3zv7tfslc2j",
-"term": "사고"
 }
 ],
 "spikes": [
 {
 "term": "폭발",
 "n30": 5,
-"base": 0.2,
+"base": 0.3,
 "spike": true,
-"since": "2026-12-06T23:10:17.039369+00:00"
+"since": "2026-12-06T23:12:31.387999+00:00"
 },
 {
 "term": "지하철",
 "n30": 6,
-"base": 0.7,
+"base": 0.8,
 "spike": true,
-"since": "2026-12-06T23:10:17.039369+00:00"
+"since": "2026-12-06T23:12:31.387999+00:00"
 }
 ],
 "baseline": {
@@ -2547,14 +2547,14 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.32,
+"폭발": 0.39,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.83,
-"사고": 0.79,
-"실종": 0.6,
+"지하철": 0.95,
+"사고": 0.71,
+"실종": 0.74,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
