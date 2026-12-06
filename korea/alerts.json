@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T22:43:11.417662+00:00",
+"updated": "2026-12-06T22:45:26.075172+00:00",
 "errors": [],
 "events": [
 {
@@ -2088,7 +2088,7 @@
 "spike": false
 },
 "화재": {
-"n30": 3,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
@@ -2103,9 +2103,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 3,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 1,
@@ -2128,13 +2128,13 @@
 "spike": true
 },
 "지하철": {
-"n30": 4,
+"n30": 3,
 "base": 0.6,
 "spike": false
 },
 "사고": {
 "n30": 1,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "실종": {
@@ -2366,18 +2366,11 @@
 ],
 "spikes": [
 {
-"term": "폭발",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-06T22:43:11.417662+00:00"
-},
-{
 "term": "속보",
 "n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-06T22:43:11.417662+00:00"
+"since": "2026-12-06T22:45:26.075172+00:00"
 }
 ],
 "baseline": {
@@ -2390,8 +2383,8 @@
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.58,
-"사고": 0.24,
+"지하철": 0.52,
+"사고": 0.32,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2599,14 +2592,14 @@
 "time": "2026-12-06T21:40:00+00:00",
 "news": [
 {
-"title": "하루에 ‘12월 강수량 4배’가 쏟아졌다…때아닌 ‘겨울 장마’ 왜?",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Society/article/all/20261206/135150408/1"
+"title": "장마 같은 겨울비에 주먹만 한 우박까지‥이번 주 중반까지 전국 비",
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6871331_37004.html"
 },
 {
-"title": "[오늘 날씨] 전국 강풍 동반 비…강원동해안·산지 최대 100㎜",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/society/2026/12/07/2026120617273811682"
+"title": "[날씨] 절기 '대설' 곳곳 비...남부 벼락·돌풍 동반",
+"source": "YTN",
+"link": "https://www.ytn.co.kr/_ln/0108_202612070614171152"
 }
 ],
 "new": true
@@ -2617,21 +2610,39 @@
 "time": "2026-12-06T21:40:00+00:00",
 "news": [
 {
-"title": "Tornado in Siloam Springs causes 'significant' damage | Live updates",
-"source": "5newsonline.com",
-"link": "https://www.5newsonline.com/article/weather/weather-impact/damage-outages-tornado-siloam-springs/527-16aea34a-1417-4f78-ab6e-5b72e8aaa6a0"
+"title": "Heavy Rain Tonight, Isolated Severe Risk Sunday PM",
+"source": "KMOV",
+"link": "https://www.firstalert4.com/2026/12/05/heavy-rain-tonight-isolated-severe-risk-sunday-pm/"
 },
 {
-"title": "Nighttime tornado decimates Arkansas town, trapping residents in rubble",
-"source": "The Weather Channel",
-"link": "https://weather.com/2026/12/06/news/weather/severe-storms-tornado-impacts-siloam-springs-arkansas"
+"title": "Scattered showers through early Monday, cold air Monday night",
+"source": "WVVA",
+"link": "https://www.wvva.com/2026/12/06/scattered-showers-through-early-monday-cold-air-monday-night/"
+}
+],
+"new": true
+},
+{
+"term": "thứ hạng của tottenham gặp arsenal",
+"traffic": "100+",
+"time": "2026-12-06T21:40:00+00:00",
+"news": [
+{
+"title": "Video bóng đá Tottenham - Arsenal: Thoát hiểm derby nhờ \"bóng chết\" (Ngoại hạng Anh)",
+"source": "Tin tức 24h",
+"link": "https://www.24h.com.vn/bong-da/video-bong-da-tottenham-arsenal-thoat-hiem-derby-nho-bong-chet-ngoai-hang-anh-c48a1816988.html"
+},
+{
+"title": "Trực tiếp Tottenham 1-0 Arsenal (Hiệp 2): Tottenham đứng trước cơ hội chấm dứt cái dớp",
+"source": "شبكة تواصل الإخبارية",
+"link": "https://twaslnews1.twaslnews.com/8985060/"
 }
 ],
 "new": true
 },
 {
 "term": "토트넘 홋스퍼 fc 대 아스널",
-"traffic": "500+",
+"traffic": "1000+",
 "time": "2026-12-06T21:30:00+00:00",
 "news": [
 {
@@ -2649,18 +2660,18 @@
 },
 {
 "term": "погода",
-"traffic": "500+",
+"traffic": "1000+",
 "time": "2026-12-06T21:30:00+00:00",
 "news": [
 {
-"title": "Погода в Хабаровском крае на сегодня",
-"source": "Губерния Онлайн",
-"link": "https://gubernia.com/pogoda-v-habarovskom-krae-na-segodnja-30/"
+"title": "Прогноз погоды в Хабаровске и крае на понедельник, 7 декабря",
+"source": "Новости Хабаровска",
+"link": "https://www.dvnovosti.ru/khab/2026/12/07/200083/"
 },
 {
 "title": "Погода в Хабаровском крае на сегодня",
 "source": "Губерния Онлайн",
-"link": "https://gubernia.com/pogoda-v-habarovskom-krae/"
+"link": "https://gubernia.com/pogoda-v-habarovskom-krae-na-segodnja-30/"
 }
 ],
 "new": true
@@ -2721,7 +2732,7 @@
 },
 {
 "term": "성리",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-06T21:00:00+00:00",
 "news": [
 {
@@ -2751,24 +2762,6 @@
 "title": "美법무 \"엔비디아, 수사대상 아냐\"…의회는 맹공",
 "source": "연합뉴스TV",
 "link": "https://www.yonhapnewstv.co.kr/news/MYH20261207064633dEH"
-}
-],
-"new": true
-},
-{
-"term": "nfl",
-"traffic": "100+",
-"time": "2026-12-06T20:40:00+00:00",
-"news": [
-{
-"title": "Mel Kiper Jr. Drops New 2027 NFL Draft Big Board as Darian Mensah, CJ Carr Rise Up Rankings",
-"source": "Bleacher Report",
-"link": "https://bleacherreport.com/articles/25541218-mel-kiper-jr-drops-new-2027-nfl-draft-big-board-darian-mensah-cj-carr-rise-rankings"
-},
-{
-"title": "Gundy Compares Notre Dame QB Carr to Brock Purdy",
-"source": "cwibc.co.id",
-"link": "https://cwibc.co.id/en/gundy-carr-purdy-quarterback-comparison"
 }
 ],
 "new": true
