@@ -1,7 +1,41 @@
 {
-"updated": "2026-12-06T23:12:31.387999+00:00",
+"updated": "2026-12-06T23:14:45.846290+00:00",
 "errors": [],
 "events": [
+{
+"id": "wNISX20261207_00038978772311",
+"first": "2026-12-06T23:11:22+00:00",
+"last": "2026-12-06T23:11:22+00:00",
+"updated": "2026-12-06T23:14:45.846290+00:00",
+"headline": "자본시장대전환위 첫 공식 메시지…다올證 인수에 \"깊은 우려\"",
+"cat": "기타",
+"regions": [
+"대전"
+],
+"sources": [
+"뉴시스"
+],
+"updates": [
+{
+"title": "[속보]자본시장대전환위 첫 공식 메시지…다올證 인수에 \"깊은 우려\"",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261207_0003897877",
+"time": "2026-12-06T23:11:22+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "자본시장대전환위 첫 공식 메시지…다올證 인수에 \"깊은 우려\"",
+"tok": [
+"공식",
+"깊은",
+"다올證",
+"메시지",
+"우려",
+"인수",
+"자본시장대전환위"
+]
+},
 {
 "id": "jNUaVFfSWEtUGZpandrZwoc52202",
 "first": "2026-12-06T22:02:31+00:00",
@@ -2274,13 +2308,13 @@
 "spike": false
 },
 "정전": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "폭발": {
 "n30": 5,
-"base": 0.3,
+"base": 0.4,
 "spike": true
 },
 "붕괴": {
@@ -2305,17 +2339,17 @@
 },
 "지하철": {
 "n30": 6,
-"base": 0.8,
+"base": 0.9,
 "spike": true
 },
 "사고": {
 "n30": 0,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "실종": {
 "n30": 2,
-"base": 0.6,
+"base": 0.7,
 "spike": false
 },
 "단수": {
@@ -2530,16 +2564,16 @@
 {
 "term": "폭발",
 "n30": 5,
-"base": 0.3,
+"base": 0.4,
 "spike": true,
-"since": "2026-12-06T23:12:31.387999+00:00"
+"since": "2026-12-06T23:14:45.846290+00:00"
 },
 {
 "term": "지하철",
 "n30": 6,
-"base": 0.8,
+"base": 0.9,
 "spike": true,
-"since": "2026-12-06T23:12:31.387999+00:00"
+"since": "2026-12-06T23:14:45.846290+00:00"
 }
 ],
 "baseline": {
@@ -2547,14 +2581,14 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.39,
+"폭발": 0.45,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.95,
-"사고": 0.71,
-"실종": 0.74,
+"지하철": 1.05,
+"사고": 0.64,
+"실종": 0.87,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -2702,8 +2736,26 @@
 },
 "trends": [
 {
+"term": "백지영",
+"traffic": "100+",
+"time": "2026-12-06T22:10:00+00:00",
+"news": [
+{
+"title": "정석원, 한 달만 맛보는 백지영 집밥에 감탄... \"감동이다, 고마워 여보\"",
+"source": "조선일보",
+"link": "https://www.chosun.com/entertainments/broadcast/2026/12/05/GVSGMNJYGBTDGMZRGEZDMNRVHA/"
+},
+{
+"title": "백지영 딸 하임, 엄마 따라 패션 화보 도전",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261205_0003897086"
+}
+],
+"new": true
+},
+{
 "term": "손흥민",
-"traffic": "2000+",
+"traffic": "5000+",
 "time": "2026-12-06T22:00:00+00:00",
 "news": [
 {
@@ -2720,37 +2772,19 @@
 "new": true
 },
 {
-"term": "서울날씨",
-"traffic": "100+",
-"time": "2026-12-06T22:00:00+00:00",
-"news": [
-{
-"title": "밤사이 도로·주택 침수…소방 10차례 출동",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731278"
-},
-{
-"title": "울산, 강풍 동반 10~60㎜ 비…최고기온 16도",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261207_0003897834"
-}
-],
-"new": true
-},
-{
 "term": "주가",
 "traffic": "5000+",
 "time": "2026-12-06T21:50:00+00:00",
 "news": [
 {
-"title": "靑 \"'주가 누르기 방지법' 독소조항, 李대통령 지시로 삭제\"",
-"source": "연합인포맥스",
-"link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448204"
+"title": "목표주가 '177번' 칼질하더니…증권가 '매수' 추천한 종목 [한경우의 돈 되는 데이터]",
+"source": "한국경제",
+"link": "https://www.hankyung.com/article/2026120621856"
 },
 {
-"title": "靑 “독소조항 걷어냈다”…주가누르기 방지법 효과 거둘까",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/view.do?ncd=8731362"
+"title": "급락장에 벌어진 목표가 격차… 시총 톱10 괴리율 90% 넘어",
+"source": "파이낸셜뉴스",
+"link": "https://www.fnnews.com/news/202611291800146458"
 }
 ],
 "new": true
@@ -2761,14 +2795,14 @@
 "time": "2026-12-06T21:50:00+00:00",
 "news": [
 {
-"title": "Hà Nội ngày mùa đông 32 độ C",
-"source": "Znews",
-"link": "https://znews.vn/ha-noi-ngay-mua-dong-32-do-c-post1701508.html"
+"title": "Không chủ quan khi áp thấp nhiệt đới suy yếu",
+"source": "Báo Nông nghiệp và Môi trường",
+"link": "https://nongnghiepmoitruong.vn/khong-chu-quan-khi-ap-thap-nhiet-doi-suy-yeu-d844390.html"
 },
 {
-"title": "Nắng nóng như mùa hè giữa tháng 12, người Hà Nội mặc quần ngắn, áo cộc xuống phố",
-"source": "Tin tức 24h",
-"link": "https://www.24h.com.vn/tin-tuc-trong-ngay/nang-nong-nhu-mua-he-giua-thang-12-nguoi-ha-noi-mac-quan-ngan-ao-coc-xuong-pho-c46a1816902.html"
+"title": "Áp thấp nhiệt đới giữ nguyên hướng di chuyển và cường độ",
+"source": "HTV",
+"link": "https://htv.vn/ap-thap-nhiet-doi-giu-nguyen-huong-di-chuyen-va-cuong-do-222261206153020248.htm"
 }
 ],
 "new": true
@@ -2820,9 +2854,9 @@
 "link": "https://www.donga.com/news/Society/article/all/20261206/135150408/1"
 },
 {
-"title": "[날씨] 절기 '대설', 눈 대신 비...오후부터 남부 장대비·제주 우박",
-"source": "YTN",
-"link": "https://www.ytn.co.kr/_ln/0108_202612070731183306"
+"title": "강원 동해안·산지 최대 100㎜ 이상 비…강풍 유의",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261207006000062"
 }
 ],
 "new": true
@@ -2833,14 +2867,14 @@
 "time": "2026-12-06T21:40:00+00:00",
 "news": [
 {
-"title": "Storm Team4 Forecast: Cloudy, cool Sunday with possible rain",
-"source": "NBC4 Washington",
-"link": "https://www.nbcwashington.com/weather/weather-stories/storm-team4-forecast-cloudy-cool-sunday-with-possible-rain/4192225/"
+"title": "Heavy Rain Tonight, Isolated Severe Risk Sunday PM",
+"source": "KMOV",
+"link": "https://www.firstalert4.com/2026/12/05/heavy-rain-tonight-isolated-severe-risk-sunday-pm/"
 },
 {
-"title": "Rain and wind overnight as a front arrives",
-"source": "DC News Now",
-"link": "https://www.dcnewsnow.com/weather/weather-forecast/rain-and-wind-overnight-as-a-front-arrives/"
+"title": "Scattered showers through early Monday, cold air Monday night",
+"source": "WVVA",
+"link": "https://www.wvva.com/2026/12/06/scattered-showers-through-early-monday-cold-air-monday-night/"
 }
 ],
 "new": true
