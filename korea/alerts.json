@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T01:21:01.017900+00:00",
+"updated": "2026-12-06T01:23:17.751927+00:00",
 "errors": [],
 "events": [
 {
@@ -1782,7 +1782,7 @@
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "화재": {
@@ -1797,7 +1797,7 @@
 },
 "정전": {
 "n30": 3,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "폭발": {
@@ -1812,7 +1812,7 @@
 },
 "대피": {
 "n30": 0,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "미사일": {
@@ -1827,12 +1827,12 @@
 },
 "지하철": {
 "n30": 4,
-"base": 1.6,
+"base": 1.8,
 "spike": false
 },
 "사고": {
 "n30": 0,
-"base": 1.3,
+"base": 1.1,
 "spike": false
 },
 "실종": {
@@ -2098,21 +2098,21 @@
 "n30": 10,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-06T01:21:01.017900+00:00"
+"since": "2026-12-06T01:23:17.751927+00:00"
 }
 ],
 "baseline": {
-"지진": 0.69,
+"지진": 0.62,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.24,
+"정전": 0.32,
 "폭발": 0.05,
 "붕괴": 0.05,
-"대피": 0.24,
+"대피": 0.22,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 1.78,
-"사고": 1.13,
+"지하철": 1.9,
+"사고": 1.02,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2315,6 +2315,24 @@
 },
 "trends": [
 {
+"term": "대한민국의 전시작전권 전환",
+"traffic": "100+",
+"time": "2026-12-06T00:20:00+00:00",
+"news": [
+{
+"title": "빗속에도 도심 곳곳 집회…'전작권 환수''광화문 국민대회'",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261205039600004"
+},
+{
+"title": "전시작전권 환수 국민대회",
+"source": "뉴시스",
+"link": "https://mobile.newsis.com/photo_view.html?pict_id=NISI20261205_0021557291&pID=1&cID=&sID=1&type=photoMain&idx=4"
+}
+],
+"new": true
+},
+{
 "term": "연말정산",
 "traffic": "500+",
 "time": "2026-12-06T00:10:00+00:00",
@@ -2392,14 +2410,14 @@
 "time": "2026-12-05T23:40:00+00:00",
 "news": [
 {
+"title": "미리보기 | 신의 구슬",
+"source": "JTBC",
+"link": "https://tv.jtbc.co.kr/trailer/pr10011963/pm10072449/vo10956086/view"
+},
+{
 "title": "대몽 항쟁 속 안보현의 호송 작전…'신의 구슬' 3.1% 출발",
 "source": "연합뉴스",
 "link": "https://www.yna.co.kr/view/AKR20261206014900005"
-},
-{
-"title": "'신의 구슬' 안보현, 황녀와 밀애 탄로 나자 목숨 건 출정…첫방 시청률 3.1% [종합]",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/entertainment/2026/12/06/2026120608497285120"
 }
 ],
 "new": true
@@ -2472,24 +2490,6 @@
 "title": "Barcelona 4-1 Celta Vigo (Dec 5, 2026) Game Analysis",
 "source": "ESPN",
 "link": "https://www.espn.com/soccer/report/_/gameId/401882783"
-}
-],
-"new": true
-},
-{
-"term": "콩",
-"traffic": "200+",
-"time": "2026-12-05T22:50:00+00:00",
-"news": [
-{
-"title": "“26만평 콩 농사 폭삭 망했수다”…이천 대월농협, 농가 어려움 해소책 ‘절실’",
-"source": "중부일보",
-"link": "https://www.joongboo.com/news/articleView.html?idxno=363744360"
-},
-{
-"title": "콩·시금치도 습해…수확 포기 속출",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/view.do?ncd=8730678"
 }
 ],
 "new": true
