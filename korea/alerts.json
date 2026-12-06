@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T20:07:45.236015+00:00",
+"updated": "2026-12-06T20:09:57.335273+00:00",
 "errors": [],
 "events": [
 {
@@ -1029,7 +1029,7 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 1,
+"n30": 0,
 "base": 0.8,
 "spike": false
 },
@@ -1045,7 +1045,7 @@
 },
 "정전": {
 "n30": 1,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "폭발": {
@@ -1069,7 +1069,7 @@
 "spike": false
 },
 "속보": {
-"n30": 8,
+"n30": 6,
 "base": 0.1,
 "spike": true
 },
@@ -1239,16 +1239,6 @@
 "url": "https://www.youtube.com/watch?v=twx8AbOj-80"
 },
 {
-"text": "【지진 정보】일본 시간 12월 7일 04:34경\n진원: Kumamoto Region, Kumamoto Prefecture (M2.4, 매우 얕음)\n최대 진도: 1\n진도 1: 구마모토현\n이 지진으로 인한 쓰나미 걱정은 없습니다.\n(일본 기상청 발표)\n#일본 #지진 #방재",
-"handle": "ko.soramoyou.yk-planning.jp",
-"name": "Soramoyou 한국어",
-"time": "2026-12-06T19:39:34.142Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/ko.soramoyou.yk-planning.jp/post/3n3zl4gni4h2q",
-"term": "지진"
-},
-{
 "platform": "YouTube",
 "text": "#뉴스 #속보 #북한 #태권도",
 "handle": "UCCNgMXonTWkvMlxK6zjr8yA",
@@ -1360,17 +1350,17 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 8,
+"n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-06T20:07:45.236015+00:00"
+"since": "2026-12-06T20:09:57.335273+00:00"
 }
 ],
 "baseline": {
-"지진": 0.84,
-"화재": 0.51,
+"지진": 0.76,
+"화재": 0.56,
 "불났": 0.05,
-"정전": 0.24,
+"정전": 0.32,
 "폭발": 0.05,
 "붕괴": 0.05,
 "대피": 0.05,
