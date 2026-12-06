@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-06T23:41:46.507006+00:00",
+"updated": "2026-12-06T23:44:00.692122+00:00",
 "errors": [],
 "events": [
 {
 "id": "U5UVW9NNWpUWW90azl3cQoc52339",
 "first": "2026-12-06T23:39:00+00:00",
 "last": "2026-12-06T23:39:00+00:00",
-"updated": "2026-12-06T23:41:46.507006+00:00",
+"updated": "2026-12-06T23:44:00.692122+00:00",
 "headline": "서울 성수동 건물 화재 발생…광나루로 일부 차로 통제",
 "cat": "재난",
 "regions": [
@@ -22,6 +22,13 @@
 "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RSGJ1MVFFX1lGWXAxN21mbUVyRlAtdnJGdGduVVNYdjltZ0wybFVZSXNiRTJwVkd0OGxMX3poT04yajVNTFNfcHI2UTVPY1JtNDdqcWJ0c2Z5bV9JWU5UVW9NNWpUWW90azl3cQ?oc=5",
 "time": "2026-12-06T23:39:00+00:00",
 "stage": "얼럿"
+},
+{
+"title": "[속보] 서울 성수동 건물 화재 발생…광나루로 일부 차로 통제",
+"source": "이투데이",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1RaVVJN0Zkcm16bXE2a0NDMm5lSHJyV2hxNnBFS2xuclVka3N4dUozc0haazRVYjhUbjh5S1BpSUdRcmtiZS1TcDhZMTVKQlozbm9ySw?oc=5",
+"time": "2026-12-06T23:39:00+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
@@ -2763,7 +2770,7 @@
 "spike": false
 },
 "화재": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -2779,7 +2786,7 @@
 },
 "폭발": {
 "n30": 6,
-"base": 0.6,
+"base": 0.5,
 "spike": true
 },
 "붕괴": {
@@ -2804,17 +2811,17 @@
 },
 "지하철": {
 "n30": 2,
-"base": 1.6,
+"base": 1.5,
 "spike": false
 },
 "사고": {
 "n30": 2,
-"base": 0.4,
+"base": 0.6,
 "spike": false
 },
 "실종": {
 "n30": 0,
-"base": 1.1,
+"base": 1.0,
 "spike": false
 },
 "단수": {
@@ -2936,7 +2943,7 @@
 "handle": "larsoonjar.bsky.social",
 "name": "라순자",
 "time": "2026-12-06T23:25:31.440Z",
-"likes": 2,
+"likes": 3,
 "reposts": 0,
 "url": "https://bsky.app/profile/larsoonjar.bsky.social/post/3n3zxqhth5t2b",
 "term": "지하철"
@@ -3054,9 +3061,9 @@
 {
 "term": "폭발",
 "n30": 6,
-"base": 0.6,
+"base": 0.5,
 "spike": true,
-"since": "2026-12-06T23:41:46.507006+00:00"
+"since": "2026-12-06T23:44:00.692122+00:00"
 }
 ],
 "baseline": {
@@ -3064,14 +3071,14 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.5,
+"폭발": 0.45,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 1.51,
-"사고": 0.56,
-"실종": 0.97,
+"지하철": 1.46,
+"사고": 0.7,
+"실종": 0.87,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -3264,8 +3271,44 @@
 },
 "trends": [
 {
+"term": "박경혜",
+"traffic": "200+",
+"time": "2026-12-06T22:40:00+00:00",
+"news": [
+{
+"title": "박경혜, 6평 자취방 탈출해 '14평 성북구 집' 입성…뜻밖의 고충 \"양말도 못 찾아\" ('경혜볼래')",
+"source": "Chosunbiz",
+"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/06/GY3WKMZWG4YDGMJQMJRWKNZVGQ/"
+},
+{
+"title": "박경혜, 강남 6평 원룸 떠났다…14평 새집서 울컥 \"여기서 돈 많이 벌어서\"",
+"source": "세계일보",
+"link": "https://www.segye.com/newsView/20261201500049"
+}
+],
+"new": true
+},
+{
+"term": "이영자",
+"traffic": "200+",
+"time": "2026-12-06T22:40:00+00:00",
+"news": [
+{
+"title": "이영자, 매년 크리스마스마다 온 가족 '코트' 차려입고 호텔 가는 이유…\"못 살아 봤으니까\" ('이영자TV')",
+"source": "Chosunbiz",
+"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/06/G44TAYJUGYZWCZBUMYZWMN3CGE/"
+},
+{
+"title": "“후배들 위해 빠져줘야”…‘대상 2관왕’ 이영자, 연말 시상식 안 가는 이유",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/culture/12227384"
+}
+],
+"new": true
+},
+{
 "term": "이란",
-"traffic": "1000+",
+"traffic": "2000+",
 "time": "2026-12-06T22:30:00+00:00",
 "news": [
 {
@@ -3283,7 +3326,7 @@
 },
 {
 "term": "atlético madrid vs real betis standings",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-06T22:30:00+00:00",
 "news": [
 {
@@ -3354,6 +3397,24 @@
 "new": true
 },
 {
+"term": "농업",
+"traffic": "500+",
+"time": "2026-12-06T21:50:00+00:00",
+"news": [
+{
+"title": "제초제 끊은 5년의 뚝심…춘천 산수마을, 전국 농업환경대회 '우수상'",
+"source": "프레시안",
+"link": "https://www.pressian.com/pages/articles/2026120609501020508"
+},
+{
+"title": "교란종 식생 70% 줄였다…농식품부·농어촌공사 경진대회 대상에 음성 김정마을",
+"source": "에너지경제신문",
+"link": "https://m.ekn.kr/view.php?key=20261204022599079"
+}
+],
+"new": true
+},
+{
 "term": "thời tiết",
 "traffic": "2000+",
 "time": "2026-12-06T21:50:00+00:00",
@@ -3385,60 +3446,6 @@
 "title": "首都圈罕见冬雨……水原、坡州等地12月单日降水量创历史新高- 阿视亚经济",
 "source": "아시아경제",
 "link": "https://www.asiae.co.kr/cn/article/2026120518264135294"
-}
-],
-"new": true
-},
-{
-"term": "thứ hạng của athletic bilbao gặp real madrid",
-"traffic": "100+",
-"time": "2026-12-06T21:50:00+00:00",
-"news": [
-{
-"title": "Video bóng đá Athletic Bilbao - Real Madrid: Thẻ đỏ & hiệp 2 rượt đuổi (La Liga)",
-"source": "Tin tức 24h",
-"link": "https://www.24h.com.vn/bong-da/video-bong-da-athletic-bilbao-real-madrid-the-do-hiep-2-ruot-duoi-la-liga-c48a1816985.html"
-},
-{
-"title": "टचौमेनी को लाल कार्ड मिला, जिससे रियल मैड्रिड बार्सिलोना से पिछड़ गया।",
-"source": "Vietnam.vn",
-"link": "https://www.vietnam.vn/hi/tchouameni-the-do-real-madrid-hit-khoi-barca"
-}
-],
-"new": true
-},
-{
-"term": "날씨",
-"traffic": "500000+",
-"time": "2026-12-06T21:40:00+00:00",
-"news": [
-{
-"title": "때아닌 ‘겨울 장마’…10일 오전까지 내린다",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202612062108005"
-},
-{
-"title": "[날씨] 절기 '대설', 눈 대신 비...오후부터 남부 장대비·제주 우박",
-"source": "YTN",
-"link": "https://www.ytn.co.kr/_ln/0108_202612070731183306"
-}
-],
-"new": true
-},
-{
-"term": "weather",
-"traffic": "5000+",
-"time": "2026-12-06T21:40:00+00:00",
-"news": [
-{
-"title": "FIRST ALERT WEATHER DAY: From evening showers to a sunny Monday",
-"source": "KY3",
-"link": "https://www.ky3.com/2026/12/06/first-alert-weather-day-evening-showers-sunny-monday/"
-},
-{
-"title": "Warmup in the Ozarks before Thursday storms arrive",
-"source": "OzarksFirst.com",
-"link": "https://www.ozarksfirst.com/news/springfield-mo-monday-forecast/"
 }
 ],
 "new": true
