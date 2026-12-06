@@ -1,16 +1,18 @@
 {
-"updated": "2026-12-06T06:55:46.484677+00:00",
+"updated": "2026-12-06T06:58:03.573989+00:00",
 "errors": [],
 "events": [
 {
 "id": "RNVVVxSTdJdVJTVmVOU0Eoc50637",
 "first": "2026-12-06T06:37:00+00:00",
-"last": "2026-12-06T06:51:00+00:00",
-"updated": "2026-12-06T06:55:46.484677+00:00",
+"last": "2026-12-06T06:54:28+00:00",
+"updated": "2026-12-06T06:58:03.573989+00:00",
 "headline": "李대통령 부부, 6일 청와대 관저 입주…1672일 만",
 "cat": "정치",
 "regions": [],
 "sources": [
+"강원도민일보",
+"뉴스1",
 "더팩트",
 "데일리안",
 "신아일보",
@@ -28,6 +30,13 @@
 "source": "위키트리",
 "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5IZklOLUVuTXliakpLRk8tT3U2cTIycXVUcnRJdkRnQ2J6d2hWZ1ExbzNoeDJJOXpxT09RUDJLaS15dG9zdjVGN1ZrcDNNLUk3d3FUV1p3?oc=5",
 "time": "2026-12-06T06:30:00+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보]李대통령 부부, 靑 관저로 입주…文 퇴임 후 1672일만의 복귀",
+"source": "뉴스1",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFLTV2S3hYclpNOXRZelpYRXFfcnpMYXEzSFZ5d1VsaEpnNDRrd29YNi1femRhR2NpVEluLUxxQUxrOGtwUFdXX185dEpoazdXTUxXUnBnX1c4MlU?oc=5",
+"time": "2026-12-06T06:36:30+00:00",
 "stage": "속보"
 },
 {
@@ -87,40 +96,60 @@
 "stage": "후속"
 },
 {
+"title": "[속보] 이 대통령 부부 6일 한남동 떠나 청와대 관저 입주…4년 212일 만 ‘완전체’",
+"source": "강원도민일보",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rS0lOeFU2MzNia1NEaF91YnRBbU54c0ZxY3o0em1TYzFLUVJEMzhCQUo5emdpNXhBSGZ3c3JhUy1TYnZScmc3OXIwdUp4aTZVRWtrTlI0dldUNktwVVI3WDRYWFFsMGs?oc=5",
+"time": "2026-12-06T06:46:38+00:00",
+"stage": "속보"
+},
+{
 "title": "[속보]李 대통령 부부, 청와대 관저로 입주…文 퇴임 후 1,672일 만의 복귀",
 "source": "이코노미스트",
 "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83UEtlY1VwdUxkbFlJcmpGajluRndmaFdXd19GWEZqZHlHVmM5MERDUFZFN1BibmU5QlpCSEJLN3BmdUcwY2pEME5PZW5XUWxvRWgyTDZQNGN4d2tZYUwybnpB?oc=5",
 "time": "2026-12-06T06:51:00+00:00",
 "stage": "속보"
+},
+{
+"title": "李대통령 부부, 취임 1년 6개월 만에 靑 관저 입주",
+"source": "조선일보",
+"link": "https://www.chosun.com/politics/politics_general/2026/12/06/QHQKNDQPBNA5ZIJMMYRU4S4FUE/",
+"time": "2026-12-06T06:54:28+00:00",
+"stage": "후속"
 }
 ],
 "level": "URGENT",
-"latest": "李 대통령 부부, 청와대 관저로 입주…文 퇴임 후 1,672일 만의 복귀",
+"latest": "李대통령 부부, 취임 1년 6개월 만에 靑 관저 입주",
 "tok": [
 "1672일",
 "1672일만",
+"1년",
 "1천672일",
 "212일",
 "4년",
 "4년7개월",
 "672일",
+"6개월",
 "6일",
 "李대통령",
 "관저",
 "다시",
 "대통령",
+"떠나",
 "만에",
 "만의",
 "복귀",
 "부부",
 "완료",
+"완전체",
 "완전한",
 "이재명",
 "인사이드",
 "입주",
 "정치",
 "청와대",
+"취임",
 "퇴임",
+"한남동",
 "李대통령"
 ]
 },
@@ -3819,7 +3848,7 @@
 "spike": false
 },
 "화재": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -3834,12 +3863,12 @@
 "spike": false
 },
 "폭발": {
-"n30": 1,
+"n30": 5,
 "base": 1.1,
-"spike": false
+"spike": true
 },
 "붕괴": {
-"n30": 0,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
@@ -3854,28 +3883,28 @@
 "spike": false
 },
 "속보": {
-"n30": 0,
+"n30": 9,
 "base": 0.1,
-"spike": false
+"spike": true
 },
 "지하철": {
-"n30": 1,
+"n30": 7,
 "base": 0.9,
-"spike": false
+"spike": true
 },
 "사고": {
-"n30": 5,
-"base": 2.9,
+"n30": 4,
+"base": 3.1,
 "spike": false
 },
 "실종": {
-"n30": 1,
-"base": 0.7,
+"n30": 0,
+"base": 0.8,
 "spike": false
 },
 "단수": {
 "n30": 0,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "통신 장애": {
@@ -3895,6 +3924,15 @@
 }
 },
 "posts": [
+{
+"platform": "YouTube",
+"text": "김다나등장에 난리났다 함성폭발",
+"handle": "UCNdJa6LN5t-fj1L-wObDDqA",
+"name": "버들피리tv",
+"time": "2026-12-06T06:56:01Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=kzawIYSJiWQ"
+},
 {
 "text": "다름이한텐 대체 얼마나 맞았길래 이런 사고가.... 다름이를 얼마나 사랑하길래 이런 사고가.....\n기억 지워버린다고 하는거 봐서 하람이 기억도 지워서 해결할거 같아가지고 무섭다 참",
 "handle": "ppapiko.bsky.social",
@@ -3916,6 +3954,51 @@
 "term": "사고"
 },
 {
+"platform": "YouTube",
+"text": "일본 반중 여론 93퍼센트 역대 최고치 폭발 #일본여론조사 #반중정서 #한일관계",
+"handle": "UC7wbzsYgLmFuGPOh6Q2CSrQ",
+"name": "톡깨비TV",
+"time": "2026-12-06T06:47:36Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=G5RQV5qbGkc"
+},
+{
+"platform": "YouTube",
+"text": "[속보] 이 대통령 부부, 청와대 관저 입주 / 연합뉴스TV (YonhapnewsTV)",
+"handle": "UCTHCOPwqNfZ0uiKOvFyhGwg",
+"name": "연합뉴스TV",
+"time": "2026-12-06T06:46:17Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=Lduw1c437jI"
+},
+{
+"platform": "YouTube",
+"text": "#뉴스 #속보 #김세의 #석방",
+"handle": "UCCNgMXonTWkvMlxK6zjr8yA",
+"name": "뉴스한판",
+"time": "2026-12-06T06:46:15Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=ogKvoysVnVw"
+},
+{
+"platform": "YouTube",
+"text": "일본 여대생 민 중국인 충격적 범행 동기 #일본뉴스 #도쿄지하철 #중국인유학생",
+"handle": "UC7wbzsYgLmFuGPOh6Q2CSrQ",
+"name": "톡깨비TV",
+"time": "2026-12-06T06:46:04Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=upc6WTWfc8U"
+},
+{
+"platform": "YouTube",
+"text": "[🔴속보] 76년 만의 최악 '슈퍼 엘니뇨' 정점 도달…한반도 닥칠 끔찍한 시나리오｜'습설'과 '기습한파' 공포…\"방심하면 큰 일\"/ 연합뉴스TV(YonhapnewsTV)",
+"handle": "UCTHCOPwqNfZ0uiKOvFyhGwg",
+"name": "연합뉴스TV",
+"time": "2026-12-06T06:44:17Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=Wc3AmiCiM4w"
+},
+{
 "text": "이번주말 말차파운드와 브라우니를 구워내면서 사고를 몇번이나쳤는지…",
 "handle": "me3.bsky.social",
 "name": "✨🔒",
@@ -3924,6 +4007,78 @@
 "reposts": 0,
 "url": "https://bsky.app/profile/me3.bsky.social/post/3n3y7pqtdis26",
 "term": "사고"
+},
+{
+"platform": "YouTube",
+"text": "헝가리 테크 유튜버가 꽂힌 서울 지하철",
+"handle": "UCNHSN8xcy1FBfqjv39WclmA",
+"name": "K밥정심",
+"time": "2026-12-06T06:41:48Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=-VIL-pKfgwQ"
+},
+{
+"platform": "YouTube",
+"text": "지하철에서 모든 빌런 다 만남. #웃긴짤 #유머 #빌런 #지하철 #지하철빌런 #일상 #브이로그 #일상브이로그",
+"handle": "UCF3vbhTpKAdo-aAA2eSKerA",
+"name": "가붕새",
+"time": "2026-12-06T06:41:22Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=UC68UuePud8"
+},
+{
+"platform": "YouTube",
+"text": "지하철 안에서 라이터 꺼내더니‥\"직장 상사 괴롭혔다\" 방화 시도 #Shorts (MBC뉴스)",
+"handle": "UCF4Wxdo3inmxP-Y59wXDsFw",
+"name": "MBCNEWS",
+"time": "2026-12-06T06:41:18Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=kOBhrWItrSs"
+},
+{
+"platform": "YouTube",
+"text": "지하철 쩍벌 빌런 #빌런 #지하철빌런 #지하철 #일상브이로그 #일상 #브이로그",
+"handle": "UCF3vbhTpKAdo-aAA2eSKerA",
+"name": "가붕새",
+"time": "2026-12-06T06:38:23Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=UwBiVfiomWo"
+},
+{
+"platform": "YouTube",
+"text": "[엔켐 주가전망] *7분전 속보* 시장 노이즈 다 나왔는데도 안 끝난 이유, ESS·북미 핵심은 따로 있습니다.",
+"handle": "UCDxcUb833NGzX543SrpZY0g",
+"name": "아테나 주식",
+"time": "2026-12-06T06:38:23Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=ifxcfTorLG8"
+},
+{
+"platform": "YouTube",
+"text": "치킨건 최후의 빙하 붕괴",
+"handle": "UC8hzCYVwHcIW8eFX9NRMhhg",
+"name": "쭈닝",
+"time": "2026-12-06T06:37:39Z",
+"term": "붕괴",
+"url": "https://www.youtube.com/watch?v=7S2Kc7nvfs4"
+},
+{
+"platform": "YouTube",
+"text": "불붙은 트럭 두고 혼자 떠난 운전자…中 터널 화재로 26명 사망 / 연합뉴스 (Yonhapnews)",
+"handle": "UCj3_t5p4L4aFsvdW3uHjnnw",
+"name": "연합뉴스 Yonhapnews",
+"time": "2026-12-06T06:36:25Z",
+"term": "화재",
+"url": "https://www.youtube.com/watch?v=O-BeBFi0_W0"
+},
+{
+"platform": "YouTube",
+"text": "초면인 사람이랑 원신 더빙하기 ㅋㅋㅋ #genshinimpact #붕괴스타레일 #원신 #honkaistarrail #게임 #genshin #젠존제 #젠레스존제로",
+"handle": "UCfLK4B5Y_bUiS4cRP-2sSnA",
+"name": "소규",
+"time": "2026-12-06T06:36:20Z",
+"term": "붕괴",
+"url": "https://www.youtube.com/watch?v=3JZ2WjTBqt4"
 },
 {
 "text": "며칠 전 지하철에서 사람을 밀치는 사건에 대해 교수님도 연구실 여학생들에게 일본은 여성주의가 이렇게나 뒤처진 나라인데 왜 다들 일본에 왔냐고 물으셨어요.\n\n저희 집 앞 역에도 스크린도어가 없는데, 요즘은 피해자인 여성들이 벽에 바짝 붙어 서 있고, 가해자 쪽인 남성들은 좋다고 먼저 전철에 타서 편하게 자리에 앉더라고요.\n\n하아…… 오랫동안 해악을 끼쳐 온 동아시아 문화권의 가부장제가 너무 싫",
@@ -3936,6 +4091,24 @@
 "term": "지하철"
 },
 {
+"platform": "YouTube",
+"text": "엄지성 유럽 진출 후 최초 멀티골 폭발 평점 9.2점 골키퍼 손 뚫고 들어간 미친 캐논슛에 중계진 경악 “엄지성이 상대 골키퍼를 무너뜨립니다!”",
+"handle": "UCVsJ4ra_01ygNeLoGc96cRg",
+"name": "진심TV",
+"time": "2026-12-06T06:35:37Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=fzAAUBMkJyU"
+},
+{
+"platform": "YouTube",
+"text": "[🔴속보] \"내가 먼저 접근했다\"…젠슨 황, 앨리스 황과의 관계 직접 진술｜성적 관계에 스마트폰·기밀자료 접근 논란 / 연합뉴스TV(YonhapnewsTV)",
+"handle": "UCTHCOPwqNfZ0uiKOvFyhGwg",
+"name": "연합뉴스TV",
+"time": "2026-12-06T06:32:46Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=c4PElppCdJI"
+},
+{
 "text": "은평구서 쓰레기 청소차 끼임 사고…30대 남성 사망\n\n주님, 세상을 떠난 이들에게 영원한 안식을 주소서.\n위령기도 전문은 아래 글에서 함께 기도하실 수 있습니다.",
 "handle": "jspenzer14.bsky.social",
 "name": "jspenzer14.bsky.social",
@@ -3946,221 +4119,106 @@
 "term": "사고"
 },
 {
-"text": "자신의 연인인 신해량마저, 보라, 저 아름답지만 복수귀가 깃들어 활활 타오르는 눈동자를. 이대로 그냥 보내면 다음날 실종자를 찾는 문자속에 그 남자의 이름이 있을것 같다\n\n분노로 바들바들 떨리던 박무현의 몸이 긴 한숨과 함께 진정됨\n사람이 바뀌는것을 바라면 안된다. 독립된 타인과 감정을 나눌 수는 있지만 사고를 나눌 수는 없지 않은가\n성숙한 어른으로서 도저히 맞춰보려 해도 맞지 않는 인간을 ",
-"handle": "satang9131.bsky.social",
-"name": "사탕",
-"time": "2026-12-06T06:27:58.744Z",
-"likes": 1,
-"reposts": 0,
-"url": "https://bsky.app/profile/satang9131.bsky.social/post/3n3y6uw5rbk27",
-"term": "실종"
-},
-{
-"text": "블랙아웃, 화이트아웃 교차로 느껴서\n까무러쳤다가 온몸에 부들부들 경련올때까지 \n미리미리 몸보신 하고 체력단련 해두었다가 \n당일에 폭발적으로 쏟아부어줄게요",
-"handle": "8charles8.bsky.social",
-"name": "_I_Charles_I_(부부계정)",
-"time": "2026-12-06T06:26:57.141Z",
-"likes": 2,
-"reposts": 0,
-"url": "https://bsky.app/profile/8charles8.bsky.social/post/3n3y6t32wgs2e",
-"term": "폭발"
-},
-{
 "platform": "YouTube",
-"text": "코로나 이후 처음, 월가가 164조 원을 대피시켰다",
-"handle": "UC0me3oYq--Babhh3m_udqnA",
-"name": "마켓앤AI MARKET & AI",
-"time": "2026-12-06T06:25:16Z",
-"term": "대피",
-"url": "https://www.youtube.com/watch?v=Pl3Ajp6SrsA"
-},
-{
-"platform": "YouTube",
-"text": "📣한준호쇼질, 이재명 무능정권 탄핵 🆘️ #뉴스 #긴급속보 #속보 #정치 #긴급속보 #주진우 #신동욱 #김태규 #장동혁 #국민의힘 #윤석열#전한길 #더불어민주당 #정청래 #이재명",
-"handle": "UCDEhd_Fo4TXtAv2HwnJNPQQ",
-"name": "김선애 박사TV",
-"time": "2026-12-06T06:23:06Z",
+"text": "[🔴속보] MI6 국장 \"러, 우크라전 사망자 60만명…자국 경제 부서뜨리고 있어\"/ 연합뉴스TV(YonhapnewsTV)",
+"handle": "UCTHCOPwqNfZ0uiKOvFyhGwg",
+"name": "연합뉴스TV",
+"time": "2026-12-06T06:31:07Z",
 "term": "속보",
-"url": "https://www.youtube.com/watch?v=-9yTEiUPOqo"
+"url": "https://www.youtube.com/watch?v=W_z9RJ2ddlw"
 },
 {
 "platform": "YouTube",
-"text": "지하철에서 레깅스 입은 여성의 뒤태 [핏]",
-"handle": "UCY2EOwEzRdP2RwL_Tsu6ViA",
-"name": "컨트롤씨브이 Ctrl+C,V",
-"time": "2026-12-06T06:20:55Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=iNpOVG4sf1E"
-},
-{
-"platform": "YouTube",
-"text": "땅속으로 증기기관차가?! 세계 최초의 지하철 🚇 #shorts",
-"handle": "UCpMDxY1YKFRuw-0KHwwbv8A",
-"name": "레일맨",
-"time": "2026-12-06T06:20:05Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=oPnY2TFuk04"
-},
-{
-"platform": "YouTube",
-"text": "아침 칫솔질 잘못하면 입냄새 폭발하는 이유",
-"handle": "UCZplmYdC5Pp22qvoiaTrTKg",
-"name": "까치바라",
-"time": "2026-12-06T06:19:57Z",
+"text": "결혼하면 명절 직후 현실? 시댁 다녀온 아내 폭발",
+"handle": "UC3-wJ8ck6PvWa_tBveDhJ4A",
+"name": "결혼각",
+"time": "2026-12-06T06:30:35Z",
 "term": "폭발",
-"url": "https://www.youtube.com/watch?v=NvOBf--WS_8"
+"url": "https://www.youtube.com/watch?v=dxb75kIPZew"
 },
 {
 "platform": "YouTube",
-"text": "[효성중공업 주가전망] *7분전 속보* 와..다음 장 진짜 중요하네요, 214만 원 지키면 250만 원 재돌파 가능성 82%",
-"handle": "UC2nCdx_osQqV62wyIs9CbpQ",
-"name": "수급추적24시",
-"time": "2026-12-06T06:18:01Z",
+"text": "[엑스게이트 주가전망] 💥속보! 엑스게이트 32,000~33,000원 고점 횡보 구간, 진짜 돌파 안착과 하단 이탈을 가르는 기준표 공개",
+"handle": "UCcBb4vos4WbQw9xOywWZFMQ",
+"name": "영웅주식",
+"time": "2026-12-06T06:30:35Z",
 "term": "속보",
-"url": "https://www.youtube.com/watch?v=lCeok2Tll8A"
+"url": "https://www.youtube.com/watch?v=h4Xvba2W8WE"
 },
 {
 "platform": "YouTube",
-"text": "일본 지하철 묻지마 살ㅇ의 전말",
-"handle": "UCEwH6GWyH7-DqGcIabtVnbw",
-"name": "미제스터리",
-"time": "2026-12-06T06:15:33Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=YhPkW_Y_gNI"
-},
-{
-"platform": "YouTube",
-"text": "밤사이 세계 3분 요약 | 중국 터널 화재 26명·MI6 국장 AI 경고",
-"handle": "UC_EaWpBgoVmyCmZyb3zDriA",
-"name": "지구봉의 세계 뉴스",
-"time": "2026-12-06T06:15:30Z",
-"term": "화재",
-"url": "https://www.youtube.com/watch?v=ZGxnBXx74rg"
-},
-{
-"platform": "YouTube",
-"text": "[폴리스웜 코인] 🚨긴급속보🚨초대형 호재 터졌다!! 역대급 폭등 나옵니다 필수시청 #폴리스웜 #폴리스웜코인 #폴리스웜코인전망",
-"handle": "UCAZ0rI6C3nQybIWV7nk1jKg",
-"name": "Fahad tech",
-"time": "2026-12-06T06:15:02Z",
+"text": "[속보] 2027년 기초연금 1,010억 추가 확정! 1~3월 인상분 소급 지급…나는 얼마나 더 받나?",
+"handle": "UCLwprDfUhWQypef1sPVEvPg",
+"name": "인생뷰티풀 옆집아저씨",
+"time": "2026-12-06T06:30:18Z",
 "term": "속보",
-"url": "https://www.youtube.com/watch?v=OjPXohvJPT8"
+"url": "https://www.youtube.com/watch?v=0EQkOeXbLH0"
 },
 {
 "platform": "YouTube",
-"text": "늦잠 자는 오빠 깨우는 법 (폭발 주의) #코미디 #남매 #shorts",
-"handle": "UCEqxXd88MZYNRWbZ7TV2RRw",
-"name": "지아가족시트콤",
-"time": "2026-12-06T06:11:10Z",
+"text": "집 앞 지하철 혜택의 대가 \"종부세입니다\" #종부세 #지하철 #공공시설",
+"handle": "UC50PHcs3QvonXqklCGfvzFA",
+"name": "정치를보라",
+"time": "2026-12-06T06:30:17Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=Lm2ulszjD-o"
+},
+{
+"platform": "YouTube",
+"text": "폭발까지 1분30초, 소화기 한 통으로 화약 창고 불을 막았다고? #Shorts",
+"handle": "UCH4EnL5hLV_Zl7eZgEZHu4Q",
+"name": "오늘도 레벨업",
+"time": "2026-12-06T06:30:08Z",
 "term": "폭발",
-"url": "https://www.youtube.com/watch?v=OrOrXxmFMC0"
+"url": "https://www.youtube.com/watch?v=DlgIE5uvouo"
 },
 {
 "platform": "YouTube",
-"text": "비트코인 41,000달러 붕괴, AI 암호화 해독 공포가 관련주에 미칠 파장",
-"handle": "UCS9ouxBZPdkn-OLxIx07QCw",
-"name": "서아의 미국증시 라이브",
-"time": "2026-12-06T06:11:07Z",
-"term": "붕괴",
-"url": "https://www.youtube.com/watch?v=pkFw0KJ_Z70"
-},
-{
-"platform": "YouTube",
-"text": "왜 이제 샀을까! 후기 폭발 러닝화 쿠션 운동화 꿀조합: 남성·운동화·미끄럼방지 총정리",
-"handle": "UCxtOrziUCX6sTbdPA7IN56w",
-"name": "베스트픽업5",
-"time": "2026-12-06T06:10:54Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=UIDaTYmtzcI"
-},
-{
-"platform": "YouTube",
-"text": "레인보우로보틱스 주가전망, [긴급속보] 12/6 \"이 가격\" 보이면 눈 딱 감고 매수해보세요!",
-"handle": "UCFYSMs4opfwXI39PKlycYWQ",
-"name": "하락에서 살아온 자",
-"time": "2026-12-06T06:10:36Z",
+"text": "[속보] '환경미화원이 그랜저?' 경찰에 신고했더니..돌아온 답",
+"handle": "UCQkGiih19PDfQpb3y6cObcw",
+"name": "이슈1분컷",
+"time": "2026-12-06T06:29:30Z",
 "term": "속보",
-"url": "https://www.youtube.com/watch?v=WsPMGwwyukU"
-},
-{
-"platform": "YouTube",
-"text": "지진 난 아파트에서 살아남기 | ~에서 살아남기 #001",
-"handle": "UCALzAcoPtYXA0CRYc2vnaYw",
-"name": "서바이벌 위키",
-"time": "2026-12-06T06:10:07Z",
-"term": "지진",
-"url": "https://www.youtube.com/watch?v=kzgSwoSn2OY"
-},
-{
-"platform": "YouTube",
-"text": "비트박스송 | 고속도로 사고 났을 때 대피 방법 (1~2절 풀버전) #shorts",
-"handle": "UCsQfsbjm5yx09v-7SYXswzg",
-"name": "안전길잡이",
-"time": "2026-12-06T06:07:39Z",
-"term": "대피",
-"url": "https://www.youtube.com/watch?v=z2WelusP2pw"
-},
-{
-"platform": "YouTube",
-"text": "[뉴스픽] \"월요일이 두려워요\"...\"코스피 5000 붕괴?\"",
-"handle": "UCGF6SQDqskBZXubOiHiuq8Q",
-"name": "정완진TV",
-"time": "2026-12-06T06:07:28Z",
-"term": "붕괴",
-"url": "https://www.youtube.com/watch?v=nlJVOzYVTXk"
-},
-{
-"platform": "YouTube",
-"text": "지하철에서 음악에 집중하고 싶을 때 | 사운독스 노이즈 캔슬링 무선 이어폰 Y-07 16,900원 #Shorts",
-"handle": "UCjRLNg7bHMlAhIFtRKOcHYA",
-"name": "유신님",
-"time": "2026-12-06T06:06:09Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=Q9yn3zTQgro"
-},
-{
-"platform": "YouTube",
-"text": "비트코인 4만불 위기, 자산 대피 시작?",
-"handle": "UCZplmYdC5Pp22qvoiaTrTKg",
-"name": "까치바라",
-"time": "2026-12-06T06:04:26Z",
-"term": "대피",
-"url": "https://www.youtube.com/watch?v=I7KvZPDSuNc"
-},
-{
-"platform": "YouTube",
-"text": "놀고먹는 최양락, 손님용 해먹에서 안 일어나자 결국 폭발한 팽현숙 #최양락 #팽현숙 #1호가될순없어 #shorts",
-"handle": "UCeNbnXXk6rXCKzPLJl6wHyg",
-"name": "트로트따봉기자",
-"time": "2026-12-06T06:02:37Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=3BA3kW63dL8"
-},
-{
-"platform": "YouTube",
-"text": "후쿠오카 지하철 1일권 640엔 사지 마세요 — 한국 카드 찍으면 하루 640엔에서 끝 #후쿠오카여행 #일본여행",
-"handle": "UCxj1FyJgpq07r9vQ9_xWMJA",
-"name": "트로비",
-"time": "2026-12-06T06:01:59Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=AYYDyTdGbq4"
+"url": "https://www.youtube.com/watch?v=jCt6_mttO-E"
 }
 ],
-"spikes": [],
+"spikes": [
+{
+"term": "폭발",
+"n30": 5,
+"base": 1.1,
+"spike": true,
+"since": "2026-12-06T06:58:03.573989+00:00"
+},
+{
+"term": "속보",
+"n30": 9,
+"base": 0.1,
+"spike": true,
+"since": "2026-12-06T06:58:03.573989+00:00"
+},
+{
+"term": "지하철",
+"n30": 7,
+"base": 0.9,
+"spike": true,
+"since": "2026-12-06T06:58:03.573989+00:00"
+}
+],
 "baseline": {
-"지진": 0.12,
+"지진": 0.11,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.1,
+"폭발": 0.99,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.88,
-"사고": 3.13,
-"실종": 0.77,
-"단수": 0.24,
+"지하철": 0.89,
+"사고": 3.22,
+"실종": 0.69,
+"단수": 0.22,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
@@ -4169,186 +4227,213 @@
 "ytPosts": [
 {
 "platform": "YouTube",
-"text": "코로나 이후 처음, 월가가 164조 원을 대피시켰다",
-"handle": "UC0me3oYq--Babhh3m_udqnA",
-"name": "마켓앤AI MARKET & AI",
-"time": "2026-12-06T06:25:16Z",
-"term": "대피",
-"url": "https://www.youtube.com/watch?v=Pl3Ajp6SrsA"
-},
-{
-"platform": "YouTube",
-"text": "📣한준호쇼질, 이재명 무능정권 탄핵 🆘️ #뉴스 #긴급속보 #속보 #정치 #긴급속보 #주진우 #신동욱 #김태규 #장동혁 #국민의힘 #윤석열#전한길 #더불어민주당 #정청래 #이재명",
-"handle": "UCDEhd_Fo4TXtAv2HwnJNPQQ",
-"name": "김선애 박사TV",
-"time": "2026-12-06T06:23:06Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=-9yTEiUPOqo"
-},
-{
-"platform": "YouTube",
-"text": "지하철에서 레깅스 입은 여성의 뒤태 [핏]",
-"handle": "UCY2EOwEzRdP2RwL_Tsu6ViA",
-"name": "컨트롤씨브이 Ctrl+C,V",
-"time": "2026-12-06T06:20:55Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=iNpOVG4sf1E"
-},
-{
-"platform": "YouTube",
-"text": "땅속으로 증기기관차가?! 세계 최초의 지하철 🚇 #shorts",
-"handle": "UCpMDxY1YKFRuw-0KHwwbv8A",
-"name": "레일맨",
-"time": "2026-12-06T06:20:05Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=oPnY2TFuk04"
-},
-{
-"platform": "YouTube",
-"text": "아침 칫솔질 잘못하면 입냄새 폭발하는 이유",
-"handle": "UCZplmYdC5Pp22qvoiaTrTKg",
-"name": "까치바라",
-"time": "2026-12-06T06:19:57Z",
+"text": "김다나등장에 난리났다 함성폭발",
+"handle": "UCNdJa6LN5t-fj1L-wObDDqA",
+"name": "버들피리tv",
+"time": "2026-12-06T06:56:01Z",
 "term": "폭발",
-"url": "https://www.youtube.com/watch?v=NvOBf--WS_8"
+"url": "https://www.youtube.com/watch?v=kzawIYSJiWQ"
 },
 {
 "platform": "YouTube",
-"text": "[효성중공업 주가전망] *7분전 속보* 와..다음 장 진짜 중요하네요, 214만 원 지키면 250만 원 재돌파 가능성 82%",
-"handle": "UC2nCdx_osQqV62wyIs9CbpQ",
-"name": "수급추적24시",
-"time": "2026-12-06T06:18:01Z",
+"text": "일본 반중 여론 93퍼센트 역대 최고치 폭발 #일본여론조사 #반중정서 #한일관계",
+"handle": "UC7wbzsYgLmFuGPOh6Q2CSrQ",
+"name": "톡깨비TV",
+"time": "2026-12-06T06:47:36Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=G5RQV5qbGkc"
+},
+{
+"platform": "YouTube",
+"text": "일본 여대생 민 중국인 충격적 범행 동기 #일본뉴스 #도쿄지하철 #중국인유학생",
+"handle": "UC7wbzsYgLmFuGPOh6Q2CSrQ",
+"name": "톡깨비TV",
+"time": "2026-12-06T06:46:04Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=upc6WTWfc8U"
+},
+{
+"platform": "YouTube",
+"text": "[속보] 이 대통령 부부, 청와대 관저 입주 / 연합뉴스TV (YonhapnewsTV)",
+"handle": "UCTHCOPwqNfZ0uiKOvFyhGwg",
+"name": "연합뉴스TV",
+"time": "2026-12-06T06:46:17Z",
 "term": "속보",
-"url": "https://www.youtube.com/watch?v=lCeok2Tll8A"
+"url": "https://www.youtube.com/watch?v=Lduw1c437jI"
 },
 {
 "platform": "YouTube",
-"text": "[폴리스웜 코인] 🚨긴급속보🚨초대형 호재 터졌다!! 역대급 폭등 나옵니다 필수시청 #폴리스웜 #폴리스웜코인 #폴리스웜코인전망",
-"handle": "UCAZ0rI6C3nQybIWV7nk1jKg",
-"name": "Fahad tech",
-"time": "2026-12-06T06:15:02Z",
+"text": "#뉴스 #속보 #김세의 #석방",
+"handle": "UCCNgMXonTWkvMlxK6zjr8yA",
+"name": "뉴스한판",
+"time": "2026-12-06T06:46:15Z",
 "term": "속보",
-"url": "https://www.youtube.com/watch?v=OjPXohvJPT8"
+"url": "https://www.youtube.com/watch?v=ogKvoysVnVw"
 },
 {
 "platform": "YouTube",
-"text": "밤사이 세계 3분 요약 | 중국 터널 화재 26명·MI6 국장 AI 경고",
-"handle": "UC_EaWpBgoVmyCmZyb3zDriA",
-"name": "지구봉의 세계 뉴스",
-"time": "2026-12-06T06:15:30Z",
+"text": "[🔴속보] 76년 만의 최악 '슈퍼 엘니뇨' 정점 도달…한반도 닥칠 끔찍한 시나리오｜'습설'과 '기습한파' 공포…\"방심하면 큰 일\"/ 연합뉴스TV(YonhapnewsTV)",
+"handle": "UCTHCOPwqNfZ0uiKOvFyhGwg",
+"name": "연합뉴스TV",
+"time": "2026-12-06T06:44:17Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=Wc3AmiCiM4w"
+},
+{
+"platform": "YouTube",
+"text": "헝가리 테크 유튜버가 꽂힌 서울 지하철",
+"handle": "UCNHSN8xcy1FBfqjv39WclmA",
+"name": "K밥정심",
+"time": "2026-12-06T06:41:48Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=-VIL-pKfgwQ"
+},
+{
+"platform": "YouTube",
+"text": "지하철에서 모든 빌런 다 만남. #웃긴짤 #유머 #빌런 #지하철 #지하철빌런 #일상 #브이로그 #일상브이로그",
+"handle": "UCF3vbhTpKAdo-aAA2eSKerA",
+"name": "가붕새",
+"time": "2026-12-06T06:41:22Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=UC68UuePud8"
+},
+{
+"platform": "YouTube",
+"text": "지하철 안에서 라이터 꺼내더니‥\"직장 상사 괴롭혔다\" 방화 시도 #Shorts (MBC뉴스)",
+"handle": "UCF4Wxdo3inmxP-Y59wXDsFw",
+"name": "MBCNEWS",
+"time": "2026-12-06T06:41:18Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=kOBhrWItrSs"
+},
+{
+"platform": "YouTube",
+"text": "지하철 쩍벌 빌런 #빌런 #지하철빌런 #지하철 #일상브이로그 #일상 #브이로그",
+"handle": "UCF3vbhTpKAdo-aAA2eSKerA",
+"name": "가붕새",
+"time": "2026-12-06T06:38:23Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=UwBiVfiomWo"
+},
+{
+"platform": "YouTube",
+"text": "[엔켐 주가전망] *7분전 속보* 시장 노이즈 다 나왔는데도 안 끝난 이유, ESS·북미 핵심은 따로 있습니다.",
+"handle": "UCDxcUb833NGzX543SrpZY0g",
+"name": "아테나 주식",
+"time": "2026-12-06T06:38:23Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=ifxcfTorLG8"
+},
+{
+"platform": "YouTube",
+"text": "치킨건 최후의 빙하 붕괴",
+"handle": "UC8hzCYVwHcIW8eFX9NRMhhg",
+"name": "쭈닝",
+"time": "2026-12-06T06:37:39Z",
+"term": "붕괴",
+"url": "https://www.youtube.com/watch?v=7S2Kc7nvfs4"
+},
+{
+"platform": "YouTube",
+"text": "불붙은 트럭 두고 혼자 떠난 운전자…中 터널 화재로 26명 사망 / 연합뉴스 (Yonhapnews)",
+"handle": "UCj3_t5p4L4aFsvdW3uHjnnw",
+"name": "연합뉴스 Yonhapnews",
+"time": "2026-12-06T06:36:25Z",
 "term": "화재",
-"url": "https://www.youtube.com/watch?v=ZGxnBXx74rg"
+"url": "https://www.youtube.com/watch?v=O-BeBFi0_W0"
 },
 {
 "platform": "YouTube",
-"text": "일본 지하철 묻지마 살ㅇ의 전말",
-"handle": "UCEwH6GWyH7-DqGcIabtVnbw",
-"name": "미제스터리",
-"time": "2026-12-06T06:15:33Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=YhPkW_Y_gNI"
+"text": "초면인 사람이랑 원신 더빙하기 ㅋㅋㅋ #genshinimpact #붕괴스타레일 #원신 #honkaistarrail #게임 #genshin #젠존제 #젠레스존제로",
+"handle": "UCfLK4B5Y_bUiS4cRP-2sSnA",
+"name": "소규",
+"time": "2026-12-06T06:36:20Z",
+"term": "붕괴",
+"url": "https://www.youtube.com/watch?v=3JZ2WjTBqt4"
 },
 {
 "platform": "YouTube",
-"text": "늦잠 자는 오빠 깨우는 법 (폭발 주의) #코미디 #남매 #shorts",
-"handle": "UCEqxXd88MZYNRWbZ7TV2RRw",
-"name": "지아가족시트콤",
-"time": "2026-12-06T06:11:10Z",
+"text": "엄지성 유럽 진출 후 최초 멀티골 폭발 평점 9.2점 골키퍼 손 뚫고 들어간 미친 캐논슛에 중계진 경악 “엄지성이 상대 골키퍼를 무너뜨립니다!”",
+"handle": "UCVsJ4ra_01ygNeLoGc96cRg",
+"name": "진심TV",
+"time": "2026-12-06T06:35:37Z",
 "term": "폭발",
-"url": "https://www.youtube.com/watch?v=OrOrXxmFMC0"
+"url": "https://www.youtube.com/watch?v=fzAAUBMkJyU"
 },
 {
 "platform": "YouTube",
-"text": "레인보우로보틱스 주가전망, [긴급속보] 12/6 \"이 가격\" 보이면 눈 딱 감고 매수해보세요!",
-"handle": "UCFYSMs4opfwXI39PKlycYWQ",
-"name": "하락에서 살아온 자",
-"time": "2026-12-06T06:10:36Z",
+"text": "[🔴속보] \"내가 먼저 접근했다\"…젠슨 황, 앨리스 황과의 관계 직접 진술｜성적 관계에 스마트폰·기밀자료 접근 논란 / 연합뉴스TV(YonhapnewsTV)",
+"handle": "UCTHCOPwqNfZ0uiKOvFyhGwg",
+"name": "연합뉴스TV",
+"time": "2026-12-06T06:32:46Z",
 "term": "속보",
-"url": "https://www.youtube.com/watch?v=WsPMGwwyukU"
+"url": "https://www.youtube.com/watch?v=c4PElppCdJI"
 },
 {
 "platform": "YouTube",
-"text": "왜 이제 샀을까! 후기 폭발 러닝화 쿠션 운동화 꿀조합: 남성·운동화·미끄럼방지 총정리",
-"handle": "UCxtOrziUCX6sTbdPA7IN56w",
-"name": "베스트픽업5",
-"time": "2026-12-06T06:10:54Z",
+"text": "[🔴속보] MI6 국장 \"러, 우크라전 사망자 60만명…자국 경제 부서뜨리고 있어\"/ 연합뉴스TV(YonhapnewsTV)",
+"handle": "UCTHCOPwqNfZ0uiKOvFyhGwg",
+"name": "연합뉴스TV",
+"time": "2026-12-06T06:31:07Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=W_z9RJ2ddlw"
+},
+{
+"platform": "YouTube",
+"text": "결혼하면 명절 직후 현실? 시댁 다녀온 아내 폭발",
+"handle": "UC3-wJ8ck6PvWa_tBveDhJ4A",
+"name": "결혼각",
+"time": "2026-12-06T06:30:35Z",
 "term": "폭발",
-"url": "https://www.youtube.com/watch?v=UIDaTYmtzcI"
+"url": "https://www.youtube.com/watch?v=dxb75kIPZew"
 },
 {
 "platform": "YouTube",
-"text": "비트코인 41,000달러 붕괴, AI 암호화 해독 공포가 관련주에 미칠 파장",
-"handle": "UCS9ouxBZPdkn-OLxIx07QCw",
-"name": "서아의 미국증시 라이브",
-"time": "2026-12-06T06:11:07Z",
-"term": "붕괴",
-"url": "https://www.youtube.com/watch?v=pkFw0KJ_Z70"
-},
-{
-"platform": "YouTube",
-"text": "지진 난 아파트에서 살아남기 | ~에서 살아남기 #001",
-"handle": "UCALzAcoPtYXA0CRYc2vnaYw",
-"name": "서바이벌 위키",
-"time": "2026-12-06T06:10:07Z",
-"term": "지진",
-"url": "https://www.youtube.com/watch?v=kzgSwoSn2OY"
-},
-{
-"platform": "YouTube",
-"text": "비트박스송 | 고속도로 사고 났을 때 대피 방법 (1~2절 풀버전) #shorts",
-"handle": "UCsQfsbjm5yx09v-7SYXswzg",
-"name": "안전길잡이",
-"time": "2026-12-06T06:07:39Z",
-"term": "대피",
-"url": "https://www.youtube.com/watch?v=z2WelusP2pw"
-},
-{
-"platform": "YouTube",
-"text": "지하철에서 음악에 집중하고 싶을 때 | 사운독스 노이즈 캔슬링 무선 이어폰 Y-07 16,900원 #Shorts",
-"handle": "UCjRLNg7bHMlAhIFtRKOcHYA",
-"name": "유신님",
-"time": "2026-12-06T06:06:09Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=Q9yn3zTQgro"
-},
-{
-"platform": "YouTube",
-"text": "[뉴스픽] \"월요일이 두려워요\"...\"코스피 5000 붕괴?\"",
-"handle": "UCGF6SQDqskBZXubOiHiuq8Q",
-"name": "정완진TV",
-"time": "2026-12-06T06:07:28Z",
-"term": "붕괴",
-"url": "https://www.youtube.com/watch?v=nlJVOzYVTXk"
-},
-{
-"platform": "YouTube",
-"text": "비트코인 4만불 위기, 자산 대피 시작?",
-"handle": "UCZplmYdC5Pp22qvoiaTrTKg",
-"name": "까치바라",
-"time": "2026-12-06T06:04:26Z",
-"term": "대피",
-"url": "https://www.youtube.com/watch?v=I7KvZPDSuNc"
-},
-{
-"platform": "YouTube",
-"text": "놀고먹는 최양락, 손님용 해먹에서 안 일어나자 결국 폭발한 팽현숙 #최양락 #팽현숙 #1호가될순없어 #shorts",
-"handle": "UCeNbnXXk6rXCKzPLJl6wHyg",
-"name": "트로트따봉기자",
-"time": "2026-12-06T06:02:37Z",
+"text": "폭발까지 1분30초, 소화기 한 통으로 화약 창고 불을 막았다고? #Shorts",
+"handle": "UCH4EnL5hLV_Zl7eZgEZHu4Q",
+"name": "오늘도 레벨업",
+"time": "2026-12-06T06:30:08Z",
 "term": "폭발",
-"url": "https://www.youtube.com/watch?v=3BA3kW63dL8"
+"url": "https://www.youtube.com/watch?v=DlgIE5uvouo"
 },
 {
 "platform": "YouTube",
-"text": "후쿠오카 지하철 1일권 640엔 사지 마세요 — 한국 카드 찍으면 하루 640엔에서 끝 #후쿠오카여행 #일본여행",
-"handle": "UCxj1FyJgpq07r9vQ9_xWMJA",
-"name": "트로비",
-"time": "2026-12-06T06:01:59Z",
+"text": "[엑스게이트 주가전망] 💥속보! 엑스게이트 32,000~33,000원 고점 횡보 구간, 진짜 돌파 안착과 하단 이탈을 가르는 기준표 공개",
+"handle": "UCcBb4vos4WbQw9xOywWZFMQ",
+"name": "영웅주식",
+"time": "2026-12-06T06:30:35Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=h4Xvba2W8WE"
+},
+{
+"platform": "YouTube",
+"text": "[속보] 2027년 기초연금 1,010억 추가 확정! 1~3월 인상분 소급 지급…나는 얼마나 더 받나?",
+"handle": "UCLwprDfUhWQypef1sPVEvPg",
+"name": "인생뷰티풀 옆집아저씨",
+"time": "2026-12-06T06:30:18Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=0EQkOeXbLH0"
+},
+{
+"platform": "YouTube",
+"text": "[속보] '환경미화원이 그랜저?' 경찰에 신고했더니..돌아온 답",
+"handle": "UCQkGiih19PDfQpb3y6cObcw",
+"name": "이슈1분컷",
+"time": "2026-12-06T06:29:30Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=jCt6_mttO-E"
+},
+{
+"platform": "YouTube",
+"text": "집 앞 지하철 혜택의 대가 \"종부세입니다\" #종부세 #지하철 #공공시설",
+"handle": "UC50PHcs3QvonXqklCGfvzFA",
+"name": "정치를보라",
+"time": "2026-12-06T06:30:17Z",
 "term": "지하철",
-"url": "https://www.youtube.com/watch?v=AYYDyTdGbq4"
+"url": "https://www.youtube.com/watch?v=Lm2ulszjD-o"
 }
 ],
-"ytAt": "2026-12-06T06:25:51.596359+00:00"
+"ytAt": "2026-12-06T06:58:03.573989+00:00"
 },
 "trends": [
 {
