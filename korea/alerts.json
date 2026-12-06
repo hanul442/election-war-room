@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T00:42:28.040524+00:00",
+"updated": "2026-12-06T00:44:42.375355+00:00",
 "errors": [],
 "events": [
 {
@@ -1649,7 +1649,7 @@
 "terms": {
 "지진": {
 "n30": 2,
-"base": 0.5,
+"base": 0.7,
 "spike": false
 },
 "화재": {
@@ -1679,7 +1679,7 @@
 },
 "대피": {
 "n30": 1,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "미사일": {
@@ -1699,7 +1699,7 @@
 },
 "사고": {
 "n30": 2,
-"base": 0.9,
+"base": 1.0,
 "spike": false
 },
 "실종": {
@@ -1948,28 +1948,28 @@
 "n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-06T00:42:28.040524+00:00"
+"since": "2026-12-06T00:44:42.375355+00:00"
 },
 {
 "term": "속보",
 "n30": 8,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-06T00:42:28.040524+00:00"
+"since": "2026-12-06T00:44:42.375355+00:00"
 }
 ],
 "baseline": {
-"지진": 0.66,
+"지진": 0.79,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
 "붕괴": 0.05,
-"대피": 0.58,
+"대피": 0.62,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 1.04,
+"사고": 1.14,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2145,8 +2145,26 @@
 },
 "trends": [
 {
+"term": "드라마",
+"traffic": "10000+",
+"time": "2026-12-05T23:40:00+00:00",
+"news": [
+{
+"title": "미리보기 | 신의 구슬",
+"source": "JTBC",
+"link": "https://tv.jtbc.co.kr/trailer/pr10011963/pm10072449/vo10956086/view"
+},
+{
+"title": "'신의 구슬' 안보현, 황녀와 밀애 탄로 나자 목숨 건 출정…첫방 시청률 3.1% [종합]",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/entertainment/2026/12/06/2026120608497285120"
+}
+],
+"new": true
+},
+{
 "term": "마진 콜",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-05T23:30:00+00:00",
 "news": [
 {
@@ -2254,7 +2272,7 @@
 },
 {
 "term": "배구",
-"traffic": "1000+",
+"traffic": "2000+",
 "time": "2026-12-05T22:40:00+00:00",
 "news": [
 {
@@ -2276,14 +2294,9 @@
 "time": "2026-12-05T22:30:00+00:00",
 "news": [
 {
-"title": "“这下要被困住了吗？”……雨和强风袭击济州岛，预计今天航班运行受阻",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/cn/society/12226775"
-},
-{
-"title": "[天气]本周末全国将迎强风雨……降雨强弱交替持续至下周中期 - 阿视亚经济",
-"source": "아시아경제",
-"link": "https://www.asiae.co.kr/cn/article/2026120513512556914"
+"title": "As weather gets rocky at vineyards, winemakers turn to geologists",
+"source": "The Guardian",
+"link": "https://www.theguardian.com/environment/2026/dec/03/as-weather-gets-rocky-at-vineyards-winemakers-turn-to-geologists"
 }
 ],
 "new": true
@@ -2302,24 +2315,6 @@
 "title": "[날씨] 중부 낮까지 비 소강, 남부·제주 오후부터 강한 비",
 "source": "YTN",
 "link": "https://www.ytn.co.kr/_ln/0108_202612060906487415"
-}
-],
-"new": true
-},
-{
-"term": "강남구",
-"traffic": "2000+",
-"time": "2026-12-05T22:20:00+00:00",
-"news": [
-{
-"title": "“2022년과는 다르다”…강남 집값 빠져도 대세 하락 아닌 이유",
-"source": "문화일보",
-"link": "https://www.munhwa.com/article/11636518"
-},
-{
-"title": "\"너무 올랐나\" 서울 집값 떠받친 강북, 매수심리 식는다",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/estate/2026/12/06/2026120415080198991"
 }
 ],
 "new": true
