@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T17:59:03.323132+00:00",
+"updated": "2026-12-06T18:01:22.099874+00:00",
 "errors": [],
 "events": [
 {
@@ -1228,106 +1228,6 @@
 "혐의",
 "확정"
 ]
-},
-{
-"id": "9DTjZIOHprMk56SlJELW8oc51201",
-"first": "2026-12-06T12:01:12+00:00",
-"last": "2026-12-06T12:01:12+00:00",
-"updated": "2026-12-06T12:14:04.631182+00:00",
-"headline": "김성범 의원, 서귀포 우박 피해 신속 조사·특별재난지역 선포 촉구",
-"cat": "재난",
-"regions": [
-"제주"
-],
-"sources": [
-"헤드라인제주"
-],
-"updates": [
-{
-"title": "김성범 의원, 서귀포 우박 피해 신속 조사·특별재난지역 선포 촉구",
-"source": "헤드라인제주",
-"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40MXpmenNjd1dHWkhMelNDQzlSQ1AyZmtNODNtWGNEYnNiRHJCOE83TVhFajJpM0hxQXBPV3BxZTZWcWRqMlotclNmVzlzSFlBTzV0cFpocHk5aGl3RTRvdmFBX09DTjZIOHprMk56SlJELW8?oc=5",
-"time": "2026-12-06T12:01:12+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "김성범 의원, 서귀포 우박 피해 신속 조사·특별재난지역 선포 촉구",
-"tok": [
-"김성범",
-"서귀포",
-"선포",
-"신속",
-"우박",
-"의원",
-"조사",
-"촉구",
-"특별재난지역",
-"피해"
-]
-},
-{
-"id": "IUOPJXNZHLRGZRZQBRCOKMD41200",
-"first": "2026-12-06T12:00:00+00:00",
-"last": "2026-12-06T12:00:00+00:00",
-"updated": "2026-12-06T12:04:47.335960+00:00",
-"headline": "“고시원 주방 오래 쓴다”며 흉기 휘두른 60대 남성 검거",
-"cat": "기타",
-"regions": [],
-"sources": [
-"조선일보"
-],
-"updates": [
-{
-"title": "[단독] “고시원 주방 오래 쓴다”며 흉기 휘두른 60대 남성 검거",
-"source": "조선일보",
-"link": "https://www.chosun.com/national/national_general/2026/12/06/XEIUOPJXNZHLRGZRZQBRCOKMD4/",
-"time": "2026-12-06T12:00:00+00:00",
-"stage": "단독"
-}
-],
-"level": "URGENT",
-"latest": "“고시원 주방 오래 쓴다”며 흉기 휘두른 60대 남성 검거",
-"tok": [
-"60대",
-"검거",
-"고시원",
-"남성",
-"쓴다",
-"오래",
-"주방",
-"휘두른",
-"흉기"
-]
-},
-{
-"id": "FI3emFVa1VqVWM4X0ZzUQoc51159",
-"first": "2026-12-06T11:59:57+00:00",
-"last": "2026-12-06T11:59:57+00:00",
-"updated": "2026-12-06T12:23:39.723231+00:00",
-"headline": "[일반] 속보) 2026 티원 월즈 우승!!!!!!",
-"cat": "기타",
-"regions": [],
-"sources": [
-"인벤"
-],
-"updates": [
-{
-"title": "[일반] 속보) 2026 티원 월즈 우승!!!!!!",
-"source": "인벤",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52TU93a29uZGRPVnM1bnp4SlZzdjAwb2s2LV9Yc1BLZ3ZMRnQzaW9leWx4ZjhsdW9uZ0J2ajVBWXlpMkxuZW9PTGZOZFI3emFVa1VqVWM4X0ZzUQ?oc=5",
-"time": "2026-12-06T11:59:57+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "[일반] 속보) 2026 티원 월즈 우승!!!!!!",
-"tok": [
-"우승",
-"월즈",
-"일반",
-"티원"
-]
 }
 ],
 "sns": {
@@ -1359,7 +1259,7 @@
 },
 "붕괴": {
 "n30": 0,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "대피": {
@@ -1373,7 +1273,7 @@
 "spike": false
 },
 "속보": {
-"n30": 6,
+"n30": 5,
 "base": 0.1,
 "spike": true
 },
@@ -1636,24 +1536,24 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 6,
+"n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-06T17:59:03.323132+00:00"
+"since": "2026-12-06T18:01:22.099874+00:00"
 }
 ],
 "baseline": {
-"지진": 0.18,
+"지진": 0.16,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.14,
+"붕괴": 0.13,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 1.15,
+"사고": 1.23,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -1901,14 +1801,14 @@
 "time": "2026-12-06T15:30:00+00:00",
 "news": [
 {
-"title": "토트넘 초대형 호재! 한국에서 십자인대 파열 부상으로 시즌 날렸던 메디슨, 아스널전 출전 가능",
-"source": "스포탈코리아",
-"link": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553758583"
+"title": "북런던 더비: 사카 없이 아스널은 토트넘 홈구장에서 46년 만의 무패 기록을 세우는 꿈을 꾼다.",
+"source": "Vietnam.vn",
+"link": "https://www.vietnam.vn/ko/derby-bac-london-vang-saka-arsenal-mo-ky-luc-46-nam-tren-san-tottenham"
 },
 {
-"title": "손흥민 빈자리가 이렇게 크다…북런던 더비 4년 넘게 무승인 토트넘, 데 제르비도 마지막 승리 회상 “그날을 재현하고 싶다”",
-"source": "인터풋볼",
-"link": "https://www.interfootball.co.kr/news/articleView.html?idxno=699985"
+"title": "토트넘과의 더비 경기를 앞둔 미켈 아르테타의 비결",
+"source": "Laodong.vn",
+"link": "https://ko.laodong.vn/bong-da-quoc-te/bi-quyet-cua-mikel-arteta-truoc-nhung-tran-derby-voi-tottenham-1812403.ldo"
 }
 ],
 "new": true
@@ -1973,14 +1873,14 @@
 "time": "2026-12-06T14:20:00+00:00",
 "news": [
 {
-"title": "Última hora: una lesión impide a Mbappé ser titular ante el Athletic",
-"source": "Yahoo",
-"link": "https://es-us.noticias.yahoo.com/deportes/hora-lesi%C3%B3n-impide-mbapp%C3%A9-ser-142826239.html"
+"title": "Bellingham vuelve al once y Mbappé es suplente en San Mamés",
+"source": "HolaNews",
+"link": "https://holanews.com/bellingham-vuelve-al-once-y-mbappe-es-suplente-en-san-mames/"
 },
 {
-"title": "¡Tchouameni y Khedira, expulsados! El Madrid pincha ante Terzic en Bilbao",
-"source": "OneFootball",
-"link": "https://onefootball.com/es/noticias/tchouameni-y-khedira-expulsados-el-madrid-pincha-ante-terzic-en-bilbao-43909865"
+"title": "Empate ante un Real Madrid en inferioridad, en un partido bronco (1-1)",
+"source": "kirolakeitb.eus",
+"link": "https://kirolakeitb.eus/es/futbol/equipos/athletic-club/2026/12/06/empate-ante-real-madrid-inferioridad-partido-bronco/"
 }
 ],
 "new": true
