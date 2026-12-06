@@ -1,7 +1,72 @@
 {
-"updated": "2026-12-06T23:03:32.656542+00:00",
+"updated": "2026-12-06T23:05:46.678540+00:00",
 "errors": [],
 "events": [
+{
+"id": "BLb1ppVjN0VVZjc2Vnd1Uoc52300",
+"first": "2026-12-06T23:00:05+00:00",
+"last": "2026-12-06T23:00:05+00:00",
+"updated": "2026-12-06T23:05:46.678540+00:00",
+"headline": "李 지지율 1.0%p 하락 35.3%…국힘 42.7%·민주 32.2% [리얼미터]",
+"cat": "기타",
+"regions": [],
+"sources": [
+"뉴스1"
+],
+"updates": [
+{
+"title": "[속보] 李 지지율 1.0%p 하락 35.3%…국힘 42.7%·민주 32.2% [리얼미터]",
+"source": "뉴스1",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55UkE5WFlPcHBHTlZCd0EzSnFmTGI2d3hHVHJUTGlsM0x1czFsTThsckxYMlF2Q3k0R05lU2pEalBTdmpJNUEzRl8xRlBLb1ppVjN0VVZjc2Vnd1U?oc=5",
+"time": "2026-12-06T23:00:05+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "李 지지율 1.0%p 하락 35.3%…국힘 42.7%·민주 32.2% [리얼미터]",
+"tok": [
+"국힘",
+"리얼미터",
+"민주",
+"지지율",
+"하락"
+]
+},
+{
+"id": "JqWXFNWjB1OWE3ZnZGQzQoc52255",
+"first": "2026-12-06T22:55:57+00:00",
+"last": "2026-12-06T22:55:57+00:00",
+"updated": "2026-12-06T23:05:46.678540+00:00",
+"headline": "李지지율 최저치 때도 과반 지켰던 ‘호남’, 48.6%로 붕괴…민주도 37.6%로 폭락 [리얼미터]",
+"cat": "재난",
+"regions": [],
+"sources": [
+"www.dt.co.kr"
+],
+"updates": [
+{
+"title": "[속보] 李지지율 최저치 때도 과반 지켰던 ‘호남’, 48.6%로 붕괴…민주도 37.6%로 폭락 [리얼미터]",
+"source": "www.dt.co.kr",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9laUtQM3Z1OThFLXRXUHoxRzF6czNmUDZoVl94MnIyOW8xb3FuQ2RwSXBmcGlQaEpCbTE3bHRXLXB4RGxWZGIzUWhybnJqWXFNWjB1OWE3ZnZGQzQ?oc=5",
+"time": "2026-12-06T22:55:57+00:00",
+"stage": "얼럿"
+}
+],
+"level": "BULLETIN",
+"latest": "李지지율 최저치 때도 과반 지켰던 ‘호남’, 48.6%로 붕괴…민주도 37.6%로 폭락 [리얼미터]",
+"tok": [
+"李지지율",
+"과반",
+"때도",
+"리얼미터",
+"민주",
+"붕괴",
+"지켰던",
+"최저치",
+"폭락",
+"호남"
+]
+},
 {
 "id": "jNUaVFfSWEtUGZpandrZwoc52202",
 "first": "2026-12-06T22:02:31+00:00",
@@ -2160,9 +2225,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 4,
+"n30": 5,
 "base": 0.1,
-"spike": false
+"spike": true
 },
 "붕괴": {
 "n30": 2,
@@ -2186,7 +2251,7 @@
 },
 "지하철": {
 "n30": 5,
-"base": 0.4,
+"base": 0.5,
 "spike": true
 },
 "사고": {
@@ -2196,7 +2261,7 @@
 },
 "실종": {
 "n30": 1,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "단수": {
@@ -2221,6 +2286,16 @@
 }
 },
 "posts": [
+{
+"text": "하...이렇게 비오는날 \n이런 갬성폭발 하는 노래를 주시다니\n감사합니다 ^^",
+"handle": "a-nemone.bsky.social",
+"name": "아네모네 (a-nemone)",
+"time": "2026-12-06T23:03:45.440Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/a-nemone.bsky.social/post/3n3zwjjtnks24",
+"term": "폭발"
+},
 {
 "platform": "YouTube",
 "text": "외국인이 한국 지하철 타 보고 반해 버린 것 TOP 5",
@@ -2389,11 +2464,18 @@
 ],
 "spikes": [
 {
+"term": "폭발",
+"n30": 5,
+"base": 0.1,
+"spike": true,
+"since": "2026-12-06T23:05:46.678540+00:00"
+},
+{
 "term": "지하철",
 "n30": 5,
-"base": 0.4,
+"base": 0.5,
 "spike": true,
-"since": "2026-12-06T23:03:32.656542+00:00"
+"since": "2026-12-06T23:05:46.678540+00:00"
 }
 ],
 "baseline": {
@@ -2401,14 +2483,14 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.05,
+"폭발": 0.15,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.5,
-"사고": 0.71,
-"실종": 0.45,
+"지하철": 0.55,
+"사고": 0.74,
+"실종": 0.51,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -2611,18 +2693,36 @@
 },
 {
 "term": "thời tiết",
-"traffic": "1000+",
+"traffic": "2000+",
 "time": "2026-12-06T21:50:00+00:00",
 "news": [
+{
+"title": "Hà Nội ngày mùa đông 32 độ C",
+"source": "Znews",
+"link": "https://znews.vn/ha-noi-ngay-mua-dong-32-do-c-post1701508.html"
+},
 {
 "title": "Nắng nóng như mùa hè giữa tháng 12, người Hà Nội mặc quần ngắn, áo cộc xuống phố",
 "source": "Tin tức 24h",
 "link": "https://www.24h.com.vn/tin-tuc-trong-ngay/nang-nong-nhu-mua-he-giua-thang-12-nguoi-ha-noi-mac-quan-ngan-ao-coc-xuong-pho-c46a1816902.html"
+}
+],
+"new": true
 },
 {
-"title": "Chuyên gia lý giải vì sao giữa mùa đông miền Bắc lại nắng nóng đến 32 độ C",
-"source": "Báo Dân trí",
-"link": "https://dantri.com.vn/thoi-tiet/chuyen-gia-ly-giai-vi-sao-giua-mua-dong-mien-bac-lai-nang-nong-den-32-do-c-20261206140048793.htm"
+"term": "thứ hạng của athletic bilbao gặp real madrid",
+"traffic": "100+",
+"time": "2026-12-06T21:50:00+00:00",
+"news": [
+{
+"title": "Video bóng đá Athletic Bilbao - Real Madrid: Thẻ đỏ & hiệp 2 rượt đuổi (La Liga)",
+"source": "Tin tức 24h",
+"link": "https://www.24h.com.vn/bong-da/video-bong-da-athletic-bilbao-real-madrid-the-do-hiep-2-ruot-duoi-la-liga-c48a1816985.html"
+},
+{
+"title": "Thêm một lần sảy chân",
+"source": "Báo Lâm Đồng",
+"link": "https://baolamdong.vn/them-mot-lan-say-chan-477518.html"
 }
 ],
 "new": true
@@ -2665,20 +2765,27 @@
 },
 {
 "term": "weather",
-"traffic": "2000+",
+"traffic": "5000+",
 "time": "2026-12-06T21:40:00+00:00",
 "news": [
 {
-"title": "Weather Impact Alert: Fog could reduce visibility during Monday morning commute",
-"source": "wtsp.com",
-"link": "https://www.wtsp.com/article/weather/weather-impact/weather-impact-alert-fog-reduce-visibility-morning-commute/67-ade73652-7cb7-49f2-a5b3-fef048939f3f"
+"title": "Storm Team4 Forecast: Cloudy, cool Sunday with possible rain",
+"source": "NBC4 Washington",
+"link": "https://www.nbcwashington.com/weather/weather-stories/storm-team4-forecast-cloudy-cool-sunday-with-possible-rain/4192225/"
 },
 {
-"title": "Fog developing late tonight",
-"source": "WITN",
-"link": "https://www.witn.com/2026/12/06/fog-developing-late-tonight/"
+"title": "Rain and wind overnight as a front arrives",
+"source": "DC News Now",
+"link": "https://www.dcnewsnow.com/weather/weather-forecast/rain-and-wind-overnight-as-a-front-arrives/"
 }
 ],
+"new": true
+},
+{
+"term": "klasemen athletic bilbao vs real madrid",
+"traffic": "100+",
+"time": "2026-12-06T21:40:00+00:00",
+"news": [],
 "new": true
 },
 {
@@ -2692,34 +2799,9 @@
 "link": "https://www.24h.com.vn/bong-da/video-bong-da-tottenham-arsenal-thoat-hiem-derby-nho-bong-chet-ngoai-hang-anh-c48a1816988.html"
 },
 {
-"title": "Trực tiếp Tottenham vs Arsenal: Arsenal kiểm soát thế trận, chưa có bàn thắng",
-"source": "Báo Nghệ An",
-"link": "https://baonghean.vn/truc-tiep-tottenham-vs-arsenal-arsenal-kiem-soat-the-tran-chua-co-ban-thang-10357377.html"
-}
-],
-"new": true
-},
-{
-"term": "klasemen athletic bilbao vs real madrid",
-"traffic": "100+",
-"time": "2026-12-06T21:40:00+00:00",
-"news": [],
-"new": true
-},
-{
-"term": "토트넘 홋스퍼 fc 대 아스널",
-"traffic": "1000+",
-"time": "2026-12-06T21:30:00+00:00",
-"news": [
-{
-"title": "Premier League recap: Spurs, Arsenal share spoils in North London derby",
-"source": "ESPN",
-"link": "https://www.espn.com/soccer/story/_/id/50678182/premier-league-live-updates-tottenham-arsenal-north-london-derby"
-},
-{
-"title": "Spurs fan on 'frustrating' draw to north London rivals Arsenal.",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/videos/c6r7g1exleyno"
+"title": "Trực tiếp Tottenham 1-0 Arsenal (Hiệp 2): Tottenham đứng trước cơ hội chấm dứt cái dớp",
+"source": "شبكة تواصل الإخبارية",
+"link": "https://twaslnews1.twaslnews.com/8985060/"
 }
 ],
 "new": true
