@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T23:48:30.802395+00:00",
+"updated": "2026-12-06T23:50:44.474753+00:00",
 "errors": [],
 "events": [
 {
@@ -594,7 +594,7 @@
 "id": "jNUaVFfSWEtUGZpandrZwoc52202",
 "first": "2026-12-06T22:02:31+00:00",
 "last": "2026-12-06T23:19:01+00:00",
-"updated": "2026-12-06T23:28:14.962220+00:00",
+"updated": "2026-12-06T23:50:44.474753+00:00",
 "headline": "세종포천고속도로 승용차 관련 사고 처리중",
 "cat": "교통",
 "regions": [
@@ -654,6 +654,13 @@
 "source": "스페셜타임스",
 "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE52MjF3aFhzYzJ6aEZzLW1vajJ0dVFmcVBKWVhkWmsyNE9ZZG1ycFNCOUFOTUtQVXVZNFZQS082bXV4NTMxYlJVRE1iWEthYjFRMWRPTzlYUVFjUm9RTUZBenRzeGRTeldZem1LNGVjV0JDWnc?oc=5",
 "time": "2026-12-06T22:49:06+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보] 경부고속도로 승용차 단독 사고 처리중",
+"source": "스페셜타임스",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mUnJ6TVZ6aXJhY0xCNy05bF9mNFRhYW9FbFhleHZCX25xUzVxOVV0VE90Zk0yVjk5c3NqOWY2b0FkZjB3THRZTWdDcHZCSFpQWVRsWGg4ODBaWUMwSllrZU5UM1NPSDllWlFMYUZNdWxUMjQ?oc=5",
+"time": "2026-12-06T23:04:20+00:00",
 "stage": "속보"
 },
 {
@@ -2843,9 +2850,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 4,
 "base": 0.4,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 0,
@@ -2868,18 +2875,18 @@
 "spike": false
 },
 "지하철": {
-"n30": 2,
+"n30": 3,
 "base": 1.4,
 "spike": false
 },
 "사고": {
 "n30": 2,
-"base": 0.8,
+"base": 0.9,
 "spike": false
 },
 "실종": {
 "n30": 0,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "단수": {
@@ -2905,6 +2912,16 @@
 },
 "posts": [
 {
+"text": "아으.. 지하철 타러 가는길에 우산쓴애가 우산으로 내 머리 긁고감ㅋㅋㅋ 사과도없구... 진짜 너는 오늘 잘될일도 다 삐긋해라 ㅠㅅ ㅠ",
+"handle": "rosemelda.co.kr",
+"name": "𝔐𝔢𝔩𝔇𝔞✨",
+"time": "2026-12-06T23:50:01.443Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/rosemelda.co.kr/post/3n3zz4b2tes2l",
+"term": "지하철"
+},
+{
 "text": "아니개그적사고방식으로라이더라곤했는데\n원래부터사륜차이륜차운전가능자라충분히라이더아냐?",
 "handle": "egt24.bsky.social",
 "name": "누아",
@@ -2919,8 +2936,8 @@
 "handle": "duskystar.bsky.social",
 "name": "어스름별",
 "time": "2026-12-06T23:36:22.552Z",
-"likes": 2,
-"reposts": 1,
+"likes": 3,
+"reposts": 2,
 "url": "https://bsky.app/profile/duskystar.bsky.social/post/3n3zyduocbs2a",
 "term": "사고"
 },
@@ -3115,28 +3132,20 @@
 "url": "https://www.youtube.com/watch?v=_Jxn2wtOob4"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 5,
-"base": 0.4,
-"spike": true,
-"since": "2026-12-06T23:48:30.802395+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.37,
+"폭발": 0.33,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 1.37,
-"사고": 0.95,
-"실종": 0.7,
+"지하철": 1.43,
+"사고": 1.05,
+"실종": 0.63,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
