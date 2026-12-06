@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T22:40:58.042873+00:00",
+"updated": "2026-12-06T22:43:11.417662+00:00",
 "errors": [],
 "events": [
 {
@@ -2129,7 +2129,7 @@
 },
 "지하철": {
 "n30": 4,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "사고": {
@@ -2370,14 +2370,14 @@
 "n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-06T22:40:58.042873+00:00"
+"since": "2026-12-06T22:43:11.417662+00:00"
 },
 {
 "term": "속보",
 "n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-06T22:40:58.042873+00:00"
+"since": "2026-12-06T22:43:11.417662+00:00"
 }
 ],
 "baseline": {
@@ -2390,8 +2390,8 @@
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.64,
-"사고": 0.15,
+"지하철": 0.58,
+"사고": 0.24,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2594,6 +2594,42 @@
 },
 "trends": [
 {
+"term": "날씨",
+"traffic": "500000+",
+"time": "2026-12-06T21:40:00+00:00",
+"news": [
+{
+"title": "하루에 ‘12월 강수량 4배’가 쏟아졌다…때아닌 ‘겨울 장마’ 왜?",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Society/article/all/20261206/135150408/1"
+},
+{
+"title": "[오늘 날씨] 전국 강풍 동반 비…강원동해안·산지 최대 100㎜",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/society/2026/12/07/2026120617273811682"
+}
+],
+"new": true
+},
+{
+"term": "weather",
+"traffic": "2000+",
+"time": "2026-12-06T21:40:00+00:00",
+"news": [
+{
+"title": "Tornado in Siloam Springs causes 'significant' damage | Live updates",
+"source": "5newsonline.com",
+"link": "https://www.5newsonline.com/article/weather/weather-impact/damage-outages-tornado-siloam-springs/527-16aea34a-1417-4f78-ab6e-5b72e8aaa6a0"
+},
+{
+"title": "Nighttime tornado decimates Arkansas town, trapping residents in rubble",
+"source": "The Weather Channel",
+"link": "https://weather.com/2026/12/06/news/weather/severe-storms-tornado-impacts-siloam-springs-arkansas"
+}
+],
+"new": true
+},
+{
 "term": "토트넘 홋스퍼 fc 대 아스널",
 "traffic": "500+",
 "time": "2026-12-06T21:30:00+00:00",
@@ -2707,9 +2743,9 @@
 "time": "2026-12-06T20:40:00+00:00",
 "news": [
 {
-"title": "美법무, '젠슨황 리스크' 또 방어막‥\"범죄혐의 조사 아냐\"",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/news/2026/world/article/6871361_36925.html"
+"title": "트럼프 행정부, 젠슨 황 연일 옹호…“범죄혐의 조사 아냐”",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612070722001"
 },
 {
 "title": "美법무 \"엔비디아, 수사대상 아냐\"…의회는 맹공",
@@ -2733,42 +2769,6 @@
 "title": "Gundy Compares Notre Dame QB Carr to Brock Purdy",
 "source": "cwibc.co.id",
 "link": "https://cwibc.co.id/en/gundy-carr-purdy-quarterback-comparison"
-}
-],
-"new": true
-},
-{
-"term": "전투기",
-"traffic": "1000+",
-"time": "2026-12-06T20:20:00+00:00",
-"news": [
-{
-"title": "“미군 오인사격” “이란이 격추”…호르무즈 F-16 추락 진실은?",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202612052124001"
-},
-{
-"title": "아군 오인 사격에 미국 F-16 호르무즈 추락…“표적 오인”",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/view.do?ncd=8731377"
-}
-],
-"new": true
-},
-{
-"term": "겨울",
-"traffic": "500+",
-"time": "2026-12-06T20:20:00+00:00",
-"news": [
-{
-"title": "“결국 동남아 안 간다?”…겨울에도 한국 여행객들 ‘주춤’한 이유 [잇슈#태그]",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731354"
-},
-{
-"title": "12월 물폭탄에 '잠기고, 고립되고'‥눈 녹은 스키장은 휴장",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6871330_37004.html"
 }
 ],
 "new": true
