@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T00:51:32.771931+00:00",
+"updated": "2026-12-06T00:53:48.096979+00:00",
 "errors": [],
 "events": [
 {
@@ -1649,7 +1649,7 @@
 "terms": {
 "지진": {
 "n30": 2,
-"base": 1.0,
+"base": 1.1,
 "spike": false
 },
 "화재": {
@@ -1699,7 +1699,7 @@
 },
 "사고": {
 "n30": 2,
-"base": 1.3,
+"base": 1.4,
 "spike": false
 },
 "실종": {
@@ -1948,21 +1948,21 @@
 "n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-06T00:51:32.771931+00:00"
+"since": "2026-12-06T00:53:48.096979+00:00"
 }
 ],
 "baseline": {
-"지진": 1.12,
+"지진": 1.21,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
 "붕괴": 0.05,
-"대피": 0.72,
+"대피": 0.75,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 1.38,
+"사고": 1.44,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2138,14 +2138,32 @@
 },
 "trends": [
 {
+"term": "축구",
+"traffic": "1000+",
+"time": "2026-12-05T23:50:00+00:00",
+"news": [
+{
+"title": "축구협회 독립성 강조한 FIFA…“회장 선거는 내년 상반기 이내”",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731035"
+},
+{
+"title": "말투는 온화했지만 메시지는 날 서 있다...FIFA·AFC가 한국 축구에 그은 분명한 선, \"외부 개입은 NO, 축구협회도 규정 지켜라\"",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/sports/2026/12/06/202612051433770420O"
+}
+],
+"new": true
+},
+{
 "term": "드라마",
 "traffic": "10000+",
 "time": "2026-12-05T23:40:00+00:00",
 "news": [
 {
-"title": "미리보기 | 신의 구슬",
-"source": "JTBC",
-"link": "https://tv.jtbc.co.kr/trailer/pr10011963/pm10072449/vo10956086/view"
+"title": "1.6% 참패 뒤 출격하는 ‘신의 구슬’, 26.9% ‘재벌집’ 신화 재현할까 [돌파구]",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/broadcasting-service/12226458"
 },
 {
 "title": "'신의 구슬' 안보현, 황녀와 밀애 탄로 나자 목숨 건 출정…첫방 시청률 3.1% [종합]",
@@ -2290,24 +2308,6 @@
 "title": "As weather gets rocky at vineyards, winemakers turn to geologists",
 "source": "The Guardian",
 "link": "https://www.theguardian.com/environment/2026/dec/03/as-weather-gets-rocky-at-vineyards-winemakers-turn-to-geologists"
-}
-],
-"new": true
-},
-{
-"term": "날씨",
-"traffic": "200000+",
-"time": "2026-12-05T22:20:00+00:00",
-"news": [
-{
-"title": "수도권 곳곳 이례적 ‘겨울 폭우’... 12월 하루 강수량 기록 깼다",
-"source": "조선일보",
-"link": "https://www.chosun.com/national/transport-environment/2026/12/05/UBK3RUUQ2VGLXDVYEKZ2WXUBIA/"
-},
-{
-"title": "[날씨] 중부 낮까지 비 소강, 남부·제주 오후부터 강한 비",
-"source": "YTN",
-"link": "https://www.ytn.co.kr/_ln/0108_202612060906487415"
 }
 ],
 "new": true
