@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T12:42:09.093336+00:00",
+"updated": "2026-12-06T12:44:26.565639+00:00",
 "errors": [],
 "events": [
 {
@@ -3030,9 +3030,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
-"base": 0.7,
-"spike": true
+"n30": 4,
+"base": 0.8,
+"spike": false
 },
 "붕괴": {
 "n30": 1,
@@ -3051,17 +3051,17 @@
 },
 "속보": {
 "n30": 5,
-"base": 0.8,
+"base": 0.7,
 "spike": true
 },
 "지하철": {
 "n30": 3,
-"base": 1.8,
+"base": 1.7,
 "spike": false
 },
 "사고": {
-"n30": 1,
-"base": 2.6,
+"n30": 2,
+"base": 2.4,
 "spike": false
 },
 "실종": {
@@ -3071,7 +3071,7 @@
 },
 "단수": {
 "n30": 2,
-"base": 0.8,
+"base": 0.9,
 "spike": false
 },
 "통신 장애": {
@@ -3091,6 +3091,16 @@
 }
 },
 "posts": [
+{
+"text": "이번 작업은 작업 대상인 스킬과 창작 프레임워크를 제미나이 공식 웹사이트에서 태스크 모드의 네온 환경에서 1차 수정 작업을 하고, 안티 그래비티 앱으로 스킬과 창작 프레임워크를 옮겨서 작업했습니다. 사실 안티그래비티의 사용량이 모자라서 그랬던 것이었는데 지금 생각해보면 좋은 선택이었네요. 공홈의 태스크는 모델의 사고깊이를 설정할 수 없기 때문에 안티그래비티의 네온 엑스트라 하이 설정으로 보완",
+"handle": "oriole.bsky.social",
+"name": "oriole",
+"time": "2026-12-06T12:43:23.646Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/oriole.bsky.social/post/3n3ytuarqck2o",
+"term": "사고"
+},
 {
 "text": "봄을 달린다는 짧지만 상당히 생각할 거리가 많은데...모글리가 자꾸 자신의 충동을 주체하지 못함. 뭔가 요동치고 폭발할것 같은 그런 마음...사춘기 인간 수컷의 그런 힘같은것? 그런데 이게 성적인 것이 아니라 폭력성으로 설명됨. 늑대들이 말을 안들으면 발끈 화가 나서 폭력을 휘두르고 싶다거나. 이것이 더이상 정글에 있어서는 안되는 이유처럼 설명되는데(모글리는 정글의 관리자이므로) 그냥 추측을",
 "handle": "koalkoal.bsky.social",
@@ -3179,7 +3189,7 @@
 "handle": "seoheee.bsky.social",
 "name": "빡찌",
 "time": "2026-12-06T12:24:46.844Z",
-"likes": 23,
+"likes": 24,
 "reposts": 0,
 "url": "https://bsky.app/profile/seoheee.bsky.social/post/3n3yssvrcac2i",
 "term": "지하철"
@@ -3277,16 +3287,6 @@
 "url": "https://www.youtube.com/watch?v=V6AGsAjlwqU"
 },
 {
-"text": "그냥 되게 빡칠만한 상황에\n늘 놓여있는데 극대노폭발\n햏더니 내 성격이 너무 남자새끼인가 좀 현타와요",
-"handle": "rainbowq.bsky.social",
-"name": "🐹류원",
-"time": "2026-12-06T12:14:02.544Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/rainbowq.bsky.social/post/3n3ys7qsldk25",
-"term": "폭발"
-},
-{
 "platform": "YouTube",
 "text": "비트코인 4만불 붕괴?! 끝났을까...? / 우울증 환자의 주말 소통방송 / 민주당이 집권한 대한민국의 미래",
 "handle": "UCs1tghMpOg4ENKk26eteXLQ",
@@ -3325,18 +3325,11 @@
 ],
 "spikes": [
 {
-"term": "폭발",
+"term": "속보",
 "n30": 5,
 "base": 0.7,
 "spike": true,
-"since": "2026-12-06T12:42:09.093336+00:00"
-},
-{
-"term": "속보",
-"n30": 5,
-"base": 0.8,
-"spike": true,
-"since": "2026-12-06T12:42:09.093336+00:00"
+"since": "2026-12-06T12:44:26.565639+00:00"
 }
 ],
 "baseline": {
@@ -3344,15 +3337,15 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.84,
-"붕괴": 0.45,
+"폭발": 0.86,
+"붕괴": 0.41,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.69,
-"지하철": 1.71,
-"사고": 2.4,
+"속보": 0.62,
+"지하철": 1.64,
+"사고": 2.36,
 "실종": 0.05,
-"단수": 0.95,
+"단수": 1.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
@@ -3535,8 +3528,69 @@
 },
 "trends": [
 {
+"term": "국가유공자",
+"traffic": "200+",
+"time": "2026-12-06T11:40:00+00:00",
+"news": [
+{
+"title": "“국가유공자 요건은 인정, 등급은 미달”… 325호정 중 혼자 탈락한 제1연평해전 통신병",
+"source": "주간조선",
+"link": "https://weekly.chosun.com/news/articleView.html?idxno=60423"
+},
+{
+"title": "[단독]제1연평해전 참전 장병 1명, 국가유공자 최종 탈락…심사 4명 중 3명만 인정",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261127_0003886529"
+}
+],
+"new": true
+},
+{
+"term": "cuaca besok",
+"traffic": "200+",
+"time": "2026-12-06T11:40:00+00:00",
+"news": [
+{
+"title": "BMKG Ungkap Sebaran Hujan dan Ancaman Cuaca Ekstrem di Indonesia",
+"source": "Demokratis.co.id",
+"link": "https://demokratis.co.id/bmkg-sebaran-hujan-cuaca-ekstrem"
+},
+{
+"title": "BMKG Minta Warga Waspada Hujan Sedang dan Petir di Sejumlah Daerah pada Hari Minggu",
+"source": "Aktual.com",
+"link": "https://aktual.com/bmkg-minta-warga-waspada-hujan-sedang-dan-petir-di-sejumlah-daerah-pada-hari-minggu/"
+}
+],
+"new": true
+},
+{
+"term": "엄지원",
+"traffic": "200+",
+"time": "2026-12-06T11:40:00+00:00",
+"news": [
+{
+"title": "'보검 매직컬2' 박보검, 만만찮은 손님들에 진땀",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/entertainment/2026/12/06/2026120611007216964"
+},
+{
+"title": "엄지원, '보검 매직컬2' 알바생 출격…통영 사투리 통역까지 올라운더 활약 ('보검 매직컬2')",
+"source": "Chosunbiz",
+"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/06/ME2GKYRQG44TSZLEGIZTCMDFHA/"
+}
+],
+"new": true
+},
+{
+"term": "sxmb",
+"traffic": "200+",
+"time": "2026-12-06T11:40:00+00:00",
+"news": [],
+"new": true
+},
+{
 "term": "천하장사 씨름대회",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-06T11:30:00+00:00",
 "news": [
 {
@@ -3627,78 +3681,6 @@
 "title": "\"쓰레기 나라\" 막말하고 떠난 前 한화 투수, 타이거즈와 재회할까…美 매체 \"기꺼이 재영입할 만해\"",
 "source": "머니투데이",
 "link": "https://www.mt.co.kr/sports/2026/12/06/202612061320775450O"
-}
-],
-"new": true
-},
-{
-"term": "아시아 아티스트 어워즈",
-"traffic": "200+",
-"time": "2026-12-06T09:50:00+00:00",
-"news": [
-{
-"title": "[포토] 김혜윤 변우석, 인기 업고 튀어",
-"source": "MBC",
-"link": "https://m.imbc.com/enews/view/527144"
-},
-{
-"title": "[포토]'팬들에 기분좋은 미소'' 김혜윤 AAA2026",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/entertainment/2026/12/06/2026120617401393467"
-}
-],
-"new": true
-},
-{
-"term": "복면가왕",
-"traffic": "200+",
-"time": "2026-12-06T09:30:00+00:00",
-"news": [
-{
-"title": "복면가왕 황금마스크, 1년 만에 귀환…소유 첫 탈락·낭만 도깨비 강렬한 등장",
-"source": "제민일보",
-"link": "http://www.jemin.com/news/articleView.html?idxno=850459"
-},
-{
-"title": "'복면가왕 시즌2' 첫 회부터 김범수 극찬 우승 후보·반전 정체 공개",
-"source": "국제뉴스",
-"link": "https://www.gukjenews.com/news/articleView.html?idxno=3773715"
-}
-],
-"new": true
-},
-{
-"term": "관저",
-"traffic": "200+",
-"time": "2026-12-06T09:20:00+00:00",
-"news": [
-{
-"title": "이 대통령 부부, ‘한남동→청와대’ 관저 이사…“1672일 만에 ‘완전체’ 청와대”",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202612061634001"
-},
-{
-"title": "유승민 “청와대 관저 이전 예산 비공개…대통령 관저마저 내로남불”",
-"source": "경기일보",
-"link": "https://www.kyeonggi.com/article/20261206580333"
-}
-],
-"new": true
-},
-{
-"term": "sbs",
-"traffic": "100+",
-"time": "2026-12-06T09:20:00+00:00",
-"news": [
-{
-"title": "Magnitude 2.3 earthquake strikes west of Jeju, with no damage expected",
-"source": "Chosunbiz",
-"link": "https://biz.chosun.com/en/en-society/2026/12/06/IV5LVMHLDNFC7HP7TEPU47HBM4/"
-},
-{
-"title": "Korea Meteorological Administration Reports Magnitude 2.3 Earthquake West of Jeju",
-"source": "news.sbs.co.kr",
-"link": "https://news.sbs.co.kr/english/article.do?news_id=N1008879942"
 }
 ],
 "new": true
