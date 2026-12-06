@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T09:16:24.134779+00:00",
+"updated": "2026-12-06T09:18:42.530050+00:00",
 "errors": [],
 "events": [
 {
@@ -4190,7 +4190,7 @@
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "화재": {
@@ -4209,8 +4209,8 @@
 "spike": false
 },
 "폭발": {
-"n30": 9,
-"base": 1.1,
+"n30": 8,
+"base": 1.2,
 "spike": true
 },
 "붕괴": {
@@ -4219,7 +4219,7 @@
 "spike": false
 },
 "대피": {
-"n30": 2,
+"n30": 1,
 "base": 1.6,
 "spike": false
 },
@@ -4234,12 +4234,12 @@
 "spike": false
 },
 "지하철": {
-"n30": 7,
-"base": 1.8,
+"n30": 6,
+"base": 1.7,
 "spike": true
 },
 "사고": {
-"n30": 5,
+"n30": 3,
 "base": 4.7,
 "spike": false
 },
@@ -4501,77 +4501,37 @@
 "reposts": 0,
 "url": "https://bsky.app/profile/tsuta.bsky.social/post/3n3ygt7y63k22",
 "term": "붕괴"
-},
-{
-"text": "보니까 외제차 타고 다니면서 일부러 일반 차량이랑 접촉사고 유발해서 보험금 타먹던 놈 구속된 뉴스를 봤었던게 생각나네\n솔직히 저런 외제차면 사고 나면 본인 과실 아녀도 지가 수리비 감당해야 하는게 맞잖아",
-"handle": "labyrinthos.bsky.social",
-"name": "라비린토스, 디지털 주화입마를 곁들인",
-"time": "2026-12-06T08:47:49.347Z",
-"likes": 2,
-"reposts": 0,
-"url": "https://bsky.app/profile/labyrinthos.bsky.social/post/3n3ygoxxqqk2a",
-"term": "사고"
-},
-{
-"text": "아니 진심 지하철에서도 자욱이얘기하는중",
-"handle": "superstargimi.bsky.social",
-"name": "🪷",
-"time": "2026-12-06T08:47:21.941Z",
-"likes": 1,
-"reposts": 1,
-"url": "https://bsky.app/profile/superstargimi.bsky.social/post/3n3ygo74fl22q",
-"term": "지하철"
-},
-{
-"text": "짜증 폭발이군",
-"handle": "badwolf.bsky.social",
-"name": "badwolf",
-"time": "2026-12-06T08:47:10.644Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/badwolf.bsky.social/post/3n3ygntwfjc2m",
-"term": "폭발"
-},
-{
-"text": "【위험경보】일본 기상청 발표 (일본 시간 12월 6일 17:46 기준)\n사가현: Takeo City (호우)\n위험한 곳에 있는 분은 대피하세요.\n#일본 #위험경보 #방재",
-"handle": "ko.soramoyou.yk-planning.jp",
-"name": "Soramoyou 한국어",
-"time": "2026-12-06T08:46:32.640Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/ko.soramoyou.yk-planning.jp/post/3n3ygmpqt3z2i",
-"term": "대피"
 }
 ],
 "spikes": [
 {
 "term": "폭발",
-"n30": 9,
-"base": 1.1,
+"n30": 8,
+"base": 1.2,
 "spike": true,
-"since": "2026-12-06T09:16:24.134779+00:00"
+"since": "2026-12-06T09:18:42.530050+00:00"
 },
 {
 "term": "지하철",
-"n30": 7,
-"base": 1.8,
+"n30": 6,
+"base": 1.7,
 "spike": true,
-"since": "2026-12-06T09:16:24.134779+00:00"
+"since": "2026-12-06T09:18:42.530050+00:00"
 }
 ],
 "baseline": {
-"지진": 0.24,
-"화재": 0.11,
+"지진": 0.32,
+"화재": 0.1,
 "불났": 0.05,
-"정전": 0.37,
-"폭발": 1.17,
-"붕괴": 1.21,
-"대피": 1.62,
+"정전": 0.33,
+"폭발": 1.15,
+"붕괴": 1.19,
+"대피": 1.56,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 1.73,
-"사고": 4.69,
-"실종": 0.2,
+"지하철": 1.56,
+"사고": 4.52,
+"실종": 0.18,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -4841,14 +4801,14 @@
 "time": "2026-12-06T06:30:00+00:00",
 "news": [
 {
-"title": "\"우박에 차 앞유리 수십군데 파손\"...남부 강풍 피해 속출",
-"source": "YTN",
-"link": "https://www.ytn.co.kr/_ln/0103_202612061548385287"
-},
-{
 "title": "제주 덮친 ‘야구공 우박’…“차 유리창 깨져 갇혀” “반려견도 위험했다”",
 "source": "동아일보",
 "link": "https://www.donga.com/news/Society/article/all/20261206/135150578/1"
+},
+{
+"title": "\"우박에 차 앞유리 수십군데 파손\"...남부 강풍 피해 속출",
+"source": "YTN",
+"link": "https://www.ytn.co.kr/_ln/0103_202612061548385287"
 }
 ],
 "new": true
