@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T20:12:09.667901+00:00",
+"updated": "2026-12-06T20:14:21.466673+00:00",
 "errors": [],
 "events": [
 {
@@ -1030,7 +1030,7 @@
 "terms": {
 "지진": {
 "n30": 0,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "화재": {
@@ -1045,7 +1045,7 @@
 },
 "정전": {
 "n30": 1,
-"base": 0.3,
+"base": 0.4,
 "spike": false
 },
 "폭발": {
@@ -1069,9 +1069,9 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 3,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 2,
@@ -1347,20 +1347,12 @@
 "url": "https://www.youtube.com/watch?v=SvTiCTGxWi4"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-06T20:12:09.667901+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.68,
-"화재": 0.6,
+"지진": 0.61,
+"화재": 0.64,
 "불났": 0.05,
-"정전": 0.39,
+"정전": 0.45,
 "폭발": 0.05,
 "붕괴": 0.05,
 "대피": 0.05,
@@ -1682,24 +1674,6 @@
 "new": true
 },
 {
-"term": "레알마드리드",
-"traffic": "1000+",
-"time": "2026-12-06T16:20:00+00:00",
-"news": [
-{
-"title": "레알 마드리드 우승 경쟁에 적신호 켜지자 또 이강인 걸고넘어졌다…“추아메니는 퇴장, 이강인에게는 VAR 개입조차 없었다”",
-"source": "인터풋볼",
-"link": "https://www.interfootball.co.kr/news/articleView.html?idxno=700061"
-},
-{
-"title": "경기 프리뷰: 아틀레틱 빌바오 vs 레알 마드리드, 12월 6일 22시 15분: 바스크 지방의 난관을 극복하다",
-"source": "Vietnam.vn",
-"link": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-athletic-bilbao-vs-real-madrid-22h15-ngay-6-12-vuot-ai-xu-basque"
-}
-],
-"new": true
-},
-{
 "term": "spurs vs arsenal",
 "traffic": "500+",
 "time": "2026-12-06T16:00:00+00:00",
@@ -1736,6 +1710,13 @@
 "new": true
 },
 {
+"term": "하투하",
+"traffic": "500+",
+"time": "2026-12-06T15:00:00+00:00",
+"news": [],
+"new": false
+},
+{
 "term": "정성호",
 "traffic": "100+",
 "time": "2026-12-06T15:00:00+00:00",
@@ -1743,11 +1724,22 @@
 "new": true
 },
 {
-"term": "하투하",
-"traffic": "500+",
-"time": "2026-12-06T15:00:00+00:00",
-"news": [],
-"new": false
+"term": "newcastle vs sunderland",
+"traffic": "200+",
+"time": "2026-12-06T14:30:00+00:00",
+"news": [
+{
+"title": "Newcastle United 0-1 Sunderland: Black Cats win at St James' Park",
+"source": "BBC",
+"link": "https://www.bbc.com/sport/football/live/c6pqr4nnlzwwt"
+},
+{
+"title": "Newcastle 0-1 Sunderland: Black Cats relish derby joy after Amar Dedic sees red – as it happened",
+"source": "The Guardian",
+"link": "https://www.theguardian.com/football/live/2026/dec/06/newcastle-v-sunderland-premier-league-live"
+}
+],
+"new": true
 }
 ],
 "trendSeen": [
