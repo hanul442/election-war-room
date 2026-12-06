@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T13:35:25.302287+00:00",
+"updated": "2026-12-06T13:37:43.071540+00:00",
 "errors": [],
 "events": [
 {
@@ -2546,7 +2546,7 @@
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.6,
+"base": 0.7,
 "spike": false
 },
 "화재": {
@@ -2565,13 +2565,13 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
-"base": 1.1,
-"spike": true
+"n30": 4,
+"base": 0.9,
+"spike": false
 },
 "붕괴": {
 "n30": 3,
-"base": 1.6,
+"base": 1.7,
 "spike": false
 },
 "대피": {
@@ -2590,13 +2590,13 @@
 "spike": false
 },
 "지하철": {
-"n30": 2,
+"n30": 1,
 "base": 1.9,
 "spike": false
 },
 "사고": {
 "n30": 3,
-"base": 2.3,
+"base": 2.4,
 "spike": false
 },
 "실종": {
@@ -2615,7 +2615,7 @@
 "spike": false
 },
 "먹통": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -2626,6 +2626,16 @@
 }
 },
 "posts": [
+{
+"text": "6. 인증 절차를 거치는 구간에서만 갑작스러운 먹통 현상 발생... 을 빠트렸네.",
+"handle": "oxbw27b18xt0ilz.bsky.social",
+"name": "마스터 : 프로혹평러",
+"time": "2026-12-06T13:36:44.243Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/oxbw27b18xt0ilz.bsky.social/post/3n3ywtjicdc2a",
+"term": "먹통"
+},
 {
 "text": "이건 아무래도 내가 용기를 내야 해결이 되는 거겠지~~~ 약은 별 사소한 것에도 두려움 혹은 막막함을 느낌→불안감으로 이어지는 걸 막아주는 보조바퀴 같은 거겠지...그래....결국엔 사고회로의 문제가~~",
 "handle": "alcermis.bsky.social",
@@ -2788,16 +2798,6 @@
 "url": "https://www.youtube.com/watch?v=B1Y3Y5_KPIU"
 },
 {
-"text": "지하철뒤에서보지만져주고싶다",
-"handle": "kyoshon7777.bsky.social",
-"name": "kyoshon7777.bsky.social",
-"time": "2026-12-06T13:07:01.142Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/kyoshon7777.bsky.social/post/3n3yv6i4xj52v",
-"term": "지하철"
-},
-{
 "platform": "YouTube",
 "text": "🍗바삭함 폭발! KFC 핫크리스피통다리 갓양념통다리 코울슬로와 칙필에이소스 조합 미쳤다 😋",
 "handle": "UCmd63ox9-xMTbMFHZQeDAhg",
@@ -2879,31 +2879,23 @@
 "url": "https://www.youtube.com/watch?v=ZE-3eyKogmA"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 5,
-"base": 1.1,
-"spike": true,
-"since": "2026-12-06T13:35:25.302287+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.68,
+"지진": 0.71,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.95,
-"붕괴": 1.73,
+"폭발": 0.85,
+"붕괴": 1.86,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.06,
-"지하철": 1.92,
-"사고": 2.41,
+"속보": 0.05,
+"지하철": 1.83,
+"사고": 2.47,
 "실종": 0.05,
-"단수": 0.29,
+"단수": 0.26,
 "통신 장애": 0.05,
-"먹통": 0.05,
+"먹통": 0.15,
 "산불": 0.05
 },
 "errors": [],
