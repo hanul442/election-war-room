@@ -1,7 +1,54 @@
 {
-"updated": "2026-12-06T01:02:51.718197+00:00",
+"updated": "2026-12-06T01:05:07.847597+00:00",
 "errors": [],
 "events": [
+{
+"id": "viewAKR202612060141000650007",
+"first": "2026-12-06T00:07:47+00:00",
+"last": "2026-12-06T01:01:07+00:00",
+"updated": "2026-12-06T01:05:07.847597+00:00",
+"headline": "인천 빌라 화재로 60대 부상…캠핑용 배터리 폭발 추정",
+"cat": "재난",
+"regions": [
+"인천"
+],
+"sources": [
+"뉴시스",
+"연합뉴스"
+],
+"updates": [
+{
+"title": "인천 빌라 화재로 60대 부상…캠핑용 배터리 폭발 추정",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261206014100065",
+"time": "2026-12-06T00:07:47+00:00",
+"stage": "1보"
+},
+{
+"title": "인천 주안 다세대주택서 배터리 폭발 추정 화재…1명 부상",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261206_0003897364",
+"time": "2026-12-06T01:01:07+00:00",
+"stage": "후속"
+}
+],
+"level": "BULLETIN",
+"latest": "인천 주안 다세대주택서 배터리 폭발 추정 화재…1명 부상",
+"tok": [
+"1명",
+"60대",
+"다세대주택서",
+"배터리",
+"부상",
+"빌라",
+"인천",
+"주안",
+"추정",
+"캠핑용",
+"폭발",
+"화재"
+]
+},
 {
 "id": "wNISX20261204_00038966730100",
 "first": "2026-12-06T01:00:00+00:00",
@@ -38,14 +85,30 @@
 "id": "wNISX20261206_00038973350059",
 "first": "2026-12-06T00:59:24+00:00",
 "last": "2026-12-06T00:59:24+00:00",
-"updated": "2026-12-06T01:02:51.718197+00:00",
+"updated": "2026-12-06T01:05:07.847597+00:00",
 "headline": "AI發 암호 붕괴 공포에…오픈AI·앤트로픽, 내년 상반기 PQC 전환 완료",
 "cat": "재난",
 "regions": [],
 "sources": [
-"뉴시스"
+"SBS",
+"뉴시스",
+"조선일보"
 ],
 "updates": [
+{
+"title": "오픈AI·앤트로픽 \"인터넷암호 약점발견…내년 상반기 체계 전환\"",
+"source": "SBS",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879507&plink=RSSLINK&cooper=RSSREADER",
+"time": "2026-12-06T00:03:10+00:00",
+"stage": "후속"
+},
+{
+"title": "오픈AI·앤트로픽 “인터넷 암호 약점 발견…내년 상반기까지 체계 전환”",
+"source": "조선일보",
+"link": "https://www.chosun.com/economy/tech_it/2026/12/06/HE3TEZLFMI3WGNDFMNQTINDDMY/",
+"time": "2026-12-06T00:15:56+00:00",
+"stage": "후속"
+},
 {
 "title": "AI發 암호 붕괴 공포에…오픈AI·앤트로픽, 내년 상반기 PQC 전환 완료",
 "source": "뉴시스",
@@ -54,20 +117,27 @@
 "stage": "1보"
 }
 ],
-"level": "ALERT",
+"level": "BULLETIN",
 "latest": "AI發 암호 붕괴 공포에…오픈AI·앤트로픽, 내년 상반기 PQC 전환 완료",
 "tok": [
 "AI發",
 "PQC",
 "공포",
 "내년",
+"발견",
 "붕괴",
 "상반기",
+"상반기까지",
 "암호",
 "앤트로픽",
+"약점",
+"약점발견",
 "오픈AI",
 "완료",
-"전환"
+"인터넷",
+"인터넷암호",
+"전환",
+"체계"
 ]
 },
 {
@@ -303,42 +373,6 @@
 "진압군",
 "총리",
 "헤즈볼라"
-]
-},
-{
-"id": "viewAKR202612060141000650007",
-"first": "2026-12-06T00:07:47+00:00",
-"last": "2026-12-06T00:07:47+00:00",
-"updated": "2026-12-06T00:14:51.773586+00:00",
-"headline": "인천 빌라 화재로 60대 부상…캠핑용 배터리 폭발 추정",
-"cat": "재난",
-"regions": [
-"인천"
-],
-"sources": [
-"연합뉴스"
-],
-"updates": [
-{
-"title": "인천 빌라 화재로 60대 부상…캠핑용 배터리 폭발 추정",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261206014100065",
-"time": "2026-12-06T00:07:47+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "인천 빌라 화재로 60대 부상…캠핑용 배터리 폭발 추정",
-"tok": [
-"60대",
-"배터리",
-"부상",
-"빌라",
-"인천",
-"추정",
-"캠핑용",
-"폭발",
-"화재"
 ]
 },
 {
@@ -1749,8 +1783,8 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 2,
-"base": 1.4,
+"n30": 1,
+"base": 1.5,
 "spike": false
 },
 "화재": {
@@ -1789,13 +1823,13 @@
 "spike": false
 },
 "속보": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "지하철": {
 "n30": 1,
-"base": 0.3,
+"base": 0.4,
 "spike": false
 },
 "사고": {
@@ -1835,7 +1869,7 @@
 "handle": "twomothersuns.bsky.social",
 "name": "찬 Chan",
 "time": "2026-12-06T00:55:20.644Z",
-"likes": 0,
+"likes": 1,
 "reposts": 0,
 "url": "https://bsky.app/profile/twomothersuns.bsky.social/post/3n3xmc4ux2k2g",
 "term": "지하철"
@@ -1878,16 +1912,6 @@
 "time": "2026-12-06T00:34:40Z",
 "term": "속보",
 "url": "https://www.youtube.com/watch?v=hDIwRPoKJ7s"
-},
-{
-"text": "【지진 정보】일본 시간 12월 6일 09:29경\n진원: Amakusa and Ashikita Region, Kumamoto Prefecture (M2.1, 깊이 약 10km)\n최대 진도: 1\n진도 1: 구마모토현\n이 지진으로 인한 쓰나미 걱정은 없습니다.\n(일본 기상청 발표)\n#일본 #지진 #방재",
-"handle": "ko.soramoyou.yk-planning.jp",
-"name": "Soramoyou 한국어",
-"time": "2026-12-06T00:34:34.255Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/ko.soramoyou.yk-planning.jp/post/3n3xl4yuiq72b",
-"term": "지진"
 },
 {
 "platform": "YouTube",
@@ -2045,17 +2069,17 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 1.48,
+"지진": 1.43,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
 "붕괴": 0.05,
-"대피": 0.57,
+"대피": 0.51,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.39,
-"사고": 1.63,
+"지하철": 0.45,
+"사고": 1.67,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2231,6 +2255,42 @@
 },
 "trends": [
 {
+"term": "별자리",
+"traffic": "200+",
+"time": "2026-12-06T00:00:00+00:00",
+"news": [
+{
+"title": "[오늘의 운세] 2026년 12월 06일 띠별 운세",
+"source": "YTN",
+"link": "https://www.ytn.co.kr/_ln/0121_202612060000000001"
+},
+{
+"title": "[오늘의 운세] 12월 6일 일요일 (음력 10월 28일 甲寅)",
+"source": "조선일보",
+"link": "https://www.chosun.com/national/national_general/2026/12/05/ZQLAYNG24FAYFDULEJBG5EQEFE/"
+}
+],
+"new": true
+},
+{
+"term": "봉평터널",
+"traffic": "100+",
+"time": "2026-12-06T00:00:00+00:00",
+"news": [
+{
+"title": "'겨울 호우'에 곳곳 빗길 교통사고 잇따라",
+"source": "YTN",
+"link": "https://www.ytn.co.kr/_cs/_ln_0103_202612052156164819_005.html"
+},
+{
+"title": "강원 횡성군 중앙고속도로 삼마치 터널 인근에서 차량 넘어져‥1명 부상",
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/news/2026/society/article/6871201_36918.html"
+}
+],
+"new": true
+},
+{
 "term": "축구",
 "traffic": "1000+",
 "time": "2026-12-05T23:50:00+00:00",
@@ -2241,9 +2301,9 @@
 "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731035"
 },
 {
-"title": "말투는 온화했지만 메시지는 날 서 있다...FIFA·AFC가 한국 축구에 그은 분명한 선, \"외부 개입은 NO, 축구협회도 규정 지켜라\"",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/sports/2026/12/06/202612051433770420O"
+"title": "‘독립성 원칙·국제대회 출전권’의 힘…FIFA가 대한축구협회 선거 개편에 목소리 낼 수 있는 이유",
+"source": "서울경제",
+"link": "https://www.sedaily.com/article/20122983"
 }
 ],
 "new": true
@@ -2322,7 +2382,7 @@
 },
 {
 "term": "fc barcelona vs rc celta de vigo standings",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-05T22:50:00+00:00",
 "news": [
 {
@@ -2331,9 +2391,9 @@
 "link": "https://www.bbc.com/sport/football/live/cwdr1z4162p2t"
 },
 {
-"title": "Barcelona 4-1 Celta Vigo (Dec 5, 2026) Game Analysis",
+"title": "Hansi Flick salutes 'amazing' Raphinha as he joins Barcelona's 100-goal club",
 "source": "ESPN",
-"link": "https://www.espn.com/soccer/report/_/gameId/401882783"
+"link": "https://www.espn.com/soccer/story/_/id/50696828/hansi-flick-raphinha-barcelona-celta-vigo"
 }
 ],
 "new": true
@@ -2370,37 +2430,6 @@
 "title": "정석원, 한 달만 맛보는 백지영 집밥에 감탄..\"감동이다, 고마워 여보\"",
 "source": "조선일보",
 "link": "https://www.chosun.com/entertainments/broadcast/2026/12/05/GVSGMNJYGBTDGMZRGEZDMNRVHA/"
-}
-],
-"new": true
-},
-{
-"term": "배구",
-"traffic": "2000+",
-"time": "2026-12-05T22:40:00+00:00",
-"news": [
-{
-"title": "진짜 상대 우습게 봤나 → 감독 격분! 선수들도 \"이러면 안 된다\" 느꼈는데..",
-"source": "조선일보",
-"link": "https://www.chosun.com/sports/volleyball/2026/12/06/GBRWCNZYGZSDSMTCHAYTQYJWMY/"
-},
-{
-"title": "비예나 합류 후 다시 시작된 ‘박철우 매직’",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/view.do?ncd=8731041"
-}
-],
-"new": true
-},
-{
-"term": "天气",
-"traffic": "1000+",
-"time": "2026-12-05T22:30:00+00:00",
-"news": [
-{
-"title": "As weather gets rocky at vineyards, winemakers turn to geologists",
-"source": "The Guardian",
-"link": "https://www.theguardian.com/environment/2026/dec/03/as-weather-gets-rocky-at-vineyards-winemakers-turn-to-geologists"
 }
 ],
 "new": true
