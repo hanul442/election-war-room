@@ -1,7 +1,77 @@
 {
-"updated": "2026-12-06T21:21:45.551165+00:00",
+"updated": "2026-12-06T21:24:00.552974+00:00",
 "errors": [],
 "events": [
+{
+"id": "ZoSU9COU9XZnJUU2xObzkoc52119",
+"first": "2026-12-06T21:19:47+00:00",
+"last": "2026-12-06T21:19:47+00:00",
+"updated": "2026-12-06T21:24:00.552974+00:00",
+"headline": "전도연, 韓 최초 오스카 여우주연상 ‘청신호’…‘가능한 사랑’으로 美 비평가상 2관왕",
+"cat": "기타",
+"regions": [],
+"sources": [
+"스포츠서울"
+],
+"updates": [
+{
+"title": "[속보] 전도연, 韓 최초 오스카 여우주연상 ‘청신호’…‘가능한 사랑’으로 美 비평가상 2관왕",
+"source": "스포츠서울",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qOWZOWThvdXJ5UkV5eFJUY1gxY0ZGc000Wm5JQ0x1U3BsVHZxeGd5bnU5OFBDRVZKWUhnbDZwLWEyRHRaTWJidjZoSU9COU9XZnJUU2xObzk?oc=5",
+"time": "2026-12-06T21:19:47+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "전도연, 韓 최초 오스카 여우주연상 ‘청신호’…‘가능한 사랑’으로 美 비평가상 2관왕",
+"tok": [
+"2관왕",
+"가능한",
+"비평가상",
+"사랑",
+"여우주연상",
+"오스카",
+"으로",
+"전도연",
+"청신호",
+"최초"
+]
+},
+{
+"id": "viewAKR202612070058000512118",
+"first": "2026-12-06T21:18:07+00:00",
+"last": "2026-12-06T21:18:07+00:00",
+"updated": "2026-12-06T21:24:00.552974+00:00",
+"headline": "부산·울산·경남 흐리고 비…강풍 동반한 10∼60㎜ 비",
+"cat": "재난",
+"regions": [
+"부산",
+"울산",
+"경남"
+],
+"sources": [
+"연합뉴스"
+],
+"updates": [
+{
+"title": "부산·울산·경남 흐리고 비…강풍 동반한 10∼60㎜ 비",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261207005800051",
+"time": "2026-12-06T21:18:07+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "부산·울산·경남 흐리고 비…강풍 동반한 10∼60㎜ 비",
+"tok": [
+"강풍",
+"경남",
+"동반한",
+"부산",
+"울산",
+"흐리고"
+]
+},
 {
 "id": "nkRSSLINKcooperRSSREADER2112",
 "first": "2026-12-06T21:12:24+00:00",
@@ -141,6 +211,37 @@
 "왼발",
 "이강인",
 "인생골"
+]
+},
+{
+"id": "wNISX20261207_00038977882103",
+"first": "2026-12-06T21:03:41+00:00",
+"last": "2026-12-06T21:03:41+00:00",
+"updated": "2026-12-06T21:24:00.552974+00:00",
+"headline": "美중부사령부 \"F-16 추락, 아군 오인 사격 때문인 듯\"",
+"cat": "기타",
+"regions": [],
+"sources": [
+"뉴시스"
+],
+"updates": [
+{
+"title": "[속보]美중부사령부 \"F-16 추락, 아군 오인 사격 때문인 듯\"",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261207_0003897788",
+"time": "2026-12-06T21:03:41+00:00",
+"stage": "얼럿"
+}
+],
+"level": "BULLETIN",
+"latest": "美중부사령부 \"F-16 추락, 아군 오인 사격 때문인 듯\"",
+"tok": [
+"美중부사령부",
+"때문인",
+"사격",
+"아군",
+"오인",
+"추락"
 ]
 },
 {
@@ -1522,9 +1623,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 2,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 0,
@@ -1533,7 +1634,7 @@
 },
 "대피": {
 "n30": 1,
-"base": 0.3,
+"base": 0.4,
 "spike": false
 },
 "미사일": {
@@ -1548,7 +1649,7 @@
 },
 "지하철": {
 "n30": 1,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "사고": {
@@ -1820,27 +1921,19 @@
 "url": "https://www.youtube.com/watch?v=4bMMTMcX5CI"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-06T21:21:45.551165+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.1,
+"정전": 0.09,
 "폭발": 0.05,
 "붕괴": 0.05,
-"대피": 0.39,
+"대피": 0.45,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.56,
-"사고": 0.3,
+"지하철": 0.6,
+"사고": 0.27,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2070,19 +2163,55 @@
 },
 "trends": [
 {
+"term": "전투기",
+"traffic": "200+",
+"time": "2026-12-06T20:20:00+00:00",
+"news": [
+{
+"title": "“미군 오인사격” “이란이 격추”…호르무즈 F-16 추락 진실은?",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612052124001"
+},
+{
+"title": "\"\"미 F16기 조종사, 아군기의 오인 사격 받은 뒤 자동탈출 \"-- CENTCOM",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261207_0003897788"
+}
+],
+"new": true
+},
+{
+"term": "겨울",
+"traffic": "200+",
+"time": "2026-12-06T20:20:00+00:00",
+"news": [
+{
+"title": "12월 물폭탄에 '잠기고, 고립되고'‥눈 녹은 스키장은 휴장",
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6871330_37004.html"
+},
+{
+"title": "“결국 동남아 안 간다?”…겨울에도 한국 여행객들 ‘주춤’한 이유 [잇슈#태그]",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731354"
+}
+],
+"new": true
+},
+{
 "term": "댈러스 대 세인트루이스 시티 sc",
 "traffic": "1000+",
 "time": "2026-12-06T19:50:00+00:00",
 "news": [
 {
-"title": "Match Preview | St. Louis CITY SC Travels to Face FC Dallas in Western Conference Semifinal on Sunday at Toyota Stadium",
-"source": "St. Louis CITY SC",
-"link": "https://www.stlcitysc.com/news/match-preview-st-louis-city-sc-travels-to-face-fc-dallas-in-western-conference-semifinal-on-sunday-at-toyota-stadium"
+"title": "St. Louis City SC at FC Dallas - MLS Game Summary - Dec 06, 2026",
+"source": "USA Today",
+"link": "https://www.usatoday.com/sports/mls/event/2026/3039064/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=MLS&tile=1"
 },
 {
-"title": "MLS Cup Playoffs: FC Dallas vs St. Louis CITY SC: Lineup notes 📝",
-"source": "Big D Soccer",
-"link": "https://www.bigdsoccer.com/mls-cup-playoffs-fc-dallas-vs-st-louis-city-sc-lineup-notes/"
+"title": "UCLA Bruins at Indiana Hoosiers - NCAAF Game Summary - Dec 05, 2026",
+"source": "USA Today",
+"link": "https://sportsdata.usatoday.com/football/ncaaf/summary/3038071"
 }
 ],
 "new": true
@@ -2093,14 +2222,14 @@
 "time": "2026-12-06T19:10:00+00:00",
 "news": [
 {
-"title": "이강인, 5분 만에 도움+환상 오버헤드킥 취소 \"펄펄 나는 중\"... 아틀레티코, 베티스에 2-1 리드 (전반 종료)",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/sports/2026/12/07/2026120704482828565"
+"title": "'아쉽다!' 이강인의 미친 '오버헤드킥', 골망 갈랐지만 오프사이드...리그 2호 도움으로 ATM 2-1 리드 전반 종료",
+"source": "Chosunbiz",
+"link": "https://biz.chosun.com/sports/football/2026/12/07/MIZDMODDGNTDENBXGA4GCYJZHA/"
 },
 {
 "title": "이강인, 이번엔 5분 만에 어시스트 폭발! 코너킥 처리→푸빌 선제골...베티스전 1-0 리드",
-"source": "조선일보",
-"link": "https://www.chosun.com/sports/world-football/2026/12/07/GEZTANJYGBRDMY3FG5TGKMZSGQ/"
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/sports/2026/12/07/202612070447777026O"
 }
 ],
 "new": true
@@ -2137,6 +2266,24 @@
 "title": "딱 5분 뛰고 사고는 제대로 쳤다… 상대 뺨 때리고 퇴장당한 유벤투스 콜로 무아니, 스팔레티 감독 대노",
 "source": "베스트일레븐",
 "link": "https://www.besteleven.com/news/articleView.html?idxno=314526"
+}
+],
+"new": true
+},
+{
+"term": "arsenal",
+"traffic": "200+",
+"time": "2026-12-06T17:10:00+00:00",
+"news": [
+{
+"title": "Tottenham Hotspur 1-1 Arsenal: Gabriel levels a stunning Mohammed Kudus opener",
+"source": "BBC",
+"link": "https://www.bbc.com/sport/football/live/c820qgwwkp40t"
+},
+{
+"title": "Tottenham Draws 1-1 With Arsenal in North London Derby",
+"source": "조선일보",
+"link": "https://www.chosun.com/english/sports-en/2026/12/07/GUKRKSDE2BCSZI6UPCJY6GWNXI/"
 }
 ],
 "new": true
@@ -2183,68 +2330,14 @@
 "time": "2026-12-06T16:00:00+00:00",
 "news": [
 {
-"title": "Tottenham Hotspur 1-1 Arsenal: Gabriel levels a stunning Mohammed Kudus opener",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/c820qgwwkp40t"
+"title": "Spurs vs Arsenal | Every word of Roberto De Zerbi’s pre-match press conference",
+"source": "Tottenham Hotspur",
+"link": "https://www.tottenhamhotspur.com/news/1270044/spurs-vs-arsenal-every-word-of-roberto-de-zerbis-pre-match-press-conference"
 },
 {
-"title": "Tottenham Draws 1-1 With Arsenal in North London Derby",
-"source": "조선일보",
-"link": "https://www.chosun.com/english/sports-en/2026/12/07/GUKRKSDE2BCSZI6UPCJY6GWNXI/"
-}
-],
-"new": true
-},
-{
-"term": "атлетик – реал мадрид",
-"traffic": "100+",
-"time": "2026-12-06T16:00:00+00:00",
-"news": [
-{
-"title": "«Атлетик» — «Реал»: где смотреть прямую трансляцию матча 15‑го тура Ла Лиги 6 декабря",
-"source": "Матч ТВ",
-"link": "https://matchtv.ru/football/matchtvnews_NI2393831_Atletik__Real_gde_smotret_pramuju_translaciju_matcha_15go_tura_La_Ligi_6_dekabra"
-},
-{
-"title": "«Реал» постоянно страдает из-за одного футболиста: Тчуамени снова подставил команду в важном матче",
-"source": "Sport24.ru",
-"link": "https://sport24.ru/football/article-903152-real-postoyanno-stradayet-iz-za-odnogo-futbolista-tchuameni-snova-podstavil-komandu-v-vazhnom-matche"
-}
-],
-"new": true
-},
-{
-"term": "토트넘 대 아스널",
-"traffic": "20000+",
-"time": "2026-12-06T15:30:00+00:00",
-"news": [
-{
-"title": "'북런던 더비 악몽 대체 언제 끝나나' 토트넘, 선두 아스날 잡기 직전 와르르...쿠두스 원더골→가브리엘 동점골→골대 두 번, 1-1 무승부",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/sports/2026/12/07/202612070449771052O"
-},
-{
-"title": "토트넘 홋스퍼-아스널, 7일 런던서 맞대결…매디슨과 하베르츠의 득점 대결 : EPL",
-"source": "재경일보",
-"link": "https://news.jkn.co.kr/post/1147651"
-}
-],
-"new": true
-},
-{
-"term": "아무르 표범",
-"traffic": "200+",
-"time": "2026-12-06T15:10:00+00:00",
-"news": [
-{
-"title": "청주동물원에 멸종위기 아무르표범 온다…번식도 추진",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261204132500064"
-},
-{
-"title": "청주동물원, 멸종위기종 ‘아무르표범’ 품는다…‘종 보전’ 차원 번식 추진",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202612061146011"
+"title": "Marcos Senesi vs Micky van de Ven, Who should Tottenham start vs Arsenal?",
+"source": "Spurs Web",
+"link": "https://www.spurs-web.com/tottenham-hotspur-fan-articles/marcos-senesi-vs-micky-van-de-ven-who-should-roberto-de-zerbi-start-against-arsenal-tottenham/"
 }
 ],
 "new": true
