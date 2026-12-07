@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T00:34:32.408635+00:00",
+"updated": "2026-12-07T00:36:45.315789+00:00",
 "errors": [],
 "events": [
 {
@@ -405,7 +405,7 @@
 "id": "GSzFjXy1MakRvRVdiWjdBoc51922",
 "first": "2026-12-06T19:22:40+00:00",
 "last": "2026-12-07T00:28:03+00:00",
-"updated": "2026-12-07T00:34:32.408635+00:00",
+"updated": "2026-12-07T00:36:45.315789+00:00",
 "headline": "이스라엘 아이젠코트, 새 정부 구성 성공…네타냐후 실각 임박",
 "cat": "정치",
 "regions": [],
@@ -421,7 +421,8 @@
 "연합뉴스",
 "조선일보",
 "한겨레",
-"한국AI부동산신문"
+"한국AI부동산신문",
+"한국IT산업뉴스"
 ],
 "updates": [
 {
@@ -542,6 +543,13 @@
 "link": "https://www.chosun.com/international/international_general/2026/12/07/MQ4GENDFHEZDMNJRGA3WKZDBGQ/",
 "time": "2026-12-06T22:08:22+00:00",
 "stage": "후속"
+},
+{
+"title": "[속보] 네타냐후 시대 '종착역' 앞에…아이젠코트, 시한 3시간 전 \"정부 구성\" 통보",
+"source": "한국IT산업뉴스",
+"link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE90LXlrUGN3Z19QXzBQLXFiRnZFaGxZUl8wU09PaTM3SGlXQlpET2pMWWsxemVzTE9GR1Zpd0poLTd5OVNqWU8yMThCb1Q?oc=5",
+"time": "2026-12-07T00:27:54+00:00",
+"stage": "속보"
 },
 {
 "title": "[속보] 네타냐후 시대 '종착역' 앞에…아이젠코트, 시한 3시간 전 \"정부 구성\" 통보",
@@ -1180,8 +1188,8 @@
 {
 "id": "y1qaWdUbG9qWk5ieGE4Uwoc52331",
 "first": "2026-12-06T23:31:17+00:00",
-"last": "2026-12-06T23:59:32+00:00",
-"updated": "2026-12-07T00:29:59.036000+00:00",
+"last": "2026-12-07T00:01:00+00:00",
+"updated": "2026-12-07T00:36:45.315789+00:00",
 "headline": "국가 AI거점 광주데이터센터 뚫렸다…NHN클라우드 \"개인정보 유출 미확인\"",
 "cat": "기타",
 "regions": [
@@ -1191,6 +1199,7 @@
 "KBC광주방송",
 "MBC 뉴스",
 "강원도민일보",
+"경향신문",
 "뉴시스",
 "연합뉴스"
 ],
@@ -1229,10 +1238,17 @@
 "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00WEd5eHNpSUVZc0tjSjN6c0tWUFEyUDgxLWxUZ3R3Z2VLQlFJNGJIZ0U3aWNuSkpENGpJUHBqOVIzOGY4TmpUZHJJSWg5bTV2c1NCdDJqZ24yMFA0TVVjZVRBNVg3aFU?oc=5",
 "time": "2026-12-06T23:59:32+00:00",
 "stage": "속보"
+},
+{
+"title": "NHN클라우드 광주 데이터센터 해킹…“개인정보 유출은 미확인”",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612070901001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+"time": "2026-12-07T00:01:00+00:00",
+"stage": "후속"
 }
 ],
 "level": "URGENT",
-"latest": "NHN클라우드 광주 데이터센터 해킹공격 받아…“개인정보 유출 확인 안돼”",
+"latest": "NHN클라우드 광주 데이터센터 해킹…“개인정보 유출은 미확인”",
 "tok": [
 "AI거점",
 "NHN클라우드",
@@ -3438,7 +3454,7 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -3478,18 +3494,18 @@
 "spike": false
 },
 "속보": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "지하철": {
 "n30": 0,
-"base": 1.1,
+"base": 1.0,
 "spike": false
 },
 "사고": {
 "n30": 3,
-"base": 2.0,
+"base": 2.1,
 "spike": false
 },
 "실종": {
@@ -3723,9 +3739,9 @@
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.96,
-"사고": 2.12,
-"실종": 0.09,
+"지하철": 0.86,
+"사고": 2.21,
+"실종": 0.08,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -3951,7 +3967,7 @@
 "link": "https://www.hankyung.com/article/2026120624151"
 }
 ],
-"new": true
+"new": false
 },
 {
 "term": "반려견",
