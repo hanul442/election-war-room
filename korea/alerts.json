@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T22:52:43.391394+00:00",
+"updated": "2026-12-07T22:54:57.432186+00:00",
 "errors": [],
 "events": [
 {
@@ -263,7 +263,7 @@
 "id": "0lKTE9MUXRnblluOGd4QQoc52200",
 "first": "2026-12-07T22:00:34+00:00",
 "last": "2026-12-07T22:45:34+00:00",
-"updated": "2026-12-07T22:48:12.555717+00:00",
+"updated": "2026-12-07T22:54:57.432186+00:00",
 "headline": "수도권제1순환고속도로 승용차 관련 사고 처리중",
 "cat": "교통",
 "regions": [
@@ -305,6 +305,13 @@
 "title": "[속보] 중부고속도로 승용차 사고 처리중",
 "source": "스페셜타임스",
 "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YZ3Q5RzJOMFY5QVl1ZmtYbnpoQmw0dFBveUU3cDFZY1pTRnQ0eXB3OUJMcHdBX0pwUzFPSmVYcl9jdkRLd0F1dVU2U2RGVHJ6dWE5Rm42RDU1WjZyRHNkb2UxaDdwaE1QSU8tU0NMMEd5UQ?oc=5",
+"time": "2026-12-07T22:45:34+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보] 중부고속도로 승용차 사고 처리중",
+"source": "스페셜타임스",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WZnVFYUduZDZaTHB5dFh2bV9tN3owUU9adERVTVFHNlRhVm8tZVFpR2wwOHpkaUF2X3A3YjBGM1ByWFc4aUtPN3hnbmNYQV8wZEk1UFU1N3dLQUQ4eWdmdXBianlpdm9kUV9IUW1Mel9Xa1E?oc=5",
 "time": "2026-12-07T22:45:34+00:00",
 "stage": "속보"
 }
@@ -2985,13 +2992,13 @@
 "spike": false
 },
 "폭발": {
-"n30": 3,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
 "붕괴": {
 "n30": 2,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "대피": {
@@ -3010,8 +3017,8 @@
 "spike": true
 },
 "지하철": {
-"n30": 7,
-"base": 1.0,
+"n30": 6,
+"base": 1.1,
 "spike": true
 },
 "사고": {
@@ -3255,14 +3262,14 @@
 "n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-07T22:52:43.391394+00:00"
+"since": "2026-12-07T22:54:57.432186+00:00"
 },
 {
 "term": "지하철",
-"n30": 7,
-"base": 1.0,
+"n30": 6,
+"base": 1.1,
 "spike": true,
-"since": "2026-12-07T22:52:43.391394+00:00"
+"since": "2026-12-07T22:54:57.432186+00:00"
 }
 ],
 "baseline": {
@@ -3271,12 +3278,12 @@
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.56,
+"붕괴": 0.6,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 1.12,
-"사고": 0.15,
+"지하철": 1.21,
+"사고": 0.24,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3452,6 +3459,60 @@
 },
 "trends": [
 {
+"term": "날씨",
+"traffic": "100000+",
+"time": "2026-12-07T21:50:00+00:00",
+"news": [
+{
+"title": "[오늘 날씨] \"우산 챙기세요\"…전국 곳곳 비, 낮 최고 17도",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/society/2026/12/08/2026120717315387684"
+},
+{
+"title": "전국 겨울비 계속…강원 산지 30㎝ 이상 폭설",
+"source": "연합뉴스TV",
+"link": "https://www.yonhapnewstv.co.kr/news/MYH20261208051505Vny"
+}
+],
+"new": true
+},
+{
+"term": "สภาพอากาศ",
+"traffic": "1000+",
+"time": "2026-12-07T21:50:00+00:00",
+"news": [
+{
+"title": "กรมอุตุฯ ชี้ 8 ธ.ค. เป็นต้นไป อิทธิพลจากแนวปะทะอากาศและลมมรสุม ส่งผลให้ภาคเหนือ-ฝั่งตะวันออกอากาศเย็นลง",
+"source": "Rti 中央廣播電臺",
+"link": "https://www.rti.org.tw/th/news?uid=3&pid=1055903"
+},
+{
+"title": "สภาพอากาศวันที่ 9-13 ธ.ค.ไทยตอนบนฝนฟ้าคะนอง ลมกระโชกแรง อากาศแปรปรวน",
+"source": "thansettakij",
+"link": "https://www.thansettakij.com/general-news/675413"
+}
+],
+"new": true
+},
+{
+"term": "어선",
+"traffic": "100+",
+"time": "2026-12-07T21:50:00+00:00",
+"news": [
+{
+"title": "한국노총 '어선사고 예방 및 생명과 안전 위협하는 제도적 허점 방치' 경고 발표",
+"source": "전국구직노조신문",
+"link": "https://www.kjln.co.kr/news/articleView.html?idxno=13532"
+},
+{
+"title": "올해 '장보고 대상' 한성기업…\"K-수산물 해외판로 개척\"",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261207025700051"
+}
+],
+"new": true
+},
+{
 "term": "weather",
 "traffic": "2000+",
 "time": "2026-12-07T21:40:00+00:00",
@@ -3471,7 +3532,7 @@
 },
 {
 "term": "погода",
-"traffic": "500+",
+"traffic": "1000+",
 "time": "2026-12-07T21:40:00+00:00",
 "news": [
 {
@@ -3483,6 +3544,24 @@
 "title": "Утро в Хабаровске",
 "source": "AmurMedia",
 "link": "https://amurmedia.ru/news/2705813/"
+}
+],
+"new": true
+},
+{
+"term": "김주형",
+"traffic": "100+",
+"time": "2026-12-07T21:40:00+00:00",
+"news": [
+{
+"title": "첫 출전하는 유해란, '김주형과 2인1조'로 화끈한 활약 기대 [그랜트 손턴]",
+"source": "골프한국",
+"link": "https://golfhankook.hankooki.com/news/articleView.html?idxno=20022846"
+},
+{
+"title": "최혜진 \"더 단단해진 한 해…내년엔 LPGA 첫 우승 도전\"",
+"source": "이데일리",
+"link": "https://www.edaily.co.kr/News/Read?newsId=01082406645676224&mediaCodeNo=257"
 }
 ],
 "new": true
@@ -3558,78 +3637,6 @@
 }
 ],
 "new": false
-},
-{
-"term": "신인감독 김연경 2",
-"traffic": "200+",
-"time": "2026-12-07T21:00:00+00:00",
-"news": [
-{
-"title": "‘신인감독 김연경2’ 원더독스, 현대건설과 정면충돌…5연승 도전 최대 고비",
-"source": "제민일보",
-"link": "https://www.jemin.com/news/articleView.html?idxno=850287"
-},
-{
-"title": "'필승 원더독스' vs '현대건설 힐스테이트' 직관 빅매치",
-"source": "국제뉴스",
-"link": "https://www.gukjenews.com/news/articleView.html?idxno=3773712"
-}
-],
-"new": true
-},
-{
-"term": "조국",
-"traffic": "100+",
-"time": "2026-12-07T21:00:00+00:00",
-"news": [
-{
-"title": "연일 ‘합당론’ 띄우는 정청래…속 복잡한 민주당",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202612072052005"
-},
-{
-"title": "조국혁신당 \"또 협의 없이 합당 언급...갈등 소재로 소비\"",
-"source": "YTN",
-"link": "https://www.ytn.co.kr/_ln/0101_202612071143521181"
-}
-],
-"new": true
-},
-{
-"term": "seoul weather",
-"traffic": "100+",
-"time": "2026-12-07T21:00:00+00:00",
-"news": [
-{
-"title": "Bare Dirt Exposed Everywhere... \"Too Dangerous,\" Ski Resorts in Capital Area Delay Openings",
-"source": "SBS 뉴스",
-"link": "https://news.sbs.co.kr/english/article.do?news_id=N1008881752"
-},
-{
-"title": "Frequent Rain and Rising Sea Temperatures Hit Farm and Fishery Sectors",
-"source": "조선일보",
-"link": "https://www.chosun.com/english/market-money-en/2026/12/06/Q5OBJRWXXFHWBL4SSDEVYLVYAI/"
-}
-],
-"new": true
-},
-{
-"term": "주차",
-"traffic": "500+",
-"time": "2026-12-07T20:50:00+00:00",
-"news": [
-{
-"title": "365일 주차선 무시하더니…‘주차 빌런’ 참교육 화제",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Society/article/all/20261207/135158694/1"
-},
-{
-"title": "주차 금지 땐 “이동하세요”… 관광지선 스쿠터 6km로 감속",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Society/article/all/20261207/135151904/2"
-}
-],
-"new": true
 }
 ],
 "trendSeen": [
