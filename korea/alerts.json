@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T08:06:30.209376+00:00",
+"updated": "2026-12-07T08:08:42.992191+00:00",
 "errors": [],
 "events": [
 {
@@ -878,7 +878,7 @@
 "id": "wNISX20261207_00038984770418",
 "first": "2026-12-07T04:18:05+00:00",
 "last": "2026-12-07T07:54:56+00:00",
-"updated": "2026-12-07T07:59:43.126584+00:00",
+"updated": "2026-12-07T08:08:42.992191+00:00",
 "headline": "서울중앙지법 단독판사회의 시작…'조희대 탄핵 반대' 논의",
 "cat": "정치",
 "regions": [
@@ -1389,6 +1389,13 @@
 "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXODdhd0J3OHkxVGZMMi1JZEpmSmJQekltUDFtZ2pJM0dhZ0p4QXAzazhkV3JZa0RpR3JqRWJNRDFsWkVZTVNGZWw0UVJvZERBTjBvNDBTYW1KeFlkUnc?oc=5",
 "time": "2026-12-07T07:41:00+00:00",
 "stage": "후속"
+},
+{
+"title": "[속보] 중앙지법 부장판사회의 개의...'조희대 탄핵' 논의",
+"source": "YTN",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aRnB6WVNKWk1rRmZfcDNXS1g4QVFOV2lQNWI4UTZKTzA1ZlFOOUpVVzRFZWdkU0pMSGRuSHpDM2FMdlBFRklsQmo0N2ZpYUdhV2ZKM0JUOXR4M1E3TFVxd0NnT2dpUDlKSUYwQ2Rkcw?oc=5",
+"time": "2026-12-07T07:41:00+00:00",
+"stage": "속보"
 },
 {
 "title": "서울중앙지법 부장판사회의도 시작…'曺탄핵 반대' 릴레이 논의",
@@ -4220,9 +4227,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 4,
-"base": 1.0,
-"spike": false
+"n30": 5,
+"base": 0.9,
+"spike": true
 },
 "붕괴": {
 "n30": 1,
@@ -4241,7 +4248,7 @@
 },
 "속보": {
 "n30": 4,
-"base": 1.1,
+"base": 1.0,
 "spike": false
 },
 "지하철": {
@@ -4250,8 +4257,8 @@
 "spike": false
 },
 "사고": {
-"n30": 5,
-"base": 3.1,
+"n30": 4,
+"base": 3.2,
 "spike": false
 },
 "실종": {
@@ -4281,6 +4288,16 @@
 }
 },
 "posts": [
+{
+"text": "3번짤 방화범은 아티피서- 아틸러리스트(대충 폭탄광)인데 폭발은 예술이라 생각하는 혼돈중립이었고 정말 재밌었다..",
+"handle": "kunyak-shiver.bsky.social",
+"name": "[더4B]꾸냐",
+"time": "2026-12-07T08:08:09.842Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/kunyak-shiver.bsky.social/post/3n42uwydxn22o",
+"term": "폭발"
+},
 {
 "text": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ 하 에쓰가 그레이터미널 화재사건때 약 좀 구하겠다고 마을까지 힘겹게 가서 훔쳐왔던걸 생각하면 ㄹㅇ 산적들과의 정글생활 민간요법만 잔뜩 썼을것 같고ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
 "handle": "una-em.bsky.social",
@@ -4513,19 +4530,27 @@
 "url": "https://www.youtube.com/watch?v=CpA6jsINWsE"
 }
 ],
-"spikes": [],
+"spikes": [
+{
+"term": "폭발",
+"n30": 5,
+"base": 0.9,
+"spike": true,
+"since": "2026-12-07T08:08:42.992191+00:00"
+}
+],
 "baseline": {
 "지진": 0.05,
-"화재": 0.15,
+"화재": 0.24,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.86,
-"붕괴": 0.49,
-"대피": 0.2,
+"폭발": 0.87,
+"붕괴": 0.44,
+"대피": 0.18,
 "미사일": 0.05,
-"속보": 0.99,
-"지하철": 1.41,
-"사고": 3.25,
+"속보": 0.89,
+"지하철": 1.37,
+"사고": 3.33,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4751,14 +4776,14 @@
 "time": "2026-12-07T06:40:00+00:00",
 "news": [
 {
-"title": "올해 소설이 대세…베스트셀러 10위권 중 최초 8권",
-"source": "한겨레",
-"link": "https://www.hani.co.kr/arti/culture/book/1290820.html"
-},
-{
 "title": "'프로젝트 헤일메리', 올해 교보 베스트셀러 '1위'",
 "source": "뉴시스",
 "link": "https://www.newsis.com/view/NISX20261207_0003898250"
+},
+{
+"title": "올해 서점가는 ‘소설 천하’…베스트셀러 10위권 내 8종이 소설",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612071122001"
 }
 ],
 "new": true
