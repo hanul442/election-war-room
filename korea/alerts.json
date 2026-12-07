@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T04:53:29.464091+00:00",
+"updated": "2026-12-07T04:55:44.883555+00:00",
 "errors": [],
 "events": [
 {
@@ -3540,7 +3540,7 @@
 },
 "폭발": {
 "n30": 1,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "붕괴": {
@@ -3559,18 +3559,18 @@
 "spike": false
 },
 "속보": {
-"n30": 9,
+"n30": 7,
 "base": 0.6,
 "spike": true
 },
 "지하철": {
-"n30": 1,
-"base": 0.3,
+"n30": 0,
+"base": 0.2,
 "spike": false
 },
 "사고": {
 "n30": 1,
-"base": 1.4,
+"base": 1.3,
 "spike": false
 },
 "실종": {
@@ -3797,24 +3797,24 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 9,
+"n30": 7,
 "base": 0.6,
 "spike": true,
-"since": "2026-12-07T04:53:29.464091+00:00"
+"since": "2026-12-07T04:55:44.883555+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.22,
-"폭발": 0.68,
-"붕괴": 0.66,
+"정전": 0.2,
+"폭발": 0.61,
+"붕괴": 0.59,
 "대피": 0.05,
-"미사일": 1.42,
-"속보": 0.64,
-"지하철": 0.25,
-"사고": 1.32,
+"미사일": 1.48,
+"속보": 0.68,
+"지하철": 0.23,
+"사고": 1.29,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3986,21 +3986,39 @@
 "time": "2026-12-07T03:50:00+00:00",
 "news": [
 {
-"title": "‘평양 무인기 작전’ 윤석열 2심 징역 23년",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730422"
+"title": "‘평양 무인기’ 윤석열, 2심 징역 23년 불복…대법원에 상고",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Society/article/all/20261207/135154613/1"
 },
 {
-"title": "尹 ‘일반이적’ 항소심 감형 이유는⋯'죄수관계' 판단변화 영향",
-"source": "국민일보",
-"link": "https://www.kmib.co.kr/article/20261206500743"
+"title": "'이종섭 해외도피' 尹 2심 시작...'255억 풋옵션' 민희진·하이브 2라운드[이주의 재판일정]",
+"source": "파이낸셜뉴스",
+"link": "https://www.fnnews.com/news/202612061200366351"
+}
+],
+"new": true
+},
+{
+"term": "엔솔",
+"traffic": "2000+",
+"time": "2026-12-07T03:40:00+00:00",
+"news": [
+{
+"title": "[속보] LG엔솔 “사이버공격 받아 시스템 차단”···전세계 생산라인 올스톱",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612071018001"
+},
+{
+"title": "LG 계열사 해킹 정황…LG CNS \"클라우드PC 접속 중단\"",
+"source": "연합인포맥스",
+"link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448337"
 }
 ],
 "new": true
 },
 {
 "term": "박진영",
-"traffic": "1000+",
+"traffic": "2000+",
 "time": "2026-12-07T03:30:00+00:00",
 "news": [
 {
@@ -4138,24 +4156,6 @@
 "title": "경기남부경찰, '평택 외국인 집단 싸움' 도주자 16명 신원 특정",
 "source": "노컷뉴스",
 "link": "https://www.nocutnews.co.kr/news/6617953"
-}
-],
-"new": true
-},
-{
-"term": "별자리",
-"traffic": "200+",
-"time": "2026-12-07T03:00:00+00:00",
-"news": [
-{
-"title": "12월 둘째 주 별자리 운세｜마리끌레르(Marie Claire Korea) – 마리끌레르 코리아",
-"source": "MARIECLAIREKOREA",
-"link": "https://www.marieclairekorea.com/horoscope/horoscope-weekly/2026/12/horoscope2612_2/"
-},
-{
-"title": "12월 둘째 주 별자리 운세",
-"source": "W Korea",
-"link": "https://www.wkorea.com/2026/12/07/12%EC%9B%94-%EB%91%98%EC%A7%B8-%EC%A3%BC-%EB%B3%84%EC%9E%90%EB%A6%AC-%EC%9A%B4%EC%84%B8-8/"
 }
 ],
 "new": true
