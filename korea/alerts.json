@@ -1,7 +1,39 @@
 {
-"updated": "2026-12-07T08:13:14.521128+00:00",
+"updated": "2026-12-07T08:15:27.392626+00:00",
 "errors": [],
 "events": [
+{
+"id": "nkRSSLINKcooperRSSREADER0812",
+"first": "2026-12-07T08:12:42+00:00",
+"last": "2026-12-07T08:12:42+00:00",
+"updated": "2026-12-07T08:15:27.392626+00:00",
+"headline": "[날씨] 전국 비…내일 강원 폭설 주의",
+"cat": "재난",
+"regions": [
+"강원"
+],
+"sources": [
+"SBS"
+],
+"updates": [
+{
+"title": "[날씨] 전국 비…내일 강원 폭설 주의",
+"source": "SBS",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881320&plink=RSSLINK&cooper=RSSREADER",
+"time": "2026-12-07T08:12:42+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "[날씨] 전국 비…내일 강원 폭설 주의",
+"tok": [
+"강원",
+"날씨",
+"전국",
+"주의",
+"폭설"
+]
+},
 {
 "id": "wNISX20261207_00038981750104",
 "first": "2026-12-07T01:04:03+00:00",
@@ -4171,57 +4203,6 @@
 "입는다",
 "패딩"
 ]
-},
-{
-"id": "viewAKR202612071089000040553",
-"first": "2026-12-07T05:53:05+00:00",
-"last": "2026-12-07T05:59:30+00:00",
-"updated": "2026-12-07T06:07:35.120803+00:00",
-"headline": "서울중앙지법 단독판사들 \"외부 압력에도 헌법 책무 다할 것\"",
-"cat": "기타",
-"regions": [
-"서울"
-],
-"sources": [
-"스페셜타임스",
-"연합뉴스"
-],
-"updates": [
-{
-"title": "[속보] 서울중앙지법 단독판사들 \"외부 압력에도 헌법 책무 다할 것\"",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261207108900004",
-"time": "2026-12-07T05:53:05+00:00",
-"stage": "얼럿"
-},
-{
-"title": "[속보] 서울중앙지법 단독판사들 외부 압력 속 헌법 책무 강조",
-"source": "스페셜타임스",
-"link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBQeHU2YklXTmhwVWtoTm8xMHdLRmhCVkpsbUJGWW8tamtxWUVjVjFwb1V1VTdJSEJDZDR4TW94TGttMnhxWnVnNGZfc1RDc1pGM0Z0NENKM0Z1eGZIekt5cWlSTExpbTJzMlFkRWVzVndZdw?oc=5",
-"time": "2026-12-07T05:59:30+00:00",
-"stage": "속보"
-},
-{
-"title": "[속보] 서울중앙지법 단독판사들 외부 압력 속 헌법 책무 강조",
-"source": "스페셜타임스",
-"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCNThGaU5LQ3FOV1puVXlVb3pzTjRNb2lfVmJnTWl3cVQ5bENmV25uaDliTnh0c3lVM3R1dXlEekdDRDd5VWxIUGhpbXNpeU9JbGdXZkpqUXAtd1U0UkFqX2IwMTNQT2RnR1BSZFM4TFA0bEU?oc=5",
-"time": "2026-12-07T05:59:30+00:00",
-"stage": "속보"
-}
-],
-"level": "URGENT",
-"latest": "서울중앙지법 단독판사들 외부 압력 속 헌법 책무 강조",
-"tok": [
-"강조",
-"다할",
-"단독판사들",
-"서울중앙지법",
-"압력",
-"압력에",
-"외부",
-"책무",
-"헌법"
-]
 }
 ],
 "sns": {
@@ -4233,7 +4214,7 @@
 },
 "화재": {
 "n30": 2,
-"base": 0.3,
+"base": 0.4,
 "spike": false
 },
 "불났": {
@@ -4247,7 +4228,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 4,
+"n30": 3,
 "base": 0.9,
 "spike": false
 },
@@ -4258,17 +4239,17 @@
 },
 "대피": {
 "n30": 0,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "미사일": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "속보": {
 "n30": 3,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "지하철": {
@@ -4278,7 +4259,7 @@
 },
 "사고": {
 "n30": 4,
-"base": 3.4,
+"base": 3.5,
 "spike": false
 },
 "실종": {
@@ -4553,16 +4534,16 @@
 "spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.39,
+"화재": 0.45,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.89,
-"붕괴": 0.36,
-"대피": 0.14,
+"폭발": 0.9,
+"붕괴": 0.32,
+"대피": 0.13,
 "미사일": 0.05,
-"속보": 0.72,
-"지하철": 1.3,
-"사고": 3.46,
+"속보": 0.65,
+"지하철": 1.27,
+"사고": 3.51,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4757,9 +4738,9 @@
 "link": "https://www.khan.co.kr/article/202612071039001"
 },
 {
-"title": "\"광명시 철도교통 판 커진다\"…GTX-D 등 4개 노선 국가계획안 포함",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/policy/2026/12/07/2026120716240666688"
+"title": "신규 2곳·추가검토 2곳…광명시 철도 4개 노선, 제5차 국가철도망안 올라",
+"source": "경기일보",
+"link": "https://www.kyeonggi.com/article/20261207580428"
 }
 ],
 "new": true
@@ -4782,16 +4763,16 @@
 "link": "https://www.khan.co.kr/article/202612071448001"
 },
 {
-"title": "다카이치 각료들 좌충우돌…이번엔 방위상 아내, 급발진으로 아들·경비원 중경상",
-"source": "한겨레",
-"link": "https://www.hani.co.kr/arti/international/international_general/1290882.html"
+"title": "고이즈미 日방위상 아내, 마트 주차장서 아들·경비원 들이받아",
+"source": "경기일보",
+"link": "https://www.kyeonggi.com/article/20261207580438"
 }
 ],
 "new": true
 },
 {
 "term": "한다감",
-"traffic": "1000+",
+"traffic": "2000+",
 "time": "2026-12-07T07:00:00+00:00",
 "news": [
 {
@@ -4818,9 +4799,9 @@
 "link": "https://www.donga.com/news/Culture/article/all/20261207/135155921/2"
 },
 {
-"title": "“왜 다이아몬드 하나 없냐”…女 배우 자택 침입 강도가 한 투정",
-"source": "헤럴드경제",
-"link": "https://mbiz.heraldcorp.com/article/10961591"
+"title": "“배두나 집인 거 알고 왔다”…칼 든 강도 자택 침입해 母 협박 고백",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/hot-issues/12227850"
 }
 ],
 "new": true
@@ -4854,9 +4835,9 @@
 "link": "https://www.donga.com/news/Sports/article/all/20261207/135152003/2"
 },
 {
-"title": "홍준표, '삼성 잔류' 원태인에 \"건실한 청년…구자욱과 대비돼\"",
-"source": "이데일리",
-"link": "https://www.edaily.co.kr/News/Read?newsId=02296006645676224&mediaCodeNo=257"
+"title": "투수 역대 최고 계약‥\"나는 푸른 피의 에이스\"",
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/replay/2026/nwtoday/article/6871412_37012.html"
 }
 ],
 "new": true
@@ -4899,7 +4880,7 @@
 },
 {
 "term": "땅집고",
-"traffic": "5000+",
+"traffic": "10000+",
 "time": "2026-12-07T06:00:00+00:00",
 "news": [
 {
