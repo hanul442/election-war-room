@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T06:43:27.926153+00:00",
+"updated": "2026-12-07T06:45:43.249182+00:00",
 "errors": [],
 "events": [
 {
@@ -3865,9 +3865,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 4,
 "base": 1.4,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 1,
@@ -3885,7 +3885,7 @@
 "spike": false
 },
 "속보": {
-"n30": 11,
+"n30": 8,
 "base": 0.1,
 "spike": true
 },
@@ -4168,32 +4168,25 @@
 ],
 "spikes": [
 {
-"term": "폭발",
-"n30": 5,
-"base": 1.4,
-"spike": true,
-"since": "2026-12-07T06:43:27.926153+00:00"
-},
-{
 "term": "속보",
-"n30": 11,
+"n30": 8,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-07T06:43:27.926153+00:00"
+"since": "2026-12-07T06:45:43.249182+00:00"
 }
 ],
 "baseline": {
-"지진": 0.76,
+"지진": 0.68,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.44,
-"붕괴": 1.17,
+"폭발": 1.5,
+"붕괴": 1.15,
 "대피": 0.05,
-"미사일": 0.23,
+"미사일": 0.21,
 "속보": 0.05,
-"지하철": 0.12,
-"사고": 1.89,
+"지하철": 0.11,
+"사고": 1.9,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4396,24 +4389,6 @@
 },
 "trends": [
 {
-"term": "전상현",
-"traffic": "500+",
-"time": "2026-12-07T05:40:00+00:00",
-"news": [
-{
-"title": "프로야구 KIA, 불펜 핵심 전상현과 4년 56억원에 다년계약",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261207108700007"
-},
-{
-"title": "308억 구자욱, 195억 원태인 시대에 고작 56억이라니… KIA, 가장 필요한 투수를 엄청 싸게 붙잡았다",
-"source": "파이낸셜뉴스",
-"link": "https://www.fnnews.com/news/202612071507262082"
-}
-],
-"new": true
-},
-{
 "term": "오러클린",
 "traffic": "500+",
 "time": "2026-12-07T05:30:00+00:00",
@@ -4442,16 +4417,16 @@
 "link": "https://www.mk.co.kr/news/broadcasting-service/12226969"
 },
 {
-"title": "‘굿파트너2’ 지승현, 2번째 이혼 앞두고 “죄송합니다”…장나라 “안 돼, 돌아가” 일침",
-"source": "스포츠경향",
-"link": "https://sports.khan.co.kr/article/202612061636003"
+"title": "‘국민 불륜남’ 지승현, 또 고개 숙였다…“오늘부터 모든 활동 중단”",
+"source": "스포츠동아",
+"link": "https://sports.donga.com/ent/article/all/20261207/135154793/1"
 }
 ],
 "new": true
 },
 {
 "term": "디 에이치 반포 124",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-07T05:30:00+00:00",
 "news": [
 {
@@ -4532,9 +4507,9 @@
 "link": "https://www.mk.co.kr/news/hot-issues/12227374"
 },
 {
-"title": "리센느 원이, 무대 안무 실수 인정하며 결국 눈물…“아직 갈 길 멀어”",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Entertainment/article/all/20261207/135154205/1"
+"title": "리센느 원이, 무대 안무 실수 인정하며 결국 눈물…\"아직 갈 길 멀어\"",
+"source": "뉴스1",
+"link": "https://www.news1.kr/entertain/celebrity-topic/6378113"
 }
 ],
 "new": true
@@ -4569,8 +4544,26 @@
 },
 {
 "title": "셀트리온, 유방암 치료제 ‘허쥬마’ 피하주사 임상 결과 첫 공개",
+"source": "조선일보",
+"link": "https://www.chosun.com/economy/science/2026/12/07/TWNBTQTBKNAVREZCZKRPM5XLUE/"
+}
+],
+"new": true
+},
+{
+"term": "박용택",
+"traffic": "2000+",
+"time": "2026-12-07T04:40:00+00:00",
+"news": [
+{
+"title": "강압 섭외 논란 '불꽃야구' 그 경기, 안방에서 본다..13일 생중계 확정 [공식]",
 "source": "Chosunbiz",
-"link": "https://biz.chosun.com/science-chosun/science/2026/12/07/MJQTIMBVHE2WMMBQHFSTGMJVGM/"
+"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/07/GA4TQYZWGVSDQMLDMJTDANTCHE/"
+},
+{
+"title": "박용택·이대호, 결국 적으로 만났다…현역 선수까지 합류 (불꽃야구)",
+"source": "스포츠동아",
+"link": "https://sports.donga.com/ent/article/all/20261207/135155631/1"
 }
 ],
 "new": true
