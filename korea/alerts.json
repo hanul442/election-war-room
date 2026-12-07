@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T19:42:32.466584+00:00",
+"updated": "2026-12-07T19:44:47.650995+00:00",
 "errors": [],
 "events": [
 {
@@ -3517,7 +3517,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 7,
+"n30": 6,
 "base": 0.1,
 "spike": true
 },
@@ -3532,14 +3532,14 @@
 "spike": false
 },
 "미사일": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "속보": {
 "n30": 5,
-"base": 1.8,
-"spike": false
+"base": 1.6,
+"spike": true
 },
 "지하철": {
 "n30": 1,
@@ -3548,7 +3548,7 @@
 },
 "사고": {
 "n30": 0,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "실종": {
@@ -3771,10 +3771,17 @@
 "spikes": [
 {
 "term": "폭발",
-"n30": 7,
+"n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-07T19:42:32.466584+00:00"
+"since": "2026-12-07T19:44:47.650995+00:00"
+},
+{
+"term": "속보",
+"n30": 5,
+"base": 1.6,
+"spike": true,
+"since": "2026-12-07T19:44:47.650995+00:00"
 }
 ],
 "baseline": {
@@ -3782,13 +3789,13 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.06,
+"폭발": 0.05,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 1.59,
+"속보": 1.43,
 "지하철": 0.05,
-"사고": 0.59,
+"사고": 0.53,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4052,7 +4059,7 @@
 {
 "title": "황희찬 후반 교체출전…샬케, 3년 만의 레비어 더비 0-1 패",
 "source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/view.do?ncd=8731564"
+"link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731564"
 },
 {
 "title": "황희찬 4차례 슈팅에도…샬케, 3년 만의 레비어 더비서 고배",
@@ -4073,9 +4080,9 @@
 "link": "https://programs.sbs.co.kr/plus/solo2/clip/90887/22000640896"
 },
 {
-"title": "클라라 “오리 혀 맛있어” 10년 만에 한국서 먹방 공개",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Culture/article/all/20261207/135156020/1"
+"title": "'이혼' 조윤희, 의미심장 발언 \"감정적인 남자 쉽게 화내고 실수해\"",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261207_0003899414"
 }
 ],
 "new": true
@@ -4086,14 +4093,14 @@
 "time": "2026-12-07T13:50:00+00:00",
 "news": [
 {
-"title": "현대해상 승계 나선 정경선…개인 투자회사, 가족 차입에 발목",
-"source": "Naver Blog",
-"link": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224506273432&redirect=Dlog"
+"title": "내년부터 4대 금융지주 모두 비과세 배당",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/finance/2026/12/08/2026120719513690845"
 },
 {
-"title": "[현대해상 이석현號] 장기보험서 8248억 벌었지만…배당 재원은 마이너스",
-"source": "더트래커",
-"link": "https://thetracker.co.kr/View.aspx?No=4346631"
+"title": "4대 금융지주, 내년 비과세 배당 6조 원대…개인 투자자 유치 총력",
+"source": "데이터투자",
+"link": "https://www.datatooza.com/article/2026120714491422535e62b76150_80"
 }
 ],
 "new": true
