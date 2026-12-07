@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T06:52:29.683740+00:00",
+"updated": "2026-12-07T06:54:45.497954+00:00",
 "errors": [],
 "events": [
 {
@@ -633,7 +633,7 @@
 "id": "jNUaVFfSWEtUGZpandrZwoc52202",
 "first": "2026-12-06T22:02:31+00:00",
 "last": "2026-12-07T06:34:16+00:00",
-"updated": "2026-12-07T06:38:59.074530+00:00",
+"updated": "2026-12-07T06:54:45.497954+00:00",
 "headline": "세종포천고속도로 승용차 관련 사고 처리중",
 "cat": "교통",
 "regions": [
@@ -871,6 +871,13 @@
 "title": "[속보] 수도권제1순환고속도로 화물차 관련 사고 처리중",
 "source": "스페셜타임스",
 "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jYzJ6OGduYUxXRzdJTHZqRFhwa2FMeHdPVGRSZlpoUEoyTHprTFhLZXZtb2thbUg0MFRaNDdyUlJrdDlnQXktdDZpbnN6SEZTQ2ZvQWVwaEtyeE9uOWxXQXJKZnNhSFhUSXN0TjBPUGtGUQ?oc=5",
+"time": "2026-12-07T06:34:16+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보] 수도권제1순환고속도로 화물차 관련 사고 처리중",
+"source": "스페셜타임스",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wNGJzcFlVNUlyeTcwMkpmNlRUbVNOeHBGanNfY19GLUdIVzlfbi1EaDA0TENzX1I0SFpRS0tkbXhRLVVrelA4WHVzTTF1WFE3akFncXVKbmNhWVVMRVROVFV5SmM4d3ZaWEhYRnBOSE9MSU0?oc=5",
 "time": "2026-12-07T06:34:16+00:00",
 "stage": "속보"
 }
@@ -3704,8 +3711,8 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 1,
-"base": 0.6,
+"n30": 0,
+"base": 0.5,
 "spike": false
 },
 "화재": {
@@ -3730,7 +3737,7 @@
 },
 "붕괴": {
 "n30": 0,
-"base": 0.9,
+"base": 0.8,
 "spike": false
 },
 "대피": {
@@ -3740,12 +3747,12 @@
 },
 "미사일": {
 "n30": 0,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 5,
-"base": 0.4,
+"n30": 6,
+"base": 0.8,
 "spike": true
 },
 "지하철": {
@@ -3755,7 +3762,7 @@
 },
 "사고": {
 "n30": 1,
-"base": 2.0,
+"base": 1.9,
 "spike": false
 },
 "실종": {
@@ -3785,6 +3792,16 @@
 }
 },
 "posts": [
+{
+"text": "속보: 로이터 통신 보도에 따르면 미국 국가안보국(NSA)이 'AI 기업의 AI 기반 암호화 연구에 대한 전면적인 제한'을 검토하고 있습니다.",
+"handle": "spectatorindexko.bsky.social",
+"name": "The Spectator Index 한국어",
+"time": "2026-12-07T06:53:22.242Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n42qrbwp2j2i",
+"term": "속보"
+},
 {
 "text": "속보: 이츠하크 헤르초그 이스라엘 대통령은 가디 아이젠코트가 자신에게 연락해 '정부 구성에 성공했다'고 알렸다고 밝혔다.",
 "handle": "spectatorindexko.bsky.social",
@@ -3824,16 +3841,6 @@
 "reposts": 0,
 "url": "https://bsky.app/profile/hd-yg.bsky.social/post/3n42qh6f4is26",
 "term": "사고"
-},
-{
-"text": "속보: 미국 증권거래소가 오늘 밤부터 주 5일, 하루 23시간 거래를 시작합니다",
-"handle": "spectatorindexko.bsky.social",
-"name": "The Spectator Index 한국어",
-"time": "2026-12-07T06:46:40.648Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n42qfcy4ja2m",
-"term": "속보"
 },
 {
 "text": "대체로 음기인데 라이언하트에서 양기 폭발",
@@ -4048,24 +4055,24 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 5,
-"base": 0.4,
+"n30": 6,
+"base": 0.8,
 "spike": true,
-"since": "2026-12-07T06:52:29.683740+00:00"
+"since": "2026-12-07T06:54:45.497954+00:00"
 }
 ],
 "baseline": {
-"지진": 0.5,
+"지진": 0.45,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.63,
-"붕괴": 0.84,
+"폭발": 1.67,
+"붕괴": 0.76,
 "대피": 0.05,
-"미사일": 0.15,
-"속보": 0.8,
-"지하철": 0.08,
-"사고": 1.92,
+"미사일": 0.14,
+"속보": 1.22,
+"지하철": 0.07,
+"사고": 1.83,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4268,6 +4275,24 @@
 },
 "trends": [
 {
+"term": "군사작전",
+"traffic": "200+",
+"time": "2026-12-07T05:50:00+00:00",
+"news": [
+{
+"title": "백악관 새 대변인 \"트럼프, 北과 팔씨름처럼 '對언론투사' 원해\"",
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/news/2026/world/article/6871364_36925.html"
+},
+{
+"title": "‘시그널 게이트’ 경질됐던 왈츠, 백악관 대변인에[지금, 이 사람]",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Inter/article/all/20261206/135152129/2"
+}
+],
+"new": true
+},
+{
 "term": "오러클린",
 "traffic": "500+",
 "time": "2026-12-07T05:30:00+00:00",
@@ -4291,14 +4316,14 @@
 "time": "2026-12-07T05:30:00+00:00",
 "news": [
 {
-"title": "장나라·김혜윤 손잡자 터졌다…‘굿파트너2’, 14.6% 자체 최고 시청률 경신",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/broadcasting-service/12226969"
-},
-{
 "title": "‘국민 불륜남’ 지승현, 또 고개 숙였다…“오늘부터 모든 활동 중단”",
 "source": "스포츠동아",
 "link": "https://sports.donga.com/ent/article/all/20261207/135154793/1"
+},
+{
+"title": "장나라·김혜윤 손잡자 터졌다…‘굿파트너2’, 14.6% 자체 최고 시청률 경신",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/broadcasting-service/12226969"
 }
 ],
 "new": true
@@ -4413,7 +4438,7 @@
 },
 {
 "term": "유방암",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-07T04:40:00+00:00",
 "news": [
 {
@@ -4425,24 +4450,6 @@
 "title": "셀트리온, 유방암 치료제 ‘허쥬마’ 피하주사 임상 결과 첫 공개",
 "source": "조선일보",
 "link": "https://www.chosun.com/economy/science/2026/12/07/TWNBTQTBKNAVREZCZKRPM5XLUE/"
-}
-],
-"new": true
-},
-{
-"term": "박용택",
-"traffic": "2000+",
-"time": "2026-12-07T04:40:00+00:00",
-"news": [
-{
-"title": "강압 섭외 논란 '불꽃야구' 그 경기, 안방에서 본다..13일 생중계 확정 [공식]",
-"source": "Chosunbiz",
-"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/07/GA4TQYZWGVSDQMLDMJTDANTCHE/"
-},
-{
-"title": "박용택·이대호, 결국 적으로 만났다…현역 선수까지 합류 (불꽃야구)",
-"source": "스포츠동아",
-"link": "https://sports.donga.com/ent/article/all/20261207/135155631/1"
 }
 ],
 "new": true
