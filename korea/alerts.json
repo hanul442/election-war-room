@@ -1,7 +1,39 @@
 {
-"updated": "2026-12-07T04:46:46.863563+00:00",
+"updated": "2026-12-07T04:49:00.297712+00:00",
 "errors": [],
 "events": [
+{
+"id": "wNISX20261207_00038986410446",
+"first": "2026-12-07T04:46:55+00:00",
+"last": "2026-12-07T04:46:55+00:00",
+"updated": "2026-12-07T04:49:00.297712+00:00",
+"headline": "[담양소식]추월산서 산불 예방 캠페인 등",
+"cat": "재난",
+"regions": [
+"전남"
+],
+"sources": [
+"뉴시스"
+],
+"updates": [
+{
+"title": "[담양소식]추월산서 산불 예방 캠페인 등",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261207_0003898641",
+"time": "2026-12-07T04:46:55+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "[담양소식]추월산서 산불 예방 캠페인 등",
+"tok": [
+"담양소식",
+"산불",
+"예방",
+"추월산서",
+"캠페인"
+]
+},
 {
 "id": "xcHFDU1h4UTcxd1V6V1BJoc50332",
 "first": "2026-12-07T03:32:38+00:00",
@@ -115,7 +147,7 @@
 "id": "wNISX20261207_00038984770418",
 "first": "2026-12-07T04:18:05+00:00",
 "last": "2026-12-07T04:30:00+00:00",
-"updated": "2026-12-07T04:33:18.852907+00:00",
+"updated": "2026-12-07T04:49:00.297712+00:00",
 "headline": "서울중앙지법 단독판사회의 시작…'조희대 탄핵 반대' 논의",
 "cat": "정치",
 "regions": [
@@ -127,6 +159,7 @@
 "m.edaily.co.kr",
 "뉴스1",
 "뉴시스",
+"더팩트",
 "데일리안",
 "신아일보",
 "연합뉴스",
@@ -217,6 +250,13 @@
 "source": "SBS",
 "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881033&plink=RSSLINK&cooper=RSSREADER",
 "time": "2026-12-07T04:27:17+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보] 서울중앙지법 단독판사회의 개의…조희대 탄핵 반대 논의",
+"source": "더팩트",
+"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pZjN2TmFkRkhtNHRxY0JEQWVhMUotRGtObXY1VWl3ZmI1Zklobl9kakp0RzU5WnYwUU9ET2xHd1ZqeW45aVNDSlhUcUlGVURGNHRYbVlR0gFQQVVfeXFMUDRNSm92czYzaHJDalhmN0xKa0o4dDhLUUh2djN1MHRwdlYxYkJLVGtzdGJxVDdubV9Nc19nOFprRjRfRU9scHRNMkR1V3RPb08?oc=5",
+"time": "2026-12-07T04:29:25+00:00",
 "stage": "속보"
 },
 {
@@ -3474,41 +3514,6 @@
 "어르신",
 "주의보"
 ]
-},
-{
-"id": "RTGYLCGJQTCZTDGQ2WMYLGGY0139",
-"first": "2026-12-07T01:39:06+00:00",
-"last": "2026-12-07T01:39:06+00:00",
-"updated": "2026-12-07T01:49:16.121004+00:00",
-"headline": "구교환 '폭설' 100만 찍고 장기 흥행 돌입..3주 연속 흥행 1위 수성",
-"cat": "재난",
-"regions": [],
-"sources": [
-"조선일보"
-],
-"updates": [
-{
-"title": "구교환 '폭설' 100만 찍고 장기 흥행 돌입..3주 연속 흥행 1위 수성",
-"source": "조선일보",
-"link": "https://www.chosun.com/entertainments/movie/2026/12/07/GJRTGYLCGJQTCZTDGQ2WMYLGGY/",
-"time": "2026-12-07T01:39:06+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "구교환 '폭설' 100만 찍고 장기 흥행 돌입..3주 연속 흥행 1위 수성",
-"tok": [
-"1위",
-"3주",
-"구교환",
-"돌입",
-"수성",
-"연속",
-"장기",
-"찍고",
-"폭설",
-"흥행"
-]
 }
 ],
 "sns": {
@@ -3535,7 +3540,7 @@
 },
 "폭발": {
 "n30": 0,
-"base": 1.0,
+"base": 0.9,
 "spike": false
 },
 "붕괴": {
@@ -3550,22 +3555,22 @@
 },
 "미사일": {
 "n30": 2,
-"base": 1.1,
+"base": 1.2,
 "spike": false
 },
 "속보": {
-"n30": 2,
+"n30": 1,
 "base": 0.5,
 "spike": false
 },
 "지하철": {
 "n30": 0,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "사고": {
 "n30": 0,
-"base": 1.9,
+"base": 1.7,
 "spike": false
 },
 "실종": {
@@ -3803,14 +3808,14 @@
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.3,
-"폭발": 0.92,
-"붕괴": 0.79,
+"정전": 0.27,
+"폭발": 0.83,
+"붕괴": 0.81,
 "대피": 0.05,
-"미사일": 1.21,
-"속보": 0.51,
-"지하철": 0.34,
-"사고": 1.68,
+"미사일": 1.29,
+"속보": 0.56,
+"지하철": 0.31,
+"사고": 1.51,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
