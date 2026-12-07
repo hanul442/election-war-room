@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T08:42:28.812596+00:00",
+"updated": "2026-12-07T08:44:43.386770+00:00",
 "errors": [],
 "events": [
 {
@@ -4301,12 +4301,12 @@
 "terms": {
 "지진": {
 "n30": 3,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "화재": {
-"n30": 2,
-"base": 0.6,
+"n30": 1,
+"base": 0.5,
 "spike": false
 },
 "불났": {
@@ -4320,13 +4320,13 @@
 "spike": false
 },
 "폭발": {
-"n30": 2,
+"n30": 1,
 "base": 0.8,
 "spike": false
 },
 "붕괴": {
-"n30": 4,
-"base": 0.2,
+"n30": 3,
+"base": 0.3,
 "spike": false
 },
 "대피": {
@@ -4336,22 +4336,22 @@
 },
 "미사일": {
 "n30": 4,
-"base": 1.2,
+"base": 1.3,
 "spike": false
 },
 "속보": {
-"n30": 4,
+"n30": 2,
 "base": 0.2,
 "spike": false
 },
 "지하철": {
-"n30": 5,
+"n30": 4,
 "base": 1.1,
-"spike": true
+"spike": false
 },
 "사고": {
 "n30": 6,
-"base": 4.4,
+"base": 4.6,
 "spike": false
 },
 "실종": {
@@ -4396,7 +4396,7 @@
 "handle": "bori.baram.me.ap.brid.gy",
 "name": "보리",
 "time": "2026-12-07T08:36:30.644Z",
-"likes": 0,
+"likes": 1,
 "reposts": 0,
 "url": "https://bsky.app/profile/bori.baram.me.ap.brid.gy/post/3n42wjjkqthc2",
 "term": "사고"
@@ -4661,32 +4661,24 @@
 "url": "https://www.youtube.com/watch?v=28FFigpZm5c"
 }
 ],
-"spikes": [
-{
-"term": "지하철",
-"n30": 5,
-"base": 1.1,
-"spike": true,
-"since": "2026-12-07T08:42:28.812596+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.56,
-"화재": 0.5,
+"지진": 0.6,
+"화재": 0.45,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.77,
-"붕괴": 0.29,
+"폭발": 0.69,
+"붕괴": 0.36,
 "대피": 0.05,
-"미사일": 1.28,
-"속보": 0.19,
-"지하철": 1.13,
-"사고": 4.59,
+"미사일": 1.35,
+"속보": 0.17,
+"지하철": 1.12,
+"사고": 4.73,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
-"산불": 0.51
+"산불": 0.56
 },
 "errors": [],
 "ytPosts": [
@@ -4885,7 +4877,7 @@
 "trends": [
 {
 "term": "한다 감",
-"traffic": "2000+",
+"traffic": "5000+",
 "time": "2026-12-07T07:30:00+00:00",
 "news": [
 {
@@ -4938,15 +4930,8 @@
 "new": true
 },
 {
-"term": "동두천 옛 성병관리소",
-"traffic": "200+",
-"time": "2026-12-07T07:10:00+00:00",
-"news": [],
-"new": true
-},
-{
 "term": "다키가와 크리스텔",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-07T07:10:00+00:00",
 "news": [
 {
@@ -4960,6 +4945,13 @@
 "link": "https://www.kyeonggi.com/article/20261207580438"
 }
 ],
+"new": true
+},
+{
+"term": "동두천 옛 성병관리소",
+"traffic": "200+",
+"time": "2026-12-07T07:10:00+00:00",
+"news": [],
 "new": true
 },
 {
@@ -4986,14 +4978,14 @@
 "time": "2026-12-07T06:40:00+00:00",
 "news": [
 {
-"title": "올해 소설이 대세…베스트셀러 10위권 중 최초 8권",
-"source": "한겨레",
-"link": "https://www.hani.co.kr/arti/culture/book/1290820.html"
-},
-{
 "title": "'프로젝트 헤일메리', 올해 교보 베스트셀러 '1위'",
 "source": "뉴시스",
 "link": "https://www.newsis.com/view/NISX20261207_0003898250"
+},
+{
+"title": "올해 서점가는 ‘소설 천하’…베스트셀러 10위권 내 8종이 소설",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612071122001"
 }
 ],
 "new": true
@@ -5040,14 +5032,14 @@
 "time": "2026-12-07T06:10:00+00:00",
 "news": [
 {
+"title": "폰세의 재림인가…한화 154km 새 외국인 에이스에 \"가치 끌어올리면 ML 컴백도 가능하다\" 美 전망",
+"source": "SPOTV NEWS",
+"link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023789"
+},
+{
 "title": "\"실망스러웠다, 폰세가 일찍 다치면서…\" 충격의 꼴찌 추락, 자신만만했던 토론토 투수코치 '괴로움 토로'",
 "source": "머니투데이",
 "link": "https://www.mt.co.kr/sports/2026/12/06/202612051619771691O"
-},
-{
-"title": "토론토 워커 코치 “폰세 부상 실망스러웠다”…선발진 악재 토로 : 스포츠",
-"source": "재경일보",
-"link": "https://news.jkn.co.kr/post/1149561"
 }
 ],
 "new": true
