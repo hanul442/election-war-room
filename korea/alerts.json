@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T23:51:50.203135+00:00",
+"updated": "2026-12-07T23:54:09.388400+00:00",
 "errors": [],
 "events": [
 {
@@ -3650,7 +3650,7 @@
 "spike": true
 },
 "붕괴": {
-"n30": 3,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
@@ -3671,7 +3671,7 @@
 },
 "지하철": {
 "n30": 3,
-"base": 1.7,
+"base": 1.6,
 "spike": false
 },
 "사고": {
@@ -3914,14 +3914,14 @@
 "n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-07T23:51:50.203135+00:00"
+"since": "2026-12-07T23:54:09.388400+00:00"
 },
 {
 "term": "속보",
 "n30": 6,
 "base": 0.7,
 "spike": true,
-"since": "2026-12-07T23:51:50.203135+00:00"
+"since": "2026-12-07T23:54:09.388400+00:00"
 }
 ],
 "baseline": {
@@ -3930,12 +3930,12 @@
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.1,
+"붕괴": 0.09,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.71,
-"지하철": 1.64,
-"사고": 0.92,
+"속보": 0.74,
+"지하철": 1.58,
+"사고": 0.93,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4120,6 +4120,24 @@
 },
 "trends": [
 {
+"term": "의왕시",
+"traffic": "100+",
+"time": "2026-12-07T22:50:00+00:00",
+"news": [
+{
+"title": "의왕시의회, 출산장려금 최대 1천만원으로 확대",
+"source": "브릿지경제",
+"link": "https://www.viva100.com/article/20261207500610"
+},
+{
+"title": "김은영 의왕시의원, 의왕 출산장려금 최대 1,000만원으로 인상",
+"source": "국제뉴스",
+"link": "https://www.gukjenews.com/news/articleView.html?idxno=3774328"
+}
+],
+"new": true
+},
+{
 "term": "서울중앙지방법원",
 "traffic": "200+",
 "time": "2026-12-07T22:40:00+00:00",
@@ -4193,25 +4211,25 @@
 },
 {
 "term": "경제",
-"traffic": "500+",
+"traffic": "1000+",
 "time": "2026-12-07T22:30:00+00:00",
 "news": [
-{
-"title": "‘재벌’ 견제 끈질긴 잽으로…경제개혁연대 20년의 길",
-"source": "한겨레",
-"link": "https://www.hani.co.kr/arti/economy/economy_general/1290968.html"
-},
 {
 "title": "한경연 \"한은, 한두차례 더 금리 인상할 듯…소비에는 제약\"",
 "source": "연합인포맥스",
 "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448327"
+},
+{
+"title": "성장률 좋다좋다 하는데 왜 힘들지…반도체 뺐더니 3.9→1.6%됐다",
+"source": "매일경제 마켓",
+"link": "https://stock.mk.co.kr/news/view/1212898"
 }
 ],
 "new": true
 },
 {
 "term": "반려견",
-"traffic": "1000+",
+"traffic": "2000+",
 "time": "2026-12-07T22:10:00+00:00",
 "news": [
 {
@@ -4269,35 +4287,17 @@
 "time": "2026-12-07T22:00:00+00:00",
 "news": [
 {
-"title": "싼타페 '개뼈다귀' 램프에 무슨 일이 [아車차]",
-"source": "이데일리",
-"link": "https://www.edaily.co.kr/News/Read?newsId=01882726645675568&mediaCodeNo=257"
+"title": "싼타페(MX5) 종합정보",
+"source": "auto.danawa.com",
+"link": "https://auto.danawa.com/auto/model?Model=4435"
 },
 {
-"title": "\"호불호 'H램프' 어디갔지\"…얼굴 싹 바꾼 신형 싼타페 출격",
-"source": "한국경제",
-"link": "https://www.hankyung.com/article/202612074599g"
+"title": "현대차그룹, 美서 '1000km 장거리 달리는 전기차' 투입…싼타페부터 GV70·텔루라이드까지",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261207_0003897961"
 }
 ],
 "new": false
-},
-{
-"term": "오늘의 운세",
-"traffic": "500+",
-"time": "2026-12-07T22:00:00+00:00",
-"news": [
-{
-"title": "[오늘의 운세] 12월 8일 화요일 (음력 10월 30일) 띠별 운세",
-"source": "경기일보",
-"link": "https://www.kyeonggi.com/article/20261130580084"
-},
-{
-"title": "[재미있는 오늘의 운세] 2026년 12월 8일",
-"source": "뉴스핌",
-"link": "https://www.newspim.com/news/view/20261204000161"
-}
-],
-"new": true
 }
 ],
 "trendSeen": [
