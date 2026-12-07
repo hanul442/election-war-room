@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T18:09:49.594053+00:00",
+"updated": "2026-12-07T18:12:02.975015+00:00",
 "errors": [],
 "events": [
 {
@@ -3733,9 +3733,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 4,
 "base": 0.6,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 1,
@@ -3758,13 +3758,13 @@
 "spike": true
 },
 "지하철": {
-"n30": 2,
-"base": 0.7,
+"n30": 0,
+"base": 0.8,
 "spike": false
 },
 "사고": {
-"n30": 2,
-"base": 1.1,
+"n30": 1,
+"base": 1.2,
 "spike": false
 },
 "실종": {
@@ -3774,7 +3774,7 @@
 },
 "단수": {
 "n30": 1,
-"base": 0.3,
+"base": 0.4,
 "spike": false
 },
 "통신 장애": {
@@ -3840,16 +3840,6 @@
 "time": "2026-12-07T17:57:05Z",
 "term": "속보",
 "url": "https://www.youtube.com/watch?v=Bqfr4q3xKPw"
-},
-{
-"text": "발 나오면 좀 사고 싶구 \n손은 이런 장갑 씌워서 보기 좋게 하는게 나왔나바 ㅋㅋㅋ",
-"handle": "huoguoparty.bsky.social",
-"name": "🌷🌸샹궈탐정🌼🌷",
-"time": "2026-12-07T17:55:03.451Z",
-"likes": 1,
-"reposts": 0,
-"url": "https://bsky.app/profile/huoguoparty.bsky.social/post/3n43vqf5hxk2k",
-"term": "사고"
 },
 {
 "platform": "YouTube",
@@ -3941,16 +3931,6 @@
 "time": "2026-12-07T17:45:01Z",
 "term": "속보",
 "url": "https://www.youtube.com/watch?v=hwmWIS1BbG4"
-},
-{
-"text": "트럼프가 연방개입 빨리 해야함\n맘다니 뉴욕 시장은 본인들 일 아니라고 너무 놀고있는거 아님?\n피해자가 East asian이라서 그럼?\n어제 한국계 여성이 지하철에서 흑인한테 각목같은걸로 다리 맞고 위협당하던데\n에라이",
-"handle": "danldyk.bsky.social",
-"name": "Dan",
-"time": "2026-12-07T17:41:24.350Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/danldyk.bsky.social/post/3n43uy2lxk22c",
-"term": "지하철"
 },
 {
 "platform": "YouTube",
@@ -4054,34 +4034,27 @@
 ],
 "spikes": [
 {
-"term": "폭발",
-"n30": 5,
-"base": 0.6,
-"spike": true,
-"since": "2026-12-07T18:09:49.594053+00:00"
-},
-{
 "term": "속보",
 "n30": 7,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-07T18:09:49.594053+00:00"
+"since": "2026-12-07T18:12:02.975015+00:00"
 }
 ],
 "baseline": {
-"지진": 0.12,
+"지진": 0.11,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.6,
+"폭발": 0.64,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.77,
-"사고": 1.23,
+"지하철": 0.69,
+"사고": 1.21,
 "실종": 0.05,
-"단수": 0.39,
+"단수": 0.45,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
@@ -4343,7 +4316,7 @@
 {
 "title": "황희찬 후반 교체출전…샬케, 3년 만의 레비어 더비 0-1 패",
 "source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731564"
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8731564"
 },
 {
 "title": "황희찬 4차례 슈팅에도…샬케, 3년 만의 레비어 더비서 고배",
