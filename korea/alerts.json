@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-08T13:22:31.536182+00:00",
+"updated": "2026-12-08T13:24:49.992199+00:00",
 "errors": [],
 "events": [
 {
 "id": "PVTVrRjFPY1NqYUFBencwoc51219",
 "first": "2026-12-08T12:19:15+00:00",
 "last": "2026-12-08T13:19:52+00:00",
-"updated": "2026-12-08T13:22:31.536182+00:00",
+"updated": "2026-12-08T13:24:49.992199+00:00",
 "headline": "여수 한국화학연구원서 화재…소방당국 진압 중",
 "cat": "재난",
 "regions": [
@@ -33,6 +33,13 @@
 "stage": "후속"
 },
 {
+"title": "여수 한 연구기관 실증센터서 불…진화 중",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261208_0003901016",
+"time": "2026-12-08T13:01:17+00:00",
+"stage": "후속"
+},
+{
 "title": "여수 한국화학연구원서 화재…1시간여 만에 완진·인명피해 없어(종합)",
 "source": "뉴스1",
 "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LM0pRSnpPOUFsZlc0STNzbnZqcWpuWmRGcXVtX1lVT0hobkl6c0pLNkZKbWthUnRmcThWSEZOUUR1aklVdENzWld0S1pqZkhna3ZFMDRjclZMemJFaDRB?oc=5",
@@ -54,12 +61,14 @@
 "만에",
 "소방당국",
 "실증센터",
+"실증센터서",
 "없어",
 "여수",
 "연구기관",
 "완진",
 "인명피해",
 "진압",
+"진화",
 "한국화학연구원서",
 "화재",
 "화학연구소서"
@@ -5780,13 +5789,13 @@
 "spike": false
 },
 "붕괴": {
-"n30": 4,
-"base": 1.0,
-"spike": false
+"n30": 5,
+"base": 1.1,
+"spike": true
 },
 "대피": {
 "n30": 0,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "미사일": {
@@ -5806,7 +5815,7 @@
 },
 "사고": {
 "n30": 6,
-"base": 9.0,
+"base": 8.7,
 "spike": false
 },
 "실종": {
@@ -5836,6 +5845,16 @@
 }
 },
 "posts": [
+{
+"text": "시험끝\n이제 10시간 자고일어나서 시험두개를 치고 출근하면된다.\n\n시험...시험탈트붕괴가온다",
+"handle": "whysoserious-hu.bsky.social",
+"name": "여운",
+"time": "2026-12-08T13:23:56.749Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/whysoserious-hu.bsky.social/post/3n45x2lauz22w",
+"term": "붕괴"
+},
 {
 "platform": "YouTube",
 "text": "핵미사일 5발 경보, 버튼을 누르지 않은 남자 | 스타니슬라프 페트로프 실화",
@@ -6033,7 +6052,7 @@
 "handle": "scmate.bsky.social",
 "name": "검서",
 "time": "2026-12-08T13:05:13.148Z",
-"likes": 4,
+"likes": 5,
 "reposts": 3,
 "url": "https://bsky.app/profile/scmate.bsky.social/post/3n45vz37bpk2v",
 "term": "사고"
@@ -6121,14 +6140,21 @@
 "n30": 7,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-08T13:22:31.536182+00:00"
+"since": "2026-12-08T13:24:49.992199+00:00"
+},
+{
+"term": "붕괴",
+"n30": 5,
+"base": 1.1,
+"spike": true,
+"since": "2026-12-08T13:24:49.992199+00:00"
 },
 {
 "term": "속보",
 "n30": 8,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-08T13:22:31.536182+00:00"
+"since": "2026-12-08T13:24:49.992199+00:00"
 }
 ],
 "baseline": {
@@ -6137,17 +6163,17 @@
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 1.05,
-"붕괴": 1.12,
-"대피": 0.24,
+"붕괴": 1.31,
+"대피": 0.22,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.26,
-"사고": 8.7,
+"지하철": 0.23,
+"사고": 8.43,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.71,
-"산불": 0.22
+"먹통": 0.74,
+"산불": 0.2
 },
 "errors": [],
 "ytPosts": [
@@ -6390,24 +6416,6 @@
 "new": true
 },
 {
-"term": "김용대",
-"traffic": "100+",
-"time": "2026-12-08T11:50:00+00:00",
-"news": [
-{
-"title": "윤석열·김용현 '징역 23년' 무인기 사건 상고‥대법 판단 받는다",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/news/2026/society/article/6871766_36918.html"
-},
-{
-"title": "'北무인기 투입' 여인형·김용대도 상고…尹 등 전원 대법 판단",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261208_0003900132"
-}
-],
-"new": true
-},
-{
 "term": "영덕군",
 "traffic": "100+",
 "time": "2026-12-08T11:50:00+00:00",
@@ -6421,6 +6429,24 @@
 "title": "때 아닌 겨울 폭우에 붕괴 우려·범람…주민들 불안",
 "source": "KBS 뉴스",
 "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733411"
+}
+],
+"new": true
+},
+{
+"term": "김용대",
+"traffic": "100+",
+"time": "2026-12-08T11:50:00+00:00",
+"news": [
+{
+"title": "윤석열·김용현 '징역 23년' 무인기 사건 상고‥대법 판단 받는다",
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/news/2026/society/article/6871766_36918.html"
+},
+{
+"title": "'北무인기 투입' 여인형·김용대도 상고…尹 등 전원 대법 판단",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261208_0003900132"
 }
 ],
 "new": true
@@ -6498,24 +6524,6 @@
 "new": true
 },
 {
-"term": "조진웅 논란",
-"traffic": "500+",
-"time": "2026-12-08T11:20:00+00:00",
-"news": [
-{
-"title": "“조진웅 처음 보자마자…” 두번째 시그널 엇갈린 반응",
-"source": "한겨레",
-"link": "https://www.hani.co.kr/arti/culture/culture_general/1291029.html"
-},
-{
-"title": "10년 기다린 '시그널'에 진심..김혜수, 본방사수 인증 '열혈 홍보'",
-"source": "조선일보",
-"link": "https://www.chosun.com/entertainments/broadcast/2026/12/08/GU2DENLCHBRTQOJWMI3TSNRWGA/"
-}
-],
-"new": true
-},
-{
 "term": "임대차",
 "traffic": "500+",
 "time": "2026-12-08T11:00:00+00:00",
@@ -6529,6 +6537,24 @@
 "title": "전셋값 치솟는 서울 아파트",
 "source": "뉴시스",
 "link": "https://www.newsis.com/view/NISI20261208_0021560227"
+}
+],
+"new": true
+},
+{
+"term": "뼈",
+"traffic": "200+",
+"time": "2026-12-08T10:40:00+00:00",
+"news": [
+{
+"title": "태안 해저에 1000년 엎드린 등뼈…30대 남성 ‘고인골’ 정체는",
+"source": "한겨레",
+"link": "https://www.hani.co.kr/arti/culture/culture_general/1291046.html"
+},
+{
+"title": "태안 해저 천년 전 인골, 키 168㎝·30대 남성…\"선원 또는 어부 가능성\"",
+"source": "연합뉴스TV",
+"link": "https://www.yonhapnewstv.co.kr/news/MYH20261208212017LC0"
 }
 ],
 "new": true
