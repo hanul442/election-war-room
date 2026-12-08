@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T03:50:20.350529+00:00",
+"updated": "2026-12-08T03:52:32.220580+00:00",
 "errors": [],
 "events": [
 {
@@ -209,7 +209,7 @@
 "id": "0lKTE9MUXRnblluOGd4QQoc52200",
 "first": "2026-12-07T22:00:34+00:00",
 "last": "2026-12-08T03:31:13+00:00",
-"updated": "2026-12-08T03:34:41.795214+00:00",
+"updated": "2026-12-08T03:52:32.220580+00:00",
 "headline": "수도권제1순환고속도로 승용차 관련 사고 처리중",
 "cat": "교통",
 "regions": [
@@ -354,6 +354,13 @@
 "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZMVI5aHR4SEZySWtpMk55ZVBCZ09NeWJTUUthbllsdm9pQWt6NXlBOUxCbU9xQkU3VXhBUkVvWndMOWNlbjZueWpjalpaUG04cWpTTUhEdlljaENudnRWUEQ1VnE0bzZEU1NaN2FvT1dQUQ?oc=5",
 "time": "2026-12-08T03:31:13+00:00",
 "stage": "속보"
+},
+{
+"title": "[속보] 중부내륙지고속도로 화물차 관련 사고 처리중",
+"source": "스페셜타임스",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoc2E1ZEFTX2cyMzM2bnFZODFhZWdaNXROZHJrUy1fb2RtUVUySDRSUUQ1QTBoaG5IcC1KN2syeFctcXdZcGhZNjY2aTBHdVdCOEFUUURJckFPYkswNndaZXExUmN5SjJOdEVybWpOWDBQNHM?oc=5",
+"time": "2026-12-08T03:31:13+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
@@ -382,7 +389,7 @@
 "id": "DhUcFFLYzB0YVM1c0RZdwoc50331",
 "first": "2026-12-08T03:31:01+00:00",
 "last": "2026-12-08T03:31:01+00:00",
-"updated": "2026-12-08T03:34:41.795214+00:00",
+"updated": "2026-12-08T03:52:32.220580+00:00",
 "headline": "제2경인고속도로 화물차관련 사고처리중",
 "cat": "교통",
 "regions": [],
@@ -396,6 +403,13 @@
 "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hTC1vQ3lQNVd3d29ybFRrMzdEU3Jwd2VfZk91b3l6UXFfekZpUVhPYi1xcFhWMzhZRF9YbmgtYWNxWXhrd0MwTlRIYmVBU3lRY0Z5dklFUnJUNUFfX3Rra24wdDhUcFFLYzB0YVM1c0RZdw?oc=5",
 "time": "2026-12-08T03:31:01+00:00",
 "stage": "얼럿"
+},
+{
+"title": "[속보] 제2경인고속도로 화물차관련 사고처리중",
+"source": "스페셜타임스",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CaHl1VThjYTRObTAzSURZbVl3OEllOXlfNUFEcWtkamUzSEZyV2x1OW1Cb1RjSTBYYWJkTU95dmFrRlRkTjMzazVrM3hrdkk2Sk5FZExWbVhyT2tjUTBKMXlUWWZfbzlMUmFSbkdsdTRrTmc?oc=5",
+"time": "2026-12-08T03:31:01+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
@@ -4156,11 +4170,11 @@
 "terms": {
 "지진": {
 "n30": 2,
-"base": 0.9,
+"base": 1.1,
 "spike": false
 },
 "화재": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -4176,7 +4190,7 @@
 },
 "폭발": {
 "n30": 1,
-"base": 0.3,
+"base": 0.4,
 "spike": false
 },
 "붕괴": {
@@ -4195,8 +4209,8 @@
 "spike": false
 },
 "속보": {
-"n30": 3,
-"base": 0.8,
+"n30": 0,
+"base": 0.7,
 "spike": false
 },
 "지하철": {
@@ -4459,17 +4473,17 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 1.05,
+"지진": 1.15,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.39,
-"붕괴": 0.1,
+"폭발": 0.45,
+"붕괴": 0.09,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.69,
-"지하철": 0.26,
-"사고": 1.85,
+"속보": 0.62,
+"지하철": 0.23,
+"사고": 1.77,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
