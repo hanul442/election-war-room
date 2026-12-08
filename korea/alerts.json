@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T18:31:56.166217+00:00",
+"updated": "2026-12-08T18:34:09.995355+00:00",
 "errors": [],
 "events": [
 {
@@ -2324,7 +2324,7 @@
 },
 "화재": {
 "n30": 1,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "불났": {
@@ -2338,7 +2338,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 1,
+"n30": 0,
 "base": 0.2,
 "spike": false
 },
@@ -2369,7 +2369,7 @@
 },
 "사고": {
 "n30": 0,
-"base": 1.1,
+"base": 1.0,
 "spike": false
 },
 "실종": {
@@ -2611,18 +2611,18 @@
 "spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.58,
+"화재": 0.62,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.21,
+"폭발": 0.19,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 1.03,
+"사고": 0.93,
 "실종": 0.05,
-"단수": 0.12,
+"단수": 0.11,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
@@ -2832,6 +2832,24 @@
 },
 "trends": [
 {
+"term": "al-gharafa vs al-nassr",
+"traffic": "200+",
+"time": "2026-12-08T16:40:00+00:00",
+"news": [
+{
+"title": "MD6: Al Gharafa SC (QAT) 1-3 Al Nassr Club (KSA)",
+"source": "The AFC",
+"link": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-al-gharafa-sc-qat-1-3-al-nassr-club-ksa"
+},
+{
+"title": "Video: Ronaldo cross forces Al-Gharafa player into own goal, and a surprising gesture from Al-Nassr duo",
+"source": "Goal.com",
+"link": "https://www.goal.com/en/news/video-ronaldo-cross-forces-al-gharafa-player-into-own-goal-and-a-surprising-gesture-from-al-nassr-duo/bltbb966f649723de13"
+}
+],
+"new": true
+},
+{
 "term": "fomc",
 "traffic": "100+",
 "time": "2026-12-08T16:40:00+00:00",
@@ -2873,14 +2891,9 @@
 "time": "2026-12-08T15:40:00+00:00",
 "news": [
 {
-"title": "MD6: Al Gharafa SC (QAT) 1-3 Al Nassr Club (KSA)",
-"source": "The AFC",
-"link": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-al-gharafa-sc-qat-1-3-al-nassr-club-ksa"
-},
-{
-"title": "Video: Ronaldo cross forces Al-Gharafa player into own goal, and a surprising gesture from Al-Nassr duo",
-"source": "Goal.com",
-"link": "https://www.goal.com/en/news/video-ronaldo-cross-forces-al-gharafa-player-into-own-goal-and-a-surprising-gesture-from-al-nassr-duo/bltbb966f649723de13"
+"title": "알나스르, 알가라파 원정 3-1 승리…펠릭스 결승골·호날두는 침묵",
+"source": "재경일보",
+"link": "https://news.jkn.co.kr/post/1152641"
 }
 ],
 "new": true
@@ -2945,14 +2958,14 @@
 "time": "2026-12-08T14:00:00+00:00",
 "news": [
 {
-"title": "서울시 7급 시험 고득점자 16배 증가…“AI 부정행위 전수점검 필요”",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/view.do?ncd=8732835"
-},
-{
 "title": "공공기관 채용시험 때 응시자 전원 금속탐지기 검사",
 "source": "정책브리핑",
 "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148977471&pWise=sub&pWiseSub=R5"
+},
+{
+"title": "서울시 7급 시험 고득점자 16배 증가…“AI 부정행위 전수점검 필요”",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8732835"
 }
 ],
 "new": true
@@ -2989,24 +3002,6 @@
 "title": "Marvel’s Next Sci-fi Epic Lands the Perfect Director",
 "source": "Polygon.com",
 "link": "https://www.polygon.com/marvel-nova-movie-update-director-loki-creator/"
-}
-],
-"new": true
-},
-{
-"term": "김민재",
-"traffic": "2000+",
-"time": "2026-12-08T13:00:00+00:00",
-"news": [
-{
-"title": "김민재와 작별→또 韓 국가대표와 한솥밥?...'日 국대' 이토 뮌헨 탈출 가능성 급부상, 분데스리가에 '일본인 5명+한국인 1명' 조합 탄생하나",
-"source": "SPOTV NEWS",
-"link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024242"
-},
-{
-"title": "'대반전' 김민재 드디어 희소식...'방출 후보→주전 경쟁' 바이에른 뮌헨과 재계약 청신호! '1티어 기자+獨 매체' 컨펌, \"새해에 미래 논의\"",
-"source": "마이데일리",
-"link": "https://mydaily.co.kr/page/view/2026120510460942818"
 }
 ],
 "new": true
