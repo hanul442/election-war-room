@@ -1,27 +1,37 @@
 {
-"updated": "2026-12-08T20:17:41.185710+00:00",
+"updated": "2026-12-08T20:19:58.065261+00:00",
 "errors": [],
 "events": [
 {
 "id": "uYUpLT3BYT2paUElaR0tVoc52000",
 "first": "2026-12-08T20:00:00+00:00",
 "last": "2026-12-08T20:01:00+00:00",
-"updated": "2026-12-08T20:17:41.185710+00:00",
+"updated": "2026-12-08T20:19:58.065261+00:00",
 "headline": "[오늘의 날씨] 부산·경남(9일, 수)…흐리고 가끔 비, 남해안 강풍",
 "cat": "재난",
 "regions": [
 "경기",
 "경남",
+"대전",
 "부산",
 "울산",
 "인천",
-"전북"
+"전북",
+"제주",
+"충남"
 ],
 "sources": [
 "뉴스1",
 "뉴시스"
 ],
 "updates": [
+{
+"title": "[오늘의 주요일정]제주(12월9일 수요일)",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261208_0003900850",
+"time": "2026-12-08T19:30:00+00:00",
+"stage": "후속"
+},
 {
 "title": "[오늘의 날씨] 부산·경남(9일, 수)…흐리고 가끔 비, 남해안 강풍",
 "source": "뉴스1",
@@ -107,6 +117,34 @@
 "stage": "후속"
 },
 {
+"title": "[오늘의 주요일정]국회(12월9일 수요일)",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261208_0003901032",
+"time": "2026-12-08T20:00:00+00:00",
+"stage": "후속"
+},
+{
+"title": "[오늘의 주요일정]정치(12월9일 수요일)",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261208_0003901029",
+"time": "2026-12-08T20:00:00+00:00",
+"stage": "후속"
+},
+{
+"title": "[오늘의 주요일정]대전·세종·충남(12월9일 수요일)",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261208_0003900991",
+"time": "2026-12-08T20:00:00+00:00",
+"stage": "후속"
+},
+{
+"title": "[오늘의 주요 일정] 제주(9일, 수)",
+"source": "뉴스1",
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1MMF9yUF9aSWtvZFZNMGlUZ2Z5bVpDUHd0QUZ0dUtRbnRHT2NfS2hrVTdMVVE2QWd5eVV4UzBIaXJSMGlsaTRMbGNNNWxHbUM0?oc=5",
+"time": "2026-12-08T20:00:00+00:00",
+"stage": "후속"
+},
+{
 "title": "[오늘의 날씨] 전북(9일, 수)…흐리고 비, 아침 최저 6~9도",
 "source": "뉴스1",
 "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40dmtTMUR2V1pZQlctek5DU1ZNS01vSDlhYkNOUUsydHVUTXd6cVBFN0NEZm5GOHdZRmpIS3h6MmJPOTI0SzBCVldyNlprV24xemVkRw?oc=5",
@@ -133,22 +171,30 @@
 "경기남부",
 "경기북부",
 "경남",
+"국회",
 "금융",
 "김포",
 "날씨",
 "남해안",
+"대전",
 "부산",
 "부천",
+"세종",
 "수요일",
 "식품의약품안전처",
 "아침",
 "울산",
 "인천",
+"일정",
 "전북",
+"정치",
+"제주",
+"주요",
 "주요일정",
 "중소벤처기업부",
 "증권",
 "최저",
+"충남",
 "흐리고"
 ]
 },
@@ -2266,7 +2312,7 @@
 "terms": {
 "지진": {
 "n30": 0,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "화재": {
@@ -2316,7 +2362,7 @@
 },
 "사고": {
 "n30": 0,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "실종": {
@@ -2524,21 +2570,21 @@
 "n30": 14,
 "base": 0.8,
 "spike": true,
-"since": "2026-12-08T20:17:41.185710+00:00"
+"since": "2026-12-08T20:19:58.065261+00:00"
 }
 ],
 "baseline": {
-"지진": 0.41,
+"지진": 0.37,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.16,
+"폭발": 0.14,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.77,
+"속보": 0.69,
 "지하철": 0.05,
-"사고": 0.15,
+"사고": 0.14,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2823,9 +2869,9 @@
 "link": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-al-gharafa-sc-qat-1-3-al-nassr-club-ksa"
 },
 {
-"title": "Video: Ronaldo cross forces Al-Gharafa player into own goal, and a surprising gesture from Al-Nassr duo",
+"title": "Despite three-goal win, Postecoglou blames humidity for Al-Nassr's dip against Al-Gharafa",
 "source": "Goal.com",
-"link": "https://www.goal.com/en/news/video-ronaldo-cross-forces-al-gharafa-player-into-own-goal-and-a-surprising-gesture-from-al-nassr-duo/bltbb966f649723de13"
+"link": "https://www.goal.com/en-in/news/despite-three-goal-win-postecoglou-blames-humidity-for-al-nassr-s-dip-against-al-gharafa/blt3ab06b740e468885"
 }
 ],
 "new": true
