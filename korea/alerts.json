@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-08T13:59:02.247034+00:00",
+"updated": "2026-12-08T14:01:19.762469+00:00",
 "errors": [],
 "events": [
 {
 "id": "2puMUVycTZYX2hpcjJmcAoc51352",
 "first": "2026-12-08T13:52:50+00:00",
-"last": "2026-12-08T13:52:50+00:00",
-"updated": "2026-12-08T13:59:02.247034+00:00",
+"last": "2026-12-08T13:58:45+00:00",
+"updated": "2026-12-08T14:01:19.762469+00:00",
 "headline": "유엔 특별보고관 \"조희대 탄핵, 사법부 독립·법치주의 위협\"",
 "cat": "정치",
 "regions": [],
@@ -14,6 +14,7 @@
 "KBC광주방송",
 "SBS",
 "경향신문",
+"뉴시스",
 "연합뉴스",
 "조선일보"
 ],
@@ -59,11 +60,19 @@
 "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jMnUwMFJsUl9oUU1nSjVHTkl6UHhSeUl3eG9Fb1pyc0Vjc3NLeVAxLXU0cnJhRnZLTHFlMEQzNjc5TzlUWGV2SV9CTEFyNjYwT2puMUVycTZYX2hpcjJmcA?oc=5",
 "time": "2026-12-08T13:52:50+00:00",
 "stage": "얼럿"
+},
+{
+"title": "유엔 특별보고관, 與 조희대 탄핵 추진에 우려…韓정부에 전달",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261208_0003901037",
+"time": "2026-12-08T13:58:45+00:00",
+"stage": "후속"
 }
 ],
 "level": "BULLETIN",
-"latest": "유엔 특별보고관 \"조희대 탄핵, 사법부 독립·법치주의 위협\"",
+"latest": "유엔 특별보고관, 與 조희대 탄핵 추진에 우려…韓정부에 전달",
 "tok": [
+"韓정부",
 "경고장",
 "깊은",
 "날아온",
@@ -87,14 +96,15 @@
 {
 "id": "PVTVrRjFPY1NqYUFBencwoc51219",
 "first": "2026-12-08T12:19:15+00:00",
-"last": "2026-12-08T13:33:18+00:00",
-"updated": "2026-12-08T13:38:31.070230+00:00",
+"last": "2026-12-08T13:56:54+00:00",
+"updated": "2026-12-08T14:01:19.762469+00:00",
 "headline": "여수 한국화학연구원서 화재…소방당국 진압 중",
 "cat": "재난",
 "regions": [
 "전남"
 ],
 "sources": [
+"SBS",
 "뉴스1",
 "뉴시스",
 "연합뉴스"
@@ -141,6 +151,13 @@
 "link": "https://www.yna.co.kr/view/AKR20261208188851054",
 "time": "2026-12-08T13:33:18+00:00",
 "stage": "종합"
+},
+{
+"title": "여수 화학연구소 화재, 인명피해 없이 1시간 만에 완진",
+"source": "SBS",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883715&plink=RSSLINK&cooper=RSSREADER",
+"time": "2026-12-08T13:56:54+00:00",
+"stage": "후속"
 }
 ],
 "level": "URGENT",
@@ -5861,13 +5878,13 @@
 "spike": false
 },
 "폭발": {
-"n30": 7,
+"n30": 3,
 "base": 1.6,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 0,
-"base": 1.1,
+"base": 1.0,
 "spike": false
 },
 "대피": {
@@ -5876,12 +5893,12 @@
 "spike": false
 },
 "미사일": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 3,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
@@ -5892,7 +5909,7 @@
 },
 "사고": {
 "n30": 2,
-"base": 3.1,
+"base": 2.9,
 "spike": false
 },
 "실종": {
@@ -6106,31 +6123,23 @@
 "url": "https://www.youtube.com/watch?v=RcVYLlsGu3A"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 7,
-"base": 1.6,
-"spike": true,
-"since": "2026-12-08T13:59:02.247034+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.63,
-"붕괴": 1.03,
+"폭발": 1.67,
+"붕괴": 0.93,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 2.88,
+"사고": 2.69,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.18,
+"먹통": 0.16,
 "산불": 0.05
 },
 "errors": [],
