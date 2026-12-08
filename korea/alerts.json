@@ -1,7 +1,37 @@
 {
-"updated": "2026-12-08T15:00:59.695713+00:00",
+"updated": "2026-12-08T15:03:16.895259+00:00",
 "errors": [],
 "events": [
+{
+"id": "RRDRvWndZbXdtUlJSM3RToc51500",
+"first": "2026-12-08T15:00:00+00:00",
+"last": "2026-12-08T15:00:00+00:00",
+"updated": "2026-12-08T15:03:16.895259+00:00",
+"headline": "2만4000선 시소...엔비디아·테슬라 엇갈려",
+"cat": "기타",
+"regions": [],
+"sources": [
+"CBC뉴스"
+],
+"updates": [
+{
+"title": "[속보] 2만4000선 시소...엔비디아·테슬라 엇갈려",
+"source": "CBC뉴스",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oQS1OLW9VT0xtYkRic1JCMDJCQkRaWENxaGJHTThTV1prZk0tUEE3eXVmVDFJSzBLTlBsakM2UWJpMXpMaVFpaFRVVEw0ellvbC0ycGFCWF9RRDRvWndZbXdtUlJSM3RT?oc=5",
+"time": "2026-12-08T15:00:00+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "2만4000선 시소...엔비디아·테슬라 엇갈려",
+"tok": [
+"2만4000선",
+"시소",
+"엇갈려",
+"엔비디아",
+"테슬라"
+]
+},
 {
 "id": "wNISX20261208_00039010181500",
 "first": "2026-12-08T15:00:00+00:00",
@@ -5646,7 +5676,7 @@
 },
 "화재": {
 "n30": 1,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "불났": {
@@ -5660,13 +5690,13 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 4,
 "base": 1.6,
-"spike": true
+"spike": false
 },
 "붕괴": {
-"n30": 1,
-"base": 0.4,
+"n30": 0,
+"base": 0.3,
 "spike": false
 },
 "대피": {
@@ -5676,13 +5706,13 @@
 },
 "미사일": {
 "n30": 0,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 3,
@@ -5862,16 +5892,6 @@
 "url": "https://www.youtube.com/watch?v=53eLUMiY15M"
 },
 {
-"text": "씽오프3 에볼루션/메들리시리즈 스타쉽스 강남스타일 라디오액티브 다펑메들리 파파우떼 씽 시절 펜타토닉스의 폭발하던 젊은 에너지와 열정이 좀 그립다\n아무래도 그때 그 모습 그 음악에 사랑에 빠져서 펜타 덕질을 시작했었던 거니까 . . .\n\n생각해보니까 지금 내가 취향이 바뀐게 아니고 쟤네가 나이먹고 부드러워진 거 아님? 자책하지 말고 걍 받아들여야겠다",
-"handle": "dpressedaydreamr.bsky.social",
-"name": "dpressedaydreamr.bsky.social",
-"time": "2026-12-08T14:32:33.445Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/dpressedaydreamr.bsky.social/post/3n462v6t6cs2s",
-"term": "폭발"
-},
-{
 "platform": "YouTube",
 "text": "[셀리드 주가전망] 💥속보! 셀리드 장 막판 주가 상승에 속지 마세요! 어제 정정공시로 내년 2월로 미뤄진 유상증자·경영권 해지 조건",
 "handle": "UCRiu3nOoWb0fZYHNsE-IYpQ",
@@ -5935,34 +5955,19 @@
 "url": "https://www.youtube.com/watch?v=sS_KB4zhTPg"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 5,
-"base": 1.6,
-"spike": true,
-"since": "2026-12-08T15:00:59.695713+00:00"
-},
-{
-"term": "속보",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-08T15:00:59.695713+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.45,
+"화재": 0.51,
 "불났": 0.05,
-"정전": 0.22,
-"폭발": 1.59,
-"붕괴": 0.33,
+"정전": 0.2,
+"폭발": 1.53,
+"붕괴": 0.3,
 "대피": 0.05,
-"미사일": 0.33,
+"미사일": 0.3,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 2.15,
+"사고": 2.24,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -6129,6 +6134,42 @@
 },
 "trends": [
 {
+"term": "기내식",
+"traffic": "100+",
+"time": "2026-12-08T14:00:00+00:00",
+"news": [
+{
+"title": "[단독] 통합 앞둔 대한항공·아시아나 ‘기내식 대란’…주말 지연율 60% 육박",
+"source": "한겨레",
+"link": "https://www.hani.co.kr/arti/economy/marketing/1291117.html"
+},
+{
+"title": "“기내식 안먹은 승객 몰래 적어라”…착륙하자 150명이 덮쳤다",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/society/12228892"
+}
+],
+"new": true
+},
+{
+"term": "공무원시험",
+"traffic": "100+",
+"time": "2026-12-08T14:00:00+00:00",
+"news": [
+{
+"title": "서울시 7급 시험 고득점자 16배 증가…“AI 부정행위 전수점검 필요”",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8732835"
+},
+{
+"title": "공공기관 채용시험 때 응시자 전원 금속탐지기 검사",
+"source": "정책브리핑",
+"link": "https://www.korea.kr/news/policyNewsView.do?newsId=148977471&pWise=sub&pWiseSub=R5"
+}
+],
+"new": true
+},
+{
 "term": "로키",
 "traffic": "200+",
 "time": "2026-12-08T13:10:00+00:00",
@@ -6260,50 +6301,14 @@
 "time": "2026-12-08T11:50:00+00:00",
 "news": [
 {
-"title": "\"겨울 맞아?\"‥제방 유실되고 하천 범람 '긴급 대피'",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6871886_37004.html"
+"title": "\"평생 없던 일\" 겨울 폭우가 ‘물 먹은 눈’으로…최대 30cm 비상",
+"source": "JTBC",
+"link": "https://news.jtbc.co.kr/article/NB12331951"
 },
 {
 "title": "120mm 폭우에 영덕 저수지 둑 유실…포항에선 하천 범람",
 "source": "연합뉴스TV",
 "link": "https://www.yonhapnewstv.co.kr/news/MYH20261208221339Ti4"
-}
-],
-"new": true
-},
-{
-"term": "김용대",
-"traffic": "100+",
-"time": "2026-12-08T11:50:00+00:00",
-"news": [
-{
-"title": "윤석열·김용현 '징역 23년' 무인기 사건 상고‥대법 판단 받는다",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/news/2026/society/article/6871766_36918.html"
-},
-{
-"title": "'北무인기 투입' 여인형·김용대도 상고…尹 등 전원 대법 판단",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261208_0003900132"
-}
-],
-"new": true
-},
-{
-"term": "장현승",
-"traffic": "5000+",
-"time": "2026-12-08T11:40:00+00:00",
-"news": [
-{
-"title": "전 재산 주식에 넣었다는 장현승…버스 타고 햄버거 먹으며 \"손실 메꿨네\"",
-"source": "주간조선",
-"link": "https://weekly.chosun.com/news/articleView.html?idxno=60552"
-},
-{
-"title": "\"알바 뛰고 오겠다\"…전재산 주식에 쏟아부은 아이돌 근황",
-"source": "한국경제",
-"link": "https://www.hankyung.com/article/202612086122H"
 }
 ],
 "new": true
