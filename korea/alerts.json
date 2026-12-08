@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T19:19:07.385187+00:00",
+"updated": "2026-12-08T19:21:21.499860+00:00",
 "errors": [],
 "events": [
 {
@@ -38,7 +38,7 @@
 "id": "1p4SVBXalk2R2tZRmU3UQoc51900",
 "first": "2026-12-08T19:00:53+00:00",
 "last": "2026-12-08T19:00:53+00:00",
-"updated": "2026-12-08T19:03:21.671019+00:00",
+"updated": "2026-12-08T19:21:21.499860+00:00",
 "headline": "남해고속도로(순천-부산) 화물차 관련 사고 처리중",
 "cat": "교통",
 "regions": [
@@ -55,6 +55,13 @@
 "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9kU0RhNm95bEJrc3FOV1JDdENrczFBZEtPQVEzTkNpYi1RbXpOeGhoYnVjNWtSXzllRUFTbjdwd0dEak50aWoyVlE4eTRWNktGWUhqa0VLOVpnSDhDeXk4UVNkY1p4SVBXalk2R2tZRmU3UQ?oc=5",
 "time": "2026-12-08T19:00:53+00:00",
 "stage": "얼럿"
+},
+{
+"title": "[속보] 남해고속도로(순천-부산) 화물차 관련 사고 처리중",
+"source": "스페셜타임스",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JX3VsOUdMRjJEM3c3VXU4SW9HcmJ6NnBiZDFKaXJMQTNOUjdJdElXRndSZGJHZkhoN3hrdjZxdEZDa19kMUp1YUNZQWJnUmtYb25VM3VFTHBGMHJzd0FOUzhGdlhnLTZScEtEMFBrWGNrMEU?oc=5",
+"time": "2026-12-08T19:00:53+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
@@ -2345,7 +2352,7 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 6,
 "base": 0.1,
 "spike": true
 },
@@ -2356,7 +2363,7 @@
 },
 "사고": {
 "n30": 1,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "실종": {
@@ -2387,11 +2394,21 @@
 },
 "posts": [
 {
+"text": "속보: 앤트로픽(Anthropic)은 암호 해독 방법을 개발하는 데 클로드(Claude)를 사용하는 것을 금지할 예정입니다.",
+"handle": "spectatorindexko.bsky.social",
+"name": "The Spectator Index 한국어",
+"time": "2026-12-08T19:20:21.450Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n46kxw6ppz2v",
+"term": "속보"
+},
+{
 "text": "내가시발 몇달동안 Baggu 사고 싶엇는데 미국에 잇을 대부터 사고 싶엇는데 여름에는 이사가느라고 짐줄이고ㅠㅠ 짐보내느라 돈없고ㅠㅠ!!! 해서 못사다가!!!! 블프-사이버먼데이 겨우 타이밍 맞춰서!!!!! (입금 늦게 들어오는 바람에 블프 놓칠뻔하다가 사이버먼데이 겨우 탔다고!!!!) 겨우 샀는데 시발 할인받은 금액보다 관세+배송비가 더나가는게 어딨냐고 미친!!!",
 "handle": "porororong.bsky.social",
 "name": "포로로로로로로롱 🔒",
 "time": "2026-12-08T19:11:56.344Z",
-"likes": 0,
+"likes": 1,
 "reposts": 0,
 "url": "https://bsky.app/profile/porororong.bsky.social/post/3n46kitigvc23",
 "term": "사고"
@@ -2593,28 +2610,28 @@
 "n30": 5,
 "base": 1.1,
 "spike": true,
-"since": "2026-12-08T19:19:07.385187+00:00"
+"since": "2026-12-08T19:21:21.499860+00:00"
 },
 {
 "term": "속보",
-"n30": 5,
+"n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-08T19:19:07.385187+00:00"
+"since": "2026-12-08T19:21:21.499860+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 0.16,
+"화재": 0.14,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 1.05,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.05,
+"속보": 0.15,
 "지하철": 0.05,
-"사고": 0.46,
+"사고": 0.51,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
