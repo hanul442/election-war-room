@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T23:21:43.095028+00:00",
+"updated": "2026-12-08T23:23:59.065723+00:00",
 "errors": [],
 "events": [
 {
@@ -2820,7 +2820,7 @@
 },
 "화재": {
 "n30": 5,
-"base": 0.8,
+"base": 0.7,
 "spike": true
 },
 "불났": {
@@ -2840,7 +2840,7 @@
 },
 "붕괴": {
 "n30": 3,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "대피": {
@@ -2860,7 +2860,7 @@
 },
 "지하철": {
 "n30": 6,
-"base": 0.1,
+"base": 0.2,
 "spike": true
 },
 "사고": {
@@ -3148,44 +3148,44 @@
 {
 "term": "화재",
 "n30": 5,
-"base": 0.8,
+"base": 0.7,
 "spike": true,
-"since": "2026-12-08T23:21:43.095028+00:00"
+"since": "2026-12-08T23:23:59.065723+00:00"
 },
 {
 "term": "폭발",
 "n30": 6,
 "base": 1.4,
 "spike": true,
-"since": "2026-12-08T23:21:43.095028+00:00"
+"since": "2026-12-08T23:23:59.065723+00:00"
 },
 {
 "term": "속보",
 "n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-08T23:21:43.095028+00:00"
+"since": "2026-12-08T23:23:59.065723+00:00"
 },
 {
 "term": "지하철",
 "n30": 6,
-"base": 0.1,
+"base": 0.2,
 "spike": true,
-"since": "2026-12-08T23:21:43.095028+00:00"
+"since": "2026-12-08T23:23:59.065723+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 0.7,
+"화재": 0.63,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.42,
-"붕괴": 0.33,
+"폭발": 1.48,
+"붕괴": 0.3,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.25,
-"사고": 1.66,
+"지하철": 0.43,
+"사고": 1.59,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3397,6 +3397,96 @@
 },
 "trends": [
 {
+"term": "김치찌개",
+"traffic": "1000+",
+"time": "2026-12-08T22:20:00+00:00",
+"news": [
+{
+"title": "“혈당 올려 췌장에 부담” 내과 의사가 ‘김치찌개’에 안 넣는 재료",
+"source": "헬스조선",
+"link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802120.html"
+},
+{
+"title": "아플 때 즐겨 먹는 ‘흰죽’…알고 보니 혈당 폭탄?",
+"source": "헤럴드경제",
+"link": "https://biz.heraldcorp.com/article/10962502"
+}
+],
+"new": true
+},
+{
+"term": "fc barcelona vs man city standings",
+"traffic": "500+",
+"time": "2026-12-08T22:20:00+00:00",
+"news": [
+{
+"title": "Raphinha Strikes Five Minutes After Erling Haaland Equaliser as Barcelona Dent Man City's Top-Eight Hopes",
+"source": "Dave.Sport",
+"link": "https://dave.sport/news/barcelona-2-1-man-city-champions-league-report/"
+},
+{
+"title": "Barcelona vs Manchester City Predictions: Fermin fires Barca to win",
+"source": "Goal.com",
+"link": "https://www.goal.com/en-us/betting/tips/barcelona-vs-manchester-city-predictions-12-8-2026/A%3Ablt5e8826e71bd2ed84"
+}
+],
+"new": true
+},
+{
+"term": "한화 이글스",
+"traffic": "5000+",
+"time": "2026-12-08T22:20:00+00:00",
+"news": [
+{
+"title": "13일 동안 트로피만 13개…김도영의 화려한 12월",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733767"
+},
+{
+"title": "\"메기 한 명 들어온다\" 박성한 긴장시킨 김도영의 변신, 2027 유격수 판도 뒤흔든다",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/sports/2026/12/09/2026120817514492542"
+}
+],
+"new": false
+},
+{
+"term": "성리",
+"traffic": "100+",
+"time": "2026-12-08T22:20:00+00:00",
+"news": [
+{
+"title": "가수 성리, ‘전국노래자랑’ 유튜브 영상 10만 뷰 돌파…뜨거운 인기 입증",
+"source": "전남일보|진일보",
+"link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090397"
+},
+{
+"title": "성리→장한별, 옥천 행복드림 송년음악회 출격",
+"source": "비즈엔터",
+"link": "https://enter.etoday.co.kr/news/view/306142"
+}
+],
+"new": true
+},
+{
+"term": "lpba 당구",
+"traffic": "100+",
+"time": "2026-12-08T22:20:00+00:00",
+"news": [
+{
+"title": "이상대, 애버리지 4.462로 PBA 64강행…강동궁·조재호 합류",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261208036400007"
+},
+{
+"title": "'감각 미쳤다' 이상대, 애버리지 4.462+퍼펙트큐까지... 정수빈 김가영 김보미 16강 선착 [PBA]",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/sports/2026/12/08/2026120808593054273"
+}
+],
+"new": true
+},
+{
 "term": "thời tiết",
 "traffic": "2000+",
 "time": "2026-12-08T22:00:00+00:00",
@@ -3461,9 +3551,9 @@
 "link": "https://www.mt.co.kr/society/2026/12/09/2026120817252279408"
 },
 {
-"title": "[날씨] 강원 산간 '대설경보'...모레까지 최고 70cm↑ 눈 폭탄",
+"title": "강원 산간 대설주의보...'슈퍼 엘니뇨' 영향으로 지구촌 몸살?",
 "source": "YTN",
-"link": "https://www.ytn.co.kr/_ln/0108_202612090644335513"
+"link": "https://www.ytn.co.kr/_ln/0115_202612090703234772"
 }
 ],
 "new": true
@@ -3482,96 +3572,6 @@
 "title": "中 발칵 뒤집혔다! 바르셀로나 '195cm 중국판 즐라탄' 영입 추진... 17세 A매치 데뷔 '초특급 유망주' 빅클럽 입성 초읽기",
 "source": "머니투데이",
 "link": "https://www.mt.co.kr/sports/2026/12/06/2026120612152482959"
-}
-],
-"new": true
-},
-{
-"term": "al-gharafa vs al-nassr standings",
-"traffic": "500+",
-"time": "2026-12-08T21:50:00+00:00",
-"news": [
-{
-"title": "Ronaldo the victim? Al-Nassr's three goals hide a bigger crisis",
-"source": "Goal.com",
-"link": "https://www.goal.com/en/news/ronaldo-the-victim-al-nassr-s-three-goals-hide-a-bigger-crisis/bltc522a7c708fe554d"
-},
-{
-"title": "Formstarker Félix! Al-Nassr auf Achtelfinal-Kurs | Al Gharafa SC - Al Nassr",
-"source": "OneFootball",
-"link": "https://onefootball.com/en/video/formstarker-felix-al-nassr-auf-achtelfinal-kurs-al-gharafa-sc-al-nassr-43923242"
-}
-],
-"new": true
-},
-{
-"term": "barcelona đấu với man city",
-"traffic": "100+",
-"time": "2026-12-08T21:50:00+00:00",
-"news": [
-{
-"title": "Barcelona đứng thứ tư, Manchester City chịu sức ép từ nhóm bám đuổi",
-"source": "شبكة تواصل الإخبارية",
-"link": "https://twaslnews1.twaslnews.com/9150881/"
-},
-{
-"title": "Man City gửi lời chào tới Rodri và João Cancelo: Rất vui được gặp lại",
-"source": "懂球帝",
-"link": "https://m.dongqiudi.com/vi/article/100081793"
-}
-],
-"new": true
-},
-{
-"term": "weather",
-"traffic": "5000+",
-"time": "2026-12-08T21:40:00+00:00",
-"news": [
-{
-"title": "A bright but chilly Tuesday across Colorado",
-"source": "Denver7",
-"link": "https://www.denver7.com/weather/denver-weather/a-bright-but-chilly-tuesday-across-colorado"
-},
-{
-"title": "Weekly Weather Outlook for Colorado: Dec. 7 through Dec. 13",
-"source": "Denver Gazette",
-"link": "https://www.denvergazette.com/outtherecolorado/2026/12/08/weekly-weather-outlook-for-colorado-dec-7-through-dec-13/"
-}
-],
-"new": true
-},
-{
-"term": "챔피언스리그 경기",
-"traffic": "100+",
-"time": "2026-12-08T21:40:00+00:00",
-"news": [
-{
-"title": "‘동물농장’ 감옥에 갇힌 이재명 정부와 민주당",
-"source": "조선일보",
-"link": "https://www.chosun.com/politics/politics_general/2026/12/07/UFK2UPKPRJE7HNUJZDTMRPRO5I/"
-},
-{
-"title": "‘친명’ 김영진, 유시민에 “수명 끝난 이월상품”",
-"source": "한겨레",
-"link": "https://www.hani.co.kr/arti/politics/politics_general/1290699.html"
-}
-],
-"new": true
-},
-{
-"term": "สภาพอากาศ",
-"traffic": "1000+",
-"time": "2026-12-08T21:40:00+00:00",
-"news": [
-{
-"title": "\"ภาคเหนือ\" อากาศเย็นถึงหนาวต่ำสุด 6 องศาฯ \"กทม.\" มีฝนฟ้าคะนอง-ลมกระโชกแรง",
-"source": "เดลินิวส์",
-"link": "https://www.dailynews.co.th/news/6424362/"
-},
-{
-"title": "ประจำวันที่ 8 ธันวาคม 2569 17.00 น.",
-"source": "กรมอุตุนิยมวิทยา",
-"link": "https://www.tmd.go.th/forecast/daily/081220261800"
 }
 ],
 "new": true
