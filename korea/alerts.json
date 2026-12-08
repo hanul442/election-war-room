@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T18:45:22.385498+00:00",
+"updated": "2026-12-08T18:47:36.136741+00:00",
 "errors": [],
 "events": [
 {
@@ -2234,7 +2234,7 @@
 "spike": false
 },
 "화재": {
-"n30": 1,
+"n30": 0,
 "base": 0.8,
 "spike": false
 },
@@ -2249,8 +2249,8 @@
 "spike": false
 },
 "폭발": {
-"n30": 14,
-"base": 0.1,
+"n30": 13,
+"base": 0.2,
 "spike": true
 },
 "붕괴": {
@@ -2315,7 +2315,7 @@
 "handle": "ou3im.bsky.social",
 "name": "?",
 "time": "2026-12-08T18:43:05.344Z",
-"likes": 4,
+"likes": 5,
 "reposts": 0,
 "url": "https://bsky.app/profile/ou3im.bsky.social/post/3n46ivb32l22l",
 "term": "폭발"
@@ -2510,16 +2510,6 @@
 "url": "https://www.youtube.com/watch?v=SC4joxTzt2M"
 },
 {
-"text": "뭐임 지금 이시간에 화재경보 울림",
-"handle": "ruixianyan.bsky.social",
-"name": "🦭물범 ℝ𝕦𝕚𝕏𝕚𝕒𝕟🦭",
-"time": "2026-12-08T18:17:08.846Z",
-"likes": 1,
-"reposts": 0,
-"url": "https://bsky.app/profile/ruixianyan.bsky.social/post/3n46hgvhygc2y",
-"term": "화재"
-},
-{
 "platform": "YouTube",
 "text": "왜 이제 샀을까! 후기 폭발 미니 전기밥솥 조리시간 꿀조합: 1구·키친아트·허브 총정리",
 "handle": "UCYRw9a8m5hF9MdflfoFnmrw",
@@ -2559,33 +2549,33 @@
 "spikes": [
 {
 "term": "폭발",
-"n30": 14,
-"base": 0.1,
+"n30": 13,
+"base": 0.2,
 "spike": true,
-"since": "2026-12-08T18:45:22.385498+00:00"
+"since": "2026-12-08T18:47:36.136741+00:00"
 },
 {
 "term": "속보",
 "n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-08T18:45:22.385498+00:00"
+"since": "2026-12-08T18:47:36.136741+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 0.78,
+"화재": 0.7,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.22,
+"폭발": 0.3,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 0.55,
+"사고": 0.5,
 "실종": 0.05,
-"단수": 0.06,
+"단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
