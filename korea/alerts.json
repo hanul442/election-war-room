@@ -1,7 +1,36 @@
 {
-"updated": "2026-12-08T22:32:22.179907+00:00",
+"updated": "2026-12-08T22:34:37.322456+00:00",
 "errors": [],
 "events": [
+{
+"id": "VEyemQ1YzRKNk5jc3p6QQoc52230",
+"first": "2026-12-08T22:30:53+00:00",
+"last": "2026-12-08T22:30:53+00:00",
+"updated": "2026-12-08T22:34:37.322456+00:00",
+"headline": "경부고속도로 소형화물 고장차 처리중",
+"cat": "교통",
+"regions": [],
+"sources": [
+"스페셜타임스"
+],
+"updates": [
+{
+"title": "[속보] 경부고속도로 소형화물 고장차 처리중",
+"source": "스페셜타임스",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vUmJBSEpCZFFfOE9tWEFyZWRHaEFwYlpYenpRQlRNMDBIbXRLUHZNalExUmphOUtDWnZOZ1RtTS1GX3RZb0dNamxiM1lhS1RncHV0S205UGd4LXU1bVNTM1NVUVEyemQ1YzRKNk5jc3p6QQ?oc=5",
+"time": "2026-12-08T22:30:53+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "경부고속도로 소형화물 고장차 처리중",
+"tok": [
+"경부고속도",
+"고장차",
+"소형화물",
+"처리중"
+]
+},
 {
 "id": "wNISX20261209_00039010992154",
 "first": "2026-12-08T21:54:12+00:00",
@@ -289,16 +318,24 @@
 "id": "viewAKR202612090152000042217",
 "first": "2026-12-08T22:17:36+00:00",
 "last": "2026-12-08T22:17:36+00:00",
-"updated": "2026-12-08T22:23:23.621171+00:00",
+"updated": "2026-12-08T22:34:37.322456+00:00",
 "headline": "새벽 마포구 주택 화재…3명 병원 이송",
 "cat": "재난",
 "regions": [
 "서울"
 ],
 "sources": [
+"뉴스1",
 "연합뉴스"
 ],
 "updates": [
+{
+"title": "서울 마포구 4층 건물서 불…3명 병원 이송",
+"source": "뉴스1",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LLWNaOC1pTmM4X1BIWkhKenMtYmExRDV3aWtfbzVEb0Q4SkZTd2RMLXYyM1ZuU25XdTd2ejJHWVBSQTlnejJXdjdTeURpS2JCMTh3OHdfMG00VzJRZjdFdUFXZTQ?oc=5",
+"time": "2026-12-08T21:51:48+00:00",
+"stage": "후속"
+},
 {
 "title": "새벽 마포구 주택 화재…3명 병원 이송",
 "source": "연합뉴스",
@@ -311,9 +348,12 @@
 "latest": "새벽 마포구 주택 화재…3명 병원 이송",
 "tok": [
 "3명",
+"4층",
+"건물서",
 "마포구",
 "병원",
 "새벽",
+"서울",
 "이송",
 "주택",
 "화재"
@@ -2008,7 +2048,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 2,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -2033,7 +2073,7 @@
 "spike": true
 },
 "지하철": {
-"n30": 3,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -2266,12 +2306,12 @@
 "n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-08T22:32:22.179907+00:00"
+"since": "2026-12-08T22:34:37.322456+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 0.28,
+"화재": 0.25,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
@@ -2280,7 +2320,7 @@
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 0.24,
+"사고": 0.32,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2474,8 +2514,44 @@
 },
 "trends": [
 {
-"term": "지뢰",
+"term": "погода",
+"traffic": "1000+",
+"time": "2026-12-08T21:30:00+00:00",
+"news": [
+{
+"title": "Прогноз погоды в Хабаровске и крае на среду, 9 декабря",
+"source": "Новости Хабаровска",
+"link": "https://www.dvnovosti.ru/khab/2026/12/09/200157/"
+},
+{
+"title": "9 декабря в календаре: День Героев Отечества в России",
+"source": "MagadanMedia",
+"link": "https://magadanmedia.ru/news/2702473/"
+}
+],
+"new": true
+},
+{
+"term": "барселона – манчестер сити",
 "traffic": "100+",
+"time": "2026-12-08T21:30:00+00:00",
+"news": [
+{
+"title": "«Барселона» на своем поле обыграла «Манчестер Сити» в матче ЛЧ",
+"source": "sport-express.net",
+"link": "https://www.sport-express.net/football/champions-league/news/barselona-manchester-siti-rezultat-matcha-6-tura-obschego-etapa-ligi-chempionov-8-dekabrya-2026-2484103/"
+},
+{
+"title": "Барселона — Манчестер Сити: прогноз и ставка Владислава Радимова 08.12.2026",
+"source": "Рейтинг Букмекеров",
+"link": "https://bookmaker-ratings.ru/tips/barselona-manchester-siti-prognoz-i-stavka-vladislava-radimova/"
+}
+],
+"new": true
+},
+{
+"term": "지뢰",
+"traffic": "200+",
 "time": "2026-12-08T21:20:00+00:00",
 "news": [
 {
@@ -2493,7 +2569,7 @@
 },
 {
 "term": "스완지 시티 대 볼턴",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-08T21:20:00+00:00",
 "news": [
 {
@@ -2511,7 +2587,7 @@
 },
 {
 "term": "전상현",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-08T21:20:00+00:00",
 "news": [
 {
@@ -2601,7 +2677,7 @@
 },
 {
 "term": "태권도",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-08T20:50:00+00:00",
 "news": [
 {
@@ -2613,42 +2689,6 @@
 "title": "\"관장님, 저도…\" 직장인 붐 찾아온 추억의 '학원'?",
 "source": "SBS 뉴스",
 "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883806"
-}
-],
-"new": true
-},
-{
-"term": "휴머노이드",
-"traffic": "100+",
-"time": "2026-12-08T20:40:00+00:00",
-"news": [
-{
-"title": "[단독] 삼성 휴머노이드 참전에…로봇 협력사 쟁탈전 가열",
-"source": "한국경제",
-"link": "https://www.hankyung.com/article/2026120874641"
-},
-{
-"title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-"source": "다나와 자동차",
-"link": "https://auto.danawa.com/news/6086458"
-}
-],
-"new": false
-},
-{
-"term": "man utd vs rb leipzig",
-"traffic": "500+",
-"time": "2026-12-08T20:30:00+00:00",
-"news": [
-{
-"title": "Manchester United vs RB Leipzig: UEFA Champions League stats & head-to-head",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/cm36g8z0reg1t"
-},
-{
-"title": "Training update before RB Leipzig",
-"source": "Manchester United Website",
-"link": "https://www.manutd.com/en/news/training-update-before-rb-leipzig"
 }
 ],
 "new": true
