@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T12:52:00.165467+00:00",
+"updated": "2026-12-08T12:54:18.954363+00:00",
 "errors": [],
 "events": [
 {
@@ -578,6 +578,38 @@
 "앞바다",
 "유지",
 "풍랑경보"
+]
+},
+{
+"id": "PVTVrRjFPY1NqYUFBencwoc51219",
+"first": "2026-12-08T12:19:15+00:00",
+"last": "2026-12-08T12:19:15+00:00",
+"updated": "2026-12-08T12:54:18.954363+00:00",
+"headline": "여수 한국화학연구원서 화재…소방당국 진압 중",
+"cat": "재난",
+"regions": [
+"전남"
+],
+"sources": [
+"뉴스1"
+],
+"updates": [
+{
+"title": "여수 한국화학연구원서 화재…소방당국 진압 중",
+"source": "뉴스1",
+"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VUWY1Sm4wRG1KMXpRM3I1RjBZelp0d09aMHA0bjFNNGJKUDBNVEZXVkZ0NmtnM2FyajVTLUIxWUdCenJqZ3JyM0cySWZ5TkJPVTVrRjFPY1NqYUFBencw?oc=5",
+"time": "2026-12-08T12:19:15+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "여수 한국화학연구원서 화재…소방당국 진압 중",
+"tok": [
+"소방당국",
+"여수",
+"진압",
+"한국화학연구원서",
+"화재"
 ]
 },
 {
@@ -5641,45 +5673,13 @@
 "후순위채",
 "흥국화재"
 ]
-},
-{
-"id": "RTGMDCG4YTMYZRGY2WGOJRGQ0821",
-"first": "2026-12-08T08:21:47+00:00",
-"last": "2026-12-08T08:21:47+00:00",
-"updated": "2026-12-08T08:32:29.400528+00:00",
-"headline": "‘신탁업 혁신 5법’ 정무위 소위 공청회 열기로",
-"cat": "기타",
-"regions": [],
-"sources": [
-"조선일보"
-],
-"updates": [
-{
-"title": "[단독] ‘신탁업 혁신 5법’ 정무위 소위 공청회 열기로",
-"source": "조선일보",
-"link": "https://www.chosun.com/economy/economy_general/2026/12/08/GBRTGMDCG4YTMYZRGY2WGOJRGQ/",
-"time": "2026-12-08T08:21:47+00:00",
-"stage": "단독"
-}
-],
-"level": "URGENT",
-"latest": "‘신탁업 혁신 5법’ 정무위 소위 공청회 열기로",
-"tok": [
-"5법",
-"공청회",
-"소위",
-"신탁업",
-"열기",
-"정무위",
-"혁신"
-]
 }
 ],
 "sns": {
 "terms": {
 "지진": {
 "n30": 0,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "화재": {
@@ -5704,7 +5704,7 @@
 },
 "붕괴": {
 "n30": 5,
-"base": 0.2,
+"base": 0.1,
 "spike": true
 },
 "대피": {
@@ -5724,12 +5724,12 @@
 },
 "지하철": {
 "n30": 0,
-"base": 1.1,
+"base": 1.0,
 "spike": false
 },
 "사고": {
 "n30": 9,
-"base": 4.0,
+"base": 4.5,
 "spike": false
 },
 "실종": {
@@ -5774,7 +5774,7 @@
 "handle": "seoheee.bsky.social",
 "name": "빡찌",
 "time": "2026-12-08T12:50:07.948Z",
-"likes": 8,
+"likes": 12,
 "reposts": 0,
 "url": "https://bsky.app/profile/seoheee.bsky.social/post/3n45v64kqyc2i",
 "term": "사고"
@@ -6023,35 +6023,35 @@
 {
 "term": "붕괴",
 "n30": 5,
-"base": 0.2,
+"base": 0.1,
 "spike": true,
-"since": "2026-12-08T12:52:00.165467+00:00"
+"since": "2026-12-08T12:54:18.954363+00:00"
 },
 {
 "term": "속보",
 "n30": 12,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-08T12:52:00.165467+00:00"
+"since": "2026-12-08T12:54:18.954363+00:00"
 }
 ],
 "baseline": {
-"지진": 0.15,
+"지진": 0.14,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.11,
-"붕괴": 0.14,
-"대피": 0.71,
+"폭발": 1.1,
+"붕괴": 0.13,
+"대피": 0.74,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 1.01,
-"사고": 4.51,
+"지하철": 0.91,
+"사고": 4.96,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
-"산불": 0.74
+"산불": 0.77
 },
 "errors": [],
 "ytPosts": [
@@ -6249,8 +6249,44 @@
 },
 "trends": [
 {
+"term": "내일 날씨",
+"traffic": "200000+",
+"time": "2026-12-08T11:50:00+00:00",
+"news": [
+{
+"title": "‘강원 산지 대설특보’…모레까지 최대 30cm 많은 눈",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8732908"
+},
+{
+"title": "[날씨] 내일 전국 비나 눈…강원 산간 70㎝ 이상 폭설",
+"source": "연합뉴스TV",
+"link": "https://www.yonhapnewstv.co.kr/news/MYH20261208212534dOT"
+}
+],
+"new": true
+},
+{
+"term": "김용대",
+"traffic": "100+",
+"time": "2026-12-08T11:50:00+00:00",
+"news": [
+{
+"title": "윤석열·김용현 '징역 23년' 무인기 사건 상고‥대법 판단 받는다",
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/news/2026/society/article/6871766_36918.html"
+},
+{
+"title": "'北무인기 투입' 여인형·김용대도 상고…尹 등 전원 대법 판단",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261208_0003900132"
+}
+],
+"new": true
+},
+{
 "term": "weather tomorrow",
-"traffic": "2000+",
+"traffic": "5000+",
 "time": "2026-12-08T11:40:00+00:00",
 "news": [
 {
@@ -6262,24 +6298,6 @@
 "title": "Weather Update – Tuesday December 8, 2026",
 "source": "Columbus County News",
 "link": "https://columbuscountynews.com/2026/12/weather-update-tuesday-december-8-2026/"
-}
-],
-"new": true
-},
-{
-"term": "thời tiết ngày mai",
-"traffic": "1000+",
-"time": "2026-12-08T11:40:00+00:00",
-"news": [
-{
-"title": "Miền Bắc đón không khí lạnh, cảnh báo lốc, sét và mưa đá",
-"source": "Báo Công an nhân dân",
-"link": "https://cand.vn/mien-bac-don-khong-khi-lanh-canh-bao-loc-set-va-mua-da-post829899.html"
-},
-{
-"title": "Tuyên Quang đón không khí lạnh, vùng núi cao có nơi rét 10 độ C",
-"source": "Báo Tuyên Quang",
-"link": "https://baotuyenquang.com.vn/xa-hoi/202612/tuyen-quang-don-khong-khi-lanh-vung-nui-cao-co-noi-ret-10-do-c-1912f11/"
 }
 ],
 "new": true
@@ -6322,7 +6340,7 @@
 },
 {
 "term": "cuaca besok",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-08T11:40:00+00:00",
 "news": [
 {
@@ -6380,14 +6398,14 @@
 "time": "2026-12-08T10:20:00+00:00",
 "news": [
 {
-"title": "[바이오스냅] GC녹십자, 글로벌 ESG 평가서 성과",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261208081700017"
+"title": "\"10년내 매출 10배 뛴다\"…증권가가 추천한 '이 종목' [분석+]",
+"source": "한국경제",
+"link": "https://www.hankyung.com/article/202612086885i"
 },
 {
-"title": "에노비, 기후변화 및 수자원 안보 부문 CDP 리더십 등급 획득",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/ALSX20261208_0000008497"
+"title": "현대위아, 열관리·로봇 사업 성장 기대…목표가 8.5만원으로 상향-다올",
+"source": "마켓인",
+"link": "https://marketin.edaily.co.kr/News/ReadE?newsId=01790886645676552"
 }
 ],
 "new": false
@@ -6409,24 +6427,6 @@
 }
 ],
 "new": false
-},
-{
-"term": "강백호",
-"traffic": "100+",
-"time": "2026-12-08T10:20:00+00:00",
-"news": [
-{
-"title": "“이제 태인이가 형이죠”…‘4년 195억’ 원태인 잔류에 웃음꽃 핀 삼성 강민호",
-"source": "문화일보",
-"link": "https://www.munhwa.com/article/11637233"
-},
-{
-"title": "올해 골든포토상은 삼성 강민호",
-"source": "뉴시스",
-"link": "https://mobile.newsis.com/photo/NISI20261208_0021560753"
-}
-],
-"new": true
 }
 ],
 "trendSeen": [
