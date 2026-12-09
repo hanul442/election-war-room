@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-09T23:31:52.438937+00:00",
+"updated": "2026-12-09T23:34:09.266433+00:00",
 "errors": [],
 "events": [
 {
 "id": "wNISX20261210_00039029072302",
 "first": "2026-12-09T23:02:54+00:00",
 "last": "2026-12-09T23:25:28+00:00",
-"updated": "2026-12-09T23:27:20.645080+00:00",
+"updated": "2026-12-09T23:34:09.266433+00:00",
 "headline": "한미, 핵협의그룹회의서 '북 비핵화' 공동 목표 재확인",
 "cat": "기타",
 "regions": [],
@@ -14,6 +14,7 @@
 "뉴스1",
 "뉴시스",
 "연합뉴스",
+"연합뉴스TV",
 "한국경제"
 ],
 "updates": [
@@ -46,6 +47,13 @@
 "stage": "후속"
 },
 {
+"title": "[속보] 한미 \"북한 비핵화가 변함없는 공동 목표\"…핵협의그룹 공동 성명",
+"source": "연합뉴스TV",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12Tm51TkxQOUZJWlhLTldna3lZTUh3SEY5c2RkcEoxYWRTUGpESUVrN3oxZ0o2Y0NGem1jT3otdWZiSW5LLUdCSGF6R3NURW1UZmIwSUdBR0tEZU5rZXRqY1I1bFlYRlU?oc=5",
+"time": "2026-12-09T23:21:00+00:00",
+"stage": "속보"
+},
+{
 "title": "한미, 핵협의그룹회의서 '북 비핵화' 공동 목표 재확인",
 "source": "뉴시스",
 "link": "https://www.newsis.com/view/NISX20261210_0003902928",
@@ -64,6 +72,7 @@
 "변함없",
 "북한",
 "비핵화",
+"성명",
 "재확인",
 "한미",
 "핵협의그룹",
@@ -3701,17 +3710,17 @@
 },
 "정전": {
 "n30": 1,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "폭발": {
 "n30": 1,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "붕괴": {
 "n30": 0,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "대피": {
@@ -3730,13 +3739,13 @@
 "spike": false
 },
 "지하철": {
-"n30": 5,
+"n30": 4,
 "base": 1.6,
-"spike": true
+"spike": false
 },
 "사고": {
 "n30": 2,
-"base": 1.8,
+"base": 1.9,
 "spike": false
 },
 "실종": {
@@ -3998,27 +4007,19 @@
 "url": "https://www.youtube.com/watch?v=2B9IwFpFT8w"
 }
 ],
-"spikes": [
-{
-"term": "지하철",
-"n30": 5,
-"base": 1.6,
-"spike": true,
-"since": "2026-12-09T23:31:52.438937+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.24,
-"폭발": 0.24,
-"붕괴": 0.33,
+"정전": 0.32,
+"폭발": 0.32,
+"붕괴": 0.3,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.89,
-"지하철": 1.6,
-"사고": 1.85,
+"속보": 0.9,
+"지하철": 1.64,
+"사고": 1.86,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4203,19 +4204,73 @@
 },
 "trends": [
 {
-"term": "arsenal f.c. vs real madrid standings",
-"traffic": "2000+",
+"term": "뮤즈",
+"traffic": "100+",
+"time": "2026-12-09T22:30:00+00:00",
+"news": [
+{
+"title": "[단독] 메타 AI 비서 '뮤즈' 한국 상륙…시장 쟁탈전 본격화",
+"source": "한국경제",
+"link": "https://www.hankyung.com/article/202612100622i"
+},
+{
+"title": "메타, 기업 고객 확대 위해 Muse Ember AI 모델 비용 30% 인하",
+"source": "Investing.com 한국어",
+"link": "https://kr.investing.com/news/company-news/article-2203352"
+}
+],
+"new": true
+},
+{
+"term": "나스닥 100",
+"traffic": "200+",
+"time": "2026-12-09T22:30:00+00:00",
+"news": [
+{
+"title": "미국 5개주, 앤트로픽 지수편입 연기요청…“변동성 커 연기금 위험”",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8733667"
+},
+{
+"title": "앤트로픽, 나스닥100 편입 제동 걸리나…美 5개 주 재정당국 연기 요청",
+"source": "제민일보",
+"link": "https://www.jemin.com/news/articleView.html?idxno=850869"
+}
+],
+"new": true
+},
+{
+"term": "미스터트롯",
+"traffic": "200+",
+"time": "2026-12-09T22:30:00+00:00",
+"news": [
+{
+"title": "12월 트로트 도깨비들, 계급전쟁 시작! '미스터트롯4' 뭐가 달라졌을까",
+"source": "노컷뉴스",
+"link": "https://www.nocutnews.co.kr/news/6618819"
+},
+{
+"title": "\"AI엔 없는 무대 위 절실함… 올♥의 감동 돌려드릴게요\"",
+"source": "조선일보",
+"link": "https://www.chosun.com/culture-life/culture_general/2026/12/08/DM4AW4DQAVASVOGBJPAIUG7QM4/"
+}
+],
+"new": true
+},
+{
+"term": "블리자드 엔터테인먼트",
+"traffic": "100+",
 "time": "2026-12-09T22:20:00+00:00",
 "news": [
 {
-"title": "Real Madrid Breaks Arsenal Jinx With 4-2 Victory",
-"source": "조선일보",
-"link": "https://www.chosun.com/english/sports-en/2026/12/10/EPT2NEJAN5CV7NRPPCCCWBARE4/"
+"title": "블리자드, 배틀넷 출시 30주년... 게임 플레이 기록 공개·기념 상품 출시",
+"source": "전자신문",
+"link": "https://www.etnews.com/20261209000232"
 },
 {
-"title": "Arsenal 2-4 Real Madrid: Champions League – as it happened",
-"source": "The Guardian",
-"link": "https://www.theguardian.com/football/live/2026/dec/09/arsenal-v-real-madrid-champions-league-live"
+"title": "블리자드, 배틀넷 30주년 맞아 ‘시간여행’ 기능 공개",
+"source": "지디넷코리아",
+"link": "https://zdnet.co.kr/view/?no=20261209145615"
 }
 ],
 "new": true
@@ -4226,14 +4281,14 @@
 "time": "2026-12-09T22:20:00+00:00",
 "news": [
 {
-"title": "快訊》雨勢又急又猛！2縣市大雨特報氣象署：防積水| 生活",
-"source": "Newtalk新聞",
-"link": "https://newtalk.tw/news/view/2026-12-10/1076233"
+"title": "縣市預報 - 新北市",
+"source": "交通部中央氣象署",
+"link": "https://www.cwa.gov.tw/V8/C/W/County/County.html?CID=65&T=202612092300"
 },
 {
-"title": "天氣預報／東北季風及華南雲雨區影響 各地降雨機率高",
-"source": "Rti 中央廣播電臺",
-"link": "https://www.rti.org.tw/news?uid=3&pid=1056584"
+"title": "嘉義縣- 縣市預報",
+"source": "交通部中央氣象署",
+"link": "https://www.cwa.gov.tw/V8/C/W/County/County.html?CID=10010&T=202612091100"
 }
 ],
 "new": true
@@ -4316,68 +4371,14 @@
 "time": "2026-12-09T22:00:00+00:00",
 "news": [
 {
-"title": "Micron stock surges as lockup for stock repurchases expires",
+"title": "Nvidia stock leads chip sector lower as Micron gets a downgrade",
 "source": "Yahoo Finance",
-"link": "https://finance.yahoo.com/markets/article/micron-stock-surges-8-as-lockup-for-stock-repurchases-expires-160651211.html"
+"link": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html"
 },
 {
-"title": "‘Nobody Believes It’: Micron's Potential $130 Billion 'Rarely Seen' Buyback Could Drive 80% Stock Upside",
+"title": "What's Going On With AMD, Intel, and Broadcom Stocks Wednesday? - Advanced Micro Devices (NASDAQ:AMD)",
 "source": "Benzinga",
-"link": "https://www.benzinga.com/markets/tech/26/12/63985594/nobody-believes-it-microns-potential-130-billion-rarely-seen-buyback-could-drive-80-stock-upside-in-2-years-analyst-says"
-}
-],
-"new": true
-},
-{
-"term": "skhy",
-"traffic": "500+",
-"time": "2026-12-09T22:00:00+00:00",
-"news": [
-{
-"title": "Why SK hynix Became One Of My Largest Holdings (Rating Upgrade) (NASDAQ:SKHY)",
-"source": "Seeking Alpha",
-"link": "https://seekingalpha.com/article/4975979-why-sk-hynix-became-one-of-my-largest-holdings"
-},
-{
-"title": "SK Hynix (000660 KS): Synthetic Expert Call Transcript (09 Dec 2026)",
-"source": "Smartkarma",
-"link": "https://www.smartkarma.com/insights/sk-hynix-000660-ks-synthetic-expert-call-transcript-09-dec-2026"
-}
-],
-"new": true
-},
-{
-"term": "논술",
-"traffic": "200+",
-"time": "2026-12-09T22:00:00+00:00",
-"news": [
-{
-"title": "경북대 논술고사서 전자기기 소지 2명 적발…불합격 처리",
-"source": "연합뉴스TV",
-"link": "https://www.yonhapnewstv.co.kr/news/AKR20261209182535ci7"
-},
-{
-"title": "[속보]경북대 논술고사서 전자기기 소지 2명 적발…불합격 처리",
-"source": "문화일보",
-"link": "https://www.munhwa.com/article/11637508"
-}
-],
-"new": true
-},
-{
-"term": "날씨",
-"traffic": "500000+",
-"time": "2026-12-09T21:50:00+00:00",
-"news": [
-{
-"title": "대설 경보, 최대 30cm 더 온다‥이 시각 미시령",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6872177_37004.html"
-},
-{
-"title": "[날씨] 오늘 밤부터 비 그쳐…강원 내일까지 20㎝ 눈 더",
-"source": "연합뉴스TV",
-"link": "https://www.yonhapnewstv.co.kr/news/MYH20261210081632OId"
+"link": "https://www.benzinga.com/markets/tech/26/12/63783443/whats-going-on-with-amd-intel-and-broadcom-stocks-wednesday"
 }
 ],
 "new": true
