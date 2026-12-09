@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T18:13:26.675445+00:00",
+"updated": "2026-12-09T18:15:43.173770+00:00",
 "errors": [],
 "events": [
 {
@@ -3463,97 +3463,11 @@
 "풀영상",
 "한글자막"
 ]
-},
-{
-"id": "YbHhjTmVrSHNsRm44UTFyoc51214",
-"first": "2026-12-09T12:14:30+00:00",
-"last": "2026-12-09T12:14:30+00:00",
-"updated": "2026-12-09T13:01:03.893114+00:00",
-"headline": "빅웨이브로보틱스 상한가…로봇주 전반 강세, 일부 종목 급등세",
-"cat": "기타",
-"regions": [],
-"sources": [
-"CBC뉴스"
-],
-"updates": [
-{
-"title": "[속보] 빅웨이브로보틱스 상한가…로봇주 전반 강세, 일부 종목 급등세",
-"source": "CBC뉴스",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83bjJ6TEllMWdLX1IwTUZzcExBX2NXNTNKUXpNajI4NjUzX280WS1RdFFfajliZ0N6NVRjWlRudnBCRlNRX21ma1duX3JKcGdVOF9VSWVlZmhYbHhjTmVrSHNsRm44UTFy?oc=5",
-"time": "2026-12-09T12:14:30+00:00",
-"stage": "얼럿"
-}
-],
-"level": "URGENT",
-"latest": "빅웨이브로보틱스 상한가…로봇주 전반 강세, 일부 종목 급등세",
-"tok": [
-"강세",
-"급등세",
-"로봇주",
-"빅웨이브로보틱스",
-"상한",
-"일부",
-"전반",
-"종목"
-]
-},
-{
-"id": "GdGMUNfMmNmTGFWU1hHdwoc51214",
-"first": "2026-12-09T12:14:00+00:00",
-"last": "2026-12-09T12:14:00+00:00",
-"updated": "2026-12-09T13:28:15.875054+00:00",
-"headline": "12월 기록 다시 썼다…‘때아닌 긴 비에 초겨울 대설까지’",
-"cat": "재난",
-"regions": [],
-"sources": [
-"KBS 뉴스"
-],
-"updates": [
-{
-"title": "12월 기록 다시 썼다…‘때아닌 긴 비에 초겨울 대설까지’",
-"source": "KBS 뉴스",
-"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kdnl4ckZNaUJwelFfY29WWUUyc3IwZDNFRWNUU2FyVi1JRWtzOEwxRTJNYmdZeVNCM3pTVHhwTVVDOHRkUUkybUZnaWltMGZMYVRReWlaMGdGMUNfMmNmTGFWU1hHdw?oc=5",
-"time": "2026-12-09T12:14:00+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "12월 기록 다시 썼다…‘때아닌 긴 비에 초겨울 대설까지’",
-"tok": [
-"12월",
-"기록",
-"다시",
-"대설까지",
-"때아닌",
-"비에",
-"썼다",
-"초겨울"
-]
 }
 ],
 "sns": {
 "terms": {
-"지진": {
-"n30": 0,
-"base": 0.1,
-"spike": false
-},
-"화재": {
-"n30": 0,
-"base": 0.1,
-"spike": false
-},
-"불났": {
-"n30": 0,
-"base": 0.1,
-"spike": false
-},
 "정전": {
-"n30": 0,
-"base": 0.1,
-"spike": false
-},
-"폭발": {
 "n30": 0,
 "base": 0.1,
 "spike": false
@@ -3574,13 +3488,13 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 3,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 2,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "사고": {
@@ -3590,22 +3504,7 @@
 },
 "실종": {
 "n30": 1,
-"base": 0.2,
-"spike": false
-},
-"단수": {
-"n30": 0,
-"base": 0.1,
-"spike": false
-},
-"통신 장애": {
-"n30": 0,
-"base": 0.1,
-"spike": false
-},
-"먹통": {
-"n30": 0,
-"base": 0.1,
+"base": 0.3,
 "spike": false
 },
 "산불": {
@@ -3833,34 +3732,34 @@
 "url": "https://www.youtube.com/watch?v=cC8U0mj2Hao"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-09T18:13:26.675445+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.13,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.07,
+"붕괴": 0.06,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.5,
-"사고": 0.22,
-"실종": 0.32,
+"지하철": 0.45,
+"사고": 0.2,
+"실종": 0.39,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
 },
-"errors": [],
+"errors": [
+"지진: HTTPError",
+"화재: HTTPError",
+"불났: HTTPError",
+"폭발: HTTPError",
+"단수: HTTPError",
+"통신 장애: HTTPError",
+"먹통: HTTPError"
+],
 "ytPosts": [
 {
 "platform": "YouTube",
@@ -4079,9 +3978,9 @@
 "time": "2026-12-09T16:20:00+00:00",
 "news": [
 {
-"title": "FOMC 앞두고 美 경제 최대 위협은 인플레…금리 인상 전망 확산",
-"source": "한국경제",
-"link": "https://www.hankyung.com/article/202612090394i"
+"title": "트럼프, 연준 이사들에게 직접 메일···“미국이 세계에서 가장 낮은 금리 적용돼야”",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612092147001"
 },
 {
 "title": "\"트럼프 연준에 금리인하 압박 이메일은 무력함의 표시\"",
@@ -4151,14 +4050,14 @@
 "time": "2026-12-09T13:50:00+00:00",
 "news": [
 {
-"title": "옥타코리아, AI 에이전트 보안 앞세워 금융권 본격 공략",
-"source": "전자신문",
-"link": "https://www.etnews.com/20261209000346"
+"title": "'기하급수적' 발전 AI 해킹 위협에 전세계 기업·정부 초비상",
+"source": "YTN 사이언스",
+"link": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612091109031058"
 },
 {
-"title": "테이텀, 'AI 에이전트 시대, 기업 보안의 새로운 기준' 웨비나 개최",
-"source": "지디넷코리아",
-"link": "https://zdnet.co.kr/view/?no=20261208102704"
+"title": "'정보보호산업이 만드는 모두가 안전한 인공지능 대전환 시대' '2026 정보보호 산업인의 밤' 기념행사 개최",
+"source": "서울Pn",
+"link": "https://go.seoul.co.kr/news/prnewsView.php?id=461472"
 }
 ],
 "new": true
@@ -4246,9 +4145,9 @@
 "link": "https://news.kbs.co.kr/news/view.do?ncd=8733164"
 },
 {
-"title": "조작기소 특검, 서울역 인근에 사무실 마련‥21일 현판식",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/news/2026/society/article/6872128_36918.html"
+"title": "[속보] 이임성 조작기소 특검, 서울역 인근에 사무실 마련",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261209125000004"
 }
 ],
 "new": true
