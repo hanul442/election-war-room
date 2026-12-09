@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-09T05:36:02.207313+00:00",
+"updated": "2026-12-09T05:38:19.427632+00:00",
 "errors": [],
 "events": [
 {
 "id": "ssutm_campaigntotal_news0529",
 "first": "2026-12-09T05:29:00+00:00",
 "last": "2026-12-09T05:29:00+00:00",
-"updated": "2026-12-09T05:31:31.026713+00:00",
+"updated": "2026-12-09T05:38:19.427632+00:00",
 "headline": "서울중앙지법 부장판사 다음주 다시 회의…‘성찰론’ 논의할듯",
 "cat": "기타",
 "regions": [
@@ -22,11 +22,19 @@
 "link": "https://www.khan.co.kr/article/202612091429001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
 "time": "2026-12-09T05:29:00+00:00",
 "stage": "얼럿"
+},
+{
+"title": "[속보]서울중앙지법 부장판사 다음주 다시 회의…‘성찰론’ 논의",
+"source": "경향신문",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DSlljUzRHMFlRQlF5OEVwUGdqc3owVjFBRkhaRzJQQVc4cUpVNUZ0b1NWUkk4ZE5PYnpCcEZqNXhwSDdZbERhUVZEeHNadk9SVXhKOXNteEtUdw?oc=5",
+"time": "2026-12-09T05:29:00+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
-"latest": "서울중앙지법 부장판사 다음주 다시 회의…‘성찰론’ 논의할듯",
+"latest": "서울중앙지법 부장판사 다음주 다시 회의…‘성찰론’ 논의",
 "tok": [
+"논의",
 "논의할듯",
 "다시",
 "다음주",
@@ -3589,9 +3597,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 6,
-"base": 0.7,
-"spike": true
+"n30": 4,
+"base": 0.8,
+"spike": false
 },
 "붕괴": {
 "n30": 1,
@@ -3609,18 +3617,18 @@
 "spike": false
 },
 "속보": {
-"n30": 4,
-"base": 1.0,
+"n30": 3,
+"base": 1.1,
 "spike": false
 },
 "지하철": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "사고": {
-"n30": 3,
-"base": 3.7,
+"n30": 4,
+"base": 3.6,
 "spike": false
 },
 "실종": {
@@ -3651,6 +3659,16 @@
 },
 "posts": [
 {
+"text": "콘서타를 끊은 지가 1년은 더 넘었지.\n그 영향인가, 모르겠지만, 사고 회로가 다시 구조적이고 단일적인 형태로 모이는 느낌인데, 그 사이 머리를 많이 개방해 놔서 뭐랄까, 더 똑똑하게 구조화가 가능하게 된 느낌.\n내 느낌일 뿐이라 또 틀린 소리일지도 모르지만...... 머리가 더 구조적으로 바뀌었단 건 아무튼 사실이다.\n옷 스타일링도 어떻게 해야 하는지 더 잘 알 거 같고. 내가 진짜 좋아하",
+"handle": "nova0219.bsky.social",
+"name": "노바",
+"time": "2026-12-09T05:37:00.649Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/nova0219.bsky.social/post/3n47nglvtak2n",
+"term": "사고"
+},
+{
 "text": "[속보] '면허 취소 수치 만취 운전 사고' 이용규 전 키움 코치 징역 1년 6개월 구형\n\nhttps://eknews.co.kr/120943?utm_source=bluesky&utm_medium=social&utm_campaign=eknews_auto",
 "handle": "eknews.co.kr",
 "name": "EK뉴스(EK News)",
@@ -3675,8 +3693,8 @@
 "handle": "lungrizz.bsky.social",
 "name": "正元",
 "time": "2026-12-09T05:12:44.341Z",
-"likes": 3,
-"reposts": 6,
+"likes": 4,
+"reposts": 7,
 "url": "https://bsky.app/profile/lungrizz.bsky.social/post/3n47m35rddk2i",
 "term": "속보"
 },
@@ -3762,16 +3780,6 @@
 "time": "2026-12-09T05:08:22Z",
 "term": "폭발",
 "url": "https://www.youtube.com/watch?v=cNpJYoLQ7_A"
-},
-{
-"text": "둘다 폭발하는뎁쇼",
-"handle": "jamestouchthe.bsky.social",
-"name": "James",
-"time": "2026-12-09T05:07:18.952Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/jamestouchthe.bsky.social/post/3n47lri2bzc2p",
-"term": "폭발"
 },
 {
 "platform": "YouTube",
@@ -3900,27 +3908,19 @@
 "url": "https://www.youtube.com/watch?v=i8V24jzltfs"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 6,
-"base": 0.7,
-"spike": true,
-"since": "2026-12-09T05:36:02.207313+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.74,
+"지진": 0.77,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.3,
-"폭발": 0.77,
-"붕괴": 0.19,
+"정전": 0.27,
+"폭발": 0.69,
+"붕괴": 0.17,
 "대피": 0.05,
-"미사일": 0.13,
-"속보": 1.12,
+"미사일": 0.12,
+"속보": 1.21,
 "지하철": 0.05,
-"사고": 3.61,
+"사고": 3.65,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4200,14 +4200,14 @@
 "time": "2026-12-09T04:10:00+00:00",
 "news": [
 {
-"title": "소주 2병에 무너진 2140안타 전 국가대표 리드오프…만취 상태로 시속 131km 질주한 이용규, 징역 1년 6개월 구형…이용규 측 \"마지막 한 번의 기회를 달라\"",
-"source": "조선일보",
-"link": "https://www.chosun.com/sports/baseball/2026/12/09/GA3DOYTFMY2DCMJQGZRWCMZVHE/"
-},
-{
 "title": "'만취 음주운전 사고' 전 야구선수 이용규 '징역 1년 6월' 구형",
 "source": "뉴스1",
 "link": "https://www.news1.kr/local/gyeonggi/6381078"
+},
+{
+"title": "'만취 운전 사고' 이용규 전 코치 징역 1년 6개월 구형",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261209096700060"
 }
 ],
 "new": true
