@@ -1,18 +1,20 @@
 {
-"updated": "2026-12-09T23:52:02.404652+00:00",
+"updated": "2026-12-09T23:54:18.407489+00:00",
 "errors": [],
 "events": [
 {
 "id": "oxdVBHUlpfeTRfWDFsa2soc52333",
 "first": "2026-12-09T23:33:14+00:00",
-"last": "2026-12-09T23:50:00+00:00",
-"updated": "2026-12-09T23:52:02.404652+00:00",
+"last": "2026-12-09T23:51:27+00:00",
+"updated": "2026-12-09T23:54:18.407489+00:00",
 "headline": "서울 지하철 5호선 광나루역 화재로 열차 운행 정지",
 "cat": "재난",
 "regions": [
 "서울"
 ],
 "sources": [
+"CBC뉴스",
+"ER 이코노믹리뷰",
 "경향신문",
 "공감신문",
 "뉴시스",
@@ -102,10 +104,31 @@
 "link": "https://www.khan.co.kr/article/202612100850001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
 "time": "2026-12-09T23:50:00+00:00",
 "stage": "속보"
+},
+{
+"title": "[속보] 속보 서울 지하철 5호선 광나루역 선로 연기 발생…군자역~강동역 양방향 운행 중단",
+"source": "CBC뉴스",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DYTZwRkZSZnF5VDJJamlLUmNfQmV0eWdKQ1JWLU0wWEMyajduQU9GY1dTcG9LMVZBM0JqREQ5V19fLU9uQnBHNjh1SU9vT2JvcjZzUHRxZXhSRVkxZ1FQRWRBTDZCMVBJ?oc=5",
+"time": "2026-12-09T23:50:00+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보] 출근길 서울 지하철 5호선 광나루역 선로서 연기…군자~강동역 양방향 운행 중단",
+"source": "ER 이코노믹리뷰",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJYWxPdWdkOGNFUV9pcnpuVmd3dW1EUlFiTlJ6Z2FmYWhBOXNONVBGWnR4SGNnOVlzWW0tRWtjWTFROGdPUEpWZkp0eUlzTE9xcWhYbjN6d1g0MkxTNG5IMWpiR0xDU05HbVlNLQ?oc=5",
+"time": "2026-12-09T23:50:00+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보] 서울 지하철 5호선 군자~강동역 양방향 운행 중단…선로에서 연기",
+"source": "스페셜타임스",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBtVWF4eWlVWXpqRnoxOE9MVURXbE5STzR6aC1mZEZNYlZJbXVvZEN5UWI4MEZBWUs3cDR2bkVKejRXd2RhdXNyN2RSZVViRGNXLXdTdHhJTGx4VXVwMXBqejdmVFJxZGpEdmROaWFpcm41dw?oc=5",
+"time": "2026-12-09T23:51:27+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
-"latest": "5호선 지하철 군자&#8764;강동역 양방향 운행 중단···선로 연기",
+"latest": "서울 지하철 5호선 군자~강동역 양방향 운행 중단…선로에서 연기",
 "tok": [
 "5호선",
 "강동",
@@ -114,11 +137,14 @@
 "광나루역서",
 "구간",
 "군자",
+"군자역",
 "발생",
 "상하선",
 "서울",
 "서울지하철",
 "선로",
+"선로서",
+"선로에서",
 "양방향",
 "연기",
 "열차",
@@ -127,6 +153,7 @@
 "정지",
 "중단",
 "지하철",
+"출근길",
 "화재"
 ]
 },
@@ -3858,14 +3885,9 @@
 "base": 0.7,
 "spike": false
 },
-"폭발": {
-"n30": 3,
-"base": 1.1,
-"spike": false
-},
 "붕괴": {
 "n30": 0,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "대피": {
@@ -3878,32 +3900,22 @@
 "base": 0.1,
 "spike": true
 },
-"속보": {
-"n30": 11,
-"base": 0.9,
-"spike": true
-},
 "지하철": {
 "n30": 2,
-"base": 1.3,
+"base": 1.2,
 "spike": false
 },
 "사고": {
 "n30": 3,
-"base": 1.9,
+"base": 2.0,
 "spike": false
 },
 "실종": {
 "n30": 1,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "단수": {
-"n30": 0,
-"base": 0.1,
-"spike": false
-},
-"통신 장애": {
 "n30": 0,
 "base": 0.1,
 "spike": false
@@ -3935,7 +3947,7 @@
 "handle": "jinnys0.bsky.social",
 "name": "이진서🕯️",
 "time": "2026-12-09T23:50:17.353Z",
-"likes": 3,
+"likes": 5,
 "reposts": 0,
 "url": "https://bsky.app/profile/jinnys0.bsky.social/post/3n4bkjihzys2s",
 "term": "사고"
@@ -3945,7 +3957,7 @@
 "handle": "jinnys0.bsky.social",
 "name": "이진서🕯️",
 "time": "2026-12-09T23:45:32.343Z",
-"likes": 4,
+"likes": 5,
 "reposts": 0,
 "url": "https://bsky.app/profile/jinnys0.bsky.social/post/3n4bkayoxec2s",
 "term": "실종"
@@ -3985,16 +3997,6 @@
 "time": "2026-12-09T23:37:55Z",
 "term": "지하철",
 "url": "https://www.youtube.com/watch?v=55a-JNAwQhs"
-},
-{
-"text": "그래도 m2에 누구태워 골릴때만큼은 테토력 폭발",
-"handle": "bleri2.bsky.social",
-"name": "블리",
-"time": "2026-12-09T23:37:00.243Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/bleri2.bsky.social/post/3n4bjrqonok2i",
-"term": "폭발"
 },
 {
 "platform": "YouTube",
@@ -4185,35 +4187,32 @@
 "n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-09T23:52:02.404652+00:00"
-},
-{
-"term": "속보",
-"n30": 11,
-"base": 0.9,
-"spike": true,
-"since": "2026-12-09T23:52:02.404652+00:00"
+"since": "2026-12-09T23:54:18.407489+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.71,
+"정전": 0.74,
 "폭발": 1.23,
-"붕괴": 0.14,
+"붕괴": 0.13,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.85,
-"지하철": 1.17,
-"사고": 1.97,
-"실종": 0.24,
+"지하철": 1.05,
+"사고": 2.07,
+"실종": 0.32,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
 },
-"errors": [],
+"errors": [
+"폭발: HTTPError",
+"속보: HTTPError",
+"통신 장애: HTTPError"
+],
 "ytPosts": [
 {
 "platform": "YouTube",
@@ -4418,10 +4417,46 @@
 },
 "trends": [
 {
+"term": "kia 타이거즈",
+"traffic": "5000+",
+"time": "2026-12-09T22:50:00+00:00",
+"news": [
+{
+"title": "13일 동안 트로피만 13개…김도영의 화려한 12월",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8733488"
+},
+{
+"title": "황금장갑의 주인공은…프로야구 골든글러브 시상식",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/IPT20261209000004365"
+}
+],
+"new": true
+},
+{
 "term": "klasemen arsenal vs real madrid",
 "traffic": "200+",
 "time": "2026-12-09T22:40:00+00:00",
 "news": [],
+"new": true
+},
+{
+"term": "김종민",
+"traffic": "100+",
+"time": "2026-12-09T22:40:00+00:00",
+"news": [
+{
+"title": "‘예비 아빠’ 김종민 “아들, 손흥민 선수처럼 되나” 설렘",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Entertainment/article/all/20261209/135173130/1"
+},
+{
+"title": "‘슈돌’ 김종민, 2027년 아빠 된다… 아들 ‘찡이’ 태동에 축구선수 꿈까지",
+"source": "천지일보",
+"link": "https://www.newscj.com/news/articleView.html?idxno=3455902"
+}
+],
 "new": true
 },
 {
@@ -4438,24 +4473,6 @@
 "title": "메타, 기업 고객 확대 위해 Muse Ember AI 모델 비용 30% 인하",
 "source": "Investing.com 한국어",
 "link": "https://kr.investing.com/news/company-news/article-2203352"
-}
-],
-"new": true
-},
-{
-"term": "나스닥 100",
-"traffic": "200+",
-"time": "2026-12-09T22:30:00+00:00",
-"news": [
-{
-"title": "미국 5개주, 앤트로픽 지수편입 연기요청…“변동성 커 연기금 위험”",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/view.do?ncd=8733667"
-},
-{
-"title": "앤트로픽, 나스닥100 편입 제동 걸리나…美 5개 주 재정당국 연기 요청",
-"source": "제민일보",
-"link": "https://www.jemin.com/news/articleView.html?idxno=850869"
 }
 ],
 "new": true
@@ -4516,7 +4533,7 @@
 },
 {
 "term": "天氣",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-09T22:20:00+00:00",
 "news": [
 {
@@ -4564,24 +4581,6 @@
 "title": "'천천히 강렬하게' 송혜교·공유가 뛰어든 1970년대 명동",
 "source": "머니투데이",
 "link": "https://www.mt.co.kr/entertainment/2026/12/09/2026120910167251015"
-}
-],
-"new": true
-},
-{
-"term": "논술",
-"traffic": "200+",
-"time": "2026-12-09T22:00:00+00:00",
-"news": [
-{
-"title": "경북대 논술고사서 전자기기 소지 2명 적발…불합격 처리",
-"source": "연합뉴스TV",
-"link": "https://www.yonhapnewstv.co.kr/news/AKR20261209182535ci7"
-},
-{
-"title": "[속보]경북대 논술고사서 전자기기 소지 2명 적발…불합격 처리",
-"source": "문화일보",
-"link": "https://www.munhwa.com/article/11637508"
 }
 ],
 "new": true
