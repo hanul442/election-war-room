@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T20:29:02.948179+00:00",
+"updated": "2026-12-09T20:31:20.287994+00:00",
 "errors": [],
 "events": [
 {
@@ -819,7 +819,7 @@
 "id": "fUXVKU2FiWHdQVVdIaEI4oc51903",
 "first": "2026-12-09T19:03:51+00:00",
 "last": "2026-12-09T20:02:26+00:00",
-"updated": "2026-12-09T20:08:29.776392+00:00",
+"updated": "2026-12-09T20:31:20.287994+00:00",
 "headline": "미 연준, 기준금리 0.25%P 인상 결정…내년 경로에 관심",
 "cat": "경제",
 "regions": [],
@@ -836,6 +836,7 @@
 "머니투데이",
 "서울파이낸스",
 "연합뉴스",
+"연합뉴스TV",
 "중앙일보"
 ],
 "updates": [
@@ -907,6 +908,13 @@
 "source": "뉴시스",
 "link": "https://www.newsis.com/view/NISX20261210_0003902802",
 "time": "2026-12-09T19:17:12+00:00",
+"stage": "후속"
+},
+{
+"title": "미국 연준, 기준금리 0.25%p 인상…4.00~4.25%",
+"source": "연합뉴스TV",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jbGVoZmpSQUNNcXNCSjBTbkJvdU4ydXF2NFRTcFZrcUxaMFNCbWEtQXBqX29JMEYzZC1QOC16M21zdVdHOEJibVJMbTlpTXRWUFJ4dDdLUS1nR3FSbGdHc2RMSlQ5X1E?oc=5",
+"time": "2026-12-09T19:22:00+00:00",
 "stage": "후속"
 },
 {
@@ -2947,13 +2955,33 @@
 ],
 "sns": {
 "terms": {
+"지진": {
+"n30": 1,
+"base": 0.1,
+"spike": false
+},
+"화재": {
+"n30": 0,
+"base": 0.1,
+"spike": false
+},
 "불났": {
 "n30": 0,
 "base": 0.1,
 "spike": false
 },
-"붕괴": {
+"정전": {
 "n30": 0,
+"base": 0.1,
+"spike": false
+},
+"폭발": {
+"n30": 5,
+"base": 0.1,
+"spike": true
+},
+"붕괴": {
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -2963,14 +2991,14 @@
 "spike": false
 },
 "미사일": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 2,
-"base": 0.9,
-"spike": false
+"n30": 17,
+"base": 1.0,
+"spike": true
 },
 "지하철": {
 "n30": 0,
@@ -2992,11 +3020,6 @@
 "base": 0.1,
 "spike": false
 },
-"먹통": {
-"n30": 0,
-"base": 0.1,
-"spike": false
-},
 "산불": {
 "n30": 0,
 "base": 0.1,
@@ -3004,6 +3027,69 @@
 }
 },
 "posts": [
+{
+"platform": "YouTube",
+"text": "속보! 유시민 용역 발언 못한 이유 21억 박시영 때문 아닐까",
+"handle": "UCF8xeXljpPcCx_FqLz64JRA",
+"name": "지피지기백전불태TV",
+"time": "2026-12-09T20:30:35Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=J8y-ydc8Wgo"
+},
+{
+"platform": "YouTube",
+"text": "마지막 때가 가까이 왔습니다 | 전쟁·지진 속에서 깨어 있는 법 #shorts",
+"handle": "UCUpZsgpUyuIk1SvX-72nsTA",
+"name": "폴케이 목사(The voice of one crying)",
+"time": "2026-12-09T20:30:31Z",
+"term": "지진",
+"url": "https://www.youtube.com/watch?v=Yc8YD_fgo7w"
+},
+{
+"platform": "YouTube",
+"text": "12월 10일 목요일 아침 주식방송ㅣ속보!! 삼성 수주 잭팟 휴머노이드 로봇 '이 주식' 오늘 꼭 보세요. 12월 첫 텐배거 등장! 개미는 이미 다 털렸어요! 순식간에 급등할겁니다",
+"handle": "UC512T90idot46AH6UXx1SUQ",
+"name": "주식또바기",
+"time": "2026-12-09T20:30:31Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=TEMNXxlQMEU"
+},
+{
+"platform": "YouTube",
+"text": "속보) '복당 & 당권도전 개꿈' 한동훈, 30대 청년에게 또 혼났다! '함량미달 광대·모지리' 질타! 장동혁 폭소, 도대체 무슨 일이...?!",
+"handle": "UCUNwNXVrWAHQpc8gPp1c6kw",
+"name": "정의구현 박완석",
+"time": "2026-12-09T20:30:19Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=qOKq5XrIusM"
+},
+{
+"platform": "YouTube",
+"text": "[속보] 뉴욕 지하철 요리사 피살…주방위군 확대·트럼프 연방 지원 제안 | HRN",
+"handle": "UCDG6mHNFXn2N1f8r8vQ7HhQ",
+"name": "Jerry Kaspi",
+"time": "2026-12-09T20:30:05Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=u0fIHhiBGPo"
+},
+{
+"platform": "YouTube",
+"text": "음악성 폭발 강의 1번째",
+"handle": "UCF2RmQm5Edsnnv-re6y3CpQ",
+"name": "김별",
+"time": "2026-12-09T20:26:47Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=cKOW9Q8Zv-k"
+},
+{
+"platform": "YouTube",
+"text": "긴급속보 김다현 글로브 네티즌어워즈 에서 1위 소식! 전세계 팬들에게 이러한 인기를! 신곡 딸기까지 3위를 달리며 상위권 소식에 난리났다! 김다현 네티즌어워즈",
+"handle": "UC1VKQty650N44-CzB3uqHqA",
+"name": "몽하TV",
+"time": "2026-12-09T20:26:16Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=R3SqK2xe4x4"
+},
 {
 "text": "속보: 케빈 워시 미 연방준비제도 의장은 인플레이션이 높은 수준이며 '미국인들에게 가장 불공정한 부담'이라고 말했습니다",
 "handle": "spectatorindexko.bsky.social",
@@ -3013,6 +3099,15 @@
 "reposts": 0,
 "url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n4b72lskgm2k",
 "term": "속보"
+},
+{
+"platform": "YouTube",
+"text": "[긴급속보] 12월 FOMC 점도표 4.6% 충격! 내년 2회 추가 인상, 브로드컴·CPI로 반등할까?",
+"handle": "UCvbvl_BD2qT-XHAt1yMOriA",
+"name": "머니헌터",
+"time": "2026-12-09T20:24:22Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=jd318hjFR9Y"
 },
 {
 "text": "속보: 금리 인상과 내년 50bp 추가 인상 전망에 따라 미 달러화 지수가 2025년 3월 이후 최고치를 기록했습니다.",
@@ -3026,234 +3121,168 @@
 },
 {
 "platform": "YouTube",
-"text": "[나무가 주가전망] '장전속보' 로봇 테마 강세에 11.85% 급등!2만원선 회복, 로봇 카메라 공급 사업 부각 #나무가 #나무가주가전망",
-"handle": "UCnsgFLbdm9NybeQwWF8bCfA",
-"name": "Baby Knitting TR",
-"time": "2026-12-09T19:57:07Z",
+"text": "[원익홀딩스 주가전망] 12/10 (목) 라이브 [속보] 결국 터질줄 알았습니다! 美 파격적발표 필수시청!",
+"handle": "UCCffV3R-HsW4BA4u35LyhDw",
+"name": "주식바보TV",
+"time": "2026-12-09T20:20:31Z",
 "term": "속보",
-"url": "https://www.youtube.com/watch?v=U3jquZG9WC4"
+"url": "https://www.youtube.com/watch?v=f4xJ8W3R-MM"
 },
 {
 "platform": "YouTube",
-"text": "[속보] 트럼프 압박 뚫고 美 금리 또 올렸다…내년 2번 더? #Shorts",
-"handle": "UC5KPB8M1ykrH74-GDggtlNg",
-"name": "숏컷이슈",
-"time": "2026-12-09T19:50:54Z",
+"text": "[속보] 긴급! 미국 또 금리 올렸다…내년엔 2번 더 인상 예고? #미국금리 #연준",
+"handle": "UC1fnnbHime0mszBNoQTricQ",
+"name": "노후대비 꿀팁 연구소",
+"time": "2026-12-09T20:20:30Z",
 "term": "속보",
-"url": "https://www.youtube.com/watch?v=WdFnP2oIBWs"
+"url": "https://www.youtube.com/watch?v=hp16QFKtNsw"
 },
 {
 "platform": "YouTube",
-"text": "오라버니, \"섹시매력 콧소리 비결, 이렇게 부르면 인기폭발 100%\"#금잔디 #오라버니 #해당화불꽃축제 #선비홍TV",
-"handle": "UCeH22ULgvsL1VXM-OyPuuuw",
-"name": "선비홍 TV. 사람을 담다 세상을 보다",
-"time": "2026-12-09T19:50:35Z",
+"text": "[삼성에스디에스 주가전망] *개장전 속보* 다 끝난 줄 알았던 자리에서 V자로 살아났습니다, 오늘 장 직전 마지막 점검.",
+"handle": "UC2nCdx_osQqV62wyIs9CbpQ",
+"name": "수급추적24시",
+"time": "2026-12-09T20:18:04Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=RwCXqIFO6FQ"
+},
+{
+"platform": "YouTube",
+"text": "[레인보우로보틱스 주가전망] 로봇 산업 대전환, 차세대 성장 모멘텀 폭발할까 | 레인보우로보틱스 주가분석 · 대응 · 분석 · 목표가",
+"handle": "UCW7SYB_-HgXi-qcAkqwVEvg",
+"name": "ADVEN",
+"time": "2026-12-09T20:17:09Z",
 "term": "폭발",
-"url": "https://www.youtube.com/watch?v=8j55fKdVup0"
+"url": "https://www.youtube.com/watch?v=z9drLdQS9ao"
 },
 {
 "platform": "YouTube",
-"text": "[속보] 연준 금리 또 올렸다…내년 2번 더? 내 카드 이자 어떻게 #Shorts #미국뉴스 #한인뉴스",
-"handle": "UCGjGC4aC7L13UdvGRkJcbTQ",
-"name": "CHK 보도국",
-"time": "2026-12-09T19:46:18Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=p9StbbCTkzY"
-},
-{
-"platform": "YouTube",
-"text": "속보! 아이들을 바라보는 여사의 시선 비교",
-"handle": "UCF8xeXljpPcCx_FqLz64JRA",
-"name": "지피지기백전불태TV",
-"time": "2026-12-09T19:45:22Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=JWF1Ngf1RbM"
-},
-{
-"platform": "YouTube",
-"text": "🚨긴급 속보 | 美 금리 또 인상… 내년 1번이 아니라 2번 더 올린다 #shorts",
-"handle": "UCgSXOEln2LilXzVY-DXE3bA",
-"name": "돈길(진)",
-"time": "2026-12-09T19:45:22Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=lcQmpR9_MgM"
-},
-{
-"platform": "YouTube",
-"text": "단대오거리역에서 지하철타고 가락시장역으로 이동 하였습니다.@",
-"handle": "UCK7Mkw1bfn9WFx2AMjbblwg",
-"name": "아만대리",
-"time": "2026-12-09T19:45:16Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=uLwxSczvqHQ"
-},
-{
-"platform": "YouTube",
-"text": "방금 FOMC 금리 인상 강행! 비트코인 5만불 붕괴 공방, 오늘 밤 CPI가 끝낸다 #shorts #비트코인 #FOMC",
-"handle": "UCZnmBay8hQRDMHm_Vg5Ji8A",
-"name": "킹로드",
-"time": "2026-12-09T19:44:35Z",
-"term": "붕괴",
-"url": "https://www.youtube.com/watch?v=ngRH08FYb0o"
-},
-{
-"platform": "YouTube",
-"text": "[심텍 주가전망] *새벽 속보* 3,000억 영구채에 소캠2 호황까지 있는데 왜 밀릴까요? 진짜 이유 알려드립니다.",
-"handle": "UCDD7F65-TmhV8BIPe0_yDWg",
-"name": "주식대첩TV",
-"time": "2026-12-09T19:38:29Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=I_ksVIebOiQ"
-},
-{
-"platform": "YouTube",
-"text": "왜 이제 샀을까! 후기 폭발 옥 괄사 마사지기 꿀조합: 무선·MIFAN·V라인 총정리",
-"handle": "UClyXzB2lsNs9G3V2sbwZRMA",
-"name": "찐템찾기연구소",
-"time": "2026-12-09T19:38:20Z",
+"text": "왜 이제 샀을까! 후기 폭발 하루견과류세트 꿀조합: 20g·프리미엄·우고래빗 총정리",
+"handle": "UCMuYfq18jOevYqLyJFHFo1g",
+"name": "쇼핑플랜",
+"time": "2026-12-09T20:16:49Z",
 "term": "폭발",
-"url": "https://www.youtube.com/watch?v=c9O7XDyWImI"
+"url": "https://www.youtube.com/watch?v=76KOItXURoY"
 },
 {
 "platform": "YouTube",
-"text": "[속보] 연준 금리 4.25%로 인상…\"내년 2번 더\" 내 카드 이자 어떻게? | 12/9 오후 3시 CHK 뉴스데스크",
-"handle": "UCGjGC4aC7L13UdvGRkJcbTQ",
-"name": "CHK 보도국",
-"time": "2026-12-09T19:37:42Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=c2rVnzfGmTg"
-},
-{
-"platform": "YouTube",
-"text": "코드 단 한 줄 때문에 발사 37초 만에 폭발한 4,000억 원 로켓 #shorts",
-"handle": "UCstVRFY8SCu7k_J2fWr2-DQ",
-"name": "그날의 한 줄",
-"time": "2026-12-09T19:36:53Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=AH4EaOM9rI0"
-},
-{
-"platform": "YouTube",
-"text": "[속보] 한국 핵추진 잠수함 2027년 건조 돌입 #Shorts",
-"handle": "UCCay3dpPkbUvg0hg1vo5cpA",
-"name": "올인원 주식 브리핑",
-"time": "2026-12-09T19:34:26Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=x_b7f5aLUvg"
-},
-{
-"platform": "YouTube",
-"text": "(실제사건) 하와이 미사일 오경보 사태 38분",
-"handle": "UC2FqDfysTUCP16-zBqJnWOg",
-"name": "ㄹㅇㅋㅋ",
-"time": "2026-12-09T19:33:43Z",
-"term": "미사일",
-"url": "https://www.youtube.com/watch?v=qL5XN-eNb3A"
-},
-{
-"platform": "YouTube",
-"text": "속보! 대통령 배우자들의 오찬 수준 차이",
-"handle": "UCF8xeXljpPcCx_FqLz64JRA",
-"name": "지피지기백전불태TV",
-"time": "2026-12-09T19:30:32Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=e-kkIxmqzbo"
-},
-{
-"platform": "YouTube",
-"text": "※긴급속보※ [리플 XRP] 리플 금리보다 물가다. 리플 폭등의 숨은 조건",
-"handle": "UCDBniJtWmmDbGiJ68UbBrUw",
-"name": "오늘의 코인뉴스",
-"time": "2026-12-09T19:30:10Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=Wc3gWqtLZZA"
-},
-{
-"platform": "YouTube",
-"text": "[속보] AI 클로드 5시간 만에 왜소행성 후보 포착…공식 확정은 | HRN",
+"text": "[속보] 애플 로봇 팔 '홈뷰' 2027년 출시 추진 보도…WWDC 공개할까 | HRN",
 "handle": "UCDG6mHNFXn2N1f8r8vQ7HhQ",
 "name": "Jerry Kaspi",
-"time": "2026-12-09T19:30:07Z",
+"time": "2026-12-09T20:15:33Z",
 "term": "속보",
-"url": "https://www.youtube.com/watch?v=ME9xLcIGJFE"
+"url": "https://www.youtube.com/watch?v=KhWjL9eSdiY"
 },
 {
 "platform": "YouTube",
-"text": "[젠레스 존 제로 x 붕괴 : 스타레일] 연극 같은 꿈에 빠지다 이벤트 스토리 (5) - 에필로그 : 존재하지 않는 스타",
+"text": "3천만 원 드론에 60억 미사일, 이 싸움 정말 이긴 걸까? | 방공의 경제학",
+"handle": "UCLnZJ2EmdYg-HYh251ukS5Q",
+"name": "무기의경제학",
+"time": "2026-12-09T20:15:16Z",
+"term": "미사일",
+"url": "https://www.youtube.com/watch?v=3HEHelWPZxY"
+},
+{
+"platform": "YouTube",
+"text": "속보!최민희 부르지 않는 최욱에게 팩트 폭격하는 신인규",
+"handle": "UCF8xeXljpPcCx_FqLz64JRA",
+"name": "지피지기백전불태TV",
+"time": "2026-12-09T20:15:02Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=RJXt8E2bp5g"
+},
+{
+"platform": "YouTube",
+"text": "왜 이제 샀을까! 후기 폭발 요가링 종아리링 하드형 11 꿀조합: 접이식·미끄럼방지·WEILA 총정리",
+"handle": "UCtU5slkgJVbtGZ-Y9SrrC0g",
+"name": "해피베스트링크",
+"time": "2026-12-09T20:12:17Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=dxuFrYi0HCc"
+},
+{
+"platform": "YouTube",
+"text": "[젠레스 존 제로 x 붕괴 : 스타레일] 연극 같은 꿈에 빠지다 이벤트 - 추가촬영 & 스크린 리허설",
 "handle": "UCnSuK-yakyX8dB8Yu8CnEYg",
 "name": "ca “sio” pr",
-"time": "2026-12-09T19:30:03Z",
+"time": "2026-12-09T20:11:22Z",
 "term": "붕괴",
-"url": "https://www.youtube.com/watch?v=gAIDcG9hsLI"
+"url": "https://www.youtube.com/watch?v=Pyw6Xa2Mz2A"
 },
 {
 "platform": "YouTube",
-"text": "[이글루 주가전망] *7분전 속보* 2연상 뒤 터진 7백만 주 대량 거래, 심상치 않은 “이 신호” 확인하세요.",
-"handle": "UCtruUIVJ8L9YmTfT18Hn_gQ",
-"name": "주식알파TV",
-"time": "2026-12-09T19:28:20Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=RhpV4vwuQGQ"
-},
-{
-"platform": "YouTube",
-"text": "붕괴하는 2099년 기억 데이터 안에서 단서 찾기",
-"handle": "UCUTe8kpXgFyin3A3Vu6g5Tw",
-"name": "창원벼룩 주식투자",
-"time": "2026-12-09T19:28:09Z",
-"term": "붕괴",
-"url": "https://www.youtube.com/watch?v=c-GZpG0b5Qo"
-},
-{
-"platform": "YouTube",
-"text": "왜 이제 샀을까! 후기 폭발 방풍 암막 커튼 꿀조합: 프리미엄·밀스턴·3중직 총정리",
-"handle": "UCska3gjUurVpOp_9yBJ3CrA",
-"name": "간다간다쇼핑5",
-"time": "2026-12-09T19:26:29Z",
+"text": "왜 이제 샀을까! 후기 폭발 도어엣지 가드 몰딩 꿀조합: 1세트·프리미엄·나만의차 총정리",
+"handle": "UCAq9OhUNI4vAOXdTjlEaM_w",
+"name": "쇼핑투데이",
+"time": "2026-12-09T20:10:12Z",
 "term": "폭발",
-"url": "https://www.youtube.com/watch?v=zRKxnfCGGF8"
+"url": "https://www.youtube.com/watch?v=6h4nKU2xxH8"
 },
 {
 "platform": "YouTube",
-"text": "FOMC 25bp 인상 속보｜기준금리 4.00~4.25%, 점도표는 2027년 두 차례 추가 인상 시사 #Shorts #FOMC #연준",
-"handle": "UCgTAGVS4SOsV0ama6iUV1sA",
-"name": "월가노트",
-"time": "2026-12-09T19:25:17Z",
+"text": "[삼성전기 주가전망] *새벽 속보* 다 끝난 줄 알았는데 달라졌습니다, 세 번이나 버텨낸 바닥 뒤 100만원 재안착 가능성 78%",
+"handle": "UC2nCdx_osQqV62wyIs9CbpQ",
+"name": "수급추적24시",
+"time": "2026-12-09T20:08:26Z",
 "term": "속보",
-"url": "https://www.youtube.com/watch?v=oCPdFlQkV_w"
+"url": "https://www.youtube.com/watch?v=pPMIiTCV2PA"
 },
 {
 "platform": "YouTube",
-"text": "[속보] 미 연방준비제도, 기준금리 0.25%p 인상 결정 #Shorts",
-"handle": "UCZG9qxI6LxE5O9EJg4Ltl9w",
-"name": "지금 세계",
-"time": "2026-12-09T19:25:14Z",
+"text": "[이글루 주가전망] *7분전 속보* 와..결국 52주 신고가 찍고 긴 윗꼬리, 730만 주 터진 진짜 이유 알고 계신가요?",
+"handle": "UCDD7F65-TmhV8BIPe0_yDWg",
+"name": "주식대첩TV",
+"time": "2026-12-09T20:08:24Z",
 "term": "속보",
-"url": "https://www.youtube.com/watch?v=ntGxpe2sPgo"
+"url": "https://www.youtube.com/watch?v=abA8wqRiDs4"
 },
 {
 "platform": "YouTube",
-"text": "왜 이제 샀을까! 후기 폭발 웹캠 마이크 꿀조합: SILUNA·웹캠·C타입 총정리",
-"handle": "UCPpBtq02eW_ECIPyW3dRWtw",
-"name": "쇼핑가이드",
-"time": "2026-12-09T19:23:50Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=pNBs4L3iPqU"
+"text": "[삼성전자 주가 전망]*3분전긴급속보* 오늘 금리,실적, 선물/옵션 만기 직후 삼성전자 주가 무조건 \"이렇게\" 갑니다 #삼성전자실시간 #삼성전자주가전망",
+"handle": "UCDMIgVmN_nXva6q1FcXu1wg",
+"name": "주식 처방전",
+"time": "2026-12-09T20:08:19Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=3NlLuhnA2eQ"
+},
+{
+"platform": "YouTube",
+"text": "[속보] 명목 GDP 29.7% 47년 만에 최고…그런데 민간소비는 -0.2% #뉴스 #이슈 #경제 #카드뉴스 #쇼츠",
+"handle": "UC2t26j0gJwoc6xGUPjpzzVw",
+"name": "1분 이슈픽",
+"time": "2026-12-09T20:06:37Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=qe18EJ1UdZQ"
 }
 ],
-"spikes": [],
+"spikes": [
+{
+"term": "폭발",
+"n30": 5,
+"base": 0.1,
+"spike": true,
+"since": "2026-12-09T20:31:20.287994+00:00"
+},
+{
+"term": "속보",
+"n30": 17,
+"base": 1.0,
+"spike": true,
+"since": "2026-12-09T20:31:20.287994+00:00"
+}
+],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.13,
+"폭발": 0.12,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 1.02,
+"속보": 1.12,
 "지하철": 0.05,
-"사고": 0.2,
+"사고": 0.18,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3261,231 +3290,219 @@
 "산불": 0.05
 },
 "errors": [
-"지진: HTTPError",
-"화재: HTTPError",
-"정전: HTTPError",
-"폭발: HTTPError",
-"단수: HTTPError"
+"단수: HTTPError",
+"먹통: HTTPError"
 ],
 "ytPosts": [
 {
 "platform": "YouTube",
-"text": "[나무가 주가전망] '장전속보' 로봇 테마 강세에 11.85% 급등!2만원선 회복, 로봇 카메라 공급 사업 부각 #나무가 #나무가주가전망",
-"handle": "UCnsgFLbdm9NybeQwWF8bCfA",
-"name": "Baby Knitting TR",
-"time": "2026-12-09T19:57:07Z",
+"text": "마지막 때가 가까이 왔습니다 | 전쟁·지진 속에서 깨어 있는 법 #shorts",
+"handle": "UCUpZsgpUyuIk1SvX-72nsTA",
+"name": "폴케이 목사(The voice of one crying)",
+"time": "2026-12-09T20:30:31Z",
+"term": "지진",
+"url": "https://www.youtube.com/watch?v=Yc8YD_fgo7w"
+},
+{
+"platform": "YouTube",
+"text": "12월 10일 목요일 아침 주식방송ㅣ속보!! 삼성 수주 잭팟 휴머노이드 로봇 '이 주식' 오늘 꼭 보세요. 12월 첫 텐배거 등장! 개미는 이미 다 털렸어요! 순식간에 급등할겁니다",
+"handle": "UC512T90idot46AH6UXx1SUQ",
+"name": "주식또바기",
+"time": "2026-12-09T20:30:31Z",
 "term": "속보",
-"url": "https://www.youtube.com/watch?v=U3jquZG9WC4"
+"url": "https://www.youtube.com/watch?v=TEMNXxlQMEU"
 },
 {
 "platform": "YouTube",
-"text": "[속보] 트럼프 압박 뚫고 美 금리 또 올렸다…내년 2번 더? #Shorts",
-"handle": "UC5KPB8M1ykrH74-GDggtlNg",
-"name": "숏컷이슈",
-"time": "2026-12-09T19:50:54Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=WdFnP2oIBWs"
-},
-{
-"platform": "YouTube",
-"text": "오라버니, \"섹시매력 콧소리 비결, 이렇게 부르면 인기폭발 100%\"#금잔디 #오라버니 #해당화불꽃축제 #선비홍TV",
-"handle": "UCeH22ULgvsL1VXM-OyPuuuw",
-"name": "선비홍 TV. 사람을 담다 세상을 보다",
-"time": "2026-12-09T19:50:35Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=8j55fKdVup0"
-},
-{
-"platform": "YouTube",
-"text": "속보! 아이들을 바라보는 여사의 시선 비교",
-"handle": "UCF8xeXljpPcCx_FqLz64JRA",
-"name": "지피지기백전불태TV",
-"time": "2026-12-09T19:45:22Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=JWF1Ngf1RbM"
-},
-{
-"platform": "YouTube",
-"text": "🚨긴급 속보 | 美 금리 또 인상… 내년 1번이 아니라 2번 더 올린다 #shorts",
-"handle": "UCgSXOEln2LilXzVY-DXE3bA",
-"name": "돈길(진)",
-"time": "2026-12-09T19:45:22Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=lcQmpR9_MgM"
-},
-{
-"platform": "YouTube",
-"text": "[속보] 연준 금리 또 올렸다…내년 2번 더? 내 카드 이자 어떻게 #Shorts #미국뉴스 #한인뉴스",
-"handle": "UCGjGC4aC7L13UdvGRkJcbTQ",
-"name": "CHK 보도국",
-"time": "2026-12-09T19:46:18Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=p9StbbCTkzY"
-},
-{
-"platform": "YouTube",
-"text": "단대오거리역에서 지하철타고 가락시장역으로 이동 하였습니다.@",
-"handle": "UCK7Mkw1bfn9WFx2AMjbblwg",
-"name": "아만대리",
-"time": "2026-12-09T19:45:16Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=uLwxSczvqHQ"
-},
-{
-"platform": "YouTube",
-"text": "방금 FOMC 금리 인상 강행! 비트코인 5만불 붕괴 공방, 오늘 밤 CPI가 끝낸다 #shorts #비트코인 #FOMC",
-"handle": "UCZnmBay8hQRDMHm_Vg5Ji8A",
-"name": "킹로드",
-"time": "2026-12-09T19:44:35Z",
-"term": "붕괴",
-"url": "https://www.youtube.com/watch?v=ngRH08FYb0o"
-},
-{
-"platform": "YouTube",
-"text": "[심텍 주가전망] *새벽 속보* 3,000억 영구채에 소캠2 호황까지 있는데 왜 밀릴까요? 진짜 이유 알려드립니다.",
-"handle": "UCDD7F65-TmhV8BIPe0_yDWg",
-"name": "주식대첩TV",
-"time": "2026-12-09T19:38:29Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=I_ksVIebOiQ"
-},
-{
-"platform": "YouTube",
-"text": "코드 단 한 줄 때문에 발사 37초 만에 폭발한 4,000억 원 로켓 #shorts",
-"handle": "UCstVRFY8SCu7k_J2fWr2-DQ",
-"name": "그날의 한 줄",
-"time": "2026-12-09T19:36:53Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=AH4EaOM9rI0"
-},
-{
-"platform": "YouTube",
-"text": "왜 이제 샀을까! 후기 폭발 옥 괄사 마사지기 꿀조합: 무선·MIFAN·V라인 총정리",
-"handle": "UClyXzB2lsNs9G3V2sbwZRMA",
-"name": "찐템찾기연구소",
-"time": "2026-12-09T19:38:20Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=c9O7XDyWImI"
-},
-{
-"platform": "YouTube",
-"text": "[속보] 연준 금리 4.25%로 인상…\"내년 2번 더\" 내 카드 이자 어떻게? | 12/9 오후 3시 CHK 뉴스데스크",
-"handle": "UCGjGC4aC7L13UdvGRkJcbTQ",
-"name": "CHK 보도국",
-"time": "2026-12-09T19:37:42Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=c2rVnzfGmTg"
-},
-{
-"platform": "YouTube",
-"text": "[속보] 한국 핵추진 잠수함 2027년 건조 돌입 #Shorts",
-"handle": "UCCay3dpPkbUvg0hg1vo5cpA",
-"name": "올인원 주식 브리핑",
-"time": "2026-12-09T19:34:26Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=x_b7f5aLUvg"
-},
-{
-"platform": "YouTube",
-"text": "(실제사건) 하와이 미사일 오경보 사태 38분",
-"handle": "UC2FqDfysTUCP16-zBqJnWOg",
-"name": "ㄹㅇㅋㅋ",
-"time": "2026-12-09T19:33:43Z",
-"term": "미사일",
-"url": "https://www.youtube.com/watch?v=qL5XN-eNb3A"
-},
-{
-"platform": "YouTube",
-"text": "속보! 대통령 배우자들의 오찬 수준 차이",
-"handle": "UCF8xeXljpPcCx_FqLz64JRA",
-"name": "지피지기백전불태TV",
-"time": "2026-12-09T19:30:32Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=e-kkIxmqzbo"
-},
-{
-"platform": "YouTube",
-"text": "※긴급속보※ [리플 XRP] 리플 금리보다 물가다. 리플 폭등의 숨은 조건",
-"handle": "UCDBniJtWmmDbGiJ68UbBrUw",
-"name": "오늘의 코인뉴스",
-"time": "2026-12-09T19:30:10Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=Wc3gWqtLZZA"
-},
-{
-"platform": "YouTube",
-"text": "[속보] AI 클로드 5시간 만에 왜소행성 후보 포착…공식 확정은 | HRN",
+"text": "[속보] 뉴욕 지하철 요리사 피살…주방위군 확대·트럼프 연방 지원 제안 | HRN",
 "handle": "UCDG6mHNFXn2N1f8r8vQ7HhQ",
 "name": "Jerry Kaspi",
-"time": "2026-12-09T19:30:07Z",
+"time": "2026-12-09T20:30:05Z",
 "term": "속보",
-"url": "https://www.youtube.com/watch?v=ME9xLcIGJFE"
+"url": "https://www.youtube.com/watch?v=u0fIHhiBGPo"
 },
 {
 "platform": "YouTube",
-"text": "[이글루 주가전망] *7분전 속보* 2연상 뒤 터진 7백만 주 대량 거래, 심상치 않은 “이 신호” 확인하세요.",
-"handle": "UCtruUIVJ8L9YmTfT18Hn_gQ",
-"name": "주식알파TV",
-"time": "2026-12-09T19:28:20Z",
+"text": "속보) '복당 & 당권도전 개꿈' 한동훈, 30대 청년에게 또 혼났다! '함량미달 광대·모지리' 질타! 장동혁 폭소, 도대체 무슨 일이...?!",
+"handle": "UCUNwNXVrWAHQpc8gPp1c6kw",
+"name": "정의구현 박완석",
+"time": "2026-12-09T20:30:19Z",
 "term": "속보",
-"url": "https://www.youtube.com/watch?v=RhpV4vwuQGQ"
+"url": "https://www.youtube.com/watch?v=qOKq5XrIusM"
 },
 {
 "platform": "YouTube",
-"text": "붕괴하는 2099년 기억 데이터 안에서 단서 찾기",
-"handle": "UCUTe8kpXgFyin3A3Vu6g5Tw",
-"name": "창원벼룩 주식투자",
-"time": "2026-12-09T19:28:09Z",
-"term": "붕괴",
-"url": "https://www.youtube.com/watch?v=c-GZpG0b5Qo"
+"text": "속보! 유시민 용역 발언 못한 이유 21억 박시영 때문 아닐까",
+"handle": "UCF8xeXljpPcCx_FqLz64JRA",
+"name": "지피지기백전불태TV",
+"time": "2026-12-09T20:30:35Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=J8y-ydc8Wgo"
 },
 {
 "platform": "YouTube",
-"text": "[젠레스 존 제로 x 붕괴 : 스타레일] 연극 같은 꿈에 빠지다 이벤트 스토리 (5) - 에필로그 : 존재하지 않는 스타",
+"text": "긴급속보 김다현 글로브 네티즌어워즈 에서 1위 소식! 전세계 팬들에게 이러한 인기를! 신곡 딸기까지 3위를 달리며 상위권 소식에 난리났다! 김다현 네티즌어워즈",
+"handle": "UC1VKQty650N44-CzB3uqHqA",
+"name": "몽하TV",
+"time": "2026-12-09T20:26:16Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=R3SqK2xe4x4"
+},
+{
+"platform": "YouTube",
+"text": "음악성 폭발 강의 1번째",
+"handle": "UCF2RmQm5Edsnnv-re6y3CpQ",
+"name": "김별",
+"time": "2026-12-09T20:26:47Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=cKOW9Q8Zv-k"
+},
+{
+"platform": "YouTube",
+"text": "[긴급속보] 12월 FOMC 점도표 4.6% 충격! 내년 2회 추가 인상, 브로드컴·CPI로 반등할까?",
+"handle": "UCvbvl_BD2qT-XHAt1yMOriA",
+"name": "머니헌터",
+"time": "2026-12-09T20:24:22Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=jd318hjFR9Y"
+},
+{
+"platform": "YouTube",
+"text": "[원익홀딩스 주가전망] 12/10 (목) 라이브 [속보] 결국 터질줄 알았습니다! 美 파격적발표 필수시청!",
+"handle": "UCCffV3R-HsW4BA4u35LyhDw",
+"name": "주식바보TV",
+"time": "2026-12-09T20:20:31Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=f4xJ8W3R-MM"
+},
+{
+"platform": "YouTube",
+"text": "[속보] 긴급! 미국 또 금리 올렸다…내년엔 2번 더 인상 예고? #미국금리 #연준",
+"handle": "UC1fnnbHime0mszBNoQTricQ",
+"name": "노후대비 꿀팁 연구소",
+"time": "2026-12-09T20:20:30Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=hp16QFKtNsw"
+},
+{
+"platform": "YouTube",
+"text": "[레인보우로보틱스 주가전망] 로봇 산업 대전환, 차세대 성장 모멘텀 폭발할까 | 레인보우로보틱스 주가분석 · 대응 · 분석 · 목표가",
+"handle": "UCW7SYB_-HgXi-qcAkqwVEvg",
+"name": "ADVEN",
+"time": "2026-12-09T20:17:09Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=z9drLdQS9ao"
+},
+{
+"platform": "YouTube",
+"text": "[삼성에스디에스 주가전망] *개장전 속보* 다 끝난 줄 알았던 자리에서 V자로 살아났습니다, 오늘 장 직전 마지막 점검.",
+"handle": "UC2nCdx_osQqV62wyIs9CbpQ",
+"name": "수급추적24시",
+"time": "2026-12-09T20:18:04Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=RwCXqIFO6FQ"
+},
+{
+"platform": "YouTube",
+"text": "왜 이제 샀을까! 후기 폭발 하루견과류세트 꿀조합: 20g·프리미엄·우고래빗 총정리",
+"handle": "UCMuYfq18jOevYqLyJFHFo1g",
+"name": "쇼핑플랜",
+"time": "2026-12-09T20:16:49Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=76KOItXURoY"
+},
+{
+"platform": "YouTube",
+"text": "3천만 원 드론에 60억 미사일, 이 싸움 정말 이긴 걸까? | 방공의 경제학",
+"handle": "UCLnZJ2EmdYg-HYh251ukS5Q",
+"name": "무기의경제학",
+"time": "2026-12-09T20:15:16Z",
+"term": "미사일",
+"url": "https://www.youtube.com/watch?v=3HEHelWPZxY"
+},
+{
+"platform": "YouTube",
+"text": "속보!최민희 부르지 않는 최욱에게 팩트 폭격하는 신인규",
+"handle": "UCF8xeXljpPcCx_FqLz64JRA",
+"name": "지피지기백전불태TV",
+"time": "2026-12-09T20:15:02Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=RJXt8E2bp5g"
+},
+{
+"platform": "YouTube",
+"text": "[속보] 애플 로봇 팔 '홈뷰' 2027년 출시 추진 보도…WWDC 공개할까 | HRN",
+"handle": "UCDG6mHNFXn2N1f8r8vQ7HhQ",
+"name": "Jerry Kaspi",
+"time": "2026-12-09T20:15:33Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=KhWjL9eSdiY"
+},
+{
+"platform": "YouTube",
+"text": "왜 이제 샀을까! 후기 폭발 요가링 종아리링 하드형 11 꿀조합: 접이식·미끄럼방지·WEILA 총정리",
+"handle": "UCtU5slkgJVbtGZ-Y9SrrC0g",
+"name": "해피베스트링크",
+"time": "2026-12-09T20:12:17Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=dxuFrYi0HCc"
+},
+{
+"platform": "YouTube",
+"text": "[젠레스 존 제로 x 붕괴 : 스타레일] 연극 같은 꿈에 빠지다 이벤트 - 추가촬영 & 스크린 리허설",
 "handle": "UCnSuK-yakyX8dB8Yu8CnEYg",
 "name": "ca “sio” pr",
-"time": "2026-12-09T19:30:03Z",
+"time": "2026-12-09T20:11:22Z",
 "term": "붕괴",
-"url": "https://www.youtube.com/watch?v=gAIDcG9hsLI"
+"url": "https://www.youtube.com/watch?v=Pyw6Xa2Mz2A"
 },
 {
 "platform": "YouTube",
-"text": "왜 이제 샀을까! 후기 폭발 방풍 암막 커튼 꿀조합: 프리미엄·밀스턴·3중직 총정리",
-"handle": "UCska3gjUurVpOp_9yBJ3CrA",
-"name": "간다간다쇼핑5",
-"time": "2026-12-09T19:26:29Z",
+"text": "왜 이제 샀을까! 후기 폭발 도어엣지 가드 몰딩 꿀조합: 1세트·프리미엄·나만의차 총정리",
+"handle": "UCAq9OhUNI4vAOXdTjlEaM_w",
+"name": "쇼핑투데이",
+"time": "2026-12-09T20:10:12Z",
 "term": "폭발",
-"url": "https://www.youtube.com/watch?v=zRKxnfCGGF8"
+"url": "https://www.youtube.com/watch?v=6h4nKU2xxH8"
 },
 {
 "platform": "YouTube",
-"text": "[속보] 미 연방준비제도, 기준금리 0.25%p 인상 결정 #Shorts",
-"handle": "UCZG9qxI6LxE5O9EJg4Ltl9w",
-"name": "지금 세계",
-"time": "2026-12-09T19:25:14Z",
+"text": "[이글루 주가전망] *7분전 속보* 와..결국 52주 신고가 찍고 긴 윗꼬리, 730만 주 터진 진짜 이유 알고 계신가요?",
+"handle": "UCDD7F65-TmhV8BIPe0_yDWg",
+"name": "주식대첩TV",
+"time": "2026-12-09T20:08:24Z",
 "term": "속보",
-"url": "https://www.youtube.com/watch?v=ntGxpe2sPgo"
+"url": "https://www.youtube.com/watch?v=abA8wqRiDs4"
 },
 {
 "platform": "YouTube",
-"text": "FOMC 25bp 인상 속보｜기준금리 4.00~4.25%, 점도표는 2027년 두 차례 추가 인상 시사 #Shorts #FOMC #연준",
-"handle": "UCgTAGVS4SOsV0ama6iUV1sA",
-"name": "월가노트",
-"time": "2026-12-09T19:25:17Z",
+"text": "[삼성전기 주가전망] *새벽 속보* 다 끝난 줄 알았는데 달라졌습니다, 세 번이나 버텨낸 바닥 뒤 100만원 재안착 가능성 78%",
+"handle": "UC2nCdx_osQqV62wyIs9CbpQ",
+"name": "수급추적24시",
+"time": "2026-12-09T20:08:26Z",
 "term": "속보",
-"url": "https://www.youtube.com/watch?v=oCPdFlQkV_w"
+"url": "https://www.youtube.com/watch?v=pPMIiTCV2PA"
 },
 {
 "platform": "YouTube",
-"text": "왜 이제 샀을까! 후기 폭발 웹캠 마이크 꿀조합: SILUNA·웹캠·C타입 총정리",
-"handle": "UCPpBtq02eW_ECIPyW3dRWtw",
-"name": "쇼핑가이드",
-"time": "2026-12-09T19:23:50Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=pNBs4L3iPqU"
+"text": "[속보] 명목 GDP 29.7% 47년 만에 최고…그런데 민간소비는 -0.2% #뉴스 #이슈 #경제 #카드뉴스 #쇼츠",
+"handle": "UC2t26j0gJwoc6xGUPjpzzVw",
+"name": "1분 이슈픽",
+"time": "2026-12-09T20:06:37Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=qe18EJ1UdZQ"
+},
+{
+"platform": "YouTube",
+"text": "[삼성전자 주가 전망]*3분전긴급속보* 오늘 금리,실적, 선물/옵션 만기 직후 삼성전자 주가 무조건 \"이렇게\" 갑니다 #삼성전자실시간 #삼성전자주가전망",
+"handle": "UCDMIgVmN_nXva6q1FcXu1wg",
+"name": "주식 처방전",
+"time": "2026-12-09T20:08:19Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=3NlLuhnA2eQ"
 }
 ],
-"ytAt": "2026-12-09T19:59:18.546016+00:00"
+"ytAt": "2026-12-09T20:31:20.287994+00:00"
 },
 "trends": [
 {
