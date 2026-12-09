@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T15:17:58.767218+00:00",
+"updated": "2026-12-09T15:20:13.587735+00:00",
 "errors": [],
 "events": [
 {
@@ -191,7 +191,7 @@
 "id": "viewAKR202612091804000631144",
 "first": "2026-12-09T11:44:18+00:00",
 "last": "2026-12-09T15:12:43+00:00",
-"updated": "2026-12-09T15:15:38.733045+00:00",
+"updated": "2026-12-09T15:20:13.587735+00:00",
 "headline": "'총파업 D-1' 철도 노사, 임금·단체협약 본교섭 재개키로",
 "cat": "기타",
 "regions": [
@@ -202,6 +202,7 @@
 "SBS",
 "YTN",
 "경향신문",
+"국제뉴스",
 "뉴스1",
 "뉴스핌",
 "뉴시스",
@@ -321,6 +322,13 @@
 "link": "https://www.yna.co.kr/view/AKR20261209187900063",
 "time": "2026-12-09T14:58:37+00:00",
 "stage": "2보"
+},
+{
+"title": "[속보] 코레일 노사 잠정 합의안 도출에 총파업 유보",
+"source": "국제뉴스",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYdVFFb0o0RVlKbk43SWJGMkN1WEtWMU1yTkxGTUtqNWhvM3dNbGU1SDVVbENrckJUZEF1YjhJS2F2YTNzamRrNkliLXdDOTJyZmxRNEw5X2N4a1NUTHNSaFpENGlzdFd5NklRd0R3?oc=5",
+"time": "2026-12-09T15:01:46+00:00",
+"stage": "속보"
 },
 {
 "title": "[속보] 코레일 노사, 잠정 합의안 도출...10일 파업 유보",
@@ -4135,13 +4143,13 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 1,
+"n30": 2,
 "base": 0.2,
 "spike": false
 },
 "화재": {
 "n30": 1,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "불났": {
@@ -4176,17 +4184,17 @@
 },
 "속보": {
 "n30": 4,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "지하철": {
 "n30": 4,
-"base": 1.3,
+"base": 1.2,
 "spike": false
 },
 "사고": {
 "n30": 3,
-"base": 3.7,
+"base": 3.6,
 "spike": false
 },
 "실종": {
@@ -4196,7 +4204,7 @@
 },
 "단수": {
 "n30": 0,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "통신 장애": {
@@ -4216,6 +4224,16 @@
 }
 },
 "posts": [
+{
+"text": "【지진 정보】일본 시간 12월 10일 00:12경\n진원: Noto, Ishikawa Prefecture (M2.6, 깊이 약 10km)\n최대 진도: 1\n진도 1: 이시카와현\n이 지진으로 인한 쓰나미 걱정은 없습니다.\n(일본 기상청 발표)\n#일본 #지진 #방재",
+"handle": "ko.soramoyou.yk-planning.jp",
+"name": "Soramoyou 한국어",
+"time": "2026-12-09T15:18:34.047Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/ko.soramoyou.yk-planning.jp/post/3n4anwifbsn2i",
+"term": "지진"
+},
 {
 "platform": "YouTube",
 "text": "- 북한, 39일 만에 또 탄도미사일…평양서 동해로 800km 이상 날았다- 북 단거리 탄도미사일 여러발 발사, 어디로 쐈나? 합참 \"800km 이상 비행\"#탄도미사일 #북한미사일",
@@ -4376,7 +4394,7 @@
 "handle": "gomsoonisnow.bsky.social",
 "name": "곰순이는 지금",
 "time": "2026-12-09T15:03:58.542Z",
-"likes": 10,
+"likes": 11,
 "reposts": 1,
 "url": "https://bsky.app/profile/gomsoonisnow.bsky.social/post/3n4an47zicc2t",
 "term": "실종"
@@ -4462,26 +4480,26 @@
 "n30": 8,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-09T15:17:58.767218+00:00"
+"since": "2026-12-09T15:20:13.587735+00:00"
 }
 ],
 "baseline": {
-"지진": 0.22,
-"화재": 0.5,
+"지진": 0.3,
+"화재": 0.45,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.72,
-"지하철": 1.24,
-"사고": 3.65,
-"실종": 0.51,
-"단수": 0.51,
+"속보": 0.65,
+"지하철": 1.22,
+"사고": 3.58,
+"실종": 0.56,
+"단수": 0.46,
 "통신 장애": 0.05,
-"먹통": 0.13,
-"산불": 0.56
+"먹통": 0.12,
+"산불": 0.5
 },
 "errors": [],
 "ytPosts": [
@@ -4828,9 +4846,9 @@
 "time": "2026-12-09T12:40:00+00:00",
 "news": [
 {
-"title": "“우리 지역이 최적지”…2차 공공기관 유치 경쟁 ‘총력전’",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/view.do?ncd=8733759"
+"title": "[단독] 공공기관 2차이전 내주 발표…먼저 옮기면 이주비용 지원",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/economy/12230264"
 },
 {
 "title": "박수현 충남지사, 공공기관 유치에 ‘미래 행정통합’ 카드…20년 소외 끝낼 수 있나",
