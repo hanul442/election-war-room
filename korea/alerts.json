@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-09T12:33:39.813653+00:00",
+"updated": "2026-12-09T12:35:55.830930+00:00",
 "errors": [],
 "events": [
 {
 "id": "Vwbl94bXFRY1kyS2RiRUEoc50310",
 "first": "2026-12-09T03:10:02+00:00",
-"last": "2026-12-09T12:28:14+00:00",
-"updated": "2026-12-09T12:31:26.292784+00:00",
+"last": "2026-12-09T12:31:00+00:00",
+"updated": "2026-12-09T12:35:55.830930+00:00",
 "headline": "겨울비 끝나가는데 강원 산지는 폭설 계속…11일까지 70㎝ 이상",
 "cat": "재난",
 "regions": [
@@ -107,15 +107,29 @@
 "stage": "후속"
 },
 {
+"title": "강원 산지 모레까지 최대 30cm 이상 눈…‘습설’ 조심",
+"source": "KBS 뉴스",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nd2ZxWklnMi1fd3pmWWhKUldZdmxPb0dxd3pxNjZBZk1abG9vc3MyTGZNODVGalVISVlYT0g1RHRkbWdWODgzbkFSMGhGTXBnczd6cFFRR0JYOFU?oc=5",
+"time": "2026-12-09T12:12:00+00:00",
+"stage": "후속"
+},
+{
 "title": "[날씨/XR] 겨울비 지속…강원 산지 대설특보 발효 중",
 "source": "SBS",
 "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885605&plink=RSSLINK&cooper=RSSREADER",
 "time": "2026-12-09T12:28:14+00:00",
 "stage": "후속"
+},
+{
+"title": "[날씨] 내일도 전국 눈·비…강원 산간 최고 30㎝ 폭설",
+"source": "연합뉴스TV",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwZ001SW1lMHFHclJiTUJtN2ZVbmJDaFlUTGk3MVRiWlp0eVNOejBuVV9RR1NwT193TzNhV2EtbnVmUDc2cG9kV0lubWJrVWtKazdpUUZuU3JkMWZPR0RDdUlJX2QwU2M?oc=5",
+"time": "2026-12-09T12:31:00+00:00",
+"stage": "후속"
 }
 ],
 "level": "URGENT",
-"latest": "[날씨/XR] 겨울비 지속…강원 산지 대설특보 발효 중",
+"latest": "[날씨] 내일도 전국 눈·비…강원 산간 최고 30㎝ 폭설",
 "tok": [
 "11일까지",
 "30cm",
@@ -150,13 +164,13 @@
 "온다",
 "이상",
 "전국",
+"조심",
 "주의",
 "지속",
 "차량들",
+"최고",
 "최대",
-"최장",
-"폭설",
-"피해"
+"최장"
 ]
 },
 {
@@ -595,7 +609,7 @@
 "id": "viewAKR202612091804000631144",
 "first": "2026-12-09T11:44:18+00:00",
 "last": "2026-12-09T12:07:00+00:00",
-"updated": "2026-12-09T12:08:48.910805+00:00",
+"updated": "2026-12-09T12:35:55.830930+00:00",
 "headline": "'총파업 D-1' 철도 노사, 임금·단체협약 본교섭 재개키로",
 "cat": "기타",
 "regions": [],
@@ -623,6 +637,13 @@
 "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xUzNNbXFtRWNRTWJHU2R4S1c3NlAxWEVaemFGZGd2N3VaMkh1aWVobjdhaWh5NkxhV0VsVmNLX2c5ZG5LeUR4UnB2Mm5oZWtTUUxvQ1JESFJRbWRaaHc?oc=5",
 "time": "2026-12-09T11:45:00+00:00",
 "stage": "후속"
+},
+{
+"title": "[속보] 철도 노사, 잠시 뒤 본교섭 재개...\"일부 이견 여전\"",
+"source": "YTN",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlRXBaZXpnZzJHb0F3aWJ0aGhHc0FZRkhPVkpSa21idnFwemhlVlkwWjhWWkJZbEE1dGItc2x4aDA5TS1zMV9DMlh5NEVJc21fTFVUUi1Kb3FMTy1RV0RsN09CY1RLZVl1SDJXazJzbw?oc=5",
+"time": "2026-12-09T11:45:00+00:00",
+"stage": "속보"
 },
 {
 "title": "철도 노사, 4차 본교섭 재개…총파업 하루 앞두고 합의도출 시도",
@@ -4096,7 +4117,7 @@
 },
 "붕괴": {
 "n30": 4,
-"base": 1.4,
+"base": 1.6,
 "spike": false
 },
 "대피": {
@@ -4106,22 +4127,22 @@
 },
 "미사일": {
 "n30": 0,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "속보": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "지하철": {
-"n30": 2,
+"n30": 1,
 "base": 0.3,
 "spike": false
 },
 "사고": {
 "n30": 1,
-"base": 1.3,
+"base": 1.2,
 "spike": false
 },
 "실종": {
@@ -4376,17 +4397,17 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.82,
+"지진": 0.84,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.4,
-"붕괴": 1.6,
+"폭발": 0.36,
+"붕괴": 1.74,
 "대피": 0.05,
-"미사일": 0.24,
+"미사일": 0.22,
 "속보": 0.05,
-"지하철": 0.33,
-"사고": 1.23,
+"지하철": 0.4,
+"사고": 1.21,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4567,14 +4588,14 @@
 "time": "2026-12-09T11:30:00+00:00",
 "news": [
 {
-"title": "Hawaii County Weather Forecast for December 09, 2026",
-"source": "Big Island Now",
-"link": "https://bigislandnow.com/2026/12/08/hawaii-county-weather-forecast-for-december-09-2026/"
+"title": "Heavy Rain, Thunderstorms Expected Across Indonesian Cities Today",
+"source": "Tempo.co English",
+"link": "https://en.tempo.co/read/2125036/heavy-rain-thunderstorms-expected-across-indonesian-cities-today"
 },
 {
-"title": "Hawaii County Weather Forecast for December 08, 2026",
-"source": "Big Island Now",
-"link": "https://bigislandnow.com/2026/12/07/hawaii-county-weather-forecast-for-december-08-2026/"
+"title": "Jakarta Weather Today, December 9, 2026: Prepare Your Umbrellas, Three Capital Regions Face Potential Rain",
+"source": "Aktualita.co",
+"link": "https://aktualita.co/en/weather/jakarta-weather-forecast-december-9-2026"
 }
 ],
 "new": true
@@ -4644,9 +4665,9 @@
 "link": "https://www.electimes.com/news/articleView.html?idxno=375886"
 },
 {
-"title": "철도노조 총파업 D-1‥밤 9시 교섭 시한 앞두고 평행선",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6872194_37004.html"
+"title": "본교섭 이어가는 철도노조",
+"source": "뉴시스",
+"link": "https://mobile.newsis.com/photo_view.html?pict_id=NISI20261209_0021562352&provider_id=&cID=&type=Main&catg=&idx=4"
 }
 ],
 "new": true
@@ -4711,14 +4732,14 @@
 "time": "2026-12-09T10:50:00+00:00",
 "news": [
 {
-"title": "지구촌 곳곳 ‘엘니뇨’ 습격…토네이도에 폭우 비상",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733720"
+"title": "뜨거운 남풍 vs 북극 한기 '충돌'...'기후 화약고' 된 한반도",
+"source": "YTN 사이언스",
+"link": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612091603108494"
 },
 {
-"title": "'한겨울' 토네이도‥'반팔' 날씨에 스키장 문 닫아",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/replay/2026/nwtoday/article/6871991_37012.html"
+"title": "“하루 만에 1년치 비 쏟아졌다”…심각한 상황에 결국 40만원씩 지원한다는 나라들",
+"source": "서울경제",
+"link": "https://www.sedaily.com/article/20123678"
 }
 ],
 "new": true
