@@ -1,18 +1,19 @@
 {
-"updated": "2026-12-09T00:20:39.069852+00:00",
+"updated": "2026-12-09T00:22:59.233033+00:00",
 "errors": [],
 "events": [
 {
 "id": "wNISX20261209_00039012870001",
 "first": "2026-12-09T00:01:27+00:00",
 "last": "2026-12-09T00:13:00+00:00",
-"updated": "2026-12-09T00:18:22.816506+00:00",
+"updated": "2026-12-09T00:22:59.233033+00:00",
 "headline": "코스피, 87.10포인트(1.63%) 내린 5241.31 개장",
 "cat": "경제",
 "regions": [],
 "sources": [
 "MTN 머니투데이방송",
 "www.edaily.co.kr",
+"뉴스1",
 "뉴시스",
 "아주경제",
 "연합뉴스",
@@ -28,6 +29,20 @@
 "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43X3J5c2VyQVNZTnFkYVB3MHMyZFcwLWpmWVZPTFZJQzJZRGdZZjJXUDFiYXg4YlRrRlhmbmQ3T1RxYUhpSDdrQk1fR0c3OEhmUzYxTmdFYlNjWjZUandj?oc=5",
 "time": "2026-12-09T00:00:48+00:00",
 "stage": "속보"
+},
+{
+"title": "[코스피] 87.10p(1.63%) 내린 5241.31 출발",
+"source": "뉴스1",
+"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xQ25wckQxUXJ0MW81eXBYMi1FNVhDblBqcmtSbF9pZ3BkU2RWSC1aR1lKeGpQeHR0TU9iV3NqZUd5Ym5UenVtX0F4Zm0tQ3RpNTlQam1rYy1GZElUWlpR?oc=5",
+"time": "2026-12-09T00:00:57+00:00",
+"stage": "후속"
+},
+{
+"title": "[코스닥] 7.75p(1.06%) 내린 721.78 출발",
+"source": "뉴스1",
+"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ORVU5T181WnAyd0x4MjNGQUFWMklWRE5UckN1c1lFcnJMMHJnWGVieEdHYTdRZHdiLUhuLUFPbUlFcXlENks2Xzd2X1Mwa1NnUGlrR0Y3RDdQMjJpbVhj?oc=5",
+"time": "2026-12-09T00:01:12+00:00",
+"stage": "후속"
 },
 {
 "title": "[코스피] 87.10p(1.63%) 내린 5,241.31(개장)",
@@ -3462,7 +3477,7 @@
 },
 "화재": {
 "n30": 1,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "불났": {
@@ -3487,7 +3502,7 @@
 },
 "대피": {
 "n30": 1,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "미사일": {
@@ -3497,17 +3512,17 @@
 },
 "속보": {
 "n30": 0,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "지하철": {
 "n30": 1,
-"base": 1.5,
+"base": 1.4,
 "spike": false
 },
 "사고": {
 "n30": 1,
-"base": 0.7,
+"base": 0.8,
 "spike": false
 },
 "실종": {
@@ -3724,16 +3739,16 @@
 "spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.24,
+"화재": 0.32,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.12,
+"폭발": 0.11,
 "붕괴": 0.05,
-"대피": 0.24,
+"대피": 0.32,
 "미사일": 0.05,
-"속보": 0.41,
-"지하철": 1.45,
-"사고": 0.77,
+"속보": 0.37,
+"지하철": 1.41,
+"사고": 0.79,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3900,6 +3915,49 @@
 },
 "trends": [
 {
+"term": "아성다이소",
+"traffic": "500+",
+"time": "2026-12-08T23:20:00+00:00",
+"news": [
+{
+"title": "160만개 팔린 다이소 '대란템'의 정체…올해 가장 많이 팔린 화장품",
+"source": "주간조선",
+"link": "https://weekly.chosun.com/news/articleView.html?idxno=60526"
+},
+{
+"title": "재입고 기다려 산 것만 129만건…다이소몰서 뭐가 잘 팔렸나",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Economy/article/all/20261208/135163941/2"
+}
+],
+"new": true
+},
+{
+"term": "청송군",
+"traffic": "100+",
+"time": "2026-12-08T23:20:00+00:00",
+"news": [],
+"new": true
+},
+{
+"term": "5세대 이동 통신",
+"traffic": "100+",
+"time": "2026-12-08T23:20:00+00:00",
+"news": [
+{
+"title": "\"LTE 섞어 쓰던 5G 안녕\"…5G 단독모드, 오해와 진실",
+"source": "지디넷코리아",
+"link": "https://zdnet.co.kr/view/?no=20261208152554"
+},
+{
+"title": "통신서비스 | 5G SA 전국망 상용화, 2027년 성장은 AI 데이터센터와 보안이 관건",
+"source": "네이버 프리미엄콘텐츠",
+"link": "https://contents.premium.naver.com/bilanxlyc/curiousir/contents/261208165534197ww"
+}
+],
+"new": true
+},
+{
 "term": "러블리즈",
 "traffic": "200+",
 "time": "2026-12-08T23:10:00+00:00",
@@ -4010,49 +4068,6 @@
 "title": "‘동물농장’ 감옥에 갇힌 이재명 정부와 민주당",
 "source": "조선일보",
 "link": "https://www.chosun.com/politics/politics_general/2026/12/07/UFK2UPKPRJE7HNUJZDTMRPRO5I/"
-}
-],
-"new": true
-},
-{
-"term": "ลำดับของ แมนยู พบ แอร์เบ ไลพ์ซิช",
-"traffic": "200+",
-"time": "2026-12-08T22:30:00+00:00",
-"news": [],
-"new": true
-},
-{
-"term": "히밥",
-"traffic": "100+",
-"time": "2026-12-08T22:30:00+00:00",
-"news": [
-{
-"title": "히밥, 5000만원 광고비 논란 해명…“업체에 먼저 영업 안 해, 사칭 주의”",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/hot-issues/12228964"
-},
-{
-"title": "히밥, 식당 촬영 광고비 5000만원 요구?…결국 소속사 대표 나섰다 “사실 아냐”",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Entertainment/article/all/20261209/135166335/1"
-}
-],
-"new": false
-},
-{
-"term": "김치찌개",
-"traffic": "2000+",
-"time": "2026-12-08T22:20:00+00:00",
-"news": [
-{
-"title": "“혈당 올려 췌장에 부담” 내과 의사가 ‘김치찌개’에 안 넣는 재료",
-"source": "헬스조선",
-"link": "https://health.chosun.com/site/data/html_dir/2026/12/08/2026120802120.html"
-},
-{
-"title": "아플 때 즐겨 먹는 ‘흰죽’…알고 보니 혈당 폭탄?",
-"source": "헤럴드경제",
-"link": "https://biz.heraldcorp.com/article/10962502"
 }
 ],
 "new": true
