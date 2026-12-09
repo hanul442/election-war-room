@@ -1,7 +1,41 @@
 {
-"updated": "2026-12-09T21:30:59.760647+00:00",
+"updated": "2026-12-09T21:33:20.148043+00:00",
 "errors": [],
 "events": [
+{
+"id": "nkRSSLINKcooperRSSREADER2129",
+"first": "2026-12-09T21:29:56+00:00",
+"last": "2026-12-09T21:29:56+00:00",
+"updated": "2026-12-09T21:33:20.148043+00:00",
+"headline": "[날씨] 강원 산지 습설 주의…전국 흐리고 비",
+"cat": "기타",
+"regions": [
+"강원"
+],
+"sources": [
+"SBS"
+],
+"updates": [
+{
+"title": "[날씨] 강원 산지 습설 주의…전국 흐리고 비",
+"source": "SBS",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885878&plink=RSSLINK&cooper=RSSREADER",
+"time": "2026-12-09T21:29:56+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "[날씨] 강원 산지 습설 주의…전국 흐리고 비",
+"tok": [
+"강원",
+"날씨",
+"산지",
+"습설",
+"전국",
+"주의",
+"흐리고"
+]
+},
 {
 "id": "wNISX20261209_00039027711431",
 "first": "2026-12-09T14:31:15+00:00",
@@ -3182,34 +3216,6 @@
 "타결",
 "협상"
 ]
-},
-{
-"id": "GF3LSL7BHKLALL6UTZA7EMFU1532",
-"first": "2026-12-09T15:32:00+00:00",
-"last": "2026-12-09T15:32:00+00:00",
-"updated": "2026-12-09T15:37:02.820158+00:00",
-"headline": "“싱크홀 모두 찾아요”",
-"cat": "재난",
-"regions": [],
-"sources": [
-"조선일보"
-],
-"updates": [
-{
-"title": "“싱크홀 모두 찾아요”",
-"source": "조선일보",
-"link": "https://www.chosun.com/economy/economy_general/2026/12/10/SQGF3LSL7BHKLALL6UTZA7EMFU/",
-"time": "2026-12-09T15:32:00+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "“싱크홀 모두 찾아요”",
-"tok": [
-"모두",
-"싱크홀",
-"찾아요"
-]
 }
 ],
 "sns": {
@@ -3236,7 +3242,7 @@
 },
 "폭발": {
 "n30": 0,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "붕괴": {
@@ -3255,13 +3261,13 @@
 "spike": false
 },
 "속보": {
-"n30": 1,
-"base": 0.4,
+"n30": 0,
+"base": 0.3,
 "spike": false
 },
 "지하철": {
 "n30": 2,
-"base": 0.8,
+"base": 0.9,
 "spike": false
 },
 "사고": {
@@ -3512,12 +3518,12 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.6,
+"폭발": 0.54,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.33,
-"지하철": 0.91,
+"속보": 0.3,
+"지하철": 1.02,
 "사고": 0.05,
 "실종": 0.05,
 "단수": 0.05,
@@ -3721,6 +3727,24 @@
 },
 "trends": [
 {
+"term": "อาร์เซนอล พบ เรอัลมาดริด",
+"traffic": "200+",
+"time": "2026-12-09T20:30:00+00:00",
+"news": [
+{
+"title": "แชมเปี้ยนส์ลีก: 'การโจมตีสุดโหด' คุกคาม 'การป้องกันสุดโหด'",
+"source": "Vietnam.vn",
+"link": "https://www.vietnam.vn/th/champions-league-sieu-tan-cong-de-doa-sieu-phong-thu"
+},
+{
+"title": "อาร์เตตาเปิดใจบาดแผลจากแพ้ปารีส แซงต์-แฌร์แม็ง ก่อนเจอเรอัล มาดริด",
+"source": "readthecloud.co",
+"link": "https://readthecloud.co/%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%95%E0%B8%95%E0%B8%B2%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B8%94%E0%B9%83%E0%B8%88%E0%B8%9A%E0%B8%B2%E0%B8%94%E0%B9%81%E0%B8%9C%E0%B8%A5%E0%B8%88%E0%B8%B2/"
+}
+],
+"new": true
+},
+{
 "term": "arsenal đấu với real madrid",
 "traffic": "200+",
 "time": "2026-12-09T20:20:00+00:00",
@@ -3821,7 +3845,7 @@
 "link": "https://www.bbc.com/sport/football/live/cw808jljdgp2t"
 },
 {
-"title": "Arsenal v Real Madrid: Champions League – live",
+"title": "(1) Arsenal v Real Madrid: Champions League – live",
 "source": "The Guardian",
 "link": "https://www.theguardian.com/football/live/2026/dec/09/arsenal-v-real-madrid-champions-league-live"
 }
@@ -3878,24 +3902,6 @@
 "title": "‘비니시우스 못산 팀’ vs ‘비니시우스 남긴 팀’ 아스널 대 레알, 주인공 출전 여부는?",
 "source": "풋볼리스트",
 "link": "https://www.footballist.co.kr/news/articleView.html?idxno=217798"
-}
-],
-"new": true
-},
-{
-"term": "리버풀 대 포르투",
-"traffic": "2000+",
-"time": "2026-12-09T19:10:00+00:00",
-"news": [
-{
-"title": "리버풀 vs FC 포르투 예측: 안필드에서 다시금 기쁨을 찾을 수 있을까?",
-"source": "Vietnam.vn",
-"link": "https://www.vietnam.vn/ko/nhan-dinh-liverpool-vs-fc-porto-tim-lai-niem-vui-o-anfield"
-},
-{
-"title": "'첼시에 3골 얻어맞았는데 이번에는 황인범의 포르투다!'…리버풀 이라올라 감독도 경계 \"우리에게 큰 압박을 가할 것\"",
-"source": "포포투",
-"link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102021"
 }
 ],
 "new": true
