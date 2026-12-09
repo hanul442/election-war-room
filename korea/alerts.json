@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T20:45:06.995398+00:00",
+"updated": "2026-12-09T20:47:25.955691+00:00",
 "errors": [],
 "events": [
 {
@@ -3193,8 +3193,8 @@
 "base": 0.1,
 "spike": false
 },
-"폭발": {
-"n30": 3,
+"정전": {
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -3209,16 +3209,21 @@
 "spike": false
 },
 "미사일": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 12,
-"base": 1.4,
+"n30": 11,
+"base": 1.5,
 "spike": true
 },
 "지하철": {
+"n30": 0,
+"base": 0.1,
+"spike": false
+},
+"사고": {
 "n30": 0,
 "base": 0.1,
 "spike": false
@@ -3228,7 +3233,17 @@
 "base": 0.1,
 "spike": false
 },
+"통신 장애": {
+"n30": 0,
+"base": 0.1,
+"spike": false
+},
 "먹통": {
+"n30": 0,
+"base": 0.1,
+"spike": false
+},
+"산불": {
 "n30": 0,
 "base": 0.1,
 "spike": false
@@ -3466,10 +3481,10 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 12,
-"base": 1.4,
+"n30": 11,
+"base": 1.5,
 "spike": true,
-"since": "2026-12-09T20:45:06.995398+00:00"
+"since": "2026-12-09T20:47:25.955691+00:00"
 }
 ],
 "baseline": {
@@ -3481,9 +3496,9 @@
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 1.48,
+"속보": 1.53,
 "지하철": 0.05,
-"사고": 0.12,
+"사고": 0.11,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3492,11 +3507,8 @@
 },
 "errors": [
 "화재: HTTPError",
-"정전: HTTPError",
-"사고: HTTPError",
-"단수: HTTPError",
-"통신 장애: HTTPError",
-"산불: HTTPError"
+"폭발: HTTPError",
+"단수: HTTPError"
 ],
 "ytPosts": [
 {
@@ -3824,14 +3836,14 @@
 "time": "2026-12-09T18:50:00+00:00",
 "news": [
 {
-"title": "[속보] 美 연준, 만장일치로 금리 0.25%p 인상… 내년에도 두 차례 추가 인상 시사",
-"source": "조선일보",
-"link": "https://www.chosun.com/economy/int_economy/2026/12/10/BLMCKOFURNHXRO7BVSUK6WEH5E/"
+"title": "[속보]美연준, 만장일치로 금리 0.25%p 인상…4.00~4.25%",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Inter/article/all/20261210/135173664/1"
 },
 {
-"title": "워시 \"금융 여건 빡빡하다 보기 어려워\"…추가 긴축 정당성 강조",
-"source": "마켓인",
-"link": "https://marketin.edaily.co.kr/News/ReadE?newsId=01200486645677208"
+"title": "[종합2보] 미 연준, 내년 두 차례 추가 금리 인상 시사",
+"source": "뉴스핌",
+"link": "https://www.newspim.com/news/view/20261210000021"
 }
 ],
 "new": true
