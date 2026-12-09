@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-09T15:59:59.824590+00:00",
+"updated": "2026-12-09T16:02:15.855336+00:00",
 "errors": [],
 "events": [
 {
 "id": "viewAKR202612091804000631144",
 "first": "2026-12-09T11:44:18+00:00",
-"last": "2026-12-09T15:54:17+00:00",
-"updated": "2026-12-09T15:57:42.469558+00:00",
+"last": "2026-12-09T15:57:26+00:00",
+"updated": "2026-12-09T16:02:15.855336+00:00",
 "headline": "'총파업 D-1' 철도 노사, 임금·단체협약 본교섭 재개키로",
 "cat": "기타",
 "regions": [
@@ -15,6 +15,7 @@
 "sources": [
 "Chosunbiz",
 "JTBC",
+"MBC 뉴스",
 "SBS",
 "SBS 뉴스",
 "YTN",
@@ -186,6 +187,13 @@
 "stage": "속보"
 },
 {
+"title": "[속보] 철도공사 노사 교섭 타결‥오늘 총파업 유보",
+"source": "MBC 뉴스",
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB0ZmFLRHVsczNnLTd2bGxMbWRhcEl6WVdMaWs1ZmczN2pMaTdzSXdHbUttTnkzTC1JU29uVl9adWNVZC1MS3dINEJhVFoxd1hrWDBWWlVkdDRfUXg1ZVlZX2JETVh2OTMwV21welJKMHRPUHZZRGkw0gF3QVVfeXFMUHVfSFMyZkl4MGt4eUswTmp0UUMtdFc0U0xNV0NpYTdtd3UwYklQN29nUmZRNUd2YXdnSnM3dWlNT1dJVmdGT2JaQTB5UTVXV0RzaTNKQjNybndtclVmM0x2LVpTTlhTSndJVWtmYUdSeG5kZC0yRVU?oc=5",
+"time": "2026-12-09T15:04:26+00:00",
+"stage": "속보"
+},
+{
 "title": "[속보] 철도 노사 잠정 합의안 도출…총파업 유보",
 "source": "더팩트",
 "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kOTMtTTRGZTlLZFVNUmxzZS1kWjMxV05HZEF1OXV3MndhTnJ5TGg0Q0NoaDdNX29qWUtGVUxpZEdXVEZCeXoxSlpIQjVkZ0FqRVQ1OWk3NXlWQdIBVEFVX3lxTFA2U0NveGFhLXp2MFJHMVRZQk5JdHg3LWZNdmN0cElESzJiVlNVVjdKN3Fpb2R1Ny1OR2hHUE43aUJ3Q0M2dTAzc01pME8tbVc1M09Cbw?oc=5",
@@ -303,10 +311,17 @@
 "link": "https://www.yna.co.kr/view/AKR20261210000251063",
 "time": "2026-12-09T15:54:17+00:00",
 "stage": "종합"
+},
+{
+"title": "철도 노사, 교섭 타결로 파업 유보…교통대란 피했다(종합2보)",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261210_0003902789",
+"time": "2026-12-09T15:57:26+00:00",
+"stage": "후속"
 }
 ],
 "level": "URGENT",
-"latest": "철도 노사, 마라톤 교섭 끝 쟁점 합의…10일 총파업 유보",
+"latest": "철도 노사, 교섭 타결로 파업 유보…교통대란 피했다(종합2보)",
 "tok": [
 "10일",
 "4차",
@@ -4118,40 +4133,6 @@
 "판사회",
 "현안"
 ]
-},
-{
-"id": "nkRSSLINKcooperRSSREADER1001",
-"first": "2026-12-09T10:01:32+00:00",
-"last": "2026-12-09T10:01:32+00:00",
-"updated": "2026-12-09T10:04:50.729778+00:00",
-"headline": "인천 찜질방 안에서 대마 피운 외국인 검거",
-"cat": "기타",
-"regions": [
-"인천"
-],
-"sources": [
-"SBS"
-],
-"updates": [
-{
-"title": "[단독] 인천 찜질방 안에서 대마 피운 외국인 검거",
-"source": "SBS",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885620&plink=RSSLINK&cooper=RSSREADER",
-"time": "2026-12-09T10:01:32+00:00",
-"stage": "단독"
-}
-],
-"level": "URGENT",
-"latest": "인천 찜질방 안에서 대마 피운 외국인 검거",
-"tok": [
-"검거",
-"대마",
-"안에서",
-"외국인",
-"인천",
-"찜질방",
-"피운"
-]
 }
 ],
 "sns": {
@@ -4177,13 +4158,13 @@
 "spike": false
 },
 "폭발": {
-"n30": 6,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 1,
-"base": 0.3,
+"base": 0.4,
 "spike": false
 },
 "대피": {
@@ -4197,8 +4178,8 @@
 "spike": false
 },
 "속보": {
-"n30": 10,
-"base": 0.9,
+"n30": 8,
+"base": 0.8,
 "spike": true
 },
 "지하철": {
@@ -4207,7 +4188,7 @@
 "spike": false
 },
 "사고": {
-"n30": 3,
+"n30": 2,
 "base": 2.9,
 "spike": false
 },
@@ -4396,16 +4377,6 @@
 "url": "https://www.youtube.com/watch?v=MuDLNEAsCNw"
 },
 {
-"text": "사고도 구라뻥인 줄 알았는데 사고 난 건 맞구나",
-"handle": "llruu11.bsky.social",
-"name": "를루",
-"time": "2026-12-09T15:30:40.354Z",
-"likes": 1,
-"reposts": 0,
-"url": "https://bsky.app/profile/llruu11.bsky.social/post/3n4aom4xood2t",
-"term": "사고"
-},
-{
 "platform": "YouTube",
 "text": "[액시스로보틱스 코인 전망] 거래대금 200억 폭발·20% 급반등! 코인베이스 거래중단 악재 속 핵심 타점 공개",
 "handle": "UCV2gFtfia09eFwW_klaZb5A",
@@ -4498,37 +4469,30 @@
 ],
 "spikes": [
 {
-"term": "폭발",
-"n30": 6,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-09T15:59:59.824590+00:00"
-},
-{
 "term": "속보",
-"n30": 10,
-"base": 0.9,
+"n30": 8,
+"base": 0.8,
 "spike": true,
-"since": "2026-12-09T15:59:59.824590+00:00"
+"since": "2026-12-09T16:02:15.855336+00:00"
 }
 ],
 "baseline": {
-"지진": 0.48,
-"화재": 0.08,
+"지진": 0.43,
+"화재": 0.07,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.39,
+"붕괴": 0.45,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.78,
-"지하철": 0.36,
-"사고": 2.92,
-"실종": 0.89,
-"단수": 0.08,
+"속보": 0.7,
+"지하철": 0.32,
+"사고": 2.83,
+"실종": 0.9,
+"단수": 0.07,
 "통신 장애": 0.05,
 "먹통": 0.05,
-"산불": 0.09
+"산불": 0.08
 },
 "errors": [],
 "ytPosts": [
@@ -4839,14 +4803,14 @@
 "time": "2026-12-09T13:10:00+00:00",
 "news": [
 {
-"title": "삼성이 역대급 가격으로 인수하는 회사는 어디?",
-"source": "네이버페이 머니스토리",
-"link": "https://story.pay.naver.com/content/4174_3_C1"
-},
-{
 "title": "모덱서스 인수로 DX 체질 바뀔까...삼성전자 ‘19조원 빅딜’ 승부수",
 "source": "JTBC",
 "link": "https://news.jtbc.co.kr/article/NB12332087"
+},
+{
+"title": "삼성, DC냉각에 19조원 베팅… AI 인프라 잡았다",
+"source": "서울신문",
+"link": "https://www.seoul.co.kr/news/economy/industry/2026/12/10/20261210029004"
 }
 ],
 "new": true
