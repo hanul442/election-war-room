@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T00:27:33.447547+00:00",
+"updated": "2026-12-09T00:29:50.225706+00:00",
 "errors": [],
 "events": [
 {
@@ -341,7 +341,7 @@
 "id": "wNISX20261209_00039012870001",
 "first": "2026-12-09T00:01:27+00:00",
 "last": "2026-12-09T00:13:00+00:00",
-"updated": "2026-12-09T00:27:33.447547+00:00",
+"updated": "2026-12-09T00:29:50.225706+00:00",
 "headline": "코스피, 87.10포인트(1.63%) 내린 5241.31 개장",
 "cat": "경제",
 "regions": [],
@@ -462,10 +462,17 @@
 "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aSl9URndfNFg4X3oweUNnQU5oeXFpWWw1VV9nTVlIYnhOcVYwSjhYOUNRYnJjZEJ6aE84REFGME9YRURYN1h2TkZNZnlKUHRyNXAtRw?oc=5",
 "time": "2026-12-09T00:13:00+00:00",
 "stage": "속보"
+},
+{
+"title": "[속보] 코스닥 7.75p(1.06%) 내린 721.78(개장)",
+"source": "이투데이",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9iejVXQUZtSnduRHBrVUVTTGJ2ZlUwNjlWNlctRkV4MmtPeS1CRkUxYVE3a0Q1cTctWGVzTnc0NHV2Nl9rbEcyS1hyaFNXSW14aEpFTQ?oc=5",
+"time": "2026-12-09T00:13:00+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
-"latest": "코스피 87.10p(1.63%) 내린 5241.31(개장)",
+"latest": "코스닥 7.75p(1.06%) 내린 721.78(개장)",
 "tok": [
 "10p",
 "10포인트",
@@ -3524,7 +3531,7 @@
 },
 "화재": {
 "n30": 3,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "불났": {
@@ -3538,8 +3545,8 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
-"base": 0.2,
+"n30": 6,
+"base": 0.3,
 "spike": true
 },
 "붕괴": {
@@ -3549,7 +3556,7 @@
 },
 "대피": {
 "n30": 2,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "미사일": {
@@ -3559,12 +3566,12 @@
 },
 "속보": {
 "n30": 9,
-"base": 0.4,
+"base": 0.5,
 "spike": true
 },
 "지하철": {
 "n30": 2,
-"base": 1.4,
+"base": 1.3,
 "spike": false
 },
 "사고": {
@@ -3599,6 +3606,16 @@
 }
 },
 "posts": [
+{
+"text": "노브로. 다니면 성욕없던남자도 성욕폭발하게만들듯 뭐 브라햇어도 보면 궁금증미쳐서 만지고싶겟지만",
+"handle": "cost0987.bsky.social",
+"name": "프로썰",
+"time": "2026-12-09T00:27:51.943Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/cost0987.bsky.social/post/3n4745rgx4c2g",
+"term": "폭발"
+},
 {
 "platform": "YouTube",
 "text": "[경제속보] 뉴욕증시 3일 만에 반등·나스닥 24,000선 회복! SW·보안주 급등 속 엔비디아는 5일 연속 하락 #Shorts",
@@ -3806,31 +3823,31 @@
 "spikes": [
 {
 "term": "폭발",
-"n30": 5,
-"base": 0.2,
+"n30": 6,
+"base": 0.3,
 "spike": true,
-"since": "2026-12-09T00:27:33.447547+00:00"
+"since": "2026-12-09T00:29:50.225706+00:00"
 },
 {
 "term": "속보",
 "n30": 9,
-"base": 0.4,
+"base": 0.5,
 "spike": true,
-"since": "2026-12-09T00:27:33.447547+00:00"
+"since": "2026-12-09T00:29:50.225706+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 0.45,
+"화재": 0.51,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.28,
+"폭발": 0.45,
 "붕괴": 0.05,
-"대피": 0.45,
+"대피": 0.51,
 "미사일": 0.05,
-"속보": 0.49,
-"지하철": 1.33,
-"사고": 0.83,
+"속보": 0.54,
+"지하철": 1.3,
+"사고": 0.85,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
