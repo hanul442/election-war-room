@@ -1,7 +1,40 @@
 {
-"updated": "2026-12-09T20:10:45.877627+00:00",
+"updated": "2026-12-09T20:13:03.842574+00:00",
 "errors": [],
 "events": [
+{
+"id": "wNISX20261210_00039028122010",
+"first": "2026-12-09T20:10:50+00:00",
+"last": "2026-12-09T20:10:50+00:00",
+"updated": "2026-12-09T20:13:03.842574+00:00",
+"headline": "워시 \"금융 여건 판단할 때 증시에 크게 주목하지 않아\"",
+"cat": "경제",
+"regions": [],
+"sources": [
+"뉴시스"
+],
+"updates": [
+{
+"title": "[속보] 워시 \"금융 여건 판단할 때 증시에 크게 주목하지 않아\"",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261210_0003902812",
+"time": "2026-12-09T20:10:50+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "워시 \"금융 여건 판단할 때 증시에 크게 주목하지 않아\"",
+"tok": [
+"금융",
+"않아",
+"여건",
+"워시",
+"주목하지",
+"증시",
+"크게",
+"판단할"
+]
+},
 {
 "id": "viewAKR202612091804000631144",
 "first": "2026-12-09T11:44:18+00:00",
@@ -2848,6 +2881,11 @@
 "base": 0.1,
 "spike": false
 },
+"폭발": {
+"n30": 1,
+"base": 0.2,
+"spike": false
+},
 "붕괴": {
 "n30": 1,
 "base": 0.1,
@@ -2865,7 +2903,7 @@
 },
 "속보": {
 "n30": 5,
-"base": 1.3,
+"base": 1.2,
 "spike": true
 },
 "지하철": {
@@ -3126,9 +3164,9 @@
 {
 "term": "속보",
 "n30": 5,
-"base": 1.3,
+"base": 1.2,
 "spike": true,
-"since": "2026-12-09T20:10:45.877627+00:00"
+"since": "2026-12-09T20:13:03.842574+00:00"
 }
 ],
 "baseline": {
@@ -3136,22 +3174,20 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.24,
+"폭발": 0.22,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 1.16,
+"속보": 1.04,
 "지하철": 0.05,
-"사고": 0.37,
+"사고": 0.33,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
 },
-"errors": [
-"폭발: HTTPError"
-],
+"errors": [],
 "ytPosts": [
 {
 "platform": "YouTube",
@@ -3374,6 +3410,60 @@
 },
 "trends": [
 {
+"term": "아스널 대 레알 마드리드",
+"traffic": "2000+",
+"time": "2026-12-09T19:10:00+00:00",
+"news": [
+{
+"title": "“부정적 신호 없으면 뛴다”…아스널 원정 앞두고 음바페 출전 청신호",
+"source": "일간스포츠",
+"link": "https://isplus.com/article/view/isp202612090051"
+},
+{
+"title": "‘비니시우스 못산 팀’ vs ‘비니시우스 남긴 팀’ 아스널 대 레알, 주인공 출전 여부는?",
+"source": "풋볼리스트",
+"link": "https://www.footballist.co.kr/news/articleView.html?idxno=217798"
+}
+],
+"new": true
+},
+{
+"term": "에인트호번 대 아틀레티코",
+"traffic": "2000+",
+"time": "2026-12-09T19:10:00+00:00",
+"news": [
+{
+"title": "'25세에 UCL 우승 2번' 이강인은 아직도 배고프다...1000일 넘게 무득점? PSV 상대로 득점 침묵 깰까",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/sports/2026/12/09/202612081525775060O"
+},
+{
+"title": "‘3경기 1골 1도움’ 이강인, PSV전서 1141일 만의 UCL 골 도전",
+"source": "더팩트",
+"link": "https://news.tf.co.kr/read/soccer/2398703.htm"
+}
+],
+"new": true
+},
+{
+"term": "리버풀 대 포르투",
+"traffic": "500+",
+"time": "2026-12-09T19:10:00+00:00",
+"news": [
+{
+"title": "리버풀 vs FC 포르투 예측: 안필드에서 다시금 기쁨을 찾을 수 있을까?",
+"source": "Vietnam.vn",
+"link": "https://www.vietnam.vn/ko/nhan-dinh-liverpool-vs-fc-porto-tim-lai-niem-vui-o-anfield"
+},
+{
+"title": "'첼시에 3골 얻어맞았는데 이번에는 황인범의 포르투다!'…리버풀 이라올라 감독도 경계 \"우리에게 큰 압박을 가할 것\"",
+"source": "포포투",
+"link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102021"
+}
+],
+"new": true
+},
+{
 "term": "금리",
 "traffic": "500+",
 "time": "2026-12-09T18:50:00+00:00",
@@ -3492,63 +3582,9 @@
 "link": "https://www.mt.co.kr/entertainment/2026/12/08/2026120820225646661"
 },
 {
-"title": "김승혜, ♥김해준을 낳은 거였어..'父 유전자 몰빵' 딸 안고 “남편이랑 찍은 줄”",
-"source": "Chosunbiz",
-"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/08/MEZDCY3GGNQTSNZYME4GMMJYMQ/"
-}
-],
-"new": true
-},
-{
-"term": "암호학",
-"traffic": "200+",
-"time": "2026-12-09T13:40:00+00:00",
-"news": [
-{
-"title": "해킹은 없었는데, 비트코인은 하루 만에 무너졌다",
-"source": "네이버페이 머니스토리",
-"link": "https://story.pay.naver.com/content/4165"
-},
-{
-"title": "AI의 암호해독 능력과 급락 중인 가상자산은? [퍼즐: 시사 레벨업]",
-"source": "한국일보",
-"link": "https://www.hankookilbo.com/news/article/A2026120909270002038"
-}
-],
-"new": true
-},
-{
-"term": "오윤아",
-"traffic": "2000+",
-"time": "2026-12-09T13:30:00+00:00",
-"news": [
-{
-"title": "오윤아, 이름까지 바꾸고 재벌가 며느리 됐다 (금지된 여자)",
-"source": "스포츠동아",
-"link": "https://sports.donga.com/ent/article/all/20261209/135171515/1"
-},
-{
-"title": "‘금지된 여자’ 안솔빈, 일일극 첫 주연 도전···오윤아, 입체적인 연기로 압도적 몰입감 선사",
-"source": "스포츠경향",
-"link": "https://sports.khan.co.kr/article/202612082204013"
-}
-],
-"new": true
-},
-{
-"term": "선박",
-"traffic": "1000+",
-"time": "2026-12-09T13:10:00+00:00",
-"news": [
-{
-"title": "HJ중공업, 7천900TEU급 친환경 컨테이너선 2척 명명식",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261209114700051"
-},
-{
-"title": "HJ重 7900TEU급 컨선 2척 조기 인도…납기 경쟁력 입증",
-"source": "국제신문",
-"link": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261210.22008003225"
+"title": "김승혜, ♥김해준을 낳은 거였어..'父 유전자 몰빵' 딸 안고 \"남편이랑 찍은 줄\"",
+"source": "조선일보",
+"link": "https://www.chosun.com/entertainments/broadcast/2026/12/08/G5RWEZBQGVSDQYZVHBQTEOBXGQ/"
 }
 ],
 "new": true
