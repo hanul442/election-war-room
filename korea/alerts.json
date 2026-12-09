@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T17:03:53.331934+00:00",
+"updated": "2026-12-09T17:06:10.596079+00:00",
 "errors": [],
 "events": [
 {
@@ -3964,7 +3964,7 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 1,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
@@ -3984,7 +3984,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -4004,18 +4004,18 @@
 "spike": false
 },
 "속보": {
-"n30": 6,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 3,
-"base": 1.4,
+"base": 1.3,
 "spike": false
 },
 "사고": {
 "n30": 2,
-"base": 0.4,
+"base": 0.6,
 "spike": false
 },
 "실종": {
@@ -4045,6 +4045,16 @@
 }
 },
 "posts": [
+{
+"text": "카르멘 저번에 뭐였더라 지진의 마인이라서 파워st 바보캐릭터라고 말했던거 같은데 도움이 될까...",
+"handle": "morendocm.bsky.social",
+"name": "렌도",
+"time": "2026-12-09T17:05:29.451Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/morendocm.bsky.social/post/3n4atvnr5v226",
+"term": "지진"
+},
 {
 "text": "아니씨발\n자려고 누워서 안경까지 벗었는데 갑자기 빡침. 호요버스 놈들 2026년 올해가 말의 해인데도 이카 굿즈 이 따위로 내놓은 것 봐라.\n\n너희가 이렇게 근시안적이고 사고가 이치에 닿은 적이 없는 행보를 보이는데 뭐 앞으로 얼마나 더 잘 되겠냐.\n\n글러먹은 놈들. 위아래도 없어.",
 "handle": "tsuta.bsky.social",
@@ -4302,31 +4312,23 @@
 "url": "https://www.youtube.com/watch?v=JKTis5n9kbE"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 6,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-09T17:03:53.331934+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.05,
+"지진": 0.15,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.92,
+"붕괴": 0.93,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 1.33,
-"사고": 0.56,
-"실종": 0.06,
+"지하철": 1.3,
+"사고": 0.7,
+"실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.56,
+"먹통": 0.5,
 "산불": 0.05
 },
 "errors": [],
@@ -4607,18 +4609,18 @@
 },
 {
 "term": "보안",
-"traffic": "1000+",
+"traffic": "2000+",
 "time": "2026-12-09T13:50:00+00:00",
 "news": [
 {
-"title": "'기하급수적' 발전 AI 해킹 위협에 전세계 기업·정부 초비상",
-"source": "YTN 사이언스",
-"link": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612091109031058"
+"title": "[AI발 암호해독 공포] ⑦해독 우위 막아라...속도전 내몰린 양자 개발",
+"source": "네이버 프리미엄콘텐츠",
+"link": "https://contents.premium.naver.com/gam/money/contents/261209155219304ng"
 },
 {
-"title": "배 부총리 \"내년 세계서 가장 기민하고 강건한 보안국가를\"",
-"source": "지디넷코리아",
-"link": "https://zdnet.co.kr/view/?no=20261209231530"
+"title": "코인 등 AI 공포 커지자, 앤스로픽 “클로드로 암호 해독 금지”",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Economy/article/all/20261209/135172048/2"
 }
 ],
 "new": true
