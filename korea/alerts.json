@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T20:24:29.835613+00:00",
+"updated": "2026-12-09T20:26:45.931172+00:00",
 "errors": [],
 "events": [
 {
@@ -1274,6 +1274,36 @@
 "이메일",
 "중대하게",
 "트럼프"
+]
+},
+{
+"id": "dmT3VYTjBLRHU3ZzJIZGooc51946",
+"first": "2026-12-09T19:46:49+00:00",
+"last": "2026-12-09T19:46:49+00:00",
+"updated": "2026-12-09T20:26:45.931172+00:00",
+"headline": "워시 \"주기적으로 대통령과 소통하고 있다\"",
+"cat": "정치",
+"regions": [],
+"sources": [
+"블록미디어"
+],
+"updates": [
+{
+"title": "[속보] 워시 \"주기적으로 대통령과 소통하고 있다\"",
+"source": "블록미디어",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HdGZYMFZ0VUNxWTBoWXpSN2ZsbVNFSnl6TmhuR196WlFnbXFSeTFfSTJhSy1NaUFSMFZxdG04NnJQRWNOOUlZWFdmT3VYTjBLRHU3ZzJIZGo?oc=5",
+"time": "2026-12-09T19:46:49+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "워시 \"주기적으로 대통령과 소통하고 있다\"",
+"tok": [
+"대통령",
+"소통하고",
+"워시",
+"있다",
+"주기적으"
 ]
 },
 {
@@ -2930,16 +2960,6 @@
 "base": 0.1,
 "spike": false
 },
-"폭발": {
-"n30": 0,
-"base": 0.1,
-"spike": false
-},
-"붕괴": {
-"n30": 0,
-"base": 0.1,
-"spike": false
-},
 "대피": {
 "n30": 0,
 "base": 0.1,
@@ -2951,7 +2971,7 @@
 "spike": false
 },
 "속보": {
-"n30": 2,
+"n30": 3,
 "base": 0.8,
 "spike": false
 },
@@ -2960,33 +2980,23 @@
 "base": 0.1,
 "spike": false
 },
-"사고": {
-"n30": 0,
-"base": 0.2,
-"spike": false
-},
 "실종": {
-"n30": 0,
-"base": 0.1,
-"spike": false
-},
-"단수": {
-"n30": 0,
-"base": 0.1,
-"spike": false
-},
-"먹통": {
-"n30": 0,
-"base": 0.1,
-"spike": false
-},
-"산불": {
 "n30": 0,
 "base": 0.1,
 "spike": false
 }
 },
 "posts": [
+{
+"text": "속보: 케빈 워시 미 연방준비제도 의장은 인플레이션이 높은 수준이며 '미국인들에게 가장 불공정한 부담'이라고 말했습니다",
+"handle": "spectatorindexko.bsky.social",
+"name": "The Spectator Index 한국어",
+"time": "2026-12-09T20:25:05.449Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n4b72lskgm2k",
+"term": "속보"
+},
 {
 "text": "속보: 금리 인상과 내년 50bp 추가 인상 전망에 따라 미 달러화 지수가 2025년 3월 이후 최고치를 기록했습니다.",
 "handle": "spectatorindexko.bsky.social",
@@ -3224,7 +3234,7 @@
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.79,
+"속보": 0.91,
 "지하철": 0.05,
 "사고": 0.22,
 "실종": 0.05,
@@ -3234,7 +3244,13 @@
 "산불": 0.05
 },
 "errors": [
-"통신 장애: HTTPError"
+"폭발: HTTPError",
+"붕괴: HTTPError",
+"사고: HTTPError",
+"단수: HTTPError",
+"통신 장애: HTTPError",
+"먹통: HTTPError",
+"산불: HTTPError"
 ],
 "ytPosts": [
 {
