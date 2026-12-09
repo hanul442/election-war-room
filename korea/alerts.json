@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-09T15:55:26.537639+00:00",
+"updated": "2026-12-09T15:57:42.469558+00:00",
 "errors": [],
 "events": [
 {
 "id": "viewAKR202612091804000631144",
 "first": "2026-12-09T11:44:18+00:00",
-"last": "2026-12-09T15:47:00+00:00",
-"updated": "2026-12-09T15:50:50.528983+00:00",
+"last": "2026-12-09T15:54:17+00:00",
+"updated": "2026-12-09T15:57:42.469558+00:00",
 "headline": "'총파업 D-1' 철도 노사, 임금·단체협약 본교섭 재개키로",
 "cat": "기타",
 "regions": [
@@ -242,6 +242,13 @@
 "stage": "속보"
 },
 {
+"title": "[속보] 철도 노사, 교섭 타결... 총파업 유보",
+"source": "Chosunbiz",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc3N2SDZpeXFXTkF3MjBjWGFuMjM1VnhrYXdEYVhaNXNjT0tmVmdmeVNsaC1UWi03RXJPUkstbzRtOEtrY0lYT3hWeC1YMnF5VmtKdjB6MGZZd3VOSVE1YU5WVGV4ak96V2ppRjFESS1EYzFRRmQzZjJXY0k3M0VkRE9YR0Z2N2NjMzVtUk4yWlR6akJYSFpCNkxZN2V0Z9IBngFBVV95cUxQc3N2SDZpeXFXTkF3MjBjWGFuMjM1VnhrYXdEYVhaNXNjT0tmVmdmeVNsaC1UWi03RXJPUkstbzRtOEtrY0lYT3hWeC1YMnF5VmtKdjB6MGZZd3VOSVE1YU5WVGV4ak96V2ppRjFESS1EYzFRRmQzZjJXY0k3M0VkRE9YR0Z2N2NjMzVtUk4yWlR6akJYSFpCNkxZN2V0Zw?oc=5",
+"time": "2026-12-09T15:11:00+00:00",
+"stage": "속보"
+},
+{
 "title": "코레일-철도노조, 교섭 극적 타결…총파업 철회 수순",
 "source": "뉴시스",
 "link": "https://www.newsis.com/view/NISX20261209_0003902264",
@@ -289,10 +296,17 @@
 "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1icFFvdExIdnVoR2RNRkhfSlowOTBhWTR6NlRJdTNRRFlLcVp1UDlIeUpTeFRueUtjbVM2aGE1ZDFnYmRfdTI5b1RhcldlUU1WSjZpQjc4d1NLaGo0TWc?oc=5",
 "time": "2026-12-09T15:47:00+00:00",
 "stage": "속보"
+},
+{
+"title": "철도 노사, 마라톤 교섭 끝 쟁점 합의…10일 총파업 유보(종합)",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261210000251063",
+"time": "2026-12-09T15:54:17+00:00",
+"stage": "종합"
 }
 ],
 "level": "URGENT",
-"latest": "철도 노사교섭 극적 타결로 10일 총파업 유보···오늘 열차 정상운행",
+"latest": "철도 노사, 마라톤 교섭 끝 쟁점 합의…10일 총파업 유보",
 "tok": [
 "10일",
 "4차",
@@ -308,6 +322,7 @@
 "단체협약",
 "담판",
 "도출",
+"마라톤",
 "마련",
 "막판",
 "본교섭",
@@ -332,8 +347,7 @@
 "재개",
 "재개키",
 "쟁점",
-"정상",
-"정상운행"
+"정상"
 ]
 },
 {
@@ -4144,7 +4158,7 @@
 "terms": {
 "지진": {
 "n30": 0,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "화재": {
@@ -4169,7 +4183,7 @@
 },
 "붕괴": {
 "n30": 1,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "대피": {
@@ -4184,12 +4198,12 @@
 },
 "속보": {
 "n30": 11,
-"base": 0.8,
+"base": 0.9,
 "spike": true
 },
 "지하철": {
 "n30": 2,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "사고": {
@@ -4498,33 +4512,33 @@
 "n30": 8,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-09T15:55:26.537639+00:00"
+"since": "2026-12-09T15:57:42.469558+00:00"
 },
 {
 "term": "속보",
 "n30": 11,
-"base": 0.8,
+"base": 0.9,
 "spike": true,
-"since": "2026-12-09T15:55:26.537639+00:00"
+"since": "2026-12-09T15:57:42.469558+00:00"
 }
 ],
 "baseline": {
-"지진": 0.59,
-"화재": 0.1,
+"지진": 0.53,
+"화재": 0.09,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.24,
+"붕괴": 0.32,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.86,
-"지하철": 0.44,
-"사고": 2.9,
-"실종": 0.87,
-"단수": 0.1,
+"속보": 0.87,
+"지하철": 0.4,
+"사고": 2.91,
+"실종": 0.88,
+"단수": 0.09,
 "통신 장애": 0.05,
 "먹통": 0.05,
-"산불": 0.11
+"산불": 0.1
 },
 "errors": [],
 "ytPosts": [
@@ -4871,9 +4885,9 @@
 "time": "2026-12-09T12:50:00+00:00",
 "news": [
 {
-"title": "수원특례시의회 김미경 의장, 나눔·주거·안전 현장서 시민과 소통",
-"source": "뉴스타운",
-"link": "https://www.newstown.co.kr/news/articleView.html?idxno=725101"
+"title": "이재준 수원시장, '기부자 예우' 강조… 첫 기념행사서 감사 뜻 전해",
+"source": "전자신문",
+"link": "https://www.etnews.com/20261209000117"
 },
 {
 "title": "수원시, 첫 '기부의 날' 기념행사…나눔 유공자 12명 표창",
@@ -4889,14 +4903,14 @@
 "time": "2026-12-09T12:40:00+00:00",
 "news": [
 {
-"title": "[오피셜]\"인간승리 아이콘\" '손흥민 절친' 크리스티안 에릭센, 결국 그라운드 떠난다 \"정말 어려운 결정…모든 순간을 사랑했다\"",
-"source": "조선일보",
-"link": "https://www.chosun.com/sports/world-football/2026/12/10/MIYGMMZRMRRGENJYMRTDMNRYHE/"
-},
-{
 "title": "손흥민의 옛 동료 에릭센, 34세에 은퇴 선언…덴마크 축구 전설의 작별",
 "source": "제민일보",
 "link": "http://www.jemin.com/news/articleView.html?idxno=851035"
+},
+{
+"title": "[오피셜]\"인간승리 아이콘\" '손흥민 절친' 크리스티안 에릭센, 결국 그라운드 떠난다 \"정말 어려운 결정…모든 순간을 사랑했다\"",
+"source": "조선일보",
+"link": "https://www.chosun.com/sports/world-football/2026/12/10/MIYGMMZRMRRGENJYMRTDMNRYHE/"
 }
 ],
 "new": true
@@ -4907,14 +4921,14 @@
 "time": "2026-12-09T12:40:00+00:00",
 "news": [
 {
-"title": "“우리 지역이 최적지”…2차 공공기관 유치 경쟁 ‘총력전’",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/view.do?ncd=8733759"
+"title": "[단독] 공공기관 2차이전 내주 발표…먼저 옮기면 이주비용 지원",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/economy/12230264"
 },
 {
-"title": "박수현 충남지사, 공공기관 유치에 ‘미래 행정통합’ 카드…20년 소외 끝낼 수 있나",
-"source": "녹색경제신문",
-"link": "https://www.greened.kr/news/articleView.html?idxno=356993"
+"title": "“우리 지역이 최적지”…2차 공공기관 유치 경쟁 ‘총력전’",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8733217"
 }
 ],
 "new": true
