@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T08:26:31.436021+00:00",
+"updated": "2026-12-09T08:28:47.628328+00:00",
 "errors": [],
 "events": [
 {
@@ -993,7 +993,7 @@
 "id": "HNtV2NBUDV2Tm1LSUFyUQoc50802",
 "first": "2026-12-09T08:02:43+00:00",
 "last": "2026-12-09T08:17:29+00:00",
-"updated": "2026-12-09T08:21:55.126872+00:00",
+"updated": "2026-12-09T08:28:47.628328+00:00",
 "headline": "영동고속도로 화물차관련 사고 처리중",
 "cat": "교통",
 "regions": [
@@ -1028,6 +1028,13 @@
 "title": "[속보] 수도권제1순환고속도로 사고 처리중",
 "source": "스페셜타임스",
 "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1QZndnS2ZQNW1FV2trQnE5MFg1cndfLUJlbDFxNXRQSVZnM0R1dDhLVmRRTkdLQy1Dc2NnWmJrLXdwV1hJMk1aYzMzb2huVVlOTXZGMTFNTGFmeG9UYVloclFDakJWZm15aWJQdmh3UWZIUQ?oc=5",
+"time": "2026-12-09T08:17:29+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보] 수도권제1순환고속도로 사고 처리중",
+"source": "스페셜타임스",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43eVZaT2VHcHZ1eVBLTVhfa0hqMmJOdVRULVR0T1pmYU03ZFdaRUhsbzBYNTNUT3UtcWNPbWdBTm5GYkl0YzdlRlZlbUdmYnU0b3BHS3ROeGdjTVpfelRreTdjdkszbFZfOGxzWGhDWjBwSnM?oc=5",
 "time": "2026-12-09T08:17:29+00:00",
 "stage": "속보"
 }
@@ -3692,12 +3699,12 @@
 },
 "폭발": {
 "n30": 6,
-"base": 0.5,
+"base": 0.6,
 "spike": true
 },
 "붕괴": {
-"n30": 1,
-"base": 1.1,
+"n30": 2,
+"base": 1.0,
 "spike": false
 },
 "대피": {
@@ -3717,12 +3724,12 @@
 },
 "지하철": {
 "n30": 5,
-"base": 0.6,
+"base": 0.7,
 "spike": true
 },
 "사고": {
 "n30": 4,
-"base": 8.0,
+"base": 7.6,
 "spike": false
 },
 "실종": {
@@ -3731,7 +3738,7 @@
 "spike": false
 },
 "단수": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -3752,6 +3759,26 @@
 }
 },
 "posts": [
+{
+"text": "전기는 돌아왔는데 단수라 씻지를 못 해",
+"handle": "bobbinggi.bsky.social",
+"name": "밥빙기",
+"time": "2026-12-09T08:28:18.244Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/bobbinggi.bsky.social/post/3n47wytkk4c2z",
+"term": "단수"
+},
+{
+"text": "그 길에 있던, 철거 예정인 담벼락에 붉은 락커로 쓴 위험 분개. 붕괴를 잘못 쓴 것 같았는데 한동안 친구랑 유행어처럼 썼었지 후후훗 아 그런 나날도 있었지~",
+"handle": "sesameseeds.bsky.social",
+"name": "깨알같은",
+"time": "2026-12-09T08:26:23.945Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/sesameseeds.bsky.social/post/3n47wvft4us2m",
+"term": "붕괴"
+},
 {
 "text": "사실 나 가끔 인스타같은데에 뜨는 영상?보면 \"부산은 지하철에서도 갈매기 운대!ㅋㅋㅋ\"하는 글같은게 보일 때마다 우짤래미 하는 생각을 지울 수가 없음\n이게 하다못해 \"부산은 화장실 매너벨 소리도 갈매기래!\"이러면 아 미쳤나ㅋㅋㅋ하겠는데 모든 지하철도 아니고 바다 가려는 분들 내리라는 역에 갈매기소리 나오는거 가지고 호들갑 떠니까.......\n너네 고궁 가려면 내려야하는 역에서 태평소 소리 나",
 "handle": "lepre.bsky.social",
@@ -3961,16 +3988,16 @@
 {
 "term": "폭발",
 "n30": 6,
-"base": 0.5,
+"base": 0.6,
 "spike": true,
-"since": "2026-12-09T08:26:31.436021+00:00"
+"since": "2026-12-09T08:28:47.628328+00:00"
 },
 {
 "term": "지하철",
 "n30": 5,
-"base": 0.6,
+"base": 0.7,
 "spike": true,
-"since": "2026-12-09T08:26:31.436021+00:00"
+"since": "2026-12-09T08:28:47.628328+00:00"
 }
 ],
 "baseline": {
@@ -3978,15 +4005,15 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.56,
+"폭발": 0.6,
 "붕괴": 0.98,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.14,
-"지하철": 0.65,
-"사고": 7.58,
+"속보": 0.13,
+"지하철": 0.69,
+"사고": 7.22,
 "실종": 0.05,
-"단수": 0.05,
+"단수": 0.15,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
