@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T19:31:43.094138+00:00",
+"updated": "2026-12-09T19:34:01.087688+00:00",
 "errors": [],
 "events": [
 {
@@ -56,7 +56,7 @@
 "id": "fUXVKU2FiWHdQVVdIaEI4oc51903",
 "first": "2026-12-09T19:03:51+00:00",
 "last": "2026-12-09T19:17:12+00:00",
-"updated": "2026-12-09T19:29:26.045272+00:00",
+"updated": "2026-12-09T19:34:01.087688+00:00",
 "headline": "미 연준, 기준금리 0.25%P 인상 결정…내년 경로에 관심",
 "cat": "경제",
 "regions": [],
@@ -67,7 +67,8 @@
 "뉴스1",
 "뉴스핌",
 "뉴시스",
-"연합뉴스"
+"연합뉴스",
+"중앙일보"
 ],
 "updates": [
 {
@@ -113,6 +114,13 @@
 "stage": "속보"
 },
 {
+"title": "[속보] 美 연준, 기준금리 0.25%p 인상…내년 두 차례 추가 인상 전망｜Global Money Club",
+"source": "중앙일보",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rWHdCYlZoTUZjSy1mcl9TSHN4VmJtZWFiTlV6d1ZhS2cxZ3VQLVg0ZVFSek9qTzNjZDlVZW1ObUwzdVg3V01nLU9kSHd0TllRT2tYQVBWZm4tLWc?oc=5",
+"time": "2026-12-09T19:12:44+00:00",
+"stage": "속보"
+},
+{
 "title": "美 연준, 만장일치로 금리 0.25%p 인상…내년 두 차례 추가 시사",
 "source": "뉴시스",
 "link": "https://www.newsis.com/view/NISX20261210_0003902802",
@@ -125,6 +133,9 @@
 "tok": [
 "2차례",
 "3개월만",
+"Club",
+"Global",
+"Money",
 "美연준",
 "결정",
 "경로",
@@ -484,6 +495,38 @@
 "단행",
 "미국",
 "연방준비제",
+"인상"
+]
+},
+{
+"id": "W5SVXB1Z01fZ1hobUtVeQoc51902",
+"first": "2026-12-09T19:02:11+00:00",
+"last": "2026-12-09T19:02:11+00:00",
+"updated": "2026-12-09T19:34:01.087688+00:00",
+"headline": "연준, 석달만에 다시 인상…고용보다 물가 우선",
+"cat": "경제",
+"regions": [],
+"sources": [
+"매일경제"
+],
+"updates": [
+{
+"title": "[속보] 연준, 석달만에 다시 인상…고용보다 물가 우선",
+"source": "매일경제",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82TWVVc2dYT2ZGSksxZGo0Wk13dThtVUZuN1hhd25mdVlMS2d1ZHRmMTdLR01FVGo5ZjNFcEgtM09KY1pDcW5SVXB1Z01fZ1hobUtVeQ?oc=5",
+"time": "2026-12-09T19:02:11+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "연준, 석달만에 다시 인상…고용보다 물가 우선",
+"tok": [
+"고용보다",
+"다시",
+"물가",
+"석달만",
+"연준",
+"우선",
 "인상"
 ]
 },
@@ -2979,17 +3022,17 @@
 },
 "미사일": {
 "n30": 1,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "속보": {
-"n30": 10,
+"n30": 9,
 "base": 0.1,
 "spike": true
 },
 "지하철": {
-"n30": 3,
-"base": 0.2,
+"n30": 2,
+"base": 0.1,
 "spike": false
 },
 "사고": {
@@ -3258,14 +3301,14 @@
 "n30": 6,
 "base": 0.6,
 "spike": true,
-"since": "2026-12-09T19:31:43.094138+00:00"
+"since": "2026-12-09T19:34:01.087688+00:00"
 },
 {
 "term": "속보",
-"n30": 10,
+"n30": 9,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-09T19:31:43.094138+00:00"
+"since": "2026-12-09T19:34:01.087688+00:00"
 }
 ],
 "baseline": {
@@ -3273,14 +3316,14 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.64,
-"붕괴": 0.11,
+"폭발": 0.68,
+"붕괴": 0.1,
 "대피": 0.05,
-"미사일": 0.24,
+"미사일": 0.22,
 "속보": 0.05,
-"지하철": 0.14,
-"사고": 1.23,
-"실종": 0.06,
+"지하철": 0.13,
+"사고": 1.21,
+"실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -3500,6 +3543,24 @@
 },
 "trends": [
 {
+"term": "미국 금리",
+"traffic": "100+",
+"time": "2026-12-09T16:20:00+00:00",
+"news": [
+{
+"title": "FOMC 앞두고 美 경제 최대 위협은 인플레…금리 인상 전망 확산",
+"source": "한국경제",
+"link": "https://www.hankyung.com/article/202612090394i"
+},
+{
+"title": "[2보] 美연준, 기준금리 0.25%p 인상…3개월만에 추가 긴축",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261210005100072"
+}
+],
+"new": true
+},
+{
 "term": "강정안",
 "traffic": "2000+",
 "time": "2026-12-09T15:20:00+00:00",
@@ -3541,14 +3602,14 @@
 "time": "2026-12-09T14:50:00+00:00",
 "news": [
 {
-"title": "2027년 유아 무상교육 3세반까지 지원 확대",
-"source": "제주교통복지신문",
-"link": "https://www.jejutwn.com/news/article.html?no=465360"
-},
-{
 "title": "2027 유치원 만3세 무상교육, 사립유치원 연 132만 원 아낀다",
 "source": "국제뉴스",
 "link": "https://www.gukjenews.com/news/articleView.html?idxno=3776530"
+},
+{
+"title": "2027년 유아 무상교육 3세반까지 지원 확대",
+"source": "제주교통복지신문",
+"link": "https://www.jejutwn.com/news/article.html?no=465360"
 }
 ],
 "new": false
@@ -3631,14 +3692,14 @@
 "time": "2026-12-09T13:10:00+00:00",
 "news": [
 {
-"title": "46세 조승우, 안타까운 건강 상태… 뮤지컬 일부 무대 못 선다",
-"source": "TWIG",
-"link": "https://www.twig24.com/news/entertainments/2026/12/08/20261208500007"
-},
-{
 "title": "조승우, 목감기로 뮤지컬 '스위니토드' 일부 회차 불참",
 "source": "연합뉴스",
 "link": "https://www.yna.co.kr/view/AKR20261208167200005"
+},
+{
+"title": "“따뜻한 감동, 화려한 볼거리” 12월 문화소식",
+"source": "이투데이",
+"link": "https://bravo.etoday.co.kr/view/atc_view/20564"
 }
 ],
 "new": true
@@ -3654,27 +3715,9 @@
 "link": "https://news.kbs.co.kr/news/view.do?ncd=8733164"
 },
 {
-"title": "조작기소 특검보에 민주당 윤리위원, 진보당 변호사, 朴 탄핵소추 대리인",
-"source": "조선일보",
-"link": "https://www.chosun.com/national/court_law/2026/12/10/OOSUE5IUUVFHVHQOLGX7APKI2U/"
-}
-],
-"new": true
-},
-{
-"term": "수원시",
-"traffic": "200+",
-"time": "2026-12-09T12:50:00+00:00",
-"news": [
-{
-"title": "이재준 수원특례시장 “기부자가 존중받고 자긍심 느끼는 수원 만들겠다”",
-"source": "뉴스타운",
-"link": "https://www.newstown.co.kr/news/articleView.html?idxno=725110"
-},
-{
-"title": "수원시, 첫 '기부의 날' 기념행사…나눔 유공자 12명 표창",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261209_0003901945"
+"title": "조작기소 특검, 서울역 인근에 사무실 마련‥21일 현판식",
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/news/2026/society/article/6872128_36918.html"
 }
 ],
 "new": true
