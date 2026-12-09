@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T21:15:00.192589+00:00",
+"updated": "2026-12-09T21:17:21.202891+00:00",
 "errors": [],
 "events": [
 {
@@ -201,6 +201,36 @@
 "추가",
 "추가인상",
 "포인트"
+]
+},
+{
+"id": "84Q1ZmTUllVmowWE1CRG8oc52110",
+"first": "2026-12-09T21:10:43+00:00",
+"last": "2026-12-09T21:10:43+00:00",
+"updated": "2026-12-09T21:17:21.202891+00:00",
+"headline": "美 반도체지수 3.29% 급등…마이크론 11%↑·SK하이닉스 ADR 4.7%↑",
+"cat": "경제",
+"regions": [],
+"sources": [
+"뉴스1"
+],
+"updates": [
+{
+"title": "[속보] 美 반도체지수 3.29% 급등…마이크론 11%↑·SK하이닉스 ADR 4.7%↑",
+"source": "뉴스1",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3a0lMeG1vcWg1WlJuR1MwZ3d2aVlFckdKZVRHeWtOVzFmb2NMaUtDekVKUU45dHpPWXlwY1UtMllFTjBFeDVLcG5KRC1scXdLXzBCbG94eF84Q1ZmTUllVmowWE1CRG8?oc=5",
+"time": "2026-12-09T21:10:43+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "美 반도체지수 3.29% 급등…마이크론 11%↑·SK하이닉스 ADR 4.7%↑",
+"tok": [
+"ADR",
+"SK하이닉스",
+"급등",
+"마이크론",
+"반도체지수"
 ]
 },
 {
@@ -3191,11 +3221,6 @@
 ],
 "sns": {
 "terms": {
-"지진": {
-"n30": 0,
-"base": 0.1,
-"spike": false
-},
 "화재": {
 "n30": 4,
 "base": 0.1,
@@ -3216,6 +3241,11 @@
 "base": 0.6,
 "spike": true
 },
+"붕괴": {
+"n30": 2,
+"base": 0.1,
+"spike": false
+},
 "대피": {
 "n30": 0,
 "base": 0.1,
@@ -3228,12 +3258,12 @@
 },
 "속보": {
 "n30": 5,
-"base": 0.7,
+"base": 0.6,
 "spike": true
 },
 "지하철": {
 "n30": 1,
-"base": 0.3,
+"base": 0.4,
 "spike": false
 },
 "사고": {
@@ -3252,16 +3282,6 @@
 "spike": false
 },
 "통신 장애": {
-"n30": 0,
-"base": 0.1,
-"spike": false
-},
-"먹통": {
-"n30": 0,
-"base": 0.1,
-"spike": false
-},
-"산불": {
 "n30": 0,
 "base": 0.1,
 "spike": false
@@ -3484,14 +3504,14 @@
 "n30": 7,
 "base": 0.6,
 "spike": true,
-"since": "2026-12-09T21:15:00.192589+00:00"
+"since": "2026-12-09T21:17:21.202891+00:00"
 },
 {
 "term": "속보",
 "n30": 5,
-"base": 0.7,
+"base": 0.6,
 "spike": true,
-"since": "2026-12-09T21:15:00.192589+00:00"
+"since": "2026-12-09T21:17:21.202891+00:00"
 }
 ],
 "baseline": {
@@ -3499,12 +3519,12 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.6,
+"폭발": 0.64,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.61,
-"지하철": 0.39,
+"속보": 0.55,
+"지하철": 0.45,
 "사고": 0.05,
 "실종": 0.05,
 "단수": 0.05,
@@ -3513,7 +3533,9 @@
 "산불": 0.05
 },
 "errors": [
-"붕괴: HTTPError"
+"지진: HTTPError",
+"먹통: HTTPError",
+"산불: HTTPError"
 ],
 "ytPosts": [
 {
@@ -3782,6 +3804,24 @@
 "new": true
 },
 {
+"term": "크리스티안 에릭센",
+"traffic": "1000+",
+"time": "2026-12-09T19:30:00+00:00",
+"news": [
+{
+"title": "손흥민의 옛 동료 에릭센, 34세에 은퇴 선언…덴마크 축구 전설의 작별",
+"source": "제민일보",
+"link": "http://www.jemin.com/news/articleView.html?idxno=851035"
+},
+{
+"title": "[오피셜] ‘심정지 극복→인간승리’ 손흥민과 ‘DESK’ 멤버로 토트넘 황금기를 이끌었던 에릭센, 현역 은퇴 발...",
+"source": "스포츠경향",
+"link": "https://sports.khan.co.kr/article/202612100147003"
+}
+],
+"new": true
+},
+{
 "term": "에인트호번 대 아틀레티코",
 "traffic": "5000+",
 "time": "2026-12-09T19:10:00+00:00",
@@ -3867,24 +3907,6 @@
 "title": "[속보]美연준의장 \"트럼프 메일 안받아…대통령과 좋은 관계\"",
 "source": "머니투데이",
 "link": "https://www.mt.co.kr/world/2026/12/10/2026121004583620610"
-}
-],
-"new": true
-},
-{
-"term": "betis vs como",
-"traffic": "100+",
-"time": "2026-12-09T18:50:00+00:00",
-"news": [
-{
-"title": "Cesc Fàbregas: “Este es el nivel que me gustaría alcanzar regularmente algún día como entrenador”",
-"source": "MundoBetis",
-"link": "https://mundobetis.com/2026/12/09/cesc-fabregas-betis-como-champions-declaraciones/"
-},
-{
-"title": "¡EN VIVO! Atlético de Madrid y PSV con objetivos distintos en la Champions League",
-"source": "ESPN Deportes",
-"link": "https://espndeportes.espn.com/futbol/champions-league/nota/_/id/17619495/psv-vs-atletico-de-madrid-en-vivo-champions"
 }
 ],
 "new": true
