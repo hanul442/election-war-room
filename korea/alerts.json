@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T12:31:26.292784+00:00",
+"updated": "2026-12-09T12:33:39.813653+00:00",
 "errors": [],
 "events": [
 {
@@ -4075,7 +4075,7 @@
 "spike": false
 },
 "화재": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -4091,12 +4091,12 @@
 },
 "폭발": {
 "n30": 0,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "붕괴": {
 "n30": 4,
-"base": 1.3,
+"base": 1.4,
 "spike": false
 },
 "대피": {
@@ -4105,7 +4105,7 @@
 "spike": false
 },
 "미사일": {
-"n30": 1,
+"n30": 0,
 "base": 0.3,
 "spike": false
 },
@@ -4115,7 +4115,7 @@
 "spike": false
 },
 "지하철": {
-"n30": 1,
+"n30": 2,
 "base": 0.3,
 "spike": false
 },
@@ -4151,6 +4151,16 @@
 }
 },
 "posts": [
+{
+"text": "아니 먼 레스토랑 조명을 너무 어둡게 해놔서 어둠의 자식마냥 밥 먹다가 지하철 타니까 살거 같음 세상에",
+"handle": "tmfr6.bsky.social",
+"name": "아나톨 산기슭",
+"time": "2026-12-09T12:31:54.145Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/tmfr6.bsky.social/post/3n4aemgs4gk2h",
+"term": "지하철"
+},
 {
 "text": "AfD 첫 주정부 집권, 작센안할트에서 무너진 독일 방화벽의 의미\n\n독일 극우 정당 AfD가 작센안할트 주총리 선출에 성공하며 81년 만에 처음으로 주정부를 장악했습니다. 방화벽 원칙 붕괴의 배경과 유럽 정치 지형에 미치는 파급 효과를 심층 분석합니다.\n\nm.blog.naver.com/hampi2/22451...",
 "handle": "hampi2.bsky.social",
@@ -4366,17 +4376,17 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.8,
+"지진": 0.82,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.44,
-"붕괴": 1.45,
+"폭발": 0.4,
+"붕괴": 1.6,
 "대피": 0.05,
-"미사일": 0.27,
+"미사일": 0.24,
 "속보": 0.05,
-"지하철": 0.26,
-"사고": 1.26,
+"지하철": 0.33,
+"사고": 1.23,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4552,6 +4562,60 @@
 },
 "trends": [
 {
+"term": "weather tomorrow",
+"traffic": "5000+",
+"time": "2026-12-09T11:30:00+00:00",
+"news": [
+{
+"title": "Hawaii County Weather Forecast for December 09, 2026",
+"source": "Big Island Now",
+"link": "https://bigislandnow.com/2026/12/08/hawaii-county-weather-forecast-for-december-09-2026/"
+},
+{
+"title": "Hawaii County Weather Forecast for December 08, 2026",
+"source": "Big Island Now",
+"link": "https://bigislandnow.com/2026/12/07/hawaii-county-weather-forecast-for-december-08-2026/"
+}
+],
+"new": true
+},
+{
+"term": "thời tiết ngày mai",
+"traffic": "2000+",
+"time": "2026-12-09T11:30:00+00:00",
+"news": [
+{
+"title": "Miền Bắc đón không khí lạnh, chấm dứt đợt nóng như mùa hè",
+"source": "VnExpress",
+"link": "https://vnexpress.net/mien-bac-don-khong-khi-lanh-cham-dut-dot-nong-nhu-mua-he-5154054.html"
+},
+{
+"title": "Biển động mạnh, sóng cao tới 5m do ảnh hưởng của không khí lạnh",
+"source": "VOH",
+"link": "https://voh.com.vn/fast/685292.html"
+}
+],
+"new": true
+},
+{
+"term": "금양",
+"traffic": "500+",
+"time": "2026-12-09T11:30:00+00:00",
+"news": [
+{
+"title": "금양, 상폐 결정 뒤 자구책도 경매·가압류에 발목…주주 현금화도 제동",
+"source": "녹색경제신문",
+"link": "https://www.greened.kr/news/articleView.html?idxno=356957"
+},
+{
+"title": "[속보] 금양, 회사분할 주식매수청구 대금 지급 기한 변경...2027년 1월 5일로 연기",
+"source": "Investing.com 한국어",
+"link": "https://kr.investing.com/news/global-filings/article-93CH-2200862"
+}
+],
+"new": true
+},
+{
 "term": "래미안 원베일리",
 "traffic": "2000+",
 "time": "2026-12-09T11:20:00+00:00",
@@ -4673,60 +4737,6 @@
 "title": "민희진 vs 하이브 ‘225억 풋옵션’ 소송 항소심 오늘 시작",
 "source": "동아일보",
 "link": "https://www.donga.com/news/Society/article/all/20261209/135166268/1"
-}
-],
-"new": true
-},
-{
-"term": "반도체 슈퍼사이클",
-"traffic": "200+",
-"time": "2026-12-09T10:30:00+00:00",
-"news": [
-{
-"title": "'삼전닉스 주가 어쩌나'…개미들 떨게 한 '이상신호' 포착 [분석+]",
-"source": "한국경제",
-"link": "https://www.hankyung.com/article/2026120990896"
-},
-{
-"title": "온탕 냉탕 메모리 전망…투자자 혼란 커진다",
-"source": "조선일보",
-"link": "https://www.chosun.com/economy/tech_it/2026/12/09/NZF3LQ4EQZCKDLJ35EJWQGB4T4/"
-}
-],
-"new": true
-},
-{
-"term": "icc cwc qualifiers playoff",
-"traffic": "100+",
-"time": "2026-12-09T10:20:00+00:00",
-"news": [
-{
-"title": "Nepal vs UAE and Kuwait vs Namibia: Qualifier Playoff predictions for 10 December",
-"source": "Cricket World",
-"link": "https://www.cricketworld.com/match-predictions-icc-cricket-world-cup-qualifier-playoff-2026-11th-match-nepal-vs-uae-and-12th-match-kuwait-vs-namibia-10th-december-2026/114708.htm"
-},
-{
-"title": "Vriitya Aravind expected to be fit for UAE’s crunch Cricket World Cup qualifying clash with Nepal",
-"source": "The National",
-"link": "https://www.thenationalnews.com/sport/cricket/2026/12/08/vriitya-aravind-expected-to-be-fit-for-uaes-crunch-cricket-world-cup-qualifying-clash-with-nepal/"
-}
-],
-"new": true
-},
-{
-"term": "왕 즈이",
-"traffic": "1000+",
-"time": "2026-12-09T10:10:00+00:00",
-"news": [
-{
-"title": "[속보] '일본 배드민턴 요정'의 반란! 미야자키, 중국 안방서 세계 3위 왕즈이 2대0 완파... 왕중왕전 첫 경기부터 '대이변'",
-"source": "조선일보",
-"link": "https://www.chosun.com/sports/sports_general/2026/12/09/GUZGGZJQGIYGGMRQHA3GEZRTMI/"
-},
-{
-"title": "‘안세영 11전 11패’ 하니 닮은 日 20세 미녀 스타, 갈라파티 블랙 원피스 파격 “아이돌, 패션모델 같다”",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/sports/2026/12/09/202612082017775641O"
 }
 ],
 "new": true
