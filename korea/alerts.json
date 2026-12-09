@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T10:48:16.860459+00:00",
+"updated": "2026-12-09T10:50:37.735945+00:00",
 "errors": [],
 "events": [
 {
@@ -4127,7 +4127,7 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 1,
+"n30": 0,
 "base": 0.9,
 "spike": false
 },
@@ -4147,7 +4147,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 2,
+"n30": 1,
 "base": 1.7,
 "spike": false
 },
@@ -4167,23 +4167,23 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 2,
-"base": 0.8,
+"base": 0.9,
 "spike": false
 },
 "사고": {
 "n30": 5,
-"base": 3.8,
+"base": 3.9,
 "spike": false
 },
 "실종": {
 "n30": 0,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "단수": {
@@ -4208,6 +4208,16 @@
 }
 },
 "posts": [
+{
+"text": "그래도 결국 차에 물건들을 가져다 두고, 어짜피 바깥에 잠시 나갔으니 뜨거운 라떼를 한 잔 사고, 버릴 물건들을 좀 더 추려낸 다음에 카레를 한 냄비 만들었다. 비가 내리는 쌀쌀한 날씨에 뜨거운 스프 최고.",
+"handle": "colorofrainbowrain.bsky.social",
+"name": "🔒",
+"time": "2026-12-09T10:48:55.345Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/colorofrainbowrain.bsky.social/post/3n4a6uaxja22z",
+"term": "사고"
+},
 {
 "text": "연말 타이베이 여행, 야시장 구경 후 막차를 탈 수 있을지 걱정된다면.\n\n타이베이 지하철 시간 도우미는 출발역, 도착역, 도착하고 싶은 시각을 고르면 환승까지 포함해 늦어도 몇 시에 역에 들어가야 하는지 알려 줍니다. 막차 시간대에는 경고도 띄웁니다. 시간은 공개된 배차 간격을 바탕으로 한 예상치입니다. 비공식 유료 앱입니다.\n\nhttps://apps.apple.com/kr/app/id681",
 "handle": "cait518.bsky.social",
@@ -4256,16 +4266,6 @@
 "likes": 0,
 "reposts": 0,
 "url": "https://bsky.app/profile/anonymousbird.bsky.social/post/3n4a63tagsk2w",
-"term": "사고"
-},
-{
-"text": "아 저도 이북 사고시픙데\n돈이가 없져",
-"handle": "k9758898.bsky.social",
-"name": "Bookstoremaster🐰",
-"time": "2026-12-09T10:33:03.848Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/k9758898.bsky.social/post/3n4a5xxnl5c2v",
 "term": "사고"
 },
 {
@@ -4321,26 +4321,6 @@
 "time": "2026-12-09T10:21:21Z",
 "term": "속보",
 "url": "https://www.youtube.com/watch?v=R9qdGXQ5xu8"
-},
-{
-"text": "흠... 뭘까... 지진의 마녀... 그 성질은 복수... 어딘가에 고정되지 못하고 계속해서 흔들리는 결계에는 마녀가 원하는 것은 뭐든 존재한다. 허나 마녀는 결코 찾을 수 없는 누군가를 영원히 찾아다닌다... 이런걸까요",
-"handle": "morendocm.bsky.social",
-"name": "렌도",
-"time": "2026-12-09T10:20:37.046Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/morendocm.bsky.social/post/3n4a5bomats22",
-"term": "지진"
-},
-{
-"text": "해봐요 인기폭발일듯",
-"handle": "cdslutanne.bsky.social",
-"name": "cdslutanne.bsky.social",
-"time": "2026-12-09T10:19:15.646Z",
-"likes": 1,
-"reposts": 0,
-"url": "https://bsky.app/profile/cdslutanne.bsky.social/post/3n4a57bevtk25",
-"term": "폭발"
 },
 {
 "platform": "YouTube",
@@ -4469,28 +4449,20 @@
 "url": "https://www.youtube.com/watch?v=MNr5CgvGrVw"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-09T10:48:16.860459+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.95,
+"지진": 0.85,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.71,
-"붕괴": 0.39,
+"폭발": 1.64,
+"붕괴": 0.35,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.86,
-"사고": 3.94,
-"실종": 0.74,
+"지하철": 0.87,
+"사고": 4.05,
+"실종": 0.67,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -4855,9 +4827,9 @@
 "link": "https://www.hankyung.com/article/202612098472i"
 },
 {
-"title": "\"코스피 바닥은 이미 나왔습니다\"…내년 상반기 7500 보는 이유 | 이경민 대신증권 FICC리서치부장",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/video/channel/476224"
+"title": "산타랠리 기대 커지는데, 곳곳에 암초…코스피, 연말 반등 이어갈까",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/stock/12229738"
 }
 ],
 "new": true
