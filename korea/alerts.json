@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T16:54:45.102584+00:00",
+"updated": "2026-12-09T16:57:00.401535+00:00",
 "errors": [],
 "events": [
 {
@@ -4006,7 +4006,7 @@
 "spike": false
 },
 "붕괴": {
-"n30": 3,
+"n30": 2,
 "base": 0.9,
 "spike": false
 },
@@ -4026,9 +4026,9 @@
 "spike": true
 },
 "지하철": {
-"n30": 4,
+"n30": 5,
 "base": 1.1,
-"spike": false
+"spike": true
 },
 "사고": {
 "n30": 0,
@@ -4062,6 +4062,16 @@
 }
 },
 "posts": [
+{
+"text": "어\n지하철파업안한다\n나이스",
+"handle": "h2eon.bsky.social",
+"name": "현",
+"time": "2026-12-09T16:54:22.344Z",
+"likes": 3,
+"reposts": 0,
+"url": "https://bsky.app/profile/h2eon.bsky.social/post/3n4atbsahhs2t",
+"term": "지하철"
+},
 {
 "platform": "YouTube",
 "text": "러시아 X-101 순항미사일을 뒤쫓는 F-16전투기",
@@ -4315,7 +4325,14 @@
 "n30": 9,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-09T16:54:45.102584+00:00"
+"since": "2026-12-09T16:57:00.401535+00:00"
+},
+{
+"term": "지하철",
+"n30": 5,
+"base": 1.1,
+"spike": true,
+"since": "2026-12-09T16:57:00.401535+00:00"
 }
 ],
 "baseline": {
@@ -4324,16 +4341,16 @@
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.88,
+"붕괴": 0.89,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.06,
-"지하철": 1.13,
-"사고": 0.29,
-"실종": 0.1,
+"속보": 0.05,
+"지하철": 1.22,
+"사고": 0.26,
+"실종": 0.09,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.74,
+"먹통": 0.77,
 "산불": 0.05
 },
 "errors": [],
@@ -4595,24 +4612,6 @@
 "new": true
 },
 {
-"term": "대법원장 탄핵",
-"traffic": "500+",
-"time": "2026-12-09T14:50:00+00:00",
-"news": [
-{
-"title": "한국도 ‘에콰도르급?’ 사법농단 후 8년만에 날아든 경고",
-"source": "JTBC",
-"link": "https://news.jtbc.co.kr/article/NB12332174"
-},
-{
-"title": "범여권, 조희대 탄핵안 발의...\"오늘 본회의 처리 요청\"",
-"source": "YTN",
-"link": "https://www.ytn.co.kr/_ln/0101_202612100055039944"
-}
-],
-"new": true
-},
-{
 "term": "한국어린이집총연합회",
 "traffic": "100+",
 "time": "2026-12-09T14:50:00+00:00",
@@ -4667,24 +4666,6 @@
 "new": true
 },
 {
-"term": "논문",
-"traffic": "5000+",
-"time": "2026-12-09T13:40:00+00:00",
-"news": [
-{
-"title": "[단독]중2 학생의 ‘35쪽 수학철학 논문’ 등재 학술지에 실려 ‘술렁’···학회 “심사 절차 확인 중”",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202612091658021"
-},
-{
-"title": "[단독] 중2 논문 실은 학회 “투고부터 게재까지 다시 확인”…AI 의혹에 ‘경위 파악’",
-"source": "조선일보",
-"link": "https://www.chosun.com/national/education/2026/12/09/LYTLBT6MSZFVFAMXVAD2BFJXZE/"
-}
-],
-"new": true
-},
-{
 "term": "암호학",
 "traffic": "200+",
 "time": "2026-12-09T13:40:00+00:00",
@@ -4734,6 +4715,42 @@
 "title": "“따뜻한 감동, 화려한 볼거리” 12월 문화소식",
 "source": "이투데이",
 "link": "https://bravo.etoday.co.kr/view/atc_view/20564"
+}
+],
+"new": true
+},
+{
+"term": "기소",
+"traffic": "500+",
+"time": "2026-12-09T13:00:00+00:00",
+"news": [
+{
+"title": "미 검찰 \"메가스피드가 엔비디아 칩 유출 창구\"...추가 공소 사실 공개",
+"source": "YTN 사이언스",
+"link": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612091110518143"
+},
+{
+"title": "Super Micro 주가, 법무부 수사 관련 해명에 상승",
+"source": "Investing.com 한국어",
+"link": "https://kr.investing.com/news/stock-market-news/article-93CH-2204874"
+}
+],
+"new": true
+},
+{
+"term": "수원시",
+"traffic": "200+",
+"time": "2026-12-09T12:50:00+00:00",
+"news": [
+{
+"title": "이재준 수원특례시장 “기부자가 존중받고 자긍심 느끼는 수원 만들겠다”",
+"source": "뉴스타운",
+"link": "https://www.newstown.co.kr/news/articleView.html?idxno=725110"
+},
+{
+"title": "수원시, 첫 '기부의 날' 기념행사…나눔 유공자 12명 표창",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261209_0003901945"
 }
 ],
 "new": true
