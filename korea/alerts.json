@@ -1,7 +1,39 @@
 {
-"updated": "2026-12-10T11:22:04.050312+00:00",
+"updated": "2026-12-10T11:24:17.920720+00:00",
 "errors": [],
 "events": [
+{
+"id": "tcDZlX3hQamFLT0RCdDVBoc51120",
+"first": "2026-12-10T11:20:03+00:00",
+"last": "2026-12-10T11:20:03+00:00",
+"updated": "2026-12-10T11:24:17.920720+00:00",
+"headline": "김여정 \"핵보유국 지위, 절대불가침…대북정책 실패 증거\"",
+"cat": "기타",
+"regions": [],
+"sources": [
+"매일신문"
+],
+"updates": [
+{
+"title": "[속보] 김여정 \"핵보유국 지위, 절대불가침…대북정책 실패 증거\"",
+"source": "매일신문",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84a1M1eC12Z3VGYVVBbEUtSW9NVWtSUEtGVFp5Q0hLcmRKelpUbUFqcVBvOGg4UV9Pd0NVdUg4MTVtMVFFT3hVUGczaVZQdUZsRzVtcDZlX3hQamFLT0RCdDVB?oc=5",
+"time": "2026-12-10T11:20:03+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "김여정 \"핵보유국 지위, 절대불가침…대북정책 실패 증거\"",
+"tok": [
+"김여정",
+"대북정책",
+"실패",
+"절대불가침",
+"증거",
+"지위",
+"핵보유국"
+]
+},
 {
 "id": "19PUTFUOXRKblM4WG16Mwoc51021",
 "first": "2026-12-10T10:21:10+00:00",
@@ -4925,39 +4957,6 @@
 "조희대",
 "회견장서"
 ]
-},
-{
-"id": "wNISX20261210_00039043870931",
-"first": "2026-12-10T09:31:10+00:00",
-"last": "2026-12-10T09:31:10+00:00",
-"updated": "2026-12-10T09:33:04.650297+00:00",
-"headline": "조희대 \"비상계엄 당시 강경한 내부 성명서 공표 준비\"",
-"cat": "기타",
-"regions": [],
-"sources": [
-"뉴시스"
-],
-"updates": [
-{
-"title": "[속보]조희대 \"비상계엄 당시 강경한 내부 성명서 공표 준비\"",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261210_0003904387",
-"time": "2026-12-10T09:31:10+00:00",
-"stage": "얼럿"
-}
-],
-"level": "FLASH",
-"latest": "조희대 \"비상계엄 당시 강경한 내부 성명서 공표 준비\"",
-"tok": [
-"강경한",
-"공표",
-"내부",
-"당시",
-"비상계엄",
-"성명서",
-"조희대",
-"준비"
-]
 }
 ],
 "sns": {
@@ -4983,13 +4982,13 @@
 "spike": false
 },
 "폭발": {
-"n30": 4,
+"n30": 5,
 "base": 0.6,
-"spike": false
+"spike": true
 },
 "붕괴": {
 "n30": 0,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "대피": {
@@ -4998,8 +4997,8 @@
 "spike": false
 },
 "미사일": {
-"n30": 3,
-"base": 0.5,
+"n30": 4,
+"base": 0.6,
 "spike": false
 },
 "속보": {
@@ -5024,7 +5023,7 @@
 },
 "단수": {
 "n30": 2,
-"base": 0.7,
+"base": 0.8,
 "spike": false
 },
 "통신 장애": {
@@ -5044,6 +5043,26 @@
 }
 },
 "posts": [
+{
+"text": "순항미사일형 로라스",
+"handle": "popototato.bsky.social",
+"name": "동그랑땡",
+"time": "2026-12-10T11:22:53.643Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/popototato.bsky.social/post/3n4cr7y6hdc22",
+"term": "미사일"
+},
+{
+"text": "꿈이 너무 컸을까요… 근데 설정값만 보면 하준이 분량 폭발하는게 맞는거 같은데 이상하다;;\n회사가 노답이라 1회차가 폭망했던건 맞지만 꾸준히 노답일 필요가 잇을가요……",
+"handle": "poppyfarm.bsky.social",
+"name": "청사과",
+"time": "2026-12-10T11:22:23.941Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/poppyfarm.bsky.social/post/3n4cr73nta22i",
+"term": "폭발"
+},
 {
 "text": "제미나이 들어가니까 바나나가 폭발 하는데 깜짝 놀랐네",
 "handle": "moon-light.bsky.social",
@@ -5253,27 +5272,34 @@
 ],
 "spikes": [
 {
+"term": "폭발",
+"n30": 5,
+"base": 0.6,
+"spike": true,
+"since": "2026-12-10T11:24:17.920720+00:00"
+},
+{
 "term": "속보",
 "n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-10T11:22:04.050312+00:00"
+"since": "2026-12-10T11:24:17.920720+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.2,
-"폭발": 0.6,
-"붕괴": 0.5,
+"정전": 0.18,
+"폭발": 0.74,
+"붕괴": 0.45,
 "대피": 0.05,
-"미사일": 0.56,
+"미사일": 0.7,
 "속보": 0.05,
-"지하철": 0.43,
+"지하철": 0.49,
 "사고": 2.96,
 "실종": 0.05,
-"단수": 0.79,
+"단수": 0.91,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
@@ -5411,6 +5437,42 @@
 },
 "trends": [
 {
+"term": "트로트",
+"traffic": "200+",
+"time": "2026-12-10T10:20:00+00:00",
+"news": [
+{
+"title": "'제2대 트로트 4대천왕' 톱 8 확정…오늘 오후 3시 결정전 시작",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261210_0003903355"
+},
+{
+"title": "김용빈·박서진·성리·손태진·영탁·이찬원·장민호·장한별 격돌…제2대 트로트 4대천왕 최종 결정전 개막",
+"source": "제민일보",
+"link": "https://www.jemin.com/news/articleView.html?idxno=851107"
+}
+],
+"new": true
+},
+{
+"term": "군대",
+"traffic": "100+",
+"time": "2026-12-10T10:20:00+00:00",
+"news": [
+{
+"title": "“군대 안 갑니다” 웃던 이기혁…金 두달만에 병역특례 서류 제출",
+"source": "중앙일보",
+"link": "https://www.joongang.co.kr/article/25485913"
+},
+{
+"title": "\"군대 안 갑니다\" 이기혁, 진짜 안 가는 절차 밟는다…체육요원 편입 서류 제출",
+"source": "JTBC",
+"link": "https://news.jtbc.co.kr/article/NB12332105"
+}
+],
+"new": true
+},
+{
 "term": "대구 한국가스공사 대 원주 db",
 "traffic": "1000+",
 "time": "2026-12-10T09:40:00+00:00",
@@ -5419,7 +5481,7 @@
 },
 {
 "term": "조희대",
-"traffic": "10000+",
+"traffic": "20000+",
 "time": "2026-12-10T09:30:00+00:00",
 "news": [
 {
@@ -5428,9 +5490,9 @@
 "link": "https://imnews.imbc.com/news/2026/society/article/6872494_36918.html"
 },
 {
-"title": "헌재, 헌정사상 첫 대법원장 탄핵심판 개시",
-"source": "SBS 뉴스",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887671"
+"title": "조희대 탄핵안 국회 통과···반대 4표 중 민주당 이탈표는 몇 표?",
+"source": "주간경향",
+"link": "https://weekly.khan.co.kr/article/202612101842001"
 }
 ],
 "new": true
@@ -5502,14 +5564,14 @@
 "time": "2026-12-10T08:10:00+00:00",
 "news": [
 {
+"title": "롯데온, 회원 714만명 개인정보 유출…홈페이지·문자로 공지",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261210140000030"
+},
+{
 "title": "롯데ON 개인정보 ‘714만명’ 유출... 롯데멤버스 ‘고객번호’ 포함",
 "source": "보안뉴스",
 "link": "https://www.boannews.com/news/articleView.html?idxno=147917"
-},
-{
-"title": "롯데온, 회원 714만명 개인정보 침해 사고…통관부호·공동현관 비밀번호 노출 우려",
-"source": "제민일보",
-"link": "http://www.jemin.com/news/articleView.html?idxno=851131"
 }
 ],
 "new": true
@@ -5528,42 +5590,6 @@
 "title": "‘부하 성추행·인사 개입’ 의혹 경찰 간부···경찰, 근무지 압수수색",
 "source": "경향신문",
 "link": "https://www.khan.co.kr/article/202612092239001"
-}
-],
-"new": true
-},
-{
-"term": "스타 벅스 노동조합",
-"traffic": "500+",
-"time": "2026-12-10T07:50:00+00:00",
-"news": [
-{
-"title": "SSG 구자욱 공식 입단식 \"유니폼만 바뀌었을 뿐, 나의 야구는 계속\"",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/news/2026/sports/article/6872446_36946.html"
-},
-{
-"title": "‘308억’ 구자욱이 쏘아올린 공…역대 가장 뜨거운 스토브리그",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Society/article/all/20261210/135178811/1"
-}
-],
-"new": true
-},
-{
-"term": "10억",
-"traffic": "2000+",
-"time": "2026-12-10T07:40:00+00:00",
-"news": [
-{
-"title": "현금 10억 있으면 이자로 먹고산다?…퇴직 앞둔 5060에 냉혹한 조언",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/society/2026/12/10/2026121006554082921"
-},
-{
-"title": "평생 일했는데 노후가 불안하다면…5060이 당장 점검해야 할 두 가지",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261209_0003901726"
 }
 ],
 "new": true
