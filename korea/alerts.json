@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T10:50:22.324926+00:00",
+"updated": "2026-12-10T10:52:40.836047+00:00",
 "errors": [],
 "events": [
 {
@@ -4807,7 +4807,7 @@
 "spike": false
 },
 "정전": {
-"n30": 1,
+"n30": 0,
 "base": 0.9,
 "spike": false
 },
@@ -4832,13 +4832,13 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 2,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 0,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "사고": {
@@ -4888,7 +4888,7 @@
 "handle": "insanity12.bsky.social",
 "name": "런닝맨🏃‍♂️🏃‍♂️",
 "time": "2026-12-10T10:42:31.946Z",
-"likes": 0,
+"likes": 1,
 "reposts": 0,
 "url": "https://bsky.app/profile/insanity12.bsky.social/post/3n4coxrqvck2l",
 "term": "붕괴"
@@ -4995,16 +4995,6 @@
 "time": "2026-12-10T10:21:21Z",
 "term": "속보",
 "url": "https://www.youtube.com/watch?v=uxYp2i7hxbQ"
-},
-{
-"text": "탁\n\n어라? 정전인가?\n\n퓩\n\n털썩\n\n쿨..쿨..",
-"handle": "congbeean.bsky.social",
-"name": "콩🫛",
-"time": "2026-12-10T10:20:53.245Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/congbeean.bsky.social/post/3n4cnr2yxrc2o",
-"term": "정전"
 },
 {
 "platform": "YouTube",
@@ -5115,27 +5105,19 @@
 "url": "https://www.youtube.com/watch?v=vItT_hqyobs"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-10T10:50:22.324926+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.87,
-"폭발": 1.56,
-"붕괴": 0.64,
+"정전": 0.78,
+"폭발": 1.5,
+"붕괴": 0.68,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.34,
-"사고": 3.15,
+"지하철": 0.31,
+"사고": 3.23,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
