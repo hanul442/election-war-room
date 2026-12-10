@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T15:36:02.490976+00:00",
+"updated": "2026-12-10T15:38:17.565152+00:00",
 "errors": [],
 "events": [
 {
@@ -106,6 +106,57 @@
 "주사액",
 "환자",
 "환자용"
+]
+},
+{
+"id": "wNISX20261210_00039045561431",
+"first": "2026-12-10T14:31:54+00:00",
+"last": "2026-12-10T15:28:20+00:00",
+"updated": "2026-12-10T15:38:17.565152+00:00",
+"headline": "뉴욕증시 하락 출발…인플레·추가 금리 인상 우려",
+"cat": "경제",
+"regions": [],
+"sources": [
+"뉴스1",
+"뉴시스",
+"토큰포스트"
+],
+"updates": [
+{
+"title": "[속보]뉴욕증시 하락 출발…인플레·추가 금리 인상 우려",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261210_0003904556",
+"time": "2026-12-10T14:31:54+00:00",
+"stage": "얼럿"
+},
+{
+"title": "[뉴욕개장] 추가 금리 인상 전망에 하락 출발…다우 0.84%↓",
+"source": "뉴스1",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5ZUloOXBaU2VldWlVWnFZcThReFFaSEF3VHl4YkhCcFhYNVg3S3dOZkhkczdYOFhKRXVtb19MSm1pdWh1Z3B1SVYxajViSlF5cjViWjBKajF6MUFXeW1MeEJzYmNYR3M?oc=5",
+"time": "2026-12-10T14:50:49+00:00",
+"stage": "후속"
+},
+{
+"title": "뉴욕증시, 다우 1.23% 하락 출발",
+"source": "토큰포스트",
+"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxV2tvdDNtTk1VM21iYXJSMzE4ajJtU0tKenFOdHVuQ3ZWZmpYYjFvUklyNzN3alJHS1ZKWldGdWlwRldKZ2wzSVVlVFo3dVdTYzB1OUR30gFbQVVfeXFMT3pPY0I1X0ZGWlFVMXZBVm1LQkRub0dzdGlQc3FndThXR3E3QS1mZUpONUVGYjRRRGdOQVVYVnFUVDlZX0RISlZ2d0kyeHVteHk5VjRjZ0VYU3dyaw?oc=5",
+"time": "2026-12-10T15:28:20+00:00",
+"stage": "후속"
+}
+],
+"level": "URGENT",
+"latest": "뉴욕증시, 다우 1.23% 하락 출발",
+"tok": [
+"금리",
+"뉴욕개장",
+"뉴욕증시",
+"다우",
+"우려",
+"인상",
+"인플레",
+"추가",
+"출발",
+"하락"
 ]
 },
 {
@@ -914,49 +965,6 @@
 "연장할",
 "트럼프",
 "휴전"
-]
-},
-{
-"id": "wNISX20261210_00039045561431",
-"first": "2026-12-10T14:31:54+00:00",
-"last": "2026-12-10T14:50:49+00:00",
-"updated": "2026-12-10T15:03:52.144990+00:00",
-"headline": "뉴욕증시 하락 출발…인플레·추가 금리 인상 우려",
-"cat": "경제",
-"regions": [],
-"sources": [
-"뉴스1",
-"뉴시스"
-],
-"updates": [
-{
-"title": "[속보]뉴욕증시 하락 출발…인플레·추가 금리 인상 우려",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261210_0003904556",
-"time": "2026-12-10T14:31:54+00:00",
-"stage": "얼럿"
-},
-{
-"title": "[뉴욕개장] 추가 금리 인상 전망에 하락 출발…다우 0.84%↓",
-"source": "뉴스1",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5ZUloOXBaU2VldWlVWnFZcThReFFaSEF3VHl4YkhCcFhYNVg3S3dOZkhkczdYOFhKRXVtb19MSm1pdWh1Z3B1SVYxajViSlF5cjViWjBKajF6MUFXeW1MeEJzYmNYR3M?oc=5",
-"time": "2026-12-10T14:50:49+00:00",
-"stage": "후속"
-}
-],
-"level": "URGENT",
-"latest": "[뉴욕개장] 추가 금리 인상 전망에 하락 출발…다우 0.84%↓",
-"tok": [
-"금리",
-"뉴욕개장",
-"뉴욕증시",
-"다우",
-"우려",
-"인상",
-"인플레",
-"추가",
-"출발",
-"하락"
 ]
 },
 {
@@ -5407,8 +5415,8 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 2,
-"base": 1.1,
+"n30": 1,
+"base": 1.2,
 "spike": false
 },
 "화재": {
@@ -5433,7 +5441,7 @@
 },
 "붕괴": {
 "n30": 0,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "대피": {
@@ -5453,7 +5461,7 @@
 },
 "지하철": {
 "n30": 0,
-"base": 1.2,
+"base": 1.1,
 "spike": false
 },
 "사고": {
@@ -5663,16 +5671,6 @@
 "url": "https://www.youtube.com/watch?v=vXsNFL8d5bQ"
 },
 {
-"text": "저 지진마인 로코도 길들여보고싶어요\n요시ㅛ이쇼이쇼이쇼이쇼이",
-"handle": "kentang-p.bsky.social",
-"name": "짱치와레",
-"time": "2026-12-10T15:06:38.950Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/kentang-p.bsky.social/post/3n4d5q37rrs23",
-"term": "지진"
-},
-{
 "platform": "YouTube",
 "text": "[🔴 속보] '文 탈당 요구' 집회 예고에···윤건영 \"자해 행위 멈춰야\" [이슈PLAY]",
 "handle": "UCWlV3Lz_55UaX4JsMj-z__Q",
@@ -5688,25 +5686,25 @@
 "n30": 8,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-10T15:36:02.490976+00:00"
+"since": "2026-12-10T15:38:17.565152+00:00"
 }
 ],
 "baseline": {
-"지진": 1.23,
+"지진": 1.21,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.13,
-"붕괴": 0.6,
+"폭발": 0.12,
+"붕괴": 0.54,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 1.12,
-"사고": 1.41,
+"지하철": 1.01,
+"사고": 1.37,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.64,
+"먹통": 0.68,
 "산불": 0.05
 },
 "errors": [],
@@ -5915,9 +5913,9 @@
 "link": "https://www.yahoo.com/entertainment/celebrity/article/2027-met-gala-names-margot-robbie-audra-mcdonald-jacob-elordi-and-magic-johnson-as-co-chairs-reveals-dress-code-141303828.html"
 },
 {
-"title": "The 2027 Met Gala Co-Chairs—and the Dress Code—Have Been Announced",
-"source": "Vogue",
-"link": "https://www.vogue.com/article/2027-met-gala-co-chairs-announcement"
+"title": "The 2027 Met Gala Dress Code and Co-Chairs Announced",
+"source": "People.com",
+"link": "https://people.com/2027-met-gala-dress-code-co-chairs-announced-12363351"
 }
 ],
 "new": true
