@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T06:53:45.259517+00:00",
+"updated": "2026-12-10T06:56:01.171356+00:00",
 "errors": [],
 "events": [
 {
@@ -157,7 +157,7 @@
 "id": "wNISX20261210_00039038940627",
 "first": "2026-12-10T06:27:33+00:00",
 "last": "2026-12-10T06:41:36+00:00",
-"updated": "2026-12-10T06:47:00.376688+00:00",
+"updated": "2026-12-10T06:56:01.171356+00:00",
 "headline": "이 대통령, 13~19일 G20 정상회의·페루·캐나다 순방",
 "cat": "정치",
 "regions": [],
@@ -174,6 +174,7 @@
 "아시아경제",
 "연합뉴스",
 "연합뉴스 한민족센터",
+"연합뉴스TV",
 "조선일보",
 "중앙일보",
 "채널A",
@@ -243,6 +244,13 @@
 "source": "한국경제",
 "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HVWduTWdPVmxFblB0YjdqbHdvMEk3bndjZno2M0tpQWZBcUhDbWQwOWVubFJMSEpKM1dGY2tNOENKRzYzdWNZQWVRS3BFUElBUTR4SmloRWtJUQ?oc=5",
 "time": "2026-12-10T06:29:06+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보] 이 대통령, 13∼19 미국·페루 등 순방…G20 정상회의 참석",
+"source": "연합뉴스TV",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HRDFvTnVFamxtajRhMC13VDQtWVBDblpEZ0NLM2N6a1h4VDJhaGFMaDlqUFZMaFhyekNyRnkwc0JGR2luSEo2MVpEdHBRV1hqVUVuanEzNUlXU01rejRTbmlMS1FCbGc?oc=5",
+"time": "2026-12-10T06:30:00+00:00",
 "stage": "속보"
 },
 {
@@ -3563,11 +3571,11 @@
 "terms": {
 "지진": {
 "n30": 0,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "화재": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -3602,23 +3610,23 @@
 "spike": false
 },
 "속보": {
-"n30": 7,
-"base": 0.2,
+"n30": 6,
+"base": 0.1,
 "spike": true
 },
 "지하철": {
 "n30": 0,
-"base": 0.9,
+"base": 0.8,
 "spike": false
 },
 "사고": {
 "n30": 1,
-"base": 1.3,
+"base": 1.2,
 "spike": false
 },
 "실종": {
 "n30": 1,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "단수": {
@@ -3874,25 +3882,25 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 7,
-"base": 0.2,
+"n30": 6,
+"base": 0.1,
 "spike": true,
-"since": "2026-12-10T06:53:45.259517+00:00"
+"since": "2026-12-10T06:56:01.171356+00:00"
 }
 ],
 "baseline": {
-"지진": 0.24,
-"화재": 0.1,
+"지진": 0.22,
+"화재": 0.09,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.37,
+"폭발": 0.33,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.14,
-"지하철": 0.83,
-"사고": 1.25,
-"실종": 0.56,
+"속보": 0.13,
+"지하철": 0.75,
+"사고": 1.23,
+"실종": 0.6,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -4112,24 +4120,6 @@
 },
 "trends": [
 {
-"term": "더 시즌즈",
-"traffic": "200+",
-"time": "2026-12-10T05:30:00+00:00",
-"news": [
-{
-"title": "[잇슈 컬처] KBS2 ‘더 시즌즈’, 임영웅·성시경 한 무대",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734853"
-},
-{
-"title": "KBS 지하에 물 안 새는데..임영웅, 우산으로 얼굴 가리고 극비 출근 '철통보안' [핫피플]",
-"source": "조선일보",
-"link": "https://www.chosun.com/entertainments/broadcast/2026/12/08/MIZWCYJUHFSGENTCMQ4WKNZZGY/"
-}
-],
-"new": true
-},
-{
 "term": "듄: 파트 3",
 "traffic": "200+",
 "time": "2026-12-10T05:30:00+00:00",
@@ -4143,6 +4133,24 @@
 "title": "아부다비 자연사박물관, 아부다비 속 아라키스를 조명하는 신규 기획전 듄: 하나의 사막, 두 개의 세계 개최",
 "source": "뉴스1",
 "link": "https://www.news1.kr/partners/globalmarket/6405885"
+}
+],
+"new": true
+},
+{
+"term": "더 시즌즈",
+"traffic": "200+",
+"time": "2026-12-10T05:30:00+00:00",
+"news": [
+{
+"title": "[잇슈 컬처] KBS2 ‘더 시즌즈’, 임영웅·성시경 한 무대",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734853"
+},
+{
+"title": "KBS 지하에 물 안 새는데..임영웅, 우산으로 얼굴 가리고 극비 출근 '철통보안' [핫피플]",
+"source": "조선일보",
+"link": "https://www.chosun.com/entertainments/broadcast/2026/12/08/MIZWCYJUHFSGENTCMQ4WKNZZGY/"
 }
 ],
 "new": true
@@ -4207,9 +4215,9 @@
 "time": "2026-12-10T04:40:00+00:00",
 "news": [
 {
-"title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대 오른다!",
-"source": "스포츠경향",
-"link": "https://sports.khan.co.kr/article/202612101142003"
+"title": "인순이→리센느, ‘2026 KBS 연예대상’ 출격…세대 아우르는 축하 무대",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/broadcasting-service/12230770"
 },
 {
 "title": "성시경→리센느…‘2026 KBS 연예대상’ 축하 공연 라인업 공개",
@@ -4257,7 +4265,7 @@
 },
 {
 "term": "과징금",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-10T03:50:00+00:00",
 "news": [
 {
