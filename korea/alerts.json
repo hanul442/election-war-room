@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T21:37:26.196083+00:00",
+"updated": "2026-12-10T21:39:40.186421+00:00",
 "errors": [],
 "events": [
 {
@@ -655,7 +655,7 @@
 "id": "JQK5ZUWFAA3CBDWFZWT7JS5I2119",
 "first": "2026-12-10T21:19:04+00:00",
 "last": "2026-12-10T21:19:04+00:00",
-"updated": "2026-12-10T21:25:44.977395+00:00",
+"updated": "2026-12-10T21:39:40.186421+00:00",
 "headline": "AI 데이터센터 공사 중단에 추가 긴축 우려까지… 뉴욕증시 3대 지수 3% 안팎 급락",
 "cat": "경제",
 "regions": [],
@@ -663,6 +663,13 @@
 "조선일보"
 ],
 "updates": [
+{
+"title": "[속보] AI 데이터센터 공사 중단에 추가 긴축 우려까지… 뉴욕증시 3대 지수 3% 안팎 급락",
+"source": "조선일보",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeUF1TUZvenZ5U2VMRWNlZjdSX28yVzBfZUFIVmVfY3lLNkpWUTZLU0tfeUlTT2RHaUN2WkE3UGpVR1FLTnJjREw5WEQ3bGRkb3BlRE9nencxMkQwLTR6YUpMT1VDWDJvRjgteWN4clNtaTBPazVmVUNHUzNPcjh4VnZ6MmtfVjRU?oc=5",
+"time": "2026-12-10T21:19:00+00:00",
+"stage": "속보"
+},
 {
 "title": "[속보] AI 데이터센터 공사 중단에 추가 긴축 우려까지… 뉴욕증시 3대 지수 3% 안팎 급락",
 "source": "조선일보",
@@ -2358,12 +2365,12 @@
 "spike": false
 },
 "폭발": {
-"n30": 3,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
 "붕괴": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -2373,14 +2380,14 @@
 "spike": false
 },
 "미사일": {
-"n30": 3,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 6,
+"n30": 4,
 "base": 0.2,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 2,
@@ -2419,6 +2426,16 @@
 }
 },
 "posts": [
+{
+"text": "저들도 어쨌든 판sah들이고 저 얘기를 안 하기가 쉽지는 않은 것임. 세상이 자꾸 자기 직종/직업 지키는 싸움이 되는 게 문제지만 현실이 그런 것이고. AI 특이점 시대엔 더욱 더 그렇게 될 것이고.\n사실 그리고 이 모든 것의 문제는 결국 헌jae도 지난 헌정 붕괴 사태에 책임이 크단 것임. 당연한 결론을 가지고 몇개월이나 딜레이시키고 한 건 대bub이 아니라 헌jae였으니까. 물론 결과가 ",
+"handle": "strawberrywinter.bsky.social",
+"name": "딸기는 겨울에",
+"time": "2026-12-10T21:39:10.265Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/strawberrywinter.bsky.social/post/3n4dtny2chl27",
+"term": "붕괴"
+},
 {
 "platform": "YouTube",
 "text": "[속보] 뉴욕증시 급락…AI 투자·추가 긴축 우려에 나스닥 3.03%↓",
@@ -2627,27 +2644,19 @@
 "url": "https://www.youtube.com/watch?v=yw-BcuycGFM"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 6,
-"base": 0.2,
-"spike": true,
-"since": "2026-12-10T21:37:26.196083+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.05,
+"붕괴": 0.15,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.21,
+"속보": 0.19,
 "지하철": 0.05,
-"사고": 0.1,
+"사고": 0.09,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
