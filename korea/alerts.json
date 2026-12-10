@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T16:13:00.539997+00:00",
+"updated": "2026-12-10T16:15:18.358255+00:00",
 "errors": [],
 "events": [
 {
@@ -4729,7 +4729,7 @@
 "terms": {
 "지진": {
 "n30": 0,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "화재": {
@@ -4779,7 +4779,7 @@
 },
 "사고": {
 "n30": 2,
-"base": 0.8,
+"base": 1.0,
 "spike": false
 },
 "실종": {
@@ -5026,25 +5026,25 @@
 "n30": 7,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-10T16:13:00.539997+00:00"
+"since": "2026-12-10T16:15:18.358255+00:00"
 }
 ],
 "baseline": {
-"지진": 0.44,
+"지진": 0.4,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.51,
+"정전": 0.56,
 "폭발": 0.05,
-"붕괴": 0.12,
+"붕괴": 0.11,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.21,
-"사고": 0.97,
+"지하철": 0.19,
+"사고": 1.07,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.22,
+"먹통": 0.2,
 "산불": 0.05
 },
 "errors": [],
@@ -5234,6 +5234,24 @@
 },
 "trends": [
 {
+"term": "avgo",
+"traffic": "100+",
+"time": "2026-12-10T14:50:00+00:00",
+"news": [
+{
+"title": "Broadcom Raises AI Chip Sales Forecast to $125 Billion",
+"source": "조선일보",
+"link": "https://www.chosun.com/english/industry-en/2026/12/11/QR36ZPJRDVGFRI4ZU3GYHDX7ZA/"
+},
+{
+"title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+"source": "CNBC",
+"link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+}
+],
+"new": true
+},
+{
 "term": "남영호",
 "traffic": "100+",
 "time": "2026-12-10T14:30:00+00:00",
@@ -5386,24 +5404,6 @@
 "title": "아이들 슈화, 악의적 체모 합성 사진에 사이다 일침..\"인생 재밌어졌냐\"",
 "source": "Chosunbiz",
 "link": "https://biz.chosun.com/entertainment/enter_general/2026/12/10/GZQTEMBZMFRDCYZQMYYDINRQMM/"
-}
-],
-"new": true
-},
-{
-"term": "xsmb",
-"traffic": "500+",
-"time": "2026-12-10T11:40:00+00:00",
-"news": [
-{
-"title": "trực tiếp kết quả xổ số 30 ngày",
-"source": "HueNgayNay",
-"link": "https://huengaynay.vn/diemdanh-20261210/truc-tiep-ket-qua-xo-so-30-ngay/"
-},
-{
-"title": "XSMB 10/12 - Xổ số miền Bắc hôm nay 10/12/2026 - Xổ số miền Bắc ngày 10 tháng 12",
-"source": "CafeF",
-"link": "https://cafef.vn/xsmb-10-12-xo-so-mien-bac-hom-nay-10-12-2026-xo-so-mien-bac-ngay-10-thang-12-188261210174413496.chn"
 }
 ],
 "new": true
