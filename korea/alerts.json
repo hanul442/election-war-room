@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-10T08:43:12.089833+00:00",
+"updated": "2026-12-10T08:45:28.478555+00:00",
 "errors": [],
 "events": [
 {
 "id": "RwTzJZYXozSTZJWEROMEUoc50831",
 "first": "2026-12-10T08:31:00+00:00",
-"last": "2026-12-10T08:35:55+00:00",
-"updated": "2026-12-10T08:43:12.089833+00:00",
+"last": "2026-12-10T08:39:00+00:00",
+"updated": "2026-12-10T08:45:28.478555+00:00",
 "headline": "’조희대 탄핵소추안’ 본회의 무기명 투표 돌입…재적 과반 찬성 시 가결",
 "cat": "정치",
 "regions": [],
@@ -15,6 +15,7 @@
 "YTN",
 "뉴스1",
 "뉴스21 통신",
+"아시아타임즈",
 "연합뉴스TV",
 "이데일리",
 "헤럴드경제"
@@ -68,10 +69,17 @@
 "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxTGNkX3JWWUY5WFZFZWJabUFZRkg4cGV1MDVnMTJ1YkVwcWFKWklpcmpjQzNjRWFPa3FqbDZLM2JjVlFVbEdmWkpNM1hXTFN2Q05Od293?oc=5",
 "time": "2026-12-10T08:35:55+00:00",
 "stage": "속보"
+},
+{
+"title": "[속보] 국회, 조희대 탄핵소추안 무기명 표결 돌입",
+"source": "아시아타임즈",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QcVlLYTdkSE5peVlJWUVEa3hnX3RSRU9nZXozcGlvTDFsV0VzcTg0WmZlZ2lXSXh1ckZMYmU0Y0V2QkUzQjRTblhDMjZoR0gtdHdZYkxTTUlFbndrb0E?oc=5",
+"time": "2026-12-10T08:39:00+00:00",
+"stage": "속보"
 }
 ],
 "level": "BULLETIN",
-"latest": "조희대 탄핵소추안 국회 본회의 상정",
+"latest": "국회, 조희대 탄핵소추안 무기명 표결 돌입",
 "tok": [
 "가결",
 "과반",
@@ -4322,7 +4330,7 @@
 },
 "붕괴": {
 "n30": 2,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "대피": {
@@ -4336,13 +4344,13 @@
 "spike": false
 },
 "속보": {
-"n30": 9,
+"n30": 10,
 "base": 1.7,
 "spike": true
 },
 "지하철": {
 "n30": 6,
-"base": 0.4,
+"base": 0.5,
 "spike": true
 },
 "사고": {
@@ -4377,6 +4385,16 @@
 }
 },
 "posts": [
+{
+"text": "[속보]한준호 “체전 예선경기 투포환 1위, 결선서 실격”\n\n본인은 전국체전 1위라고 했었음...",
+"handle": "jejuorange.bsky.social",
+"name": "[랜선효도] 제주감귤🍊",
+"time": "2026-12-10T08:43:35.347Z",
+"likes": 0,
+"reposts": 1,
+"url": "https://bsky.app/profile/jejuorange.bsky.social/post/3n4cid4zzxk2s",
+"term": "속보"
+},
 {
 "text": "키하라 토시에의 메건과 로드D 1권. 18세기 잉글랜드의 지배하에 놓이게된 스코틀랜드를 무대로 런던에서 자란 소녀가 아버지의 고향으로 돌아오며 오랜 계약에 따라 수호요정(?)을 호위로 맞이하게 되는데…그 수호요정의 정체가 하필이면 듀라한…(쿨럭) 뭐 이렇게 시작하긴 했어도 기본은 스코틀랜드의 전통과 클랜 붕괴가 핵심인 모양이라 이작가 서양시대물 좋아하는 입장에선 흥미진진…작가나이 생각하면 무",
 "handle": "ksj450.bsky.social",
@@ -4420,7 +4438,7 @@
 "name": "와이어박스",
 "time": "2026-12-10T08:33:51.945Z",
 "likes": 6,
-"reposts": 5,
+"reposts": 6,
 "url": "https://bsky.app/profile/wirebox.bsky.social/post/3n4chr33vhk2g",
 "term": "지하철"
 },
@@ -4652,32 +4670,32 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 9,
+"n30": 10,
 "base": 1.7,
 "spike": true,
-"since": "2026-12-10T08:43:12.089833+00:00"
+"since": "2026-12-10T08:45:28.478555+00:00"
 },
 {
 "term": "지하철",
 "n30": 6,
-"base": 0.4,
+"base": 0.5,
 "spike": true,
-"since": "2026-12-10T08:43:12.089833+00:00"
+"since": "2026-12-10T08:45:28.478555+00:00"
 }
 ],
 "baseline": {
-"지진": 0.64,
-"화재": 0.27,
+"지진": 0.68,
+"화재": 0.24,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.63,
-"붕괴": 0.24,
+"폭발": 1.67,
+"붕괴": 0.32,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 1.7,
-"지하철": 0.45,
-"사고": 2.42,
-"실종": 0.07,
+"속보": 1.83,
+"지하철": 0.51,
+"사고": 2.48,
+"실종": 0.06,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -4884,32 +4902,32 @@
 "time": "2026-12-10T07:40:00+00:00",
 "news": [
 {
-"title": "김민석 사과에 “소도 웃을 일”…원점 된 여당 내홍",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202612092103045"
+"title": "김민석 \"국민의힘, 민생법안 볼모 잡아‥차라리 자진 해산해야\"",
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/news/2026/politics/article/6872447_36911.html"
 },
 {
-"title": "이 대통령, 金·鄭과 '마라톤 만찬'...\"갈등 해소 역할\"",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/MYH20261208003700038"
+"title": "與, 국민의힘에 \"국민보다 조희대냐…사죄하고 해산하라\"",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/society/2026/12/10/2026121015395482510"
 }
 ],
 "new": true
 },
 {
 "term": "잠수함",
-"traffic": "500+",
+"traffic": "1000+",
 "time": "2026-12-10T07:20:00+00:00",
 "news": [
 {
-"title": "이 대통령, G20 참석 13∼19일 미국 등 순방‥\"트럼프 만찬 참석\"",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/news/2026/politics/article/6872423_36911.html"
+"title": "한화오션 \"칠레 해양방산 진출 분위기 긍정적\"",
+"source": "경남매일",
+"link": "https://www.gnmaeil.com/news/articleView.html?idxno=600606"
 },
 {
-"title": "대통령 페루 방문에 잠수함 수출 속도 기대…정기선도 동행할 듯",
-"source": "매일경제 마켓",
-"link": "https://stock.mk.co.kr/news/view/1215237"
+"title": "필리핀 해군 첫 잠수함 도입 3파전…한화오션·네이벌 그룹·나반티아 경쟁",
+"source": "글로벌이코노믹",
+"link": "https://www.g-enews.com/article/World/2026/12/20261208025855173720990b2dc5_1"
 }
 ],
 "new": true
@@ -4934,7 +4952,7 @@
 },
 {
 "term": "롯데온",
-"traffic": "500+",
+"traffic": "1000+",
 "time": "2026-12-10T06:30:00+00:00",
 "news": [
 {
