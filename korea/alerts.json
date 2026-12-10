@@ -1,17 +1,53 @@
 {
-"updated": "2026-12-10T12:04:50.615091+00:00",
+"updated": "2026-12-10T12:07:06.822498+00:00",
 "errors": [],
 "events": [
 {
+"id": "viewAKR202612101994005301204",
+"first": "2026-12-10T12:04:21+00:00",
+"last": "2026-12-10T12:04:21+00:00",
+"updated": "2026-12-10T12:07:06.822498+00:00",
+"headline": "기상청 \"제주 제주 서쪽 바다서 규모 2.1 지진…피해 없을 듯\"",
+"cat": "재난",
+"regions": [
+"제주"
+],
+"sources": [
+"연합뉴스"
+],
+"updates": [
+{
+"title": "기상청 \"제주 제주 서쪽 바다서 규모 2.1 지진…피해 없을 듯\"",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261210199400530",
+"time": "2026-12-10T12:04:21+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "기상청 \"제주 제주 서쪽 바다서 규모 2.1 지진…피해 없을 듯\"",
+"tok": [
+"규모",
+"기상청",
+"바다서",
+"서쪽",
+"없을",
+"제주",
+"지진",
+"피해"
+]
+},
+{
 "id": "wNISX20261210_00039044941155",
 "first": "2026-12-10T11:55:17+00:00",
-"last": "2026-12-10T11:56:26+00:00",
-"updated": "2026-12-10T12:00:16.118614+00:00",
+"last": "2026-12-10T12:04:14+00:00",
+"updated": "2026-12-10T12:07:06.822498+00:00",
 "headline": "민주노총 위원장에 양경수 당선…창립 이래 첫 3선",
 "cat": "기타",
 "regions": [],
 "sources": [
 "뉴시스",
+"연합뉴스",
 "헤럴드경제"
 ],
 "updates": [
@@ -28,10 +64,17 @@
 "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KLVM3VEx5dHV4U1RaZi05d21PQ1IxWWJxbzVQcXdKeFZoakQyNDRIOWFBMkZETEkweE92U3hRWTNWTk1WVi0ybEFoRkRKUHphbnV6c3h3?oc=5",
 "time": "2026-12-10T11:56:26+00:00",
 "stage": "속보"
+},
+{
+"title": "[속보] 양경수 민주노총 위원장 당선…사상 첫 3선 위원장",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261210199600530",
+"time": "2026-12-10T12:04:14+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
-"latest": "민주노총 위원장에 양경수 당선… 민주노총 사상 첫 3선",
+"latest": "양경수 민주노총 위원장 당선…사상 첫 3선 위원장",
 "tok": [
 "3선",
 "당선",
@@ -4994,39 +5037,6 @@
 "조희대",
 "죄송"
 ]
-},
-{
-"id": "JLVjJiNV9YZUJXWjZLZzgoc50934",
-"first": "2026-12-10T09:34:38+00:00",
-"last": "2026-12-10T09:34:38+00:00",
-"updated": "2026-12-10T09:39:56.013644+00:00",
-"headline": "조희대 \"대법관 제청 관련 증인 불출석·선서 거부는 정당\"",
-"cat": "기타",
-"regions": [],
-"sources": [
-"뉴스1"
-],
-"updates": [
-{
-"title": "[속보] 조희대 \"대법관 제청 관련 증인 불출석·선서 거부는 정당\"",
-"source": "뉴스1",
-"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsUE10Nk5GVkxwSHNTbWgzVWRmRURjNVhQSjhwNzl6WHdybGlidFZobUNJMkRqcElMNk0zSjh5am43N3lRV1hoR3RZVm1WQThqS2ZycHJLVjJiNV9YZUJXWjZLZzg?oc=5",
-"time": "2026-12-10T09:34:38+00:00",
-"stage": "얼럿"
-}
-],
-"level": "URGENT",
-"latest": "조희대 \"대법관 제청 관련 증인 불출석·선서 거부는 정당\"",
-"tok": [
-"거부",
-"대법관",
-"불출석",
-"선서",
-"정당",
-"제청",
-"조희대",
-"증인"
-]
 }
 ],
 "sns": {
@@ -5068,11 +5078,11 @@
 },
 "미사일": {
 "n30": 0,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "속보": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -5083,7 +5093,7 @@
 },
 "사고": {
 "n30": 1,
-"base": 2.4,
+"base": 2.2,
 "spike": false
 },
 "실종": {
@@ -5093,7 +5103,7 @@
 },
 "단수": {
 "n30": 0,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "통신 장애": {
@@ -5359,15 +5369,15 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.59,
-"붕괴": 0.07,
+"폭발": 1.63,
+"붕괴": 0.06,
 "대피": 0.05,
-"미사일": 0.6,
+"미사일": 0.54,
 "속보": 0.05,
-"지하철": 0.74,
-"사고": 2.22,
-"실종": 0.15,
-"단수": 0.5,
+"지하철": 0.77,
+"사고": 2.1,
+"실종": 0.24,
+"단수": 0.45,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
@@ -5609,9 +5619,9 @@
 "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6872498_37004.html"
 },
 {
-"title": "국힘 여성의원들 줄부상…“국회의장 경호관이 물리력 행사”",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Politics/article/all/20261210/135179425/1"
+"title": "\"무거운 결단\" vs \"역사의 죄인\"…연말정국 급랭",
+"source": "연합뉴스TV",
+"link": "https://www.yonhapnewstv.co.kr/news/MYH20261210204129GIG"
 }
 ],
 "new": true
@@ -5627,9 +5637,9 @@
 "link": "https://contents.premium.naver.com/plaform/bg/contents/261209102711596qa"
 },
 {
-"title": "서초 '디에이치 반포124' 5007가구…분상제 청약 경쟁률에 촉각",
-"source": "한국경제",
-"link": "https://www.hankyung.com/article/2026120983641"
+"title": "“양가 부모가 집 팔고 월세로” 33억 반포 청약에 온 가족 뭉친 이유는[부동산360]",
+"source": "헤럴드경제",
+"link": "https://mbiz.heraldcorp.com/article/10965804"
 }
 ],
 "new": true
