@@ -1,7 +1,69 @@
 {
-"updated": "2026-12-10T22:13:27.299173+00:00",
+"updated": "2026-12-10T22:15:44.307915+00:00",
 "errors": [],
 "events": [
+{
+"id": "UJ3UVdManlxdWMzVm0zdwoc52213",
+"first": "2026-12-10T22:13:01+00:00",
+"last": "2026-12-10T22:13:01+00:00",
+"updated": "2026-12-10T22:15:44.307915+00:00",
+"headline": "남해고속도로(순천-부산) 승용차 관련 사고 처리중",
+"cat": "교통",
+"regions": [
+"부산",
+"전남"
+],
+"sources": [
+"스페셜타임스"
+],
+"updates": [
+{
+"title": "[속보] 남해고속도로(순천-부산) 승용차 관련 사고 처리중",
+"source": "스페셜타임스",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qNXUzdlJkMTVuYzhqZWJGaUpsUEh1VEVOY0dibGZwc2hpdFoxbS15TFdXakJiZGxNU3BWbFEzNkhNaVhxaGFjbm1mUm8tdU9yT3hYbUtKYm1qSzl3VDBoZ21VYUJ3UVdManlxdWMzVm0zdw?oc=5",
+"time": "2026-12-10T22:13:01+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "남해고속도로(순천-부산) 승용차 관련 사고 처리중",
+"tok": [
+"남해고속도",
+"부산",
+"사고",
+"순천",
+"승용차",
+"처리중"
+]
+},
+{
+"id": "3FKM0U3bUNxLU1lbm5iQQoc52212",
+"first": "2026-12-10T22:12:55+00:00",
+"last": "2026-12-10T22:12:55+00:00",
+"updated": "2026-12-10T22:15:44.307915+00:00",
+"headline": "중부내륙지고속도로 승용차 관련 사고처리중",
+"cat": "교통",
+"regions": [],
+"sources": [
+"스페셜타임스"
+],
+"updates": [
+{
+"title": "[속보] 중부내륙지고속도로 승용차 관련 사고처리중",
+"source": "스페셜타임스",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE50UThnM3d2WU9CaWZNTnVmdWdQbkZTdjJfdGl3N3NMSm9pWTctZGRyNzE2ZHRmT2hHNS0wZ052TWFWSm5yWE5iNEVnc0tRT2xBZ19lNE1PSjR3UHMzb2hQTkJ6V3FKM0U3bUNxLU1lbm5iQQ?oc=5",
+"time": "2026-12-10T22:12:55+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "중부내륙지고속도로 승용차 관련 사고처리중",
+"tok": [
+"사고처리중",
+"승용차",
+"중부내륙지고속도"
+]
+},
 {
 "id": "nRVVoMXhROWxlcVRhaGI3oc52207",
 "first": "2026-12-10T22:07:07+00:00",
@@ -37,12 +99,13 @@
 "id": "viewAKR202612110067000792016",
 "first": "2026-12-10T20:16:48+00:00",
 "last": "2026-12-10T22:06:17+00:00",
-"updated": "2026-12-10T22:13:27.299173+00:00",
+"updated": "2026-12-10T22:15:44.307915+00:00",
 "headline": "이스라엘 매체 \"아이젠코트 연정 신임 투표 통과\"",
 "cat": "국제",
 "regions": [],
 "sources": [
 "JTBC",
+"SBS",
 "www.sidae.com",
 "뉴시스",
 "데일리안",
@@ -130,6 +193,13 @@
 "stage": "속보"
 },
 {
+"title": "'18년 통치' 네타냐후 결국 실각…새 내각 출범",
+"source": "SBS",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887904&plink=RSSLINK&cooper=RSSREADER",
+"time": "2026-12-10T21:19:43+00:00",
+"stage": "후속"
+},
+{
 "title": "이스라엘 19년 집권 네타냐후 시대 끝… 아이젠코트 새 정부 출범",
 "source": "조선일보",
 "link": "https://www.chosun.com/international/international_general/2026/12/11/MQYWGMLGHE2GCOJWGVSWCNLCMI/",
@@ -154,7 +224,10 @@
 "level": "URGENT",
 "latest": "19년 통치 네타냐후 떠났다…아이젠코트 정부에 들썩인 이스라엘",
 "tok": [
+"18년",
 "19년",
+"결국",
+"내각",
 "내려",
 "네타냐후",
 "들썩인",
@@ -2109,7 +2182,7 @@
 "spike": false
 },
 "화재": {
-"n30": 3,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
@@ -2124,13 +2197,13 @@
 "spike": false
 },
 "폭발": {
-"n30": 4,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
 "붕괴": {
 "n30": 2,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "대피": {
@@ -2144,12 +2217,12 @@
 "spike": false
 },
 "속보": {
-"n30": 7,
+"n30": 5,
 "base": 0.1,
 "spike": true
 },
 "지하철": {
-"n30": 2,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -2396,10 +2469,10 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 7,
+"n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-10T22:13:27.299173+00:00"
+"since": "2026-12-10T22:15:44.307915+00:00"
 }
 ],
 "baseline": {
@@ -2408,7 +2481,7 @@
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.64,
+"붕괴": 0.58,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
@@ -2670,6 +2743,24 @@
 "new": true
 },
 {
+"term": "수입",
+"traffic": "100+",
+"time": "2026-12-10T21:00:00+00:00",
+"news": [
+{
+"title": "[횡설수설/김재영]‘중국차 상륙 금지’ 못 박은 美",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Opinion/article/all/20261210/135180898/2"
+},
+{
+"title": "美의회, 韓 등 전세계 미군기지서 중국車 출입금지 추진",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261211008800071"
+}
+],
+"new": true
+},
+{
 "term": "은퇴요원+관리팀",
 "traffic": "200+",
 "time": "2026-12-10T20:30:00+00:00",
@@ -2791,24 +2882,6 @@
 "title": "[uel.review] 이것이 韓 국가대표 위엄...양현준 ‘1골 1PK유도’ 원맨쇼! 셀틱, 양현준 ‘하드캐리’로 오모니아에 3-2 역전승",
 "source": "포포투",
 "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102119"
-}
-],
-"new": true
-},
-{
-"term": "링컨 레드임프스 대 미트윌란",
-"traffic": "200+",
-"time": "2026-12-10T18:20:00+00:00",
-"news": [
-{
-"title": "Lincoln Red Imps vs Midtjylland: UEFA Conference League stats & head-to-head",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/c9zr502m3vlpt"
-},
-{
-"title": "Licensable picture: UEFA Conference League - Lincoln Red Imps v FC Midtjylland",
-"source": "Reuters Connect",
-"link": "https://www.reutersconnect.com/item/uefa-conference-league-lincoln-red-imps-v-fc-midtjylland/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0ExSVNBRjM"
 }
 ],
 "new": true
