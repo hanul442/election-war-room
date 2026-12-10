@@ -1,7 +1,39 @@
 {
-"updated": "2026-12-10T05:03:11.070146+00:00",
+"updated": "2026-12-10T05:05:26.031860+00:00",
 "errors": [],
 "events": [
+{
+"id": "wNISX20261210_00039037250502",
+"first": "2026-12-10T05:02:28+00:00",
+"last": "2026-12-10T05:02:28+00:00",
+"updated": "2026-12-10T05:05:26.031860+00:00",
+"headline": "평가원장 \"수능 변별도·난이도, 출제 의도 부합 결과\"",
+"cat": "기타",
+"regions": [],
+"sources": [
+"뉴시스"
+],
+"updates": [
+{
+"title": "[속보]평가원장 \"수능 변별도·난이도, 출제 의도 부합 결과\"",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261210_0003903725",
+"time": "2026-12-10T05:02:28+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "평가원장 \"수능 변별도·난이도, 출제 의도 부합 결과\"",
+"tok": [
+"난이",
+"변별",
+"부합",
+"수능",
+"의도",
+"출제",
+"평가원장"
+]
+},
 {
 "id": "viewAKR202612101114000040415",
 "first": "2026-12-10T04:15:24+00:00",
@@ -3696,40 +3728,6 @@
 "청문회서",
 "한준호"
 ]
-},
-{
-"id": "wNISX20261210_00039035050237",
-"first": "2026-12-10T02:37:49+00:00",
-"last": "2026-12-10T02:37:49+00:00",
-"updated": "2026-12-10T02:38:44.890049+00:00",
-"headline": "\"한해 농사 물거품\"…제주농민들, 특별재난지역 선포 촉구",
-"cat": "재난",
-"regions": [
-"제주"
-],
-"sources": [
-"뉴시스"
-],
-"updates": [
-{
-"title": "\"한해 농사 물거품\"…제주농민들, 특별재난지역 선포 촉구",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261210_0003903505",
-"time": "2026-12-10T02:37:49+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "\"한해 농사 물거품\"…제주농민들, 특별재난지역 선포 촉구",
-"tok": [
-"농사",
-"물거품",
-"선포",
-"제주농민들",
-"촉구",
-"특별재난지역",
-"한해"
-]
 }
 ],
 "sns": {
@@ -3741,7 +3739,7 @@
 },
 "화재": {
 "n30": 6,
-"base": 1.2,
+"base": 1.4,
 "spike": true
 },
 "불났": {
@@ -3755,8 +3753,8 @@
 "spike": false
 },
 "폭발": {
-"n30": 6,
-"base": 1.1,
+"n30": 5,
+"base": 1.2,
 "spike": true
 },
 "붕괴": {
@@ -3775,7 +3773,7 @@
 "spike": false
 },
 "속보": {
-"n30": 4,
+"n30": 3,
 "base": 0.1,
 "spike": false
 },
@@ -3785,8 +3783,8 @@
 "spike": false
 },
 "사고": {
-"n30": 2,
-"base": 3.8,
+"n30": 3,
+"base": 3.6,
 "spike": false
 },
 "실종": {
@@ -3817,12 +3815,22 @@
 },
 "posts": [
 {
+"text": "시럽이나 청을 사고 싶다...",
+"handle": "yhk-lab.bsky.social",
+"name": "YoHei | YH_kun",
+"time": "2026-12-10T05:04:12.040Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/yhk-lab.bsky.social/post/3n4c42tffds2c",
+"term": "사고"
+},
+{
 "text": "헌법기관 정문에 테러 시도가 발생했는데 화재 이런다",
 "handle": "margaery.bsky.social",
 "name": "Margaery Tyrell",
 "time": "2026-12-10T04:54:01.142Z",
-"likes": 2,
-"reposts": 7,
+"likes": 3,
+"reposts": 13,
 "url": "https://bsky.app/profile/margaery.bsky.social/post/3n4c3inzk42zg",
 "term": "화재"
 },
@@ -3832,7 +3840,7 @@
 "name": "김펜린",
 "time": "2026-12-10T04:53:33.649Z",
 "likes": 0,
-"reposts": 2,
+"reposts": 3,
 "url": "https://bsky.app/profile/penryn.bsky.social/post/3n4c3hrm3ks2z",
 "term": "화재"
 },
@@ -4061,30 +4069,30 @@
 {
 "term": "화재",
 "n30": 6,
-"base": 1.2,
+"base": 1.4,
 "spike": true,
-"since": "2026-12-10T05:03:11.070146+00:00"
+"since": "2026-12-10T05:05:26.031860+00:00"
 },
 {
 "term": "폭발",
-"n30": 6,
-"base": 1.1,
+"n30": 5,
+"base": 1.2,
 "spike": true,
-"since": "2026-12-10T05:03:11.070146+00:00"
+"since": "2026-12-10T05:05:26.031860+00:00"
 }
 ],
 "baseline": {
-"지진": 0.2,
-"화재": 1.35,
+"지진": 0.18,
+"화재": 1.52,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.2,
-"붕괴": 0.71,
+"폭발": 1.28,
+"붕괴": 0.74,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.18,
-"사고": 3.63,
+"지하철": 0.16,
+"사고": 3.57,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4297,7 +4305,7 @@
 },
 {
 "term": "컵라면",
-"traffic": "1000+",
+"traffic": "2000+",
 "time": "2026-12-10T03:40:00+00:00",
 "news": [
 {
@@ -4350,24 +4358,6 @@
 "new": true
 },
 {
-"term": "구제역",
-"traffic": "200+",
-"time": "2026-12-10T03:10:00+00:00",
-"news": [
-{
-"title": "[속보] 경기 안성서 구제역 추가 발생…양돈장 2곳 동시 확진",
-"source": "돼지와사람",
-"link": "https://www.pigpeople.net/news/article.html?no=20472"
-},
-{
-"title": "안성 돼지농장 2곳서 구제역 추가 확인…경기·충북 인접지 이동제한",
-"source": "경기일보",
-"link": "https://www.kyeonggi.com/article/20261210580257"
-}
-],
-"new": true
-},
-{
 "term": "과천시의회",
 "traffic": "100+",
 "time": "2026-12-10T03:10:00+00:00",
@@ -4381,6 +4371,24 @@
 "title": "넥스트 과천 \"추가 주택 공급 불가\"... 내년 예산 5677억 편성",
 "source": "OhmyNews",
 "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292659"
+}
+],
+"new": true
+},
+{
+"term": "구제역",
+"traffic": "200+",
+"time": "2026-12-10T03:10:00+00:00",
+"news": [
+{
+"title": "[속보] 경기 안성서 구제역 추가 발생…양돈장 2곳 동시 확진",
+"source": "돼지와사람",
+"link": "https://www.pigpeople.net/news/article.html?no=20472"
+},
+{
+"title": "안성 돼지농장 2곳서 구제역 추가 확인…경기·충북 인접지 이동제한",
+"source": "경기일보",
+"link": "https://www.kyeonggi.com/article/20261210580257"
 }
 ],
 "new": true
@@ -4422,24 +4430,6 @@
 "new": true
 },
 {
-"term": "코오롱티슈진",
-"traffic": "1000+",
-"time": "2026-12-10T03:00:00+00:00",
-"news": [
-{
-"title": "\"관절염약, 반전 실마리 있다\"…코오롱티슈진, 美 임상 재도전",
-"source": "한국경제",
-"link": "https://www.hankyung.com/article/2026120900991"
-},
-{
-"title": "\"임상 실패에 상장 좌절\"…K-바이오 '우울한 연말'",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261210_0003903550"
-}
-],
-"new": true
-},
-{
 "term": "케빈 워시",
 "traffic": "1000+",
 "time": "2026-12-10T03:00:00+00:00",
@@ -4453,6 +4443,24 @@
 "title": "美 금리인상 재개, 내년 또 올린다…글로벌 긴축 '경고등'",
 "source": "머니투데이",
 "link": "https://www.mt.co.kr/world/2026/12/10/2026121013305461469"
+}
+],
+"new": true
+},
+{
+"term": "australia vs new zealand",
+"traffic": "200+",
+"time": "2026-12-10T03:00:00+00:00",
+"news": [
+{
+"title": "Ball by Ball Commentary & Live Score - AUS vs NZ, 1st Test",
+"source": "Cricinfo",
+"link": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-1st-test-1528711/ball-by-ball-commentary"
+},
+{
+"title": "Clayton hits ton on debut as Australia reach 294-6: first men’s Test, day one – as it happened",
+"source": "The Guardian",
+"link": "https://www.theguardian.com/sport/live/2026/dec/09/australia-v-new-zealand-first-test-day-one-cricket-optus-stadium-perth-live-updates"
 }
 ],
 "new": true
