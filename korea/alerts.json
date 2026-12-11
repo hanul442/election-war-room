@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T16:00:48.696155+00:00",
+"updated": "2026-12-11T16:03:04.017304+00:00",
 "errors": [],
 "events": [
 {
@@ -2556,8 +2556,8 @@
 "spike": false
 },
 "폭발": {
-"n30": 2,
-"base": 1.1,
+"n30": 1,
+"base": 1.0,
 "spike": false
 },
 "붕괴": {
@@ -2576,9 +2576,9 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 1,
@@ -2586,8 +2586,8 @@
 "spike": false
 },
 "사고": {
-"n30": 3,
-"base": 1.9,
+"n30": 4,
+"base": 2.0,
 "spike": false
 },
 "실종": {
@@ -2617,6 +2617,16 @@
 }
 },
 "posts": [
+{
+"text": "다 공감하고 애초에 본인의 경험이나 직접 겪어본 세계에만 사고가 머물수 있는듯한, 그리고 그게 당연하게 취급되는 풍조가 아니꼬와서",
+"handle": "ririshizumu.bsky.social",
+"name": "곡곡곡",
+"time": "2026-12-11T16:02:08.139Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/ririshizumu.bsky.social/post/3n4frc5bzqc24",
+"term": "사고"
+},
 {
 "text": "【지진 정보】일본 시간 12월 12일 00:53경\n진원: Off the Coast of Fukushima Prefecture (M4.7, 깊이 약 70km)\n최대 진도: 2\n진도 2: 후쿠시마현\n진도 1: 미야기현, 야마가타현, 이바라키현, 도치기현\n이 지진으로 인한 쓰나미 걱정은 없습니다.\n(일본 기상청 발표)\n#일본 #지진 #방재",
 "handle": "ko.soramoyou.yk-planning.jp",
@@ -2856,27 +2866,19 @@
 "url": "https://www.youtube.com/watch?v=Zj4bQdFKCqE"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-11T16:00:48.696155+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.15,
+"지진": 0.24,
 "화재": 0.05,
-"불났": 0.37,
+"불났": 0.33,
 "정전": 0.05,
-"폭발": 1.0,
+"폭발": 0.9,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.12,
-"지하철": 0.18,
-"사고": 2.01,
+"속보": 0.11,
+"지하철": 0.16,
+"사고": 2.21,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3088,6 +3090,24 @@
 },
 "trends": [
 {
+"term": "청계천",
+"traffic": "100+",
+"time": "2026-12-11T15:00:00+00:00",
+"news": [
+{
+"title": "빙그레, 빛초롱축제에 바나나맛우유 한지등…복단지 에디션 출시",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261211039200030"
+},
+{
+"title": "청계천에 뜬 바나나맛우유…빙그레, 연말연시 마케팅 강화",
+"source": "전자신문",
+"link": "https://www.etnews.com/20261211000042"
+}
+],
+"new": true
+},
+{
 "term": "바타",
 "traffic": "200+",
 "time": "2026-12-11T14:50:00+00:00",
@@ -3098,9 +3118,9 @@
 "link": "https://www.mt.co.kr/entertainment/2026/12/10/2026121016063276925"
 },
 {
-"title": "‘12일 결혼’ 지예은·바타 선택한 예식장 어디?…백종원·소유진과 같은 장소",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/hot-issues/12230925"
+"title": "지예은·바타, 웨딩화보 공개…이마 맞댄 예비부부",
+"source": "YTN",
+"link": "https://www.ytn.co.kr/_sn/0117_202612070957427835"
 }
 ],
 "new": true
@@ -3116,9 +3136,9 @@
 "link": "https://www.yna.co.kr/view/AKR20261211111800053"
 },
 {
-"title": "달서구의회, 대구 9개 구·군 첫 생황임금조례 통과",
-"source": "한겨레",
-"link": "https://www.hani.co.kr/arti/area/yeongnam/1291629.html"
+"title": "대구 달서구의회, '생활임금 조례' 본회의 통과…9개 구·군 중 최초",
+"source": "뉴스1",
+"link": "https://www.news1.kr/local/daegu-gyeongbuk/6384237"
 }
 ],
 "new": true
@@ -3245,24 +3265,6 @@
 "title": "[만물상] AI번역과 ‘유령 인간’",
 "source": "조선일보",
 "link": "https://www.chosun.com/opinion/manmulsang/2026/12/10/XDSFL6RII5ELVFMDCIOW2OAUTA/"
-}
-],
-"new": true
-},
-{
-"term": "경유",
-"traffic": "100+",
-"time": "2026-12-11T12:50:00+00:00",
-"news": [
-{
-"title": "석유 최고가격 리터당 60원 인하…휘발유 1724원·경유 1713원",
-"source": "대한민국 정책브리핑",
-"link": "https://www.korea.kr/news/policyNewsView.do?newsId=148977826&pWise=sub&pWiseSub=R5"
-},
-{
-"title": "국제유가 하락에 최고가격제 출구전략 고심…\"단계적 완화 검토\"",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/economy/2026/12/11/2026121116350459506"
 }
 ],
 "new": true
