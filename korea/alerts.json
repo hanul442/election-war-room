@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T15:53:58.735172+00:00",
+"updated": "2026-12-11T15:56:14.631824+00:00",
 "errors": [],
 "events": [
 {
@@ -2480,45 +2480,6 @@
 "인명피해",
 "화학물질"
 ]
-},
-{
-"id": "3Fld1VKS3pfRFdPZW51QQoc50956",
-"first": "2026-12-11T09:56:07+00:00",
-"last": "2026-12-11T09:56:07+00:00",
-"updated": "2026-12-11T10:18:43.658299+00:00",
-"headline": "봉담동탄고속도로 [27K] 봉담IC 방면 1차로 사고발생(봉담동탄)",
-"cat": "교통",
-"regions": [],
-"sources": [
-"스페셜타임스"
-],
-"updates": [
-{
-"title": "[속보] 봉담동탄고속도로 [27K] 봉담IC 방면 1차로 사고발생(봉담동탄)",
-"source": "스페셜타임스",
-"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JUnpaRjB6SU5lOG5scjlhZkNZeC1QQnBZamlaaWx2UWJuNk5qdDhqczN5QUpBeFJtb3FHR2xoN1Z1QWRFdEtZVEdhYTYwM2k0cmc5eEdYUE5hUHRYa0JXXzR3Q3Fld1VKS3pfRFdPZW51QQ?oc=5",
-"time": "2026-12-11T09:56:07+00:00",
-"stage": "얼럿"
-},
-{
-"title": "[속보] 봉담동탄고속도로 [27K] 봉담IC 방면 1차로 사고발생(봉담동탄)",
-"source": "스페셜타임스",
-"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qTk5SbE4xUUl5Zll1QU1kWmNzLXp5RV9SSXpNOE5HZThTYUdQeC00Q05iT19vaU5MUnF0VGVCY2JGOEpfQUlncUZyY2IzeW44ZDVwM1NBVzBZcUkzWHlmNTZET3VfbndOVGV0eHlrT0RZUm8?oc=5",
-"time": "2026-12-11T09:56:07+00:00",
-"stage": "속보"
-}
-],
-"level": "URGENT",
-"latest": "봉담동탄고속도로 [27K] 봉담IC 방면 1차로 사고발생(봉담동탄)",
-"tok": [
-"1차",
-"27K",
-"방면",
-"봉담IC",
-"봉담동탄",
-"봉담동탄고속도",
-"사고발생"
-]
 }
 ],
 "sns": {
@@ -2535,7 +2496,7 @@
 },
 "불났": {
 "n30": 0,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "정전": {
@@ -2544,9 +2505,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 2,
 "base": 1.4,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 1,
@@ -2564,18 +2525,18 @@
 "spike": false
 },
 "속보": {
-"n30": 8,
+"n30": 7,
 "base": 0.2,
 "spike": true
 },
 "지하철": {
 "n30": 1,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "사고": {
 "n30": 3,
-"base": 1.5,
+"base": 1.6,
 "spike": false
 },
 "실종": {
@@ -2753,16 +2714,6 @@
 "url": "https://www.youtube.com/watch?v=w2yjI5F_Xqk"
 },
 {
-"text": "수요 폭발할 듯ㅎㅎㅎㅎ",
-"handle": "risingcoconut.bsky.social",
-"name": "risingcoconut.bsky.social",
-"time": "2026-12-11T15:25:20.940Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/risingcoconut.bsky.social/post/3n4fpahhm7c2o",
-"term": "폭발"
-},
-{
 "platform": "YouTube",
 "text": "[펩트론 주가전망] 12/12 주말 긴급속보 바이오주 상승, \"다음 주 2곳\". 과연!",
 "handle": "UCtQ2D0IiOtN1gUI6_Pbt3YQ",
@@ -2846,32 +2797,25 @@
 ],
 "spikes": [
 {
-"term": "폭발",
-"n30": 5,
-"base": 1.4,
-"spike": true,
-"since": "2026-12-11T15:53:58.735172+00:00"
-},
-{
 "term": "속보",
-"n30": 8,
+"n30": 7,
 "base": 0.2,
 "spike": true,
-"since": "2026-12-11T15:53:58.735172+00:00"
+"since": "2026-12-11T15:56:14.631824+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
-"불났": 0.5,
+"불났": 0.45,
 "정전": 0.05,
-"폭발": 1.37,
+"폭발": 1.23,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.16,
-"지하철": 0.24,
-"사고": 1.64,
+"속보": 0.14,
+"지하철": 0.22,
+"사고": 1.78,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
