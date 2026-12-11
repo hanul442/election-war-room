@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T14:21:45.270655+00:00",
+"updated": "2026-12-11T14:24:01.212721+00:00",
 "errors": [],
 "events": [
 {
@@ -443,11 +443,12 @@
 "id": "Ba0JKUl92R2lRWFpzYzdnoc50900",
 "first": "2026-12-11T09:00:00+00:00",
 "last": "2026-12-11T12:21:21+00:00",
-"updated": "2026-12-11T12:41:02.882823+00:00",
+"updated": "2026-12-11T14:24:01.212721+00:00",
 "headline": "12일부터 리터당 휘발유 1724원·경유 1713원…60원씩 인하",
 "cat": "기타",
 "regions": [],
 "sources": [
+"KBS 뉴스",
 "SBS",
 "경향신문",
 "뉴시스",
@@ -522,6 +523,13 @@
 "stage": "후속"
 },
 {
+"title": "기름값 리터당 60원 인하…휘발유 1,724원·경유 1,713원",
+"source": "KBS 뉴스",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sSjEzNVVaZWk0S1BnNldIcFV0WXZwUDBqV1dUdERJRm5KMEk3MkxnMnZ1Y09UdWR2ZWlIZGh0ZVM1dTdCVk5aT2tzazE0aWJ5anFVVENZMGVIZVk?oc=5",
+"time": "2026-12-11T12:18:00+00:00",
+"stage": "후속"
+},
+{
 "title": "석유 최고가격 리터당 60원 인하…휘발유 1724원·경유 1713원",
 "source": "대한민국 정책브리핑",
 "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMGNLajJkUnhtc0FHbUk5RzBYQ0lSSnc3d2ZycGtaWTFZejgtTXFHMmpOUXRzRVhOX21FVWpsak85ME4wOEVYV1dfSGVqZngyMmpxZGdLTXdyeHl5LVpTUWJaczM5MmVudjYwZHBWX0dPVnJZR0lfT2NlQlRnWmxoSTBvOFJSY0NxQWc?oc=5",
@@ -543,10 +551,13 @@
 "60원씩",
 "6개월",
 "6개월만",
+"713원",
+"724원",
 "L당",
 "ℓ당",
 "검토",
 "경유",
+"기름값",
 "내려간다",
 "등유",
 "리터당",
@@ -3275,12 +3286,12 @@
 "spike": false
 },
 "폭발": {
-"n30": 6,
+"n30": 5,
 "base": 0.2,
 "spike": true
 },
 "붕괴": {
-"n30": 2,
+"n30": 1,
 "base": 0.6,
 "spike": false
 },
@@ -3296,12 +3307,12 @@
 },
 "속보": {
 "n30": 8,
-"base": 0.6,
+"base": 0.5,
 "spike": true
 },
 "지하철": {
 "n30": 2,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "사고": {
@@ -3578,32 +3589,32 @@
 "spikes": [
 {
 "term": "폭발",
-"n30": 6,
+"n30": 5,
 "base": 0.2,
 "spike": true,
-"since": "2026-12-11T14:21:45.270655+00:00"
+"since": "2026-12-11T14:24:01.212721+00:00"
 },
 {
 "term": "속보",
 "n30": 8,
-"base": 0.6,
+"base": 0.5,
 "spike": true,
-"since": "2026-12-11T14:21:45.270655+00:00"
+"since": "2026-12-11T14:24:01.212721+00:00"
 }
 ],
 "baseline": {
-"지진": 0.12,
+"지진": 0.11,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.18,
-"붕괴": 0.56,
+"폭발": 0.16,
+"붕괴": 0.5,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.5,
-"지하철": 0.59,
-"사고": 2.84,
-"실종": 0.54,
+"속보": 0.45,
+"지하철": 0.53,
+"사고": 2.86,
+"실종": 0.59,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -3814,6 +3825,24 @@
 },
 "trends": [
 {
+"term": "김금희",
+"traffic": "100+",
+"time": "2026-12-11T13:20:00+00:00",
+"news": [
+{
+"title": "[만물상] AI번역과 ‘유령 인간’",
+"source": "조선일보",
+"link": "https://www.chosun.com/opinion/manmulsang/2026/12/10/XDSFL6RII5ELVFMDCIOW2OAUTA/"
+},
+{
+"title": "소설가 김금희도…동의 없는 출판사 AI 삽화에 \"신뢰 깨져\"",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261211_0003906115"
+}
+],
+"new": true
+},
+{
 "term": "경유",
 "traffic": "100+",
 "time": "2026-12-11T12:50:00+00:00",
@@ -3869,7 +3898,7 @@
 },
 {
 "term": "유홍준",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-11T12:10:00+00:00",
 "news": [
 {
@@ -3887,7 +3916,7 @@
 },
 {
 "term": "개고기",
-"traffic": "1000+",
+"traffic": "2000+",
 "time": "2026-12-11T11:50:00+00:00",
 "news": [
 {
@@ -3909,14 +3938,14 @@
 "time": "2026-12-11T11:40:00+00:00",
 "news": [
 {
-"title": "BNK경남은행 권민규 계장, 경상남도지사 표창 수상",
-"source": "로이슈",
-"link": "https://www.lawissue.co.kr/view.php?ud=202612111639093974204ead0791_12"
+"title": "우리은행, 연말까지 중도상환수수료 면제…주담대 금리도 인하(종합)",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261211129951002"
 },
 {
-"title": "BNK경남은행 권민규 계장, 경남도지사 표창… 도정 홍보 기여",
-"source": "한국일보",
-"link": "https://www.hankookilbo.com/news/article/A2026121114480003768"
+"title": "우리은행, 주담대·전세대출 금리 인하…중도상환수수료도 면제",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261211_0003906021"
 }
 ],
 "new": true
@@ -3963,32 +3992,14 @@
 "time": "2026-12-11T11:40:00+00:00",
 "news": [
 {
-"title": "구글, 양자컴퓨터 첫 외부 배치…‘과학 명문’ MIT와 손잡는다",
-"source": "서울경제",
-"link": "https://www.sedaily.com/article/20124894"
+"title": "IBM 양자컴퓨팅, 매출화까지는 긴 여정…투자의견 '중립'-서스퀘하나",
+"source": "마켓인",
+"link": "https://marketin.edaily.co.kr/News/ReadE?newsId=04103286645677536"
 },
 {
-"title": "MIT, 2028년 Google 양자컴퓨터 도입 예정",
-"source": "remio",
-"link": "https://www.remio.ai/ko/post/google-quantum-computer-at-mit-planned-for-2028-ko"
-}
-],
-"new": true
-},
-{
-"term": "배그",
-"traffic": "200+",
-"time": "2026-12-11T11:40:00+00:00",
-"news": [
-{
-"title": "PGC 2026 그랜드 파이널 진출팀 안내",
-"source": "pubgesports.com",
-"link": "https://pubgesports.com/ko/news/11482"
-},
-{
-"title": "총상금 450만달러…크래프톤, 배틀그라운드 세계 최강자 가린다",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/tech/2026/12/11/2026121111153584224"
+"title": "IBM, 양자·PQC 역량 부각…BoA \"2027년 매출 성장 1%p 추가 기여\"",
+"source": "연합인포맥스",
+"link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448992"
 }
 ],
 "new": true
