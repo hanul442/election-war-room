@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-11T23:34:31.442600+00:00",
+"updated": "2026-12-11T23:36:48.944672+00:00",
 "errors": [],
 "events": [
 {
 "id": "mw2czFnT1ZMdzA1bkNCZwoc52324",
 "first": "2026-12-11T23:24:25+00:00",
 "last": "2026-12-11T23:24:25+00:00",
-"updated": "2026-12-11T23:29:55.072234+00:00",
+"updated": "2026-12-11T23:36:48.944672+00:00",
 "headline": "서해안고속도로 사고 처리중",
 "cat": "교통",
 "regions": [],
@@ -20,6 +20,13 @@
 "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0teDhQYVlyd0pwdzAtTnhzbW5yLXdTMFZCanBVcEc1M1d2TVRxNWNLdWMyUHVwSFVQSHhxWEdZVlRremxjODhlMXdzNU5uQzRUNVZWdEpzbDJod2tFM0ZYU3Rtemw2czFnT1ZMdzA1bkNCZw?oc=5",
 "time": "2026-12-11T23:24:25+00:00",
 "stage": "얼럿"
+},
+{
+"title": "[속보] 서해안고속도로 사고 처리중",
+"source": "스페셜타임스",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5odVA5eV9BMzRfRVF6NEZBeFBVS2ZmX2dlQ1N6NmdacmdNdmpOV3dqOW1vQURTSmhGd29KMXJsUTBkRGpUTG9ZY25TWmt1c0RTUktiZFFVcjZtY3ZLbXBTSE5FcGZKb3d4UndpaGlEbmFBOTA?oc=5",
+"time": "2026-12-11T23:24:25+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
@@ -1106,9 +1113,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 6,
-"base": 0.8,
-"spike": true
+"n30": 3,
+"base": 0.9,
+"spike": false
 },
 "붕괴": {
 "n30": 0,
@@ -1127,11 +1134,11 @@
 },
 "속보": {
 "n30": 5,
-"base": 2.6,
+"base": 2.7,
 "spike": false
 },
 "지하철": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -1142,7 +1149,7 @@
 },
 "실종": {
 "n30": 0,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "단수": {
@@ -1168,14 +1175,14 @@
 },
 "posts": [
 {
-"text": "현재 집안에서 금전적인 일만 있으면 제게 손부터 벌리고 보는 상황에, 이미 집안에서 제게 갚지 않은 돈이 천만원 단위고, 동생이 축의금을 다 받은걸 저는 받을지 못 받을지 모르는 상황인지라(말씀하신 바를 보니 어쩌면 저는 진짜 아예 못 받을지도 모르겠다 싶네요 하하) 알려주신건 감사한데 저도 폭발할만한 이유가 다 있다고 말씀드릴 수 있겠습니다.",
-"handle": "chicke.bsky.social",
-"name": "치케(상태: 병아리)",
-"time": "2026-12-11T23:31:10.248Z",
+"text": "배고파 ㅡㅡ 지하철도 떠낫어 젠장",
+"handle": "28to1.bsky.social",
+"name": "토즈",
+"time": "2026-12-11T23:34:19.553Z",
 "likes": 0,
 "reposts": 0,
-"url": "https://bsky.app/profile/chicke.bsky.social/post/3n4gkf4vne22k",
-"term": "폭발"
+"url": "https://bsky.app/profile/28to1.bsky.social/post/3n4gkksbhz227",
+"term": "지하철"
 },
 {
 "text": "속보: 밀워키 이슬람 센터 총격 사건의 용의자는 19세였으며 스와스티카가 그려진 방탄복을 입고 있었습니다.",
@@ -1372,28 +1379,20 @@
 "url": "https://www.youtube.com/watch?v=zp0KGHT9M-c"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 6,
-"base": 0.8,
-"spike": true,
-"since": "2026-12-11T23:34:31.442600+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.9,
+"폭발": 0.91,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 2.72,
-"지하철": 0.05,
-"사고": 0.45,
-"실종": 0.69,
+"속보": 2.85,
+"지하철": 0.15,
+"사고": 0.41,
+"실종": 0.62,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
