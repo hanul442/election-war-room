@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T04:15:22.700638+00:00",
+"updated": "2026-12-11T04:17:37.754010+00:00",
 "errors": [],
 "events": [
 {
@@ -4034,7 +4034,7 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 1,
+"n30": 0,
 "base": 0.8,
 "spike": false
 },
@@ -4054,13 +4054,13 @@
 "spike": false
 },
 "폭발": {
-"n30": 4,
+"n30": 5,
 "base": 0.1,
-"spike": false
+"spike": true
 },
 "붕괴": {
 "n30": 4,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "대피": {
@@ -4070,7 +4070,7 @@
 },
 "미사일": {
 "n30": 1,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "속보": {
@@ -4080,12 +4080,12 @@
 },
 "지하철": {
 "n30": 3,
-"base": 1.0,
+"base": 1.1,
 "spike": false
 },
 "사고": {
 "n30": 3,
-"base": 2.5,
+"base": 2.6,
 "spike": false
 },
 "실종": {
@@ -4115,6 +4115,16 @@
 }
 },
 "posts": [
+{
+"text": "이걸 해야 하는 입장이라면 정말 킹받… 을 구성입니다만 \n\n듣기만 할 입장에선 참 좋은 곡이라고 생각하긴 해요 교향시의 선구랄까 한 삼십년만 늦게 내셨어도 인기 폭발인데\n\n(알슈: 😳)",
+"handle": "fithele.bsky.social",
+"name": "피델🎻🫖📚👾👽",
+"time": "2026-12-11T04:15:18.653Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/fithele.bsky.social/post/3n4ejschmmc2y",
+"term": "폭발"
+},
 {
 "platform": "YouTube",
 "text": "에어프라이어에 종이호일만 넣고 예열하셨나요? 화재·과열 170건! 안전수칙 4가지 #Shorts",
@@ -4372,40 +4382,37 @@
 "reposts": 0,
 "url": "https://bsky.app/profile/dwengbee-jc.bsky.social/post/3n4eif6w75s2i",
 "term": "사고"
-},
-{
-"text": "【지진 정보】일본 시간 12월 11일 12:41경\n진원: Amakusa and Ashikita Region, Kumamoto Prefecture (M2.3, 깊이 약 10km)\n최대 진도: 1\n진도 1: 구마모토현\n이 지진으로 인한 쓰나미 걱정은 없습니다.\n(일본 기상청 발표)\n#일본 #지진 #방재",
-"handle": "ko.soramoyou.yk-planning.jp",
-"name": "Soramoyou 한국어",
-"time": "2026-12-11T03:46:31.947Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/ko.soramoyou.yk-planning.jp/post/3n4ei6umpms2w",
-"term": "지진"
 }
 ],
 "spikes": [
+{
+"term": "폭발",
+"n30": 5,
+"base": 0.1,
+"spike": true,
+"since": "2026-12-11T04:17:37.754010+00:00"
+},
 {
 "term": "속보",
 "n30": 8,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-11T04:15:22.700638+00:00"
+"since": "2026-12-11T04:17:37.754010+00:00"
 }
 ],
 "baseline": {
-"지진": 0.83,
+"지진": 0.75,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.05,
-"붕괴": 0.72,
+"폭발": 0.15,
+"붕괴": 0.65,
 "대피": 0.05,
-"미사일": 0.45,
+"미사일": 0.51,
 "속보": 0.05,
-"지하철": 1.12,
-"사고": 2.59,
-"실종": 0.1,
+"지하철": 1.21,
+"사고": 2.63,
+"실종": 0.09,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
