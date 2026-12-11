@@ -1,7 +1,38 @@
 {
-"updated": "2026-12-11T01:58:16.513908+00:00",
+"updated": "2026-12-11T02:00:31.750978+00:00",
 "errors": [],
 "events": [
+{
+"id": "wMmVIMjJ3WVBPRTd0WklHoc50156",
+"first": "2026-12-11T01:56:00+00:00",
+"last": "2026-12-11T01:56:00+00:00",
+"updated": "2026-12-11T02:00:31.750978+00:00",
+"headline": "동국제강 포항공장서 화재 발생",
+"cat": "재난",
+"regions": [
+"경북"
+],
+"sources": [
+"이투데이"
+],
+"updates": [
+{
+"title": "[속보] 동국제강 포항공장서 화재 발생",
+"source": "이투데이",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sd0xucmo1RkpFSEZ6VGY2TF93R2hlaEZ1TmVuVzk5X1YxZDZGQ3E4aTNpMmtha3dXZTc4UUM2a3ZwaThpenVHYl95OElaMjJkQWNkWUg3Z3VoUzJ3aHhkdjloSFpwMmVIMjJ3WVBPRTd0WklH?oc=5",
+"time": "2026-12-11T01:56:00+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "동국제강 포항공장서 화재 발생",
+"tok": [
+"동국제강",
+"발생",
+"포항공장서",
+"화재"
+]
+},
 {
 "id": "Yb0pHV0k0d3cyNzROVVhNoc50108",
 "first": "2026-12-11T01:08:56+00:00",
@@ -199,8 +230,8 @@
 {
 "id": "ssutm_campaigntotal_news0119",
 "first": "2026-12-11T01:19:01+00:00",
-"last": "2026-12-11T01:49:18+00:00",
-"updated": "2026-12-11T01:53:43.420870+00:00",
+"last": "2026-12-11T01:50:13+00:00",
+"updated": "2026-12-11T02:00:31.750978+00:00",
 "headline": "강금실 국정원장 후보자 “한반도 비핵화, 포기할 수 없는 목표”",
 "cat": "기타",
 "regions": [],
@@ -209,6 +240,7 @@
 "경향신문",
 "아이뉴스24",
 "조선일보",
+"티제이비",
 "파이낸셜뉴스"
 ],
 "updates": [
@@ -246,10 +278,17 @@
 "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01QlVoUjVTUEJkcFRPRmFtdFJzV0s2LVlOWDlVVTNXVDdjV0llYmRzR2RSc0FXU3BBd2s5YkphejZkN1dTX2M5eWdYUW1JMVFfRFdZMEhCZFlnZw?oc=5",
 "time": "2026-12-11T01:49:18+00:00",
 "stage": "속보"
+},
+{
+"title": "[속보] 강금실 \"한반도 비핵화는 포기할 수 없는 목표\"",
+"source": "티제이비",
+"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JaEFYMDh5eEVfU280Y3lheUF3RFl1MmRWYXBna1Z4VmhZX2dlblV2S2c0RU8yZ0dNd21YdWZBWlZfSWhIMWtDMk80SXpoNGpRcGF6eDlzZ1c5aDgx?oc=5",
+"time": "2026-12-11T01:50:13+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
-"latest": "강금실 \"한반도 비핵화, 포기할 수 없는 목표\"",
+"latest": "강금실 \"한반도 비핵화는 포기할 수 없는 목표\"",
 "tok": [
 "강금실",
 "관계",
@@ -4301,39 +4340,6 @@
 "잇는다",
 "주연"
 ]
-},
-{
-"id": "viewAKR202612110260000052326",
-"first": "2026-12-10T23:26:28+00:00",
-"last": "2026-12-10T23:26:28+00:00",
-"updated": "2026-12-10T23:32:11.681607+00:00",
-"headline": "[주말극장가] '폭설' 흥행 독주…'어벤져스' 예매 관객 93만명",
-"cat": "재난",
-"regions": [],
-"sources": [
-"연합뉴스"
-],
-"updates": [
-{
-"title": "[주말극장가] '폭설' 흥행 독주…'어벤져스' 예매 관객 93만명",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261211026000005",
-"time": "2026-12-10T23:26:28+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "[주말극장가] '폭설' 흥행 독주…'어벤져스' 예매 관객 93만명",
-"tok": [
-"93만명",
-"관객",
-"독주",
-"어벤져스",
-"예매",
-"주말극장",
-"폭설",
-"흥행"
-]
 }
 ],
 "sns": {
@@ -4360,7 +4366,7 @@
 },
 "폭발": {
 "n30": 4,
-"base": 1.9,
+"base": 2.0,
 "spike": false
 },
 "붕괴": {
@@ -4379,18 +4385,18 @@
 "spike": false
 },
 "속보": {
-"n30": 2,
+"n30": 1,
 "base": 0.6,
 "spike": false
 },
 "지하철": {
 "n30": 0,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "사고": {
 "n30": 3,
-"base": 2.5,
+"base": 2.6,
 "spike": false
 },
 "실종": {
@@ -4435,7 +4441,7 @@
 "handle": "sseoguide196.bsky.social",
 "name": "집만두",
 "time": "2026-12-11T01:45:28.846Z",
-"likes": 1,
+"likes": 2,
 "reposts": 0,
 "url": "https://bsky.app/profile/sseoguide196.bsky.social/post/3n4ebgf7lt227",
 "term": "폭발"
@@ -4647,17 +4653,17 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.27,
+"지진": 0.24,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.99,
-"붕괴": 0.3,
+"폭발": 2.09,
+"붕괴": 0.27,
 "대피": 0.05,
-"미사일": 0.74,
-"속보": 0.64,
-"지하철": 0.24,
-"사고": 2.57,
+"미사일": 0.77,
+"속보": 0.68,
+"지하철": 0.22,
+"사고": 2.61,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4820,9 +4826,9 @@
 "time": "2026-12-11T00:50:00+00:00",
 "news": [
 {
-"title": "KIA, 홍창기 4년 100억원에 영입",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/PYH20261210097800013"
+"title": "KIA, '출루 기계' 홍창기 영입...김도영과 시너지 낼까?",
+"source": "YTN",
+"link": "https://www.ytn.co.kr/_ln/0107_202612102319479764"
 },
 {
 "title": "'KIA행' 홍창기, 손편지로 LG 팬에 작별 인사…\"과분했지만 '창기 트윈스' 참 좋아했다\"",
