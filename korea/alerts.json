@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T23:29:55.072234+00:00",
+"updated": "2026-12-11T23:32:14.326570+00:00",
 "errors": [],
 "events": [
 {
@@ -77,12 +77,12 @@
 "id": "TNWLUNoaHVsZzJPTnBHUQoc52313",
 "first": "2026-12-11T23:13:37+00:00",
 "last": "2026-12-11T23:13:37+00:00",
-"updated": "2026-12-11T23:18:33.267812+00:00",
+"updated": "2026-12-11T23:32:14.326570+00:00",
 "headline": "서울양양고속도로 승용차 관련 사고처리중",
 "cat": "교통",
 "regions": [
-"서울",
-"강원"
+"강원",
+"서울"
 ],
 "sources": [
 "스페셜타임스"
@@ -94,6 +94,13 @@
 "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkQTF4UlFRRzBmek80M3RMRjh2RDl6OV9aUUZ6QXpSUVhNdk1YMDluclp3LTZ6RkRQd19PWEI0UmdFSUxhRllTOWh1NmlaOFd4OFJ3ZXE1VjFDWVFyaEVvZFhxaTNWLUNoaHVsZzJPTnBHUQ?oc=5",
 "time": "2026-12-11T23:13:37+00:00",
 "stage": "얼럿"
+},
+{
+"title": "[속보] 서울양양고속도로 승용차 관련 사고처리중",
+"source": "스페셜타임스",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJRF9nMUt2RUVxREZ1ZFd6WUVqU0JDbkNQZ09kQnlWQkwxT01SYXpsVVlkSWVwMUxuX1gtbDhlcjNKTUpJTHAwUXMxRzZDRmR1dlhaREp2STQ5MVltSndzSklmT18wWnBMLTRIalRfVnlRVEk?oc=5",
+"time": "2026-12-11T23:13:37+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
@@ -1084,7 +1091,7 @@
 "spike": false
 },
 "화재": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -1099,7 +1106,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 8,
+"n30": 7,
 "base": 0.6,
 "spike": true
 },
@@ -1114,17 +1121,17 @@
 "spike": false
 },
 "미사일": {
-"n30": 2,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 6,
-"base": 2.2,
+"n30": 5,
+"base": 2.4,
 "spike": false
 },
 "지하철": {
-"n30": 4,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
@@ -1160,6 +1167,16 @@
 }
 },
 "posts": [
+{
+"text": "현재 집안에서 금전적인 일만 있으면 제게 손부터 벌리고 보는 상황에, 이미 집안에서 제게 갚지 않은 돈이 천만원 단위고, 동생이 축의금을 다 받은걸 저는 받을지 못 받을지 모르는 상황인지라(말씀하신 바를 보니 어쩌면 저는 진짜 아예 못 받을지도 모르겠다 싶네요 하하) 알려주신건 감사한데 저도 폭발할만한 이유가 다 있다고 말씀드릴 수 있겠습니다.",
+"handle": "chicke.bsky.social",
+"name": "치케(상태: 병아리)",
+"time": "2026-12-11T23:31:10.248Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/chicke.bsky.social/post/3n4gkf4vne22k",
+"term": "폭발"
+},
 {
 "text": "속보: 밀워키 이슬람 센터 총격 사건의 용의자는 19세였으며 스와스티카가 그려진 방탄복을 입고 있었습니다.",
 "handle": "spectatorindexko.bsky.social",
@@ -1368,10 +1385,10 @@
 "spikes": [
 {
 "term": "폭발",
-"n30": 8,
+"n30": 7,
 "base": 0.6,
 "spike": true,
-"since": "2026-12-11T23:29:55.072234+00:00"
+"since": "2026-12-11T23:32:14.326570+00:00"
 }
 ],
 "baseline": {
@@ -1379,14 +1396,14 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.64,
+"폭발": 0.78,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 2.42,
+"속보": 2.58,
 "지하철": 0.05,
-"사고": 0.56,
-"실종": 0.74,
+"사고": 0.5,
+"실종": 0.77,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -1679,9 +1696,9 @@
 "link": "https://sports.khan.co.kr/article/202612120802003"
 },
 {
-"title": "샬케 04·프로시노네, 원정서 나란히 승리…경기 결과 종합",
-"source": "재경일보",
-"link": "https://news.jkn.co.kr/post/1159796"
+"title": "황희찬, 분데스리가 시즌 첫 골 성공…샬케는 함부르크에 3-1 완승",
+"source": "마이데일리",
+"link": "https://www.mydaily.co.kr/page/view/2026121208095345257"
 }
 ],
 "new": false
