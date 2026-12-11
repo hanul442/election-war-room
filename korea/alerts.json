@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T09:01:12.747355+00:00",
+"updated": "2026-12-11T09:03:29.692095+00:00",
 "errors": [],
 "events": [
 {
@@ -72,7 +72,7 @@
 "id": "ndDanlIN1c1QThVOV93Zwoc50127",
 "first": "2026-12-11T01:27:19+00:00",
 "last": "2026-12-11T08:56:16+00:00",
-"updated": "2026-12-11T08:58:57.246515+00:00",
+"updated": "2026-12-11T09:03:29.692095+00:00",
 "headline": "수도권제1순환고속도로 사고 처리중",
 "cat": "교통",
 "regions": [
@@ -249,6 +249,13 @@
 "stage": "속보"
 },
 {
+"title": "[속보] 수도권제1순환고속도로 사고차 처리중",
+"source": "스페셜타임스",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VRXd4TDViRjREVFpibmdid3VNbFFSS2t1c1dFbXFDN2IzUG9SMUhCbVRLVDhsS3BHSnItSFVZbTJiLS1kNV9JQm5GMlJfWmQzSU16eHY3UEZzUHNnckd0R01obTZWOTZnaGFxM3JtUDcwY0k?oc=5",
+"time": "2026-12-11T08:40:56+00:00",
+"stage": "속보"
+},
+{
 "title": "[속보] 경부고속도로 승용차 관련 사고처리중",
 "source": "스페셜타임스",
 "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ucThNVEVqeHlyXzc5RF9ObXhkd1FqZDZMZm1CVWFCUC15MzFSbzVqd1BINFVBZk15bjRQcmxYcWdmWHNxNUxZa0xmc1JHdVZ5eXpFM2UyalJkRFB6cm8zMlJVanVhMkFVWjFIMTRrSXRUZw?oc=5",
@@ -291,11 +298,12 @@
 "id": "wNISX20261211_00039059910823",
 "first": "2026-12-11T08:23:52+00:00",
 "last": "2026-12-11T08:55:54+00:00",
-"updated": "2026-12-11T08:58:57.246515+00:00",
+"updated": "2026-12-11T09:03:29.692095+00:00",
 "headline": "대법원, 14일 이상민 '내란 혐의' 상고심 선고 생중계 결정",
 "cat": "사회",
 "regions": [],
 "sources": [
+"YTN",
 "뉴스1",
 "뉴시스",
 "데일리안",
@@ -304,6 +312,13 @@
 "헤럴드경제"
 ],
 "updates": [
+{
+"title": "[속보] 대법, 이상민 '내란중요임무종사' 선고 생중계 결정",
+"source": "YTN",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10WHJ2Rmo1T0piWmRxUTZiZWxHa19Qd2lSTTFGT29SSnNmaVBLRWNJYlJ5NVduY3hldEJPYWtGcDNzZllneEhxZzR3MlJmUEstOGJlZGtNUFlSQzUzYkFkQlA5Z0o4ZDVEN0VLdUtsSQ?oc=5",
+"time": "2026-12-11T08:21:00+00:00",
+"stage": "속보"
+},
 {
 "title": "[속보]대법원, 14일 이상민 '내란 혐의' 상고심 선고 생중계 결정",
 "source": "뉴시스",
@@ -361,6 +376,7 @@
 "결정",
 "내란",
 "내란사건",
+"내란중요임무종사",
 "대법",
 "대법원",
 "사건",
@@ -4159,7 +4175,7 @@
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "화재": {
@@ -4179,7 +4195,7 @@
 },
 "폭발": {
 "n30": 1,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "붕괴": {
@@ -4198,13 +4214,13 @@
 "spike": false
 },
 "속보": {
-"n30": 7,
+"n30": 6,
 "base": 0.1,
 "spike": true
 },
 "지하철": {
 "n30": 3,
-"base": 1.2,
+"base": 1.3,
 "spike": false
 },
 "사고": {
@@ -4214,7 +4230,7 @@
 },
 "실종": {
 "n30": 0,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "단수": {
@@ -4473,28 +4489,28 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 7,
+"n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-11T09:01:12.747355+00:00"
+"since": "2026-12-11T09:03:29.692095+00:00"
 }
 ],
 "baseline": {
-"지진": 0.23,
+"지진": 0.21,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.23,
+"폭발": 0.21,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 1.31,
-"사고": 2.55,
-"실종": 0.15,
+"지하철": 1.38,
+"사고": 2.59,
+"실종": 0.14,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.11,
+"먹통": 0.1,
 "산불": 0.05
 },
 "errors": [],
@@ -4684,6 +4700,49 @@
 },
 "trends": [
 {
+"term": "000660",
+"traffic": "2000+",
+"time": "2026-12-11T08:00:00+00:00",
+"news": [],
+"new": true
+},
+{
+"term": "제레미 비슬리",
+"traffic": "200+",
+"time": "2026-12-11T08:00:00+00:00",
+"news": [
+{
+"title": "‘10승 듀오’ 로드리게스·비슬리, 내년에도 롯데와 동행",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736550"
+},
+{
+"title": "롯데, 로드리게스·비슬리 재계약…내년 시즌 외국인 구성 완료",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261211104500007"
+}
+],
+"new": true
+},
+{
+"term": "서울경찰청",
+"traffic": "100+",
+"time": "2026-12-11T08:00:00+00:00",
+"news": [
+{
+"title": "서울경찰청, '스토킹 원스톱 지원센터' 핫라인 구축",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261211_0003905884"
+},
+{
+"title": "서혜진 경기도의원, 도교육청에 ‘학교 디지털 성범죄 전담팀 신설’ 촉구",
+"source": "경기일보",
+"link": "https://www.kyeonggi.com/article/20261210580694"
+}
+],
+"new": true
+},
+{
 "term": "김형연",
 "traffic": "100+",
 "time": "2026-12-11T07:50:00+00:00",
@@ -4777,7 +4836,7 @@
 {
 "title": "인도 동물원서 ‘살인 전력’ 호랑이 탈출…주민들 닷새째 공포 [잇슈 SNS]",
 "source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/view.do?ncd=8736071"
+"link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736071"
 },
 {
 "title": "‘살인 호랑이’ 동물원 탈출…코끼리-드론 동원에도 엿새째 못잡아 ‘공포’",
@@ -4786,60 +4845,6 @@
 }
 ],
 "new": false
-},
-{
-"term": "nba",
-"traffic": "200+",
-"time": "2026-12-11T06:10:00+00:00",
-"news": [
-{
-"title": "Victor Wembanyama shrugs off revenge talk as Spurs eye NBA Cup title a year after losing to Knicks",
-"source": "Fox News",
-"link": "https://www.foxnews.com/outkick-sports/victor-wembanyama-shrugs-off-revenge-talk-spurs-eye-nba-cup-title-year-after-losing-knicks"
-},
-{
-"title": "‘Twitter Told Me He’s Horrible, Arrogant,’ ‘Man of The People’ — Fans Back Victor Wembanyama’s NBA Cup Bonus Hopes for Spurs Staff, 2-Way Players",
-"source": "Yahoo Sports",
-"link": "https://sports.yahoo.com/nba/articles/twitter-told-horrible-arrogant-man-034331123.html"
-}
-],
-"new": true
-},
-{
-"term": "네일",
-"traffic": "200+",
-"time": "2026-12-11T05:50:00+00:00",
-"news": [
-{
-"title": "‘낭만의 동행’ KIA, 네일의 연봉 양보로 외국인 3인 전원 잔류",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/view.do?ncd=8736549"
-},
-{
-"title": "KIA 타이거즈, 해럴드 카스트로 130만 달러에 잔류 확정…21홈런 강타자와 우승 도전",
-"source": "제민일보",
-"link": "http://www.jemin.com/news/articleView.html?idxno=851292"
-}
-],
-"new": true
-},
-{
-"term": "안세영 경기",
-"traffic": "100+",
-"time": "2026-12-11T05:50:00+00:00",
-"news": [
-{
-"title": "안세영, 中 왕즈이에 0대2 충격패…58연승 무산·시즌 12승 신기록도 불발",
-"source": "조선일보",
-"link": "https://www.chosun.com/international/international_general/2026/12/11/5HQH4HCJZRGERKWHI6TZO7CLSM/"
-},
-{
-"title": "대기록 무산된 안세영, 끝내 눈물…\"내 리듬대로 경기하지 못했다\"",
-"source": "뉴스1",
-"link": "https://www.news1.kr/sports/general-sport/6384441"
-}
-],
-"new": true
 }
 ],
 "trendSeen": [
