@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T22:41:59.637268+00:00",
+"updated": "2026-12-11T22:44:14.990686+00:00",
 "errors": [],
 "events": [
 {
@@ -984,7 +984,7 @@
 },
 "속보": {
 "n30": 8,
-"base": 0.4,
+"base": 0.5,
 "spike": true
 },
 "지하철": {
@@ -1192,13 +1192,13 @@
 {
 "term": "속보",
 "n30": 8,
-"base": 0.4,
+"base": 0.5,
 "spike": true,
-"since": "2026-12-11T22:41:59.637268+00:00"
+"since": "2026-12-11T22:44:14.990686+00:00"
 }
 ],
 "baseline": {
-"지진": 0.12,
+"지진": 0.11,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
@@ -1206,7 +1206,7 @@
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.45,
+"속보": 0.51,
 "지하철": 0.05,
 "사고": 0.05,
 "실종": 0.05,
@@ -1375,19 +1375,55 @@
 },
 "trends": [
 {
+"term": "손예진",
+"traffic": "500+",
+"time": "2026-12-11T21:40:00+00:00",
+"news": [
+{
+"title": "공실 늪 빠졌던 손예진 244억 빌딩, '통임대' 승부수로 대반전",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261211_0003905248"
+},
+{
+"title": "244억 주고 샀는데 반년 넘게 '텅텅'…손예진 빌딩의 반전",
+"source": "마켓인",
+"link": "https://marketin.edaily.co.kr/News/ReadE?newsId=03958966645677536"
+}
+],
+"new": true
+},
+{
+"term": "국가유공자",
+"traffic": "100+",
+"time": "2026-12-11T21:40:00+00:00",
+"news": [
+{
+"title": "국가보훈부 서울남부보훈지청, 효성과 함께 ‘국가유공자 구순잔치 행사’ 실시",
+"source": "관악신문",
+"link": "https://www.gtimes.co.kr/news/articleView.html?idxno=22336"
+},
+{
+"title": "화성시 보훈가족 250여명 한자리에…유공자 12명 표창",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261211_0003905625"
+}
+],
+"new": true
+},
+{
 "term": "배당",
 "traffic": "5000+",
 "time": "2026-12-11T21:30:00+00:00",
 "news": [
 {
-"title": "대주주 12만원 받을 때 일반주주는 91만원… 소액주주 우대하는 차등배당 기업들",
-"source": "한국경제",
-"link": "https://www.hankyung.com/article/202612101920i"
+"title": "저PBR주보다 배당 늘리는 기업에 주목해야 하는 이유",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/economy/12231086"
 },
 {
-"title": "“매년 배당금 2배 올려준다…코스피 폭락 질렸다면 이게 딱”",
-"source": "중앙일보",
-"link": "https://www.joongang.co.kr/article/25485485"
+"title": "“상속세법 개정에 지주사 주주환원 확대 기대…SK·삼성물산 주목”",
+"source": "Chosunbiz",
+"link": "https://biz.chosun.com/stock/stock_general/2026/12/11/MX6SVTQNFFCYZKDTHRDXTSRDBM/"
 }
 ],
 "new": true
@@ -1465,6 +1501,13 @@
 "new": true
 },
 {
+"term": "젠슨 황 엔비디아 ceo 미국 청문회 사퇴 요구 최신 뉴스 알려줘",
+"traffic": "100+",
+"time": "2026-12-11T19:50:00+00:00",
+"news": [],
+"new": true
+},
+{
 "term": "칸",
 "traffic": "100+",
 "time": "2026-12-11T16:00:00+00:00",
@@ -1496,60 +1539,6 @@
 "title": "\"한 번 넘어지면 끝?\"…'공신' 강성태, 서울대 정시 내신 40% 확대 비판",
 "source": "뉴시스",
 "link": "https://www.newsis.com/view/NISX20261211_0003904994"
-}
-],
-"new": true
-},
-{
-"term": "한국경제신문",
-"traffic": "200+",
-"time": "2026-12-11T15:20:00+00:00",
-"news": [
-{
-"title": "[인사] 한국경제신문",
-"source": "인더뉴스",
-"link": "https://www.inthenews.co.kr/news/article.html?no=95852"
-},
-{
-"title": "[인사] 한국경제신문",
-"source": "한국사회복지저널",
-"link": "http://www.ksw-news.com/news/articleView.html?idxno=3075330"
-}
-],
-"new": false
-},
-{
-"term": "홍현희",
-"traffic": "100+",
-"time": "2026-12-11T15:10:00+00:00",
-"news": [
-{
-"title": "‘49kg’ 홍현희, 이 정도로 달라졌다고? 물오른 미모 [DA★]",
-"source": "스포츠동아",
-"link": "https://sports.donga.com/ent/article/all/20261210/135175024/1"
-},
-{
-"title": "45세 홍현희야? 16kg 감량 근황…비포 앤 애프터 보니 다른 사람인 줄[핫피플]",
-"source": "OSEN",
-"link": "https://www.osen.co.kr/article/G1112921647"
-}
-],
-"new": false
-},
-{
-"term": "청계천",
-"traffic": "200+",
-"time": "2026-12-11T15:00:00+00:00",
-"news": [
-{
-"title": "이번 주말은 여기다! 서울에서 즐기는 빛·야경·예술",
-"source": "서울특별시",
-"link": "https://mediahub.seoul.go.kr/archives/2020319"
-},
-{
-"title": "내일 광화문광장서 서울윈터페스티벌 통합개막식",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261211029600004"
 }
 ],
 "new": true
