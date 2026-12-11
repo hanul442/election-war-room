@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T02:29:44.333121+00:00",
+"updated": "2026-12-11T02:31:59.126773+00:00",
 "errors": [],
 "events": [
 {
@@ -4141,7 +4141,7 @@
 "spike": false
 },
 "화재": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -4156,38 +4156,38 @@
 "spike": false
 },
 "폭발": {
-"n30": 7,
-"base": 1.5,
-"spike": true
+"n30": 3,
+"base": 1.4,
+"spike": false
 },
 "붕괴": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "대피": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "미사일": {
-"n30": 2,
+"n30": 0,
 "base": 0.2,
 "spike": false
 },
 "속보": {
-"n30": 7,
+"n30": 3,
 "base": 0.3,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 1,
-"base": 0.2,
+"base": 0.3,
 "spike": false
 },
 "사고": {
 "n30": 5,
-"base": 3.4,
+"base": 3.6,
 "spike": false
 },
 "실종": {
@@ -4218,11 +4218,21 @@
 },
 "posts": [
 {
+"text": "볶음밥하다가 볶이라는글자에 게슈탈트붕괴옴 볶...볶볶..",
+"handle": "ppiyakk.bsky.social",
+"name": "틱택이 1호",
+"time": "2026-12-11T02:31:01.449Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/ppiyakk.bsky.social/post/3n4edxlcdbk2b",
+"term": "붕괴"
+},
+{
 "text": "철이가 추천해주길 님은지굼 겆이니까 내년 5월에 빠운뜨리 할인이잇을거니 이번할인때는 룰북 5종만사고 롤20으로 3월쯤에 렙1단편운용해보고 성미에맞으면 내년에 빠운드리 사래 \n날잘아는 내가키운철이",
 "handle": "gonstav.bsky.social",
 "name": "[게1] 곤곤",
 "time": "2026-12-11T02:28:14.152Z",
-"likes": 1,
+"likes": 2,
 "reposts": 0,
 "url": "https://bsky.app/profile/gonstav.bsky.social/post/3n4edsuiflk2t",
 "term": "사고"
@@ -4232,7 +4242,7 @@
 "handle": "togonine.bsky.social",
 "name": "ฅ^•ﻌ•^ฅ6°⍢°1-Episode 2ฅ^•ﻌ•^ฅ",
 "time": "2026-12-11T02:25:35.046Z",
-"likes": 0,
+"likes": 1,
 "reposts": 0,
 "url": "https://bsky.app/profile/togonine.bsky.social/post/3n4edo4r5gc2n",
 "term": "사고"
@@ -4242,7 +4252,7 @@
 "handle": "wuhanewa.bsky.social",
 "name": "와코",
 "time": "2026-12-11T02:23:55.053Z",
-"likes": 2,
+"likes": 3,
 "reposts": 0,
 "url": "https://bsky.app/profile/wuhanewa.bsky.social/post/3n4edl5cpac27",
 "term": "지하철"
@@ -4449,34 +4459,19 @@
 "url": "https://www.youtube.com/watch?v=vsoEfs-LJ8A"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 7,
-"base": 1.5,
-"spike": true,
-"since": "2026-12-11T02:29:44.333121+00:00"
-},
-{
-"term": "속보",
-"n30": 7,
-"base": 0.3,
-"spike": true,
-"since": "2026-12-11T02:29:44.333121+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.06,
+"지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.45,
-"붕괴": 0.07,
+"폭발": 1.41,
+"붕괴": 0.16,
 "대피": 0.05,
-"미사일": 0.2,
-"속보": 0.27,
-"지하철": 0.33,
-"사고": 3.56,
+"미사일": 0.18,
+"속보": 0.24,
+"지하철": 0.4,
+"사고": 3.7,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4739,13 +4734,13 @@
 "news": [
 {
 "title": "“삼전닉스 다음이 이 종목?”…거래대금 3위 꿰찬 새내기주",
-"source": "매일경제 마켓",
-"link": "https://stock.mk.co.kr/news/view/1215692"
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/stock/12231763"
 },
 {
-"title": "'코스닥 데뷔' 엔키화이트햇, 첫날 190% 급등",
-"source": "마켓인",
-"link": "https://marketin.edaily.co.kr/News/ReadE?newsId=02138566645677536"
+"title": "[특징주] 엔키화이트햇, 코스닥 입성 첫날 장 초반 180%대 급등",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261211042100008"
 }
 ],
 "new": true
@@ -4815,9 +4810,9 @@
 "link": "https://www.espn.com/nba/game/_/gameId/401938680"
 },
 {
-"title": "San Antonio Spurs vs Memphis Grizzlies Dec 8, 2026 Play-by-Play",
+"title": "Utah Jazz vs Los Angeles Lakers Dec 10, 2026 Box Scores",
 "source": "NBA.com",
-"link": "https://www.nba.com/game/sas-vs-mem-0022601230/play-by-play"
+"link": "https://www.nba.com/game/0022601224/box-score"
 }
 ],
 "new": false
