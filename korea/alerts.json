@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T15:21:50.621708+00:00",
+"updated": "2026-12-11T15:24:09.581688+00:00",
 "errors": [],
 "events": [
 {
@@ -3050,7 +3050,7 @@
 },
 "불났": {
 "n30": 1,
-"base": 0.2,
+"base": 0.3,
 "spike": false
 },
 "정전": {
@@ -3080,7 +3080,7 @@
 },
 "속보": {
 "n30": 5,
-"base": 0.8,
+"base": 0.7,
 "spike": true
 },
 "지하철": {
@@ -3346,29 +3346,29 @@
 "n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-11T15:21:50.621708+00:00"
+"since": "2026-12-11T15:24:09.581688+00:00"
 },
 {
 "term": "속보",
 "n30": 5,
-"base": 0.8,
+"base": 0.7,
 "spike": true,
-"since": "2026-12-11T15:21:50.621708+00:00"
+"since": "2026-12-11T15:24:09.581688+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
-"불났": 0.32,
+"불났": 0.39,
 "정전": 0.05,
-"폭발": 0.15,
+"폭발": 0.24,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.68,
-"지하철": 0.69,
-"사고": 0.77,
-"실종": 0.11,
+"속보": 0.61,
+"지하철": 0.72,
+"사고": 0.69,
+"실종": 0.1,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -3570,6 +3570,42 @@
 },
 "trends": [
 {
+"term": "류현진",
+"traffic": "200+",
+"time": "2026-12-11T14:20:00+00:00",
+"news": [
+{
+"title": "이서진 지각 사태…류현진 “프로 세계에선 상상 불가” (비서진)",
+"source": "스포츠동아",
+"link": "https://sports.donga.com/ent/article/all/20261210/135177457/1"
+},
+{
+"title": "배지현 폭로에 발끈한 류현진 \"직장에서까지 개인 생활을 왜?!\"",
+"source": "국제뉴스",
+"link": "https://www.gukjenews.com/news/articleView.html?idxno=3779682"
+}
+],
+"new": true
+},
+{
+"term": "김호중",
+"traffic": "100+",
+"time": "2026-12-11T14:10:00+00:00",
+"news": [
+{
+"title": "'음주 뺑소니' 김호중 조기출소→발목 재수술?...실제 근황은",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/entertainment/2026/12/11/2026121118151934085"
+},
+{
+"title": "[단독] 김호중, 8월 수술 이어 또 수술대…활동 재개 안갯속",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/hot-issues/12232027"
+}
+],
+"new": true
+},
+{
 "term": "윤혜진",
 "traffic": "200+",
 "time": "2026-12-11T14:00:00+00:00",
@@ -3606,24 +3642,6 @@
 "new": true
 },
 {
-"term": "펀치 원숭이",
-"traffic": "500+",
-"time": "2026-12-11T13:20:00+00:00",
-"news": [
-{
-"title": "오랑우탄 인형으로 화제 된 일본 원숭이 ‘펀치’ 사망…생후 16개월",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202612111918001"
-},
-{
-"title": "죽은 아기 원숭이 펀치 곁엔…엄마 대신하던 오랑우탄 인형만 덩그러니",
-"source": "한겨레",
-"link": "https://www.hani.co.kr/arti/international/japan/1291677.html"
-}
-],
-"new": true
-},
-{
 "term": "김금희",
 "traffic": "200+",
 "time": "2026-12-11T13:20:00+00:00",
@@ -3637,6 +3655,24 @@
 "title": "[만물상] AI번역과 ‘유령 인간’",
 "source": "조선일보",
 "link": "https://www.chosun.com/opinion/manmulsang/2026/12/10/XDSFL6RII5ELVFMDCIOW2OAUTA/"
+}
+],
+"new": true
+},
+{
+"term": "펀치 원숭이",
+"traffic": "500+",
+"time": "2026-12-11T13:20:00+00:00",
+"news": [
+{
+"title": "오랑우탄 인형으로 화제 된 일본 원숭이 ‘펀치’ 사망…생후 16개월",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612111918001"
+},
+{
+"title": "죽은 아기 원숭이 펀치 곁엔…엄마 대신하던 오랑우탄 인형만 덩그러니",
+"source": "한겨레",
+"link": "https://www.hani.co.kr/arti/international/japan/1291677.html"
 }
 ],
 "new": true
@@ -3709,42 +3745,6 @@
 "title": "강유정 “교통위반 송구…“거의 남편이 운전”",
 "source": "국제신문",
 "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261211.99099003972&kid="
-}
-],
-"new": true
-},
-{
-"term": "개고기",
-"traffic": "2000+",
-"time": "2026-12-11T11:50:00+00:00",
-"news": [
-{
-"title": "'개식용 종식법' 내년 2월 본격 시행…전업지원 예산 8배 확대",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261209130700017"
-},
-{
-"title": "‘내년부터 보신탕 팔면 최대 징역 2년’…정부, 40억 풀어 간판 바꾼다",
-"source": "문화일보",
-"link": "https://www.munhwa.com/article/11637706"
-}
-],
-"new": true
-},
-{
-"term": "은행",
-"traffic": "5000+",
-"time": "2026-12-11T11:40:00+00:00",
-"news": [
-{
-"title": "NH농협은행, 퇴직연금 ETF 당일매매 도입…연말까지 300종 확대 By 알파경제 alphabiz",
-"source": "Investing.com 한국어",
-"link": "https://kr.investing.com/news/stock-market-news/article-2207194"
-},
-{
-"title": "농협은행도 퇴직연금 ETF 당일매매 도입…5대 은행 모두 가능",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/finance/2026/12/11/2026121111450325227"
 }
 ],
 "new": true
