@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T04:22:06.572483+00:00",
+"updated": "2026-12-11T04:24:20.573649+00:00",
 "errors": [],
 "events": [
 {
@@ -4043,7 +4043,7 @@
 "terms": {
 "지진": {
 "n30": 0,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "화재": {
@@ -4063,12 +4063,12 @@
 },
 "폭발": {
 "n30": 5,
-"base": 0.2,
+"base": 0.3,
 "spike": true
 },
 "붕괴": {
 "n30": 4,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "대피": {
@@ -4088,12 +4088,12 @@
 },
 "지하철": {
 "n30": 3,
-"base": 1.3,
+"base": 1.4,
 "spike": false
 },
 "사고": {
 "n30": 2,
-"base": 2.8,
+"base": 2.7,
 "spike": false
 },
 "실종": {
@@ -4128,7 +4128,7 @@
 "handle": "rexbb.bsky.social",
 "name": "광수와 옥순",
 "time": "2026-12-11T04:19:15.481Z",
-"likes": 9,
+"likes": 13,
 "reposts": 0,
 "url": "https://bsky.app/profile/rexbb.bsky.social/post/3n4ejzefst22a",
 "term": "사고"
@@ -4386,31 +4386,31 @@
 {
 "term": "폭발",
 "n30": 5,
-"base": 0.2,
+"base": 0.3,
 "spike": true,
-"since": "2026-12-11T04:22:06.572483+00:00"
+"since": "2026-12-11T04:24:20.573649+00:00"
 },
 {
 "term": "속보",
 "n30": 7,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-11T04:22:06.572483+00:00"
+"since": "2026-12-11T04:24:20.573649+00:00"
 }
 ],
 "baseline": {
-"지진": 0.61,
+"지진": 0.55,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.32,
-"붕괴": 0.53,
+"폭발": 0.39,
+"붕괴": 0.48,
 "대피": 0.05,
-"미사일": 0.6,
+"미사일": 0.64,
 "속보": 0.05,
-"지하철": 1.36,
-"사고": 2.69,
-"실종": 0.07,
+"지하철": 1.42,
+"사고": 2.62,
+"실종": 0.06,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -4621,10 +4621,64 @@
 },
 "trends": [
 {
+"term": "치매",
+"traffic": "2000+",
+"time": "2026-12-11T03:20:00+00:00",
+"news": [
+{
+"title": "“이 증상 있으면 이미 치매”…뇌 찌꺼기 싹 없애는 방법",
+"source": "미주중앙일보",
+"link": "https://www.koreadaily.com/article/20261210164852150"
+},
+{
+"title": "치매 환자 100만 시대, '3040 치매' 비상…'초로기 치매' 증상은",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261209_0003902686"
+}
+],
+"new": true
+},
+{
+"term": "금융감독원",
+"traffic": "100+",
+"time": "2026-12-11T03:20:00+00:00",
+"news": [
+{
+"title": "李 대통령은 금융약자 보호 주문했는데…금감원 부산울산지원은 실직자에 소송 안내",
+"source": "펜앤마이크",
+"link": "https://www.pennmike.com/news/articleView.html?idxno=134082"
+},
+{
+"title": "금감원장 '사람 살리는 금융' 캠페인 동참…금융위원장에 바통",
+"source": "매일경제 마켓",
+"link": "https://stock.mk.co.kr/news/view/1215029"
+}
+],
+"new": true
+},
+{
 "term": "자폭형 무인 항공기",
 "traffic": "500+",
 "time": "2026-12-11T03:10:00+00:00",
 "news": [],
+"new": true
+},
+{
+"term": "soyeon i'm gonna toesa (japanese ver.)",
+"traffic": "100+",
+"time": "2026-12-11T03:10:00+00:00",
+"news": [
+{
+"title": "i-dle's Soyeon to Release Japanese Adaptation of 'I'll Quit'",
+"source": "조선일보",
+"link": "https://www.chosun.com/english/kpop-culture-en/2026/12/10/YQABN5446VAHRKIL2JCQLBBLMU/"
+},
+{
+"title": "i-dle's Soyeon to release Japanese version of ‘I’m gonna Toesa’",
+"source": "Korea JoongAng Daily",
+"link": "https://www.koreajoongangdaily.com/entertainment/idles-soyeon-to-release-japanese-version-of-im-gonna-toesanbsp/13016096"
+}
+],
 "new": true
 },
 {
@@ -4665,7 +4719,7 @@
 },
 {
 "term": "혜리",
-"traffic": "2000+",
+"traffic": "5000+",
 "time": "2026-12-11T02:40:00+00:00",
 "news": [],
 "new": false
@@ -4694,86 +4748,32 @@
 "time": "2026-12-11T02:20:00+00:00",
 "news": [
 {
-"title": "월드컵 16강 이끈 벤투, 4년 만에 한국 복귀",
-"source": "조선일보",
-"link": "https://www.chosun.com/sports/football/2026/12/11/XWXUKPTX35F2JNOXC6NPKBJ57Q/"
+"title": "\"2027년엔 우승컵 들고 돌아오겠다\" 아쉬움 속에서 한 뼘 더 자란 송범근, 차기 국대 수문장의 다짐[현장인터뷰]",
+"source": "스포츠조선",
+"link": "https://www.sportschosun.com/football/2026-12-10/202612090100057380004365"
 },
 {
-"title": "파울루 벤투, 전북 현대 신임 감독 공식 선임… 2년 계약·'벤투 사단' 4명 동반 합류 | 스탠딩아웃 STANDING OUT",
-"source": "Daum",
-"link": "https://v.daum.net/v/Hnkzy3UZ6x"
+"title": "'오!쎈' 스포츠 포토 현장",
+"source": "ZUM 뉴스",
+"link": "https://m.news.zum.com/photo/58101856/109299099?cm=news_photolist&r=3&thumb=1"
 }
 ],
 "new": true
 },
 {
-"term": "대기 오염",
-"traffic": "1000+",
-"time": "2026-12-11T01:40:00+00:00",
+"term": "코웨이",
+"traffic": "100+",
+"time": "2026-12-11T02:00:00+00:00",
 "news": [
 {
-"title": "AI 데이터센터 대기오염 배출, 위성에서 포착…배출허용량 초과 확인",
-"source": "기후에너지데이터뱅크",
-"link": "https://edata.ekn.kr/article/view/ekn202612100002"
+"title": "실버케어 멤버십이 '자녀 유학'까지…코라솔, 40~50대 겨냥 유학네트와 맞손",
+"source": "전자신문",
+"link": "https://www.etnews.com/20261211000009"
 },
 {
-"title": "데이터센터의 대기오염, 보이지 않는 매연을 마시다",
-"source": "프레시안",
-"link": "https://www.pressian.com/pages/articles/2026121012430468906"
-}
-],
-"new": true
-},
-{
-"term": "사이드카",
-"traffic": "200+",
-"time": "2026-12-11T01:40:00+00:00",
-"news": [
-{
-"title": "[속보] 코스피, 4% 안팎 급락 출발‥매도 사이드카 발동",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/news/2026/econo/article/6872639_36932.html"
-},
-{
-"title": "코스피, 미 증시 급락 영향에 4% 하락…매도 사이드카",
-"source": "JTBC",
-"link": "https://news.jtbc.co.kr/article/NB12332485"
-}
-],
-"new": true
-},
-{
-"term": "조권",
-"traffic": "200+",
-"time": "2026-12-11T01:30:00+00:00",
-"news": [
-{
-"title": "열애설 조권, 의미심장 영상 공유 \"진심 때문에 공격\"",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261210_0003903389"
-},
-{
-"title": "‘구용규와 열애설’ 조권, 돌연 신동엽 영상 공유…“휘둘리는 삶 살지 마”",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/hot-issues/12230966"
-}
-],
-"new": true
-},
-{
-"term": "최정",
-"traffic": "1000+",
-"time": "2026-12-11T01:20:00+00:00",
-"news": [
-{
-"title": "다시 주장 맡은 SSG 최정 \"문학 마지막 시즌, 멋지게 마무리하고 싶다\"",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261210_0003904168"
-},
-{
-"title": "프로야구 SSG, 2027시즌 신임 주장으로 최정 선임",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8735124"
+"title": "코웨이라이프솔루션, 유학네트와 제휴…유학 멤버십 혜택 확대",
+"source": "뉴스1",
+"link": "https://www.news1.kr/industry/general-industry/6383385"
 }
 ],
 "new": true
