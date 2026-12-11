@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T10:34:44.144198+00:00",
+"updated": "2026-12-11T10:37:01.453578+00:00",
 "errors": [],
 "events": [
 {
@@ -122,7 +122,7 @@
 "id": "ndDanlIN1c1QThVOV93Zwoc50127",
 "first": "2026-12-11T01:27:19+00:00",
 "last": "2026-12-11T10:26:25+00:00",
-"updated": "2026-12-11T10:30:07.876339+00:00",
+"updated": "2026-12-11T10:37:01.453578+00:00",
 "headline": "수도권제1순환고속도로 사고 처리중",
 "cat": "교통",
 "regions": [
@@ -442,6 +442,13 @@
 "stage": "속보"
 },
 {
+"title": "[속보] 중부내륙고속도로 승용차 관련 추돌사고 처리중",
+"source": "스페셜타임스",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBaQ3VFNlhCVnVPdk9jdmJ1a1paSFBEeUpNaHFIUWJjZ1pwdldQSkFPT0ZrZjdXZlN1VDRkVllwYjZvdFVjVC14aGNWLUhVOVNrQW1TcXJfM1YydkxXbnZwbi1ZMElYWVE4ODkxR3Nia05zZXM?oc=5",
+"time": "2026-12-11T10:11:59+00:00",
+"stage": "속보"
+},
+{
 "title": "[속보] 호남고속도로 승용차 관련 추돌사고 처리중",
 "source": "스페셜타임스",
 "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WeWpDZ0F6V2sxclJia3hDUDAzYmd0WG96UEFVS1FScnhUTlhFQnVRR2REalZsRFlYQlQ0dUp3QTdrYW5vejJmRWpic0FpNWlKS1pSanRXbFBfdnFmeFRNT1pKTzllbXk3dkVWOU5lZkxGUQ?oc=5",
@@ -449,9 +456,23 @@
 "stage": "속보"
 },
 {
+"title": "[속보] 부산울산고속도로 승용차 관련 사고처리 중",
+"source": "스페셜타임스",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Yd2hLa1pvQ0xKMm1xcUZSM0tJclBFRTlRazJsdTZOTEdwS1RzY0RkVkdXcXFJUEdNY3dDR2RoLUs3TmtpRG5kUk11RTMzQnZ4SENrZTIwcV8yb1VuaXc3T2hOTHZJMDZRMWNjMjhMN1F5bTg?oc=5",
+"time": "2026-12-11T10:12:20+00:00",
+"stage": "속보"
+},
+{
 "title": "[속보] 서천공주고속도로 화물차 사고 처리중",
 "source": "스페셜타임스",
 "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wWHpVU3VsVW5yWEJRSHFKWEdkSGVtLWZfN0d4QnBhUnRVQ2lkZFFELVljb0lwRmtzcnFsR2pKTmV4eEprdFlSV18yUm9lRGZXai1fUUNWWkxrcjNPRUE0S2VwZzhkZm1iNUhjYnNyZkIxZw?oc=5",
+"time": "2026-12-11T10:26:25+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보] 서천공주고속도로 화물차 사고 처리중",
+"source": "스페셜타임스",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KTW9BcV94ckFHYkFwYU9qa0MtZWQ4LVpPb09jTFRPTFo1LTY1V2p3Zno5c2c5U0szNzEyYXFMbmFZdW5neTJsYWtadDdtdmdWSE1EbWtSdlh2cG9IblRmSDg1eEU5b3VTLTdFZTVKTWZNZlk?oc=5",
 "time": "2026-12-11T10:26:25+00:00",
 "stage": "속보"
 }
@@ -466,6 +487,7 @@
 "부산울산고속도",
 "사고",
 "사고차",
+"사고처리",
 "사고처리중",
 "서천공주고속도",
 "서해안고속도",
@@ -4409,7 +4431,7 @@
 "spike": false
 },
 "화재": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -4420,13 +4442,13 @@
 },
 "정전": {
 "n30": 1,
-"base": 0.3,
+"base": 0.4,
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 1,
@@ -4440,21 +4462,21 @@
 },
 "미사일": {
 "n30": 1,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "속보": {
-"n30": 7,
-"base": 0.2,
-"spike": true
-},
-"지하철": {
 "n30": 6,
 "base": 0.1,
 "spike": true
 },
+"지하철": {
+"n30": 6,
+"base": 0.2,
+"spike": true
+},
 "사고": {
-"n30": 3,
+"n30": 4,
 "base": 2.6,
 "spike": false
 },
@@ -4485,6 +4507,16 @@
 }
 },
 "posts": [
+{
+"text": "실제 그런 것이 존재하는가와는 별개로 사람이 결핍을 느끼는 부분에 대해서는 이성적인 사고를 못하고 좀 꼬일 수 있음… 자기 엄마와 유대감을 못 느낀 게 유전적인 친엄마가 아니었기 때문이라고 생각하는 것처럼.",
+"handle": "omija.bsky.social",
+"name": "OMIJA",
+"time": "2026-12-11T10:34:35.843Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/omija.bsky.social/post/3n4f6yjsidk2p",
+"term": "사고"
+},
 {
 "text": "널 좋아하면 마치 별이 폭발하는 것 같아\n내 안에서 별빛이 터지고 마치 우주에 불꽃놀이가 열리는 듯해",
 "handle": "0730hui.bsky.social",
@@ -4748,40 +4780,33 @@
 ],
 "spikes": [
 {
-"term": "폭발",
-"n30": 5,
+"term": "속보",
+"n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-11T10:34:44.144198+00:00"
-},
-{
-"term": "속보",
-"n30": 7,
-"base": 0.2,
-"spike": true,
-"since": "2026-12-11T10:34:44.144198+00:00"
+"since": "2026-12-11T10:37:01.453578+00:00"
 },
 {
 "term": "지하철",
 "n30": 6,
-"base": 0.1,
+"base": 0.2,
 "spike": true,
-"since": "2026-12-11T10:34:44.144198+00:00"
+"since": "2026-12-11T10:37:01.453578+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.39,
-"폭발": 0.15,
+"정전": 0.45,
+"폭발": 0.24,
 "붕괴": 0.05,
 "대피": 0.05,
-"미사일": 0.56,
-"속보": 0.14,
-"지하철": 0.24,
-"사고": 2.63,
-"실종": 1.35,
+"미사일": 0.6,
+"속보": 0.13,
+"지하철": 0.32,
+"사고": 2.77,
+"실종": 1.32,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
