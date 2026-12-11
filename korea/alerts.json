@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T13:29:10.840267+00:00",
+"updated": "2026-12-11T13:31:26.981574+00:00",
 "errors": [],
 "events": [
 {
@@ -3864,7 +3864,7 @@
 "spike": false
 },
 "화재": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -3880,7 +3880,7 @@
 },
 "폭발": {
 "n30": 4,
-"base": 1.3,
+"base": 1.4,
 "spike": false
 },
 "붕괴": {
@@ -3894,27 +3894,27 @@
 "spike": false
 },
 "미사일": {
-"n30": 2,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 7,
-"base": 0.7,
-"spike": true
+"n30": 1,
+"base": 0.8,
+"spike": false
 },
 "지하철": {
-"n30": 5,
+"n30": 1,
 "base": 1.0,
-"spike": true
+"spike": false
 },
 "사고": {
-"n30": 3,
-"base": 2.7,
+"n30": 2,
+"base": 2.6,
 "spike": false
 },
 "실종": {
-"n30": 1,
+"n30": 0,
 "base": 0.8,
 "spike": false
 },
@@ -4046,16 +4046,6 @@
 "url": "https://www.youtube.com/watch?v=d0GcQGUO_Xs"
 },
 {
-"text": "부엌에서 정체불명의 썩은내...가 나서\n식탁에 방치되어 있던 온갖 먹다만 양념통을 비웠는데\n그래도 계속 남\n휴지통에서 남\n뭐가 버려진거지?!???\n회피중임\n제가 실종된다면 저 냄새의 근원탓임니다 살려주세요",
-"handle": "gugugo999.bsky.social",
-"name": "꾸구",
-"time": "2026-12-11T13:00:53.642Z",
-"likes": 1,
-"reposts": 0,
-"url": "https://bsky.app/profile/gugugo999.bsky.social/post/3n4fh6dfdpc2l",
-"term": "실종"
-},
-{
 "platform": "YouTube",
 "text": "퇴근길 지하철에서 숨진 중국계 이민자…피의자는 10대",
 "handle": "UCHo8-YzxekkKhGruGlnmlaQ",
@@ -4108,16 +4098,6 @@
 "time": "2026-12-11T13:00:15Z",
 "term": "지하철",
 "url": "https://www.youtube.com/watch?v=xufd8QcFbRA"
-},
-{
-"text": "#광고\n오늘의 뉴스\n[속보] 한준호 \"국민 안심 위해 형사사법체계 뿌리내리도록 할 것\"\n기사 보기: https://dailyissue.net/SOj7A1",
-"handle": "todaypicknews.bsky.social",
-"name": "todaypicknews.bsky.social",
-"time": "2026-12-11T13:00:15.156Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/todaypicknews.bsky.social/post/3n4fh4ydz7n2o",
-"term": "속보"
 },
 {
 "platform": "YouTube",
@@ -4210,35 +4190,20 @@
 "url": "https://www.youtube.com/watch?v=eYPJqHbbYZM"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 7,
-"base": 0.7,
-"spike": true,
-"since": "2026-12-11T13:29:10.840267+00:00"
-},
-{
-"term": "지하철",
-"n30": 5,
-"base": 1.0,
-"spike": true,
-"since": "2026-12-11T13:29:10.840267+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 1.21,
-"화재": 0.09,
+"지진": 1.19,
+"화재": 0.08,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.35,
+"폭발": 1.42,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.77,
+"속보": 0.69,
 "지하철": 1.01,
-"사고": 2.65,
-"실종": 0.78,
+"사고": 2.58,
+"실종": 0.7,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
