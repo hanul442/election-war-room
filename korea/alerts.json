@@ -1,17 +1,18 @@
 {
-"updated": "2026-12-11T14:33:17.365027+00:00",
+"updated": "2026-12-11T14:35:36.623801+00:00",
 "errors": [],
 "events": [
 {
 "id": "FXVzVhLTBLcTBicU80STAoc51422",
 "first": "2026-12-11T14:22:00+00:00",
-"last": "2026-12-11T14:22:00+00:00",
-"updated": "2026-12-11T14:26:21.080777+00:00",
+"last": "2026-12-11T14:26:29+00:00",
+"updated": "2026-12-11T14:35:36.623801+00:00",
 "headline": "우크라이나 키이우서 차량 폭발로 고위 장교 3명 등 4명 사망…\"테러 의심\"",
 "cat": "국제",
 "regions": [],
 "sources": [
-"데일리안"
+"데일리안",
+"조선일보"
 ],
 "updates": [
 {
@@ -20,18 +21,28 @@
 "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPUllReU43LWdYM1FucUx4UVdQb0xDMDhQVEg3M1k0Z3F0WXZfODhSc0owekYzRGRhSmNtNS1NeGhKMW03QWR0a2RRd0dDbXJuWkYyT0lDNDhhcm1kUHp1dUFrb3FsR29BRUJmR2RWbkp2d2QzYzRNZWNwS1lUcExZZUlEajZaM0VITllTbjZNTEN6T1B2bktOVlpYczVMSDBTWjNKMDNDRzhrZm9aWGVzTEY1WkFPLUk1azQ2dGRmY2FXSnJRdVZIdzZGTXpjT0RLblZpeWZ0Y29vVFhrXzN0OExzNVNoZjZ1N2VWM3d6SkNCY2N5Z3d2QlBzM2NwbzNlbUN3UnBVcFFZby1YME9ZN0dibUFXVzVhLTBLcTBicU80STA?oc=5",
 "time": "2026-12-11T14:22:00+00:00",
 "stage": "얼럿"
+},
+{
+"title": "우크라서 車 폭발로 장성 등 4명 사망… “러시아 테러”",
+"source": "조선일보",
+"link": "https://www.chosun.com/international/international_general/2026/12/11/MZSGGOLFGMZGEZJXMY3GGMZSGE/",
+"time": "2026-12-11T14:26:29+00:00",
+"stage": "후속"
 }
 ],
 "level": "BULLETIN",
-"latest": "우크라이나 키이우서 차량 폭발로 고위 장교 3명 등 4명 사망…\"테러 의심\"",
+"latest": "우크라서 車 폭발로 장성 등 4명 사망… “러시아 테러”",
 "tok": [
 "3명",
 "4명",
 "고위",
+"러시아",
 "사망",
+"우크라서",
 "우크라이나",
 "의심",
 "장교",
+"장성",
 "차량",
 "키이우서",
 "테러",
@@ -3179,7 +3190,7 @@
 },
 "붕괴": {
 "n30": 0,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "대피": {
@@ -3199,12 +3210,12 @@
 },
 "지하철": {
 "n30": 1,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "사고": {
 "n30": 1,
-"base": 2.8,
+"base": 2.6,
 "spike": false
 },
 "실종": {
@@ -3455,18 +3466,18 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.07,
+"지진": 0.06,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.11,
-"붕괴": 0.33,
+"폭발": 0.1,
+"붕괴": 0.3,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.3,
-"지하철": 0.35,
-"사고": 2.61,
-"실종": 0.73,
+"속보": 0.27,
+"지하철": 0.32,
+"사고": 2.45,
+"실종": 0.76,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -3695,8 +3706,26 @@
 "new": true
 },
 {
+"term": "펀치 원숭이",
+"traffic": "500+",
+"time": "2026-12-11T13:20:00+00:00",
+"news": [
+{
+"title": "오랑우탄 인형으로 화제 된 일본 원숭이 ‘펀치’ 사망…생후 16개월",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612111918001"
+},
+{
+"title": "엄마 대신 인형 꼭 안고 다니던 아기 원숭이 펀치, 끝내 하늘나라로",
+"source": "주간조선",
+"link": "https://weekly.chosun.com/news/articleView.html?idxno=60679"
+}
+],
+"new": true
+},
+{
 "term": "김금희",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-11T13:20:00+00:00",
 "news": [
 {
@@ -3834,24 +3863,6 @@
 "title": "현대건설, 테라파워 나트륨 원전 '내년 초' 본계약 들어간다",
 "source": "뉴스웍스",
 "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906401"
-}
-],
-"new": true
-},
-{
-"term": "아이들",
-"traffic": "1000+",
-"time": "2026-12-11T11:40:00+00:00",
-"news": [
-{
-"title": "아이들 슈화, 겨드랑이 털 합성 사진에 ...\"인생 재밌어졌냐\" 댓글 등판",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/entertainment/2026/12/10/2026121022163249893"
-},
-{
-"title": "아이들 슈화, 악의적 체모 합성 사진에 일침 \"네 거지 같은 인생 재밌어졌냐\"",
-"source": "뉴스1",
-"link": "https://www.news1.kr/entertain/celebrity-topic/6383807"
 }
 ],
 "new": true
