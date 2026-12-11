@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T23:14:00.859115+00:00",
+"updated": "2026-12-11T23:16:17.273683+00:00",
 "errors": [],
 "events": [
 {
@@ -1030,7 +1030,7 @@
 },
 "폭발": {
 "n30": 8,
-"base": 0.1,
+"base": 0.2,
 "spike": true
 },
 "붕괴": {
@@ -1049,9 +1049,9 @@
 "spike": false
 },
 "속보": {
-"n30": 4,
-"base": 0.6,
-"spike": false
+"n30": 6,
+"base": 0.7,
+"spike": true
 },
 "지하철": {
 "n30": 4,
@@ -1065,7 +1065,7 @@
 },
 "실종": {
 "n30": 1,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "단수": {
@@ -1090,6 +1090,26 @@
 }
 },
 "posts": [
+{
+"text": "속보: 밀워키 이슬람 센터 총격 사건의 용의자는 19세였으며 스와스티카가 그려진 방탄복을 입고 있었습니다.",
+"handle": "spectatorindexko.bsky.social",
+"name": "The Spectator Index 한국어",
+"time": "2026-12-11T23:15:47.247Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n4gjjo2gcv2u",
+"term": "속보"
+},
+{
+"text": "속보: 경찰에 따르면 밀워키의 한 이슬람 센터에서 무장한 개인이 총격 용의자를 쏴 위협을 제압했다고 밝혔습니다",
+"handle": "spectatorindexko.bsky.social",
+"name": "The Spectator Index 한국어",
+"time": "2026-12-11T23:14:34.643Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n4gjhiuwar2t",
+"term": "속보"
+},
 {
 "text": "속보: 밀워키의 한 이슬람 센터에서 총격 사건이 발생해 피해자 1명과 총격 용의자를 포함한 2명이 사망했습니다.",
 "handle": "spectatorindexko.bsky.social",
@@ -1289,9 +1309,16 @@
 {
 "term": "폭발",
 "n30": 8,
-"base": 0.1,
+"base": 0.2,
 "spike": true,
-"since": "2026-12-11T23:14:00.859115+00:00"
+"since": "2026-12-11T23:16:17.273683+00:00"
+},
+{
+"term": "속보",
+"n30": 6,
+"base": 0.7,
+"spike": true,
+"since": "2026-12-11T23:16:17.273683+00:00"
 }
 ],
 "baseline": {
@@ -1299,14 +1326,14 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.24,
+"폭발": 0.32,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.7,
+"속보": 1.03,
 "지하철": 0.05,
-"사고": 0.64,
-"실종": 0.45,
+"사고": 0.68,
+"실종": 0.51,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
