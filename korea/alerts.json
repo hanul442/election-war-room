@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T18:53:50.141047+00:00",
+"updated": "2026-12-12T18:56:06.771393+00:00",
 "errors": [],
 "events": [
 {
@@ -844,12 +844,12 @@
 },
 "지하철": {
 "n30": 2,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "사고": {
 "n30": 2,
-"base": 0.9,
+"base": 1.0,
 "spike": false
 },
 "실종": {
@@ -874,7 +874,7 @@
 },
 "산불": {
 "n30": 0,
-"base": 0.9,
+"base": 0.8,
 "spike": false
 }
 },
@@ -1123,7 +1123,7 @@
 "n30": 6,
 "base": 0.7,
 "spike": true,
-"since": "2026-12-12T18:53:50.141047+00:00"
+"since": "2026-12-12T18:56:06.771393+00:00"
 }
 ],
 "baseline": {
@@ -1135,14 +1135,14 @@
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.74,
-"지하철": 0.5,
-"사고": 1.03,
+"속보": 0.77,
+"지하철": 0.45,
+"사고": 1.13,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
-"산불": 0.85
+"산불": 0.77
 },
 "errors": [],
 "ytPosts": [
@@ -1358,6 +1358,24 @@
 },
 "trends": [
 {
+"term": "seoul weather",
+"traffic": "100+",
+"time": "2026-12-12T17:40:00+00:00",
+"news": [
+{
+"title": "MatÃ©rn Model Scores 99.87% at 3°C for Seoul Maximum Temperatures",
+"source": "Bioengineer.org",
+"link": "https://bioengineer.org/matarn-model-scores-99-87-at-3c-for-seoul-maximum-temperatures/"
+},
+{
+"title": "Chilly Weekend Continues with Rain and Snow in Some Regions",
+"source": "news.sbs.co.kr",
+"link": "https://news.sbs.co.kr/english/article.do?news_id=N1008890094"
+}
+],
+"new": true
+},
+{
 "term": "psg",
 "traffic": "200+",
 "time": "2026-12-12T17:40:00+00:00",
@@ -1399,14 +1417,14 @@
 "time": "2026-12-12T17:30:00+00:00",
 "news": [
 {
-"title": "Video: refereeing expert drops bombshell, says Al-Nassr player deserved red card in Al-Shabab derby",
-"source": "Goal.com",
-"link": "https://www.goal.com/en/news/video-refereeing-expert-drops-bombshell-says-al-nassr-player-deserved-red-card-in-al-shabab-derby/bltdd0d7da03be13614"
+"title": "Video: Cristiano Ronaldo scores career goal No. 989 for Al Nassr vs Al Shabab",
+"source": "Bolavip US",
+"link": "https://bolavip.com/en/soccer/video-cristiano-ronaldo-scores-career-goal-no-989-for-al-nassr-vs-al-shabab"
 },
 {
-"title": "Video: shoves and provocation as Ronaldo and Félix destroy Al-Bulaihi",
-"source": "Goal.com",
-"link": "https://www.goal.com/en-in/news/video-shoves-and-provocation-as-ronaldo-and-felix-destroy-al-bulaihi/bltec043976cca2efbb"
+"title": "🎥 Just 11 to go! CR7 clashes with rival, but wins it for Al-Nassr",
+"source": "Yahoo",
+"link": "https://ca.sports.yahoo.com/news/just-11-cr7-clashes-rival-181700168.html"
 }
 ],
 "new": true
@@ -1448,24 +1466,6 @@
 "new": true
 },
 {
-"term": "al-nassr vs al-shabab",
-"traffic": "200+",
-"time": "2026-12-12T16:40:00+00:00",
-"news": [
-{
-"title": "Third match running: Double foreign absence blow for Al-Nassr ahead of Al-Shabab derby",
-"source": "Goal.com",
-"link": "https://www.goal.com/en/news/third-match-running-double-foreign-absence-blow-for-al-nassr-ahead-of-al-shabab-derby/blt816587f3cccdb857"
-},
-{
-"title": "With Carrasco and Co firing, Al Shabab pose entirely different threat for champs Al Nassr",
-"source": "OneFootball",
-"link": "https://onefootball.com/en/news/with-carrasco-and-co-firing-al-shabab-pose-entirely-different-threat-for-champs-al-nassr-43946259"
-}
-],
-"new": true
-},
-{
 "term": "웨스트 햄 대 브리스틀 시티",
 "traffic": "100+",
 "time": "2026-12-12T16:40:00+00:00",
@@ -1502,9 +1502,9 @@
 "new": true
 },
 {
-"term": "south africa vs bangladesh",
+"term": "sa vs ban",
 "traffic": "500+",
-"time": "2026-12-12T16:20:00+00:00",
+"time": "2026-12-12T16:10:00+00:00",
 "news": [
 {
 "title": "Jordan Hermann: Chasing 'personal milestones' cost Bangladesh at the death",
