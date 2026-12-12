@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T16:45:21.569874+00:00",
+"updated": "2026-12-12T16:47:38.690907+00:00",
 "errors": [],
 "events": [
 {
@@ -1523,42 +1523,6 @@
 "탄핵",
 "확산"
 ]
-},
-{
-"id": "83RXVPYnNRRE1xUjdLVHcoc51047",
-"first": "2026-12-12T10:47:00+00:00",
-"last": "2026-12-12T10:47:00+00:00",
-"updated": "2026-12-12T12:41:45.109741+00:00",
-"headline": "산림청 헬기로 강원 폭설 현장 둘러보니...\"산림 피해 없어\"",
-"cat": "재난",
-"regions": [
-"강원"
-],
-"sources": [
-"YTN"
-],
-"updates": [
-{
-"title": "산림청 헬기로 강원 폭설 현장 둘러보니...\"산림 피해 없어\"",
-"source": "YTN",
-"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1idjNQbVRTbHA4RGlXTkZSNkJLMElkWENjWHNHRmR3LTdOTVN4N200RnRYZDBuaWIzZ3N4VFg0NGZjRVh4X3RkYlQzQ3N1ZW83RXVPYnNRRE1xUjdLVHc?oc=5",
-"time": "2026-12-12T10:47:00+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "산림청 헬기로 강원 폭설 현장 둘러보니...\"산림 피해 없어\"",
-"tok": [
-"강원",
-"둘러보니",
-"산림",
-"산림청",
-"없어",
-"폭설",
-"피해",
-"헬기",
-"현장"
-]
 }
 ],
 "sns": {
@@ -1584,9 +1548,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 4,
 "base": 0.8,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 0,
@@ -1599,12 +1563,12 @@
 "spike": false
 },
 "미사일": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 7,
+"n30": 6,
 "base": 0.1,
 "spike": true
 },
@@ -1645,6 +1609,16 @@
 }
 },
 "posts": [
+{
+"text": "미사일(...)들에게도 액세서리 달아줄 수 잇는게 너무 갓겜인거같아요. \nDLC 4만원의행복",
+"handle": "p0333.bsky.social",
+"name": "P03",
+"time": "2026-12-12T16:45:10.345Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/p0333.bsky.social/post/3n4ie5x55bs2b",
+"term": "미사일"
+},
 {
 "text": "근데 이방인 읽으며 뫼르소의 모든.. 당시 싸패로 느껴지는 행동들이 걍 어 이해하다 싶었음 모든 행동이… 마지막에 개폭발 해버리는 것까지 뫼르소도 엠비티아이 검사 해봐야함",
 "handle": "mcharlie10.bsky.social",
@@ -1885,33 +1859,26 @@
 ],
 "spikes": [
 {
-"term": "폭발",
-"n30": 5,
-"base": 0.8,
-"spike": true,
-"since": "2026-12-12T16:45:21.569874+00:00"
-},
-{
 "term": "속보",
-"n30": 7,
+"n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-12T16:45:21.569874+00:00"
+"since": "2026-12-12T16:47:38.690907+00:00"
 }
 ],
 "baseline": {
-"지진": 0.6,
-"화재": 0.08,
+"지진": 0.64,
+"화재": 0.07,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.79,
-"붕괴": 0.08,
+"폭발": 0.81,
+"붕괴": 0.07,
 "대피": 0.05,
-"미사일": 0.05,
+"미사일": 0.15,
 "속보": 0.05,
-"지하철": 0.6,
-"사고": 0.17,
-"실종": 0.07,
+"지하철": 0.64,
+"사고": 0.15,
+"실종": 0.06,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -2298,14 +2265,14 @@
 "time": "2026-12-12T14:30:00+00:00",
 "news": [
 {
-"title": "Premier League: Newcastle lead at Ipswich inside first minute, Liverpool host Leeds",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/crx20pngwyd5t"
+"title": "Team news: Confirmed Liverpool line-up v Leeds United",
+"source": "Liverpool FC",
+"link": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-leeds-united"
 },
 {
-"title": "Virgil van Dijk streak over! Liverpool captain misses Leeds tie, ends 53-game run",
-"source": "ESPN",
-"link": "https://www.espn.com/soccer/story/_/id/50760364/virgil-van-dijk-streak-liverpool-leeds-injured"
+"title": "Virgil van Dijk “is fundamental” – Andoni Iraola responds to contract question",
+"source": "This Is Anfield",
+"link": "https://www.thisisanfield.com/2026/12/virgil-van-dijk-is-fundamental-andoni-iraola-responds-to-contract-question/"
 }
 ],
 "new": true
