@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T19:21:33.505528+00:00",
+"updated": "2026-12-12T19:23:50.130508+00:00",
 "errors": [],
 "events": [
 {
@@ -734,7 +734,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 8,
+"n30": 6,
 "base": 0.1,
 "spike": true
 },
@@ -755,17 +755,17 @@
 },
 "속보": {
 "n30": 6,
-"base": 0.3,
+"base": 0.2,
 "spike": true
 },
 "지하철": {
 "n30": 0,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "사고": {
 "n30": 0,
-"base": 1.0,
+"base": 0.9,
 "spike": false
 },
 "실종": {
@@ -790,7 +790,7 @@
 },
 "산불": {
 "n30": 0,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 }
 },
@@ -988,17 +988,17 @@
 "spikes": [
 {
 "term": "폭발",
-"n30": 8,
+"n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-12T19:21:33.505528+00:00"
+"since": "2026-12-12T19:23:50.130508+00:00"
 },
 {
 "term": "속보",
 "n30": 6,
-"base": 0.3,
+"base": 0.2,
 "spike": true,
-"since": "2026-12-12T19:21:33.505528+00:00"
+"since": "2026-12-12T19:23:50.130508+00:00"
 }
 ],
 "baseline": {
@@ -1010,14 +1010,14 @@
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.24,
-"지하철": 0.14,
-"사고": 0.91,
+"속보": 0.22,
+"지하철": 0.13,
+"사고": 0.82,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
-"산불": 0.24
+"산불": 0.22
 },
 "errors": [],
 "ytPosts": [
@@ -1269,19 +1269,19 @@
 "new": true
 },
 {
-"term": "málaga vs barcelona",
-"traffic": "500+",
-"time": "2026-12-12T17:00:00+00:00",
+"term": "al nassr",
+"traffic": "200+",
+"time": "2026-12-12T17:30:00+00:00",
 "news": [
 {
-"title": "Málaga - Barcelona, en vivo, el partido de LaLiga en directo |Gabriel Jesus certifica la goleada azulgrana",
-"source": "EL PAÍS",
-"link": "https://elpais.com/deportes/futbol/2026-12-12/malaga-barcelona-en-vivo-el-partido-de-laliga-en-directo.html"
+"title": "Al Nassr Faces Riyadh Rival Al Shabab in Adjusted Saudi Pro League Clash",
+"source": "재경일보",
+"link": "https://news.jkn.co.kr/editions/english/post/1161613"
 },
 {
-"title": "Sin cambios: Hansi Flick no se guarda nada en La Rosaleda",
-"source": "Yahoo",
-"link": "https://es-us.noticias.yahoo.com/deportes/cambios-hansi-flick-guarda-rosaleda-165400675.html"
+"title": "Licensable picture: Saudi Pro League - Al Nassr v Al Shabab",
+"source": "Reuters Connect",
+"link": "https://www.reutersconnect.com/item/saudi-pro-league-al-nassr-v-al-shabab/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0MxRFRJSk8"
 }
 ],
 "new": true
@@ -1305,6 +1305,24 @@
 "new": true
 },
 {
+"term": "málaga vs barcelona",
+"traffic": "500+",
+"time": "2026-12-12T17:00:00+00:00",
+"news": [
+{
+"title": "Málaga - Barcelona, en vivo, el partido de LaLiga en directo |Gabriel Jesus certifica la goleada azulgrana",
+"source": "EL PAÍS",
+"link": "https://elpais.com/deportes/futbol/2026-12-12/malaga-barcelona-en-vivo-el-partido-de-laliga-en-directo.html"
+},
+{
+"title": "Sin cambios: Hansi Flick no se guarda nada en La Rosaleda",
+"source": "Yahoo",
+"link": "https://es-us.noticias.yahoo.com/deportes/cambios-hansi-flick-guarda-rosaleda-165400675.html"
+}
+],
+"new": true
+},
+{
 "term": "psg vs paris fc",
 "traffic": "200+",
 "time": "2026-12-12T16:50:00+00:00",
@@ -1318,24 +1336,6 @@
 "title": "PSG-PFC, Rosenior : «On a joué contre la meilleure équipe du monde »",
 "source": "Foot Mercato",
 "link": "https://www.footmercato.net/a405384221791261180-psg-pfc-rosenior-des-regrets-pour-le-resultat-on-a-joue-contre-la-meilleure-equipe-du-monde"
-}
-],
-"new": true
-},
-{
-"term": "al-nassr vs al-shabab",
-"traffic": "200+",
-"time": "2026-12-12T16:40:00+00:00",
-"news": [
-{
-"title": "Al Nassr Faces Riyadh Rival Al Shabab in Adjusted Saudi Pro League Clash",
-"source": "재경일보",
-"link": "https://news.jkn.co.kr/editions/english/post/1161613"
-},
-{
-"title": "Licensable picture: Saudi Pro League - Al Nassr v Al Shabab",
-"source": "Reuters Connect",
-"link": "https://www.reutersconnect.com/item/saudi-pro-league-al-nassr-v-al-shabab/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0MxRFRJSk8"
 }
 ],
 "new": true
