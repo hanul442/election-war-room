@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T17:03:41.652514+00:00",
+"updated": "2026-12-12T17:06:05.533069+00:00",
 "errors": [],
 "events": [
 {
@@ -1344,12 +1344,12 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 0,
-"base": 0.8,
+"n30": 1,
+"base": 0.7,
 "spike": false
 },
 "화재": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -1370,7 +1370,7 @@
 },
 "붕괴": {
 "n30": 1,
-"base": 0.3,
+"base": 0.4,
 "spike": false
 },
 "대피": {
@@ -1389,8 +1389,8 @@
 "spike": false
 },
 "지하철": {
-"n30": 2,
-"base": 0.6,
+"n30": 1,
+"base": 0.7,
 "spike": false
 },
 "사고": {
@@ -1412,19 +1412,19 @@
 "n30": 0,
 "base": 0.1,
 "spike": false
-},
-"먹통": {
-"n30": 0,
-"base": 0.1,
-"spike": false
-},
-"산불": {
-"n30": 0,
-"base": 0.1,
-"spike": false
 }
 },
 "posts": [
+{
+"text": "【지진 정보】일본 시간 12월 13일 01:57경\n진원: Off the east Coast of Hokkaido (M4.2, 깊이 약 40km)\n최대 진도: 1\n진도 1: 홋카이도\n이 지진으로 인한 쓰나미 걱정은 없습니다.\n(일본 기상청 발표)\n#일본 #지진 #방재",
+"handle": "ko.soramoyou.yk-planning.jp",
+"name": "Soramoyou 한국어",
+"time": "2026-12-12T17:03:35.042Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/ko.soramoyou.yk-planning.jp/post/3n4if6zrrnz2g",
+"term": "지진"
+},
 {
 "text": "지하철 사람 너무 많아서 이미 전 역에서 사람들이 못 탔단 말이지.. 그런데 그 다음 역에서 술 취한 대구 할배 무리들이 억지로 엄청나게 밀고 들어오며 \"왜!! 내가 대구에서 왔다 아니가!!!\" 같은 말을 내뱉었다. 역시 갱상도는 상놈들이다 싶었음",
 "handle": "sinuosamente.bsky.social",
@@ -1440,7 +1440,7 @@
 "handle": "mikumikumi09.bsky.social",
 "name": "미쿠미쿠미",
 "time": "2026-12-12T16:55:18.442Z",
-"likes": 2,
+"likes": 3,
 "reposts": 0,
 "url": "https://bsky.app/profile/mikumikumi09.bsky.social/post/3n4ieq7qky22x",
 "term": "붕괴"
@@ -1675,24 +1675,27 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.73,
+"지진": 0.76,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.9,
-"붕괴": 0.39,
+"폭발": 0.91,
+"붕괴": 0.45,
 "대피": 0.05,
-"미사일": 0.6,
+"미사일": 0.64,
 "속보": 0.05,
-"지하철": 0.66,
-"사고": 0.08,
+"지하철": 0.69,
+"사고": 0.07,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
 },
-"errors": [],
+"errors": [
+"먹통: HTTPError",
+"산불: HTTPError"
+],
 "ytPosts": [
 {
 "platform": "YouTube",
@@ -2078,9 +2081,9 @@
 "link": "https://www.bbc.com/sport/football/live/crx20pngwyd5t"
 },
 {
-"title": "Virgil van Dijk streak over! Liverpool captain misses Leeds tie, ends 53-game run",
-"source": "ESPN",
-"link": "https://www.espn.com/soccer/story/_/id/50760364/virgil-van-dijk-streak-liverpool-leeds-injured"
+"title": "Liverpool v Leeds, Ipswich v Newcastle, Fulham v Brentford, and more: football – live",
+"source": "The Guardian",
+"link": "https://www.theguardian.com/football/live/2026/dec/12/liverpool-v-leeds-ipswich-newcastle-fulham-brentford-football-clockwatch-live-scores-updates"
 }
 ],
 "new": true
