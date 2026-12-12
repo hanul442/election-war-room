@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T22:33:40.840700+00:00",
+"updated": "2026-12-12T22:35:59.786453+00:00",
 "errors": [],
 "events": [
 {
@@ -705,7 +705,7 @@
 },
 "사고": {
 "n30": 3,
-"base": 1.3,
+"base": 1.5,
 "spike": false
 },
 "실종": {
@@ -980,35 +980,35 @@
 "n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-12T22:33:40.840700+00:00"
+"since": "2026-12-12T22:35:59.786453+00:00"
 },
 {
 "term": "속보",
 "n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-12T22:33:40.840700+00:00"
+"since": "2026-12-12T22:35:59.786453+00:00"
 },
 {
 "term": "지하철",
 "n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-12T22:33:40.840700+00:00"
+"since": "2026-12-12T22:35:59.786453+00:00"
 }
 ],
 "baseline": {
-"지진": 0.64,
+"지진": 0.68,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.07,
+"폭발": 0.06,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 1.47,
+"사고": 1.62,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -1220,6 +1220,24 @@
 },
 "trends": [
 {
+"term": "중대범죄수사청",
+"traffic": "100+",
+"time": "2026-12-12T21:30:00+00:00",
+"news": [
+{
+"title": "중수청 차장 회의 개최…책임수사제 확립 방안 등 논의",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/society/2026/12/11/2026121119060728120"
+},
+{
+"title": "김지용 중수청장 \"팀장, 뒷짐 지고 있지 마라\"…책임수사제 '핀셋 주문'(종합)",
+"source": "뉴스1",
+"link": "https://www.news1.kr/society/court-prosecution/6384587"
+}
+],
+"new": true
+},
+{
 "term": "김상식",
 "traffic": "200+",
 "time": "2026-12-12T21:30:00+00:00",
@@ -1256,6 +1274,24 @@
 "new": true
 },
 {
+"term": "티비",
+"traffic": "100+",
+"time": "2026-12-12T21:10:00+00:00",
+"news": [
+{
+"title": "2026 College Football Playoff and bowl game schedule: When and where to watch",
+"source": "ESPN",
+"link": "https://www.espn.com/college-football/story/_/page/CFPBowls26/2026-college-football-playoff-bowl-schedule-48-games"
+},
+{
+"title": "2026-27 College football bowl schedule, odds, picks: Best bets for every bowl game",
+"source": "Yahoo Sports",
+"link": "https://sports.yahoo.com/college-football/betting/article/2026-27-college-football-bowl-schedule-odds-picks-best-bets-for-every-bowl-game-151106582.html"
+}
+],
+"new": true
+},
+{
 "term": "조선소",
 "traffic": "100+",
 "time": "2026-12-12T21:10:00+00:00",
@@ -1274,37 +1310,19 @@
 "new": true
 },
 {
-"term": "티비",
-"traffic": "100+",
-"time": "2026-12-12T21:10:00+00:00",
-"news": [
-{
-"title": "His reality TV antics were mocked. Now, they power his real estate empire",
-"source": "CNN",
-"link": "https://www.cnn.com/2026/12/12/business/serhant-real-estate-owning-manhattan"
-},
-{
-"title": "The 50 best TV shows of 2026: 50-11",
-"source": "The Guardian",
-"link": "https://www.theguardian.com/tv-and-radio/ng-interactive/2026/dec/08/50-best-tv-shows-of-2026"
-}
-],
-"new": true
-},
-{
 "term": "기소",
 "traffic": "200+",
 "time": "2026-12-12T21:00:00+00:00",
 "news": [
 {
-"title": "로펌 대표 변호사가 반도체 기술 유출 주도…구속 기소",
+"title": "'자금추적 전문가' 영입 조작기소특검…'대북송금' 뿌리 흔드나",
 "source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/MYH20261212000900038"
+"link": "https://www.yna.co.kr/view/AKR20261212044100004"
 },
 {
-"title": "\"중국 매출 5100억 원 노린 삼성전자 기술 유출 사건 전말\"",
-"source": "국제뉴스",
-"link": "https://www.gukjenews.com/news/articleView.html?idxno=3780161"
+"title": "정점식 \"조작기소 특검, 수사관 모집…'탈옥특검' 협조하면 법적 책임 질 것\"",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261212_0003906303"
 }
 ],
 "new": true
@@ -1329,50 +1347,32 @@
 "time": "2026-12-12T20:20:00+00:00",
 "news": [
 {
-"title": "Málaga 0-6 Barcelona (Dec 12, 2026) Game Analysis",
-"source": "ESPN",
-"link": "https://www.espn.com/soccer/report/_/gameId/401882770"
+"title": "Malaga vs Barcelona Confirmed Lineups",
+"source": "WhoScored.com",
+"link": "https://www.whoscored.com/news/fqrCzJ9ceUuqXKZECs-DdA/show/cng112-20261212-malaga-vs-barcelona-confirmed-lineup-1797093665"
 },
 {
-"title": "La Liga highlights: Malaga 0-6 Barcelona",
+"title": "Licensable picture: Malaga CF v FC Barcelona - LaLiga EA Sports 2026/27",
+"source": "Reuters Connect",
+"link": "https://www.reutersconnect.com/item/malaga-cf-v-fc-barcelona-laliga-ea-sports-202627/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwMENCSjBCUQ"
+}
+],
+"new": true
+},
+{
+"term": "premier league",
+"traffic": "100+",
+"time": "2026-12-12T20:10:00+00:00",
+"news": [
+{
+"title": "Fulham 0-2 Brentford: Bees breeze back into Premier League top four",
 "source": "BBC",
-"link": "https://www.bbc.com/sport/football/videos/c38x0n7d09glo"
-}
-],
-"new": true
+"link": "https://www.bbc.com/sport/football/live/cry861z31lp3t"
 },
 {
-"term": "제시 린가드",
-"traffic": "200+",
-"time": "2026-12-12T20:00:00+00:00",
-"news": [
-{
-"title": "\"FC서울 영입 관심\" 린가드 전격 K리그 복귀? 브라질 현지 보도...하지만 선수 마음이",
-"source": "스포츠조선",
-"link": "https://www.sportschosun.com/football/2026-12-12/202612120100074500005754"
-},
-{
-"title": "린가드, 결국 韓 복귀? \"이미 한국 구단의 오퍼 받아\"...브라질 매체, \"FC서울 관심 감사하나, 유럽 진출 최우선으로 생각\"",
-"source": "스포탈코리아",
-"link": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553779173"
-}
-],
-"new": true
-},
-{
-"term": "김세진",
-"traffic": "500+",
-"time": "2026-12-12T19:40:00+00:00",
-"news": [
-{
-"title": "“서브와 서브 리시브, 영원한 숙제” 1세트 이후 패패패, 김세진 감독의 아쉬움 [현장인터뷰]",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/sports/12232698"
-},
-{
-"title": "[핌in대전] '부키리치 부진' 정관장 권순찬 감독 \"오른쪽이 안 풀리니 왼쪽으로 쏠려\"",
-"source": "뉴스핌",
-"link": "https://www.newspim.com/news/view/20261209001278"
+"title": "'We lost the game in the first 15 minutes' - Alvaro Arbeloa blasts Fulham for conceding 'very, very easy' goals and rueing missed chances in Brentford derby defeat",
+"source": "Goal.com",
+"link": "https://www.goal.com/en-om/news/alvaro-arbeloa-slams-fulham-after-brentford-defeat/bltc9e63d2a44a4569c"
 }
 ],
 "new": true
