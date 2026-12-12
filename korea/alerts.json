@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T18:01:07.027592+00:00",
+"updated": "2026-12-12T18:03:23.501956+00:00",
 "errors": [],
 "events": [
 {
@@ -1101,7 +1101,7 @@
 },
 "붕괴": {
 "n30": 0,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "대피": {
@@ -1121,12 +1121,12 @@
 },
 "지하철": {
 "n30": 0,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "사고": {
 "n30": 0,
-"base": 1.1,
+"base": 1.0,
 "spike": false
 },
 "실종": {
@@ -1361,21 +1361,21 @@
 "n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-12T18:01:07.027592+00:00"
+"since": "2026-12-12T18:03:23.501956+00:00"
 }
 ],
 "baseline": {
-"지진": 0.27,
+"지진": 0.24,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.09,
-"붕괴": 0.14,
+"폭발": 0.08,
+"붕괴": 0.13,
 "대피": 0.05,
-"미사일": 0.09,
+"미사일": 0.08,
 "속보": 0.05,
-"지하철": 0.23,
-"사고": 0.98,
+"지하철": 0.21,
+"사고": 0.88,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -1587,6 +1587,42 @@
 },
 "trends": [
 {
+"term": "málaga vs barcelona",
+"traffic": "200+",
+"time": "2026-12-12T17:00:00+00:00",
+"news": [
+{
+"title": "Málaga - Barcelona, en vivo, el partido de LaLiga en directo|Flick repite el once de Champions ante el Manchester City",
+"source": "EL PAÍS",
+"link": "https://elpais.com/deportes/futbol/2026-12-12/malaga-barcelona-en-vivo-el-partido-de-laliga-en-directo.html"
+},
+{
+"title": "Sin cambios: Hansi Flick no se guarda nada en La Rosaleda",
+"source": "Yahoo",
+"link": "https://es-us.noticias.yahoo.com/deportes/cambios-hansi-flick-guarda-rosaleda-165400675.html"
+}
+],
+"new": true
+},
+{
+"term": "man city vs chelsea",
+"traffic": "200+",
+"time": "2026-12-12T17:00:00+00:00",
+"news": [
+{
+"title": "Premier League predictions & Jones Knows' best bets: Manchester City vs Chelsea, Arsenal vs Bournemouth and more!",
+"source": "Sky Sports",
+"link": "https://www.skysports.com/football/news/13621754/premier-league-predictions-and-jones-knows-best-bets-manchester-city-vs-chelsea-arsenal-vs-bournemouth-and-more"
+},
+{
+"title": "Dias and Semenyo start as City make two changes",
+"source": "Manchester City FC",
+"link": "https://www.mancity.com/news/mens/manchester-city-v-chelsea-team-news-and-tactics-63932686"
+}
+],
+"new": true
+},
+{
 "term": "psg vs paris fc",
 "traffic": "100+",
 "time": "2026-12-12T16:50:00+00:00",
@@ -1726,42 +1762,6 @@
 "title": "상대 전적 파리 생제르맹 대 파리 FC: 최근 3경기(1승 0무 2패)·직전 2-1·역대 기록 | All Football",
 "source": "懂球帝",
 "link": "https://m.dongqiudi.com/ko/h2h/50000731-50002258"
-}
-],
-"new": true
-},
-{
-"term": "엄지원",
-"traffic": "200+",
-"time": "2026-12-12T15:20:00+00:00",
-"news": [
-{
-"title": "엄지원 20년째 51kg…10년째 해온 관리법 공개 (전참시)",
-"source": "스포츠동아",
-"link": "https://sports.donga.com/ent/article/all/20261212/135188318/1"
-},
-{
-"title": "엄지원, ‘드레스 엉뽕 논란’에 입 열었다 “볼륨 좋아 보여서..늘 51kg 유지”",
-"source": "Chosunbiz",
-"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/13/G42GGYJXGVRGEYJRMZQTSM3BGQ/"
-}
-],
-"new": true
-},
-{
-"term": "ลิเวอร์พูล พบ ลีดส์",
-"traffic": "200+",
-"time": "2026-12-12T15:10:00+00:00",
-"news": [
-{
-"title": "Daniel Farke ชี้ Leeds United มีโอกาสแซง Liverpool ขึ้นท็อปโฟร์ หลังฟอร์มแรงในพรีเมียร์ลีก",
-"source": "懂球帝",
-"link": "https://m.dongqiudi.com/th/news/404902"
-},
-{
-"title": "ถ่ายทอดสดการแข่งขันระหว่างลิเวอร์พูลกับลีดส์ เวลา 22:00 น. วันที่ 12 ธันวาคม: ความท้าทายที่ยากลำบาก",
-"source": "Vietnam.vn",
-"link": "https://www.vietnam.vn/th/truc-tiep-liverpool-vs-leeds-22h00-ngay-12-12-thu-thach-kho-nhan"
 }
 ],
 "new": true
