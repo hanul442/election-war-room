@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T23:22:35.485167+00:00",
+"updated": "2026-12-12T23:24:51.569924+00:00",
 "errors": [],
 "events": [
 {
@@ -760,12 +760,12 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 4,
 "base": 0.5,
-"spike": true
+"spike": false
 },
 "붕괴": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -786,12 +786,12 @@
 },
 "지하철": {
 "n30": 6,
-"base": 0.3,
+"base": 0.4,
 "spike": true
 },
 "사고": {
 "n30": 0,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "실종": {
@@ -1051,39 +1051,32 @@
 ],
 "spikes": [
 {
-"term": "폭발",
-"n30": 5,
-"base": 0.5,
-"spike": true,
-"since": "2026-12-12T23:22:35.485167+00:00"
-},
-{
 "term": "속보",
 "n30": 7,
 "base": 0.5,
 "spike": true,
-"since": "2026-12-12T23:22:35.485167+00:00"
+"since": "2026-12-12T23:24:51.569924+00:00"
 },
 {
 "term": "지하철",
 "n30": 6,
-"base": 0.3,
+"base": 0.4,
 "spike": true,
-"since": "2026-12-12T23:22:35.485167+00:00"
+"since": "2026-12-12T23:24:51.569924+00:00"
 }
 ],
 "baseline": {
-"지진": 0.13,
+"지진": 0.12,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.45,
+"폭발": 0.41,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.51,
-"지하철": 0.39,
-"사고": 0.64,
+"속보": 0.56,
+"지하철": 0.45,
+"사고": 0.58,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -1304,6 +1297,78 @@
 },
 "trends": [
 {
+"term": "나는 solo, 그 후 사랑은 계속된다",
+"traffic": "500+",
+"time": "2026-12-12T22:20:00+00:00",
+"news": [
+{
+"title": "20기 영철→30기 상철까지…'나솔사계' 출격",
+"source": "이데일리",
+"link": "https://www.edaily.co.kr/News/Read?newsId=02056566645677864&mediaCodeNo=257"
+},
+{
+"title": "“보통 멘탈 아니네” ‘정숙 파혼’ 20기 영호, ‘나솔사계’ 등장에 ‘시끌’",
+"source": "스포츠경향",
+"link": "https://sports.khan.co.kr/article/202612111457003"
+}
+],
+"new": true
+},
+{
+"term": "징역형",
+"traffic": "200+",
+"time": "2026-12-12T22:20:00+00:00",
+"news": [
+{
+"title": "‘대장동 돈 거래’ 한겨레·중앙일보 전직 간부 징역형에 법정구속···김만배는 징역 3년",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612111336001"
+},
+{
+"title": "'김만배 돈거래' 한겨레·중앙일보 전 기자들 법정구속‥1심 실형",
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/news/2026/society/article/6872776_36918.html"
+}
+],
+"new": true
+},
+{
+"term": "여객선",
+"traffic": "200+",
+"time": "2026-12-12T22:20:00+00:00",
+"news": [
+{
+"title": "시속 33㎞로 가는 느림보 여객선, 그 안은 세상 어느 곳보다 핫하다",
+"source": "조선일보",
+"link": "https://www.chosun.com/national/weekend/2026/12/12/UJJINSHRY5AZRKOIN65YQT2LP4/"
+},
+{
+"title": "[취재석] 울릉도 뱃길 위기…지난해부터 뭘 준비했나",
+"source": "더팩트",
+"link": "https://news.tf.co.kr/read/national/2400303.htm"
+}
+],
+"new": true
+},
+{
+"term": "서울경제",
+"traffic": "500+",
+"time": "2026-12-12T22:00:00+00:00",
+"news": [
+{
+"title": "美무인택시서 수다 떨자 AI가 한국어로 “푹 쉬세요”…260만 뷰 터진 ‘사이버캡’ [김기혁의 테슬라월드]",
+"source": "서울경제",
+"link": "https://www.sedaily.com/article/20125738"
+},
+{
+"title": "테슬라(TSLA) 사이버캡에 승부수…머스크, 사이버트럭보다 10배 이익 기대",
+"source": "제민일보",
+"link": "http://www.jemin.com/news/articleView.html?idxno=851509"
+}
+],
+"new": true
+},
+{
 "term": "체포",
 "traffic": "500+",
 "time": "2026-12-12T21:50:00+00:00",
@@ -1340,6 +1405,24 @@
 "new": true
 },
 {
+"term": "메이저 리그 베이스볼",
+"traffic": "200+",
+"time": "2026-12-12T21:50:00+00:00",
+"news": [
+{
+"title": "\"ML 구단주들의 탐욕, 뻔뻔하고 역겨워!\" 한국계 정치인도 분노, 일자리 5000개 사라질 위기…외부 압박 거세진다",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/sports/2026/12/12/202612111527775582O"
+},
+{
+"title": "MLB 노사, 직장폐쇄 후 첫 협상 빈손으로 종료…다음 주 또 대면",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261211027000007"
+}
+],
+"new": true
+},
+{
 "term": "thứ hạng của man city gặp chelsea",
 "traffic": "200+",
 "time": "2026-12-12T21:50:00+00:00",
@@ -1353,24 +1436,6 @@
 "title": "Morgan Rogers không tin nổi pha bỏ lỡ của Haaland trước Chelsea",
 "source": "bongda.com.vn",
 "link": "https://bongda.com.vn/morgan-rogers-khong-tin-noi-pha-bo-lo-cua-haaland-truoc-chelsea-d858629.html"
-}
-],
-"new": true
-},
-{
-"term": "메이저 리그 베이스볼",
-"traffic": "200+",
-"time": "2026-12-12T21:50:00+00:00",
-"news": [
-{
-"title": "한국계 선수인데 태극마크 거부 논란→고작 35세 왜 은퇴 선언했나 “15년 커리어 마감 결단, 타격 분석가 변신”",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/sports/2026/12/13/202612121715778455O"
-},
-{
-"title": "한국계 빅리거 레프스나이더, 현역 은퇴 결정…프런트로 새 출발",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261212_0003906252"
 }
 ],
 "new": true
@@ -1407,78 +1472,6 @@
 "title": "김지용 중수청장 \"팀장, 뒷짐 지고 있지 마라\"…책임수사제 '핀셋 주문'(종합)",
 "source": "뉴스1",
 "link": "https://www.news1.kr/society/court-prosecution/6384587"
-}
-],
-"new": true
-},
-{
-"term": "ลำดับของ แมนซิตี้ พบ สโมสรฟุตบอลเชลซี",
-"traffic": "500+",
-"time": "2026-12-12T21:30:00+00:00",
-"news": [
-{
-"title": "แฟน Chelsea โหวตตัวจริงเกมพบ Manchester City วาง Emegha ยืนหน้าเป้าแทน Welbeck",
-"source": "懂球帝",
-"link": "https://m.dongqiudi.com/th/news/404687"
-},
-{
-"title": "แมนฯ ซิตี้ เสมอ เชลซี 3-3 พรีเมียร์ลีก อังกฤษ 12 ธันวาคม",
-"source": "Head Topics",
-"link": "https://th.headtopics.com/news/364936173609363156260-90688706"
-}
-],
-"new": true
-},
-{
-"term": "김상식",
-"traffic": "200+",
-"time": "2026-12-12T21:30:00+00:00",
-"news": [
-{
-"title": "김상식 감독, 베트남과 동행 이어간다... 재계약 기본 합의 공식 발표, 계약 체결 행사도 예정",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/sports/2026/12/12/2026121211203631008"
-},
-{
-"title": "김상식 감독, 베트남 대표팀과 동행 이어간다…“베트남 축구협회와 기본적 합의 도달”",
-"source": "스포츠동아",
-"link": "https://sports.donga.com/sports/article/all/20261211/135187134/1"
-}
-],
-"new": true
-},
-{
-"term": "박상원",
-"traffic": "500+",
-"time": "2026-12-12T21:20:00+00:00",
-"news": [
-{
-"title": "한화, 투수 박상원과 4년 총액 27억 원 계약",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/view.do?ncd=8736832"
-},
-{
-"title": "이글스 새 역사까지 딱 18개… \"기록 하나씩 경신하겠다\" 27억 잔류 계약, 목표도 확실하다",
-"source": "조선일보",
-"link": "https://www.chosun.com/sports/baseball/2026/12/12/GJTGINRZHEYGEYJUG4ZDSMBRMQ/"
-}
-],
-"new": true
-},
-{
-"term": "조선소",
-"traffic": "100+",
-"time": "2026-12-12T21:10:00+00:00",
-"news": [
-{
-"title": "한·중·일 선박 93.5% 건조 시대에 한화가 1333억 원 들여 미국 조선소 사들인 이유",
-"source": "글로벌이코노믹",
-"link": "https://www.g-enews.com/article/World/2026/12/202612120855125994fbbec65dfb_1"
-},
-{
-"title": "美 호위함 65척 수주전…'충남급' 앞세운 K조선 독무대 되나",
-"source": "파이낸셜뉴스",
-"link": "https://www.fnnews.com/news/202612071817137431"
 }
 ],
 "new": true
