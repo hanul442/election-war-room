@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T08:21:35.104214+00:00",
+"updated": "2026-12-12T08:23:49.865252+00:00",
 "errors": [],
 "events": [
 {
@@ -3342,12 +3342,12 @@
 },
 "폭발": {
 "n30": 3,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "붕괴": {
 "n30": 1,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "대피": {
@@ -3600,14 +3600,14 @@
 "n30": 7,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-12T08:21:35.104214+00:00"
+"since": "2026-12-12T08:23:49.865252+00:00"
 },
 {
 "term": "지하철",
 "n30": 6,
 "base": 0.6,
 "spike": true,
-"since": "2026-12-12T08:21:35.104214+00:00"
+"since": "2026-12-12T08:23:49.865252+00:00"
 }
 ],
 "baseline": {
@@ -3615,14 +3615,14 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.41,
-"붕괴": 0.14,
+"폭발": 0.37,
+"붕괴": 0.13,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.64,
-"사고": 1.55,
-"실종": 0.22,
+"지하철": 0.68,
+"사고": 1.5,
+"실종": 0.2,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -3878,6 +3878,24 @@
 "new": true
 },
 {
+"term": "걷기",
+"traffic": "2000+",
+"time": "2026-12-12T06:00:00+00:00",
+"news": [
+{
+"title": "(보도 설명자료) \"공직윤리시스템 전산 표출 방식 개선하겠습니다\"",
+"source": "대한민국 정책브리핑",
+"link": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977835"
+},
+{
+"title": "근로복지공단 울산병원, 내년 1월8일 개원…걷기대회 소통",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261212_0003906410"
+}
+],
+"new": true
+},
+{
 "term": "죽음",
 "traffic": "200+",
 "time": "2026-12-12T06:00:00+00:00",
@@ -3966,24 +3984,6 @@
 }
 ],
 "new": true
-},
-{
-"term": "핫픽스",
-"traffic": "200+",
-"time": "2026-12-12T05:20:00+00:00",
-"news": [
-{
-"title": "Subnautica 2 Early Access Tar Trek Hotfix 2",
-"source": "Unknown Worlds",
-"link": "https://unknownworlds.com/en/news/subnautica-2-tar-trek-hotfix-2"
-},
-{
-"title": "Every New Creature & Biomod Added to Subnautica 2 in the Tar Trek Update",
-"source": "Yahoo Tech",
-"link": "https://tech.yahoo.com/gaming/articles/every-creature-biomod-added-subnautica-084025953.html"
-}
-],
-"new": false
 }
 ],
 "trendSeen": [
