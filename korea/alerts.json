@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T23:40:54.825220+00:00",
+"updated": "2026-12-12T23:43:10.944578+00:00",
 "errors": [],
 "events": [
 {
@@ -767,7 +767,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 11,
+"n30": 10,
 "base": 0.2,
 "spike": true
 },
@@ -788,7 +788,7 @@
 },
 "속보": {
 "n30": 4,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "지하철": {
@@ -1040,10 +1040,10 @@
 "spikes": [
 {
 "term": "폭발",
-"n30": 11,
+"n30": 10,
 "base": 0.2,
 "spike": true,
-"since": "2026-12-12T23:40:54.825220+00:00"
+"since": "2026-12-12T23:43:10.944578+00:00"
 }
 ],
 "baseline": {
@@ -1051,13 +1051,13 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.2,
+"폭발": 0.18,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.6,
-"지하철": 0.74,
-"사고": 0.28,
+"속보": 0.54,
+"지하철": 0.77,
+"사고": 0.25,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -1269,19 +1269,37 @@
 },
 "trends": [
 {
+"term": "홍역",
+"traffic": "200+",
+"time": "2026-12-12T22:40:00+00:00",
+"news": [
+{
+"title": "‘숨만 쉬어도 90% 감염’…전 세계 비상인데 “한국은 안전하다” 왜?",
+"source": "서울경제",
+"link": "https://www.sedaily.com/article/20125839"
+},
+{
+"title": "전세계가 홍역 확산에 비상인데…한국은 왜 잠잠할까",
+"source": "뉴스1",
+"link": "https://www.news1.kr/bio/general/6383937"
+}
+],
+"new": false
+},
+{
 "term": "레알 베티스 대 라싱 산탄데르 순위",
 "traffic": "200+",
 "time": "2026-12-12T22:30:00+00:00",
 "news": [
 {
-"title": "Nhận định Real Betis vs Racing Santander: Điểm tựa sân nhà",
-"source": "Vietnam.vn",
-"link": "https://www.vietnam.vn/ko/nhan-dinh-real-betis-vs-racing-santander-diem-tua-san-nha"
-},
-{
 "title": "레알 베티스 대 라싱 산탄데르 경기 결과 (1-1): 선발 라인업·순위·통계 – 라리가 | All Football",
 "source": "懂球帝",
 "link": "https://m.dongqiudi.com/ko/match/54493501"
+},
+{
+"title": "Nhận định Real Betis vs Racing Santander: Điểm tựa sân nhà",
+"source": "Vietnam.vn",
+"link": "https://www.vietnam.vn/ko/nhan-dinh-real-betis-vs-racing-santander-diem-tua-san-nha"
 }
 ],
 "new": true
@@ -1336,24 +1354,6 @@
 "title": "'김만배 돈거래' 한겨레·중앙일보 전 기자들 법정구속‥1심 실형",
 "source": "MBC 뉴스",
 "link": "https://imnews.imbc.com/news/2026/society/article/6872776_36918.html"
-}
-],
-"new": true
-},
-{
-"term": "여객선",
-"traffic": "200+",
-"time": "2026-12-12T22:20:00+00:00",
-"news": [
-{
-"title": "시속 33㎞로 가는 느림보 여객선, 그 안은 세상 어느 곳보다 핫하다",
-"source": "조선일보",
-"link": "https://www.chosun.com/national/weekend/2026/12/12/UJJINSHRY5AZRKOIN65YQT2LP4/"
-},
-{
-"title": "[취재석] 울릉도 뱃길 위기…지난해부터 뭘 준비했나",
-"source": "더팩트",
-"link": "https://news.tf.co.kr/read/national/2400303.htm"
 }
 ],
 "new": true
