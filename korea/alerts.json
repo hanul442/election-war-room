@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T16:29:18.552641+00:00",
+"updated": "2026-12-12T16:31:34.830840+00:00",
 "errors": [],
 "events": [
 {
@@ -224,7 +224,7 @@
 "id": "mhzLUhYU0lXSTFDcU1Rbgoc50857",
 "first": "2026-12-12T08:57:30+00:00",
 "last": "2026-12-12T14:53:39+00:00",
-"updated": "2026-12-12T15:10:45.141988+00:00",
+"updated": "2026-12-12T16:31:34.830840+00:00",
 "headline": "파타야 콘도서 한국인 추정 여성 시신 발견…20대 한국인 남성 체포",
 "cat": "기타",
 "regions": [],
@@ -239,6 +239,7 @@
 "서울신문",
 "스페셜타임스",
 "연합뉴스",
+"연합뉴스TV",
 "전자신문",
 "천지일보"
 ],
@@ -311,6 +312,13 @@
 "source": "연합뉴스",
 "link": "https://www.yna.co.kr/view/AKR20261212048500104",
 "time": "2026-12-12T13:45:40+00:00",
+"stage": "후속"
+},
+{
+"title": "파타야 콘도서 2주 지난 한국인 여성 시신…20대 한국인 남성 체포",
+"source": "연합뉴스TV",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hbmNDczhmQmZoaVRkOGVVZUNwc3I4R3Q5Y0o0aVhVRkVuLTJfUml4S2VzQnhUcTg1VE42bVFjclhEeEE0dXFlWTI4R2lfZG8yVC11NnY4Q1lQeHgtT0psQUhReHZHQnc?oc=5",
+"time": "2026-12-12T14:08:00+00:00",
 "stage": "후속"
 },
 {
@@ -1669,9 +1677,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 3,
 "base": 1.0,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 2,
@@ -1689,9 +1697,9 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 0,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 1,
@@ -1700,7 +1708,7 @@
 },
 "사고": {
 "n30": 0,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "실종": {
@@ -1940,35 +1948,20 @@
 "url": "https://www.youtube.com/watch?v=-2d1o3lGSk0"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 5,
-"base": 1.0,
-"spike": true,
-"since": "2026-12-12T16:29:18.552641+00:00"
-},
-{
-"term": "속보",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-12T16:29:18.552641+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.27,
-"화재": 0.16,
+"지진": 0.24,
+"화재": 0.14,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.98,
-"붕괴": 0.16,
+"붕괴": 0.14,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.15,
-"사고": 0.34,
-"실종": 0.14,
+"지하철": 0.24,
+"사고": 0.31,
+"실종": 0.13,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -2216,9 +2209,9 @@
 "link": "https://www.bbc.com/sport/football/live/cmlydx40g0krt"
 },
 {
-"title": "Addicks v Swans : The comparisons that could decide this game",
-"source": "FansNetwork.co.uk",
-"link": "https://www.fansnetwork.co.uk/football/swanseacity/news/67432/addicks-v-swans-the-comparisons-that-could-decide-this-game"
+"title": "Charlton-Swansea, Saturday: Swansea won 4 of the last 5 meetings",
+"source": "Tu Futbolero",
+"link": "https://www.tufutbolero.com/en/news/charlton-swansea-saturday-swansea-won-4-of-the-last-5-f8b38b"
 }
 ],
 "new": true
