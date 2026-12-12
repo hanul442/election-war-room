@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T03:52:56.131879+00:00",
+"updated": "2026-12-12T03:55:13.386075+00:00",
 "errors": [],
 "events": [
 {
@@ -2490,7 +2490,7 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 3,
+"n30": 1,
 "base": 0.7,
 "spike": false
 },
@@ -2511,7 +2511,7 @@
 },
 "폭발": {
 "n30": 3,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "붕괴": {
@@ -2536,12 +2536,12 @@
 },
 "지하철": {
 "n30": 0,
-"base": 0.9,
+"base": 0.8,
 "spike": false
 },
 "사고": {
 "n30": 5,
-"base": 3.3,
+"base": 3.5,
 "spike": false
 },
 "실종": {
@@ -2815,17 +2815,17 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.74,
+"지진": 0.77,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.6,
-"붕괴": 0.08,
-"대피": 0.12,
+"폭발": 0.74,
+"붕괴": 0.07,
+"대피": 0.11,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.85,
-"사고": 3.48,
+"지하철": 0.77,
+"사고": 3.63,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3010,6 +3010,42 @@
 },
 "trends": [
 {
+"term": "김정은",
+"traffic": "500+",
+"time": "2026-12-12T02:50:00+00:00",
+"news": [
+{
+"title": "김정은, 올해 첫 지방공장 준공식…“지역경제 자립발전 추동”",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8737054"
+},
+{
+"title": "북 김정은, 올해 첫 지방공장 준공식…김주애·리설주 동행",
+"source": "SBS 뉴스",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889704"
+}
+],
+"new": true
+},
+{
+"term": "오마이뉴스",
+"traffic": "200+",
+"time": "2026-12-12T02:50:00+00:00",
+"news": [
+{
+"title": "여수넷통뉴스, 13일 '클로드 AI 동영상 제작 강좌' 열어",
+"source": "여수넷통뉴스",
+"link": "https://www.netongs.com/news/articleView.html?idxno=336978"
+},
+{
+"title": "\"한준호 더 엄호하지 마시길\"…박지원이 받은 문자 내용이",
+"source": "JTBC",
+"link": "https://news.jtbc.co.kr/article/NB12332600"
+}
+],
+"new": true
+},
+{
 "term": "fifa u-17 월드컵",
 "traffic": "2000+",
 "time": "2026-12-12T02:40:00+00:00",
@@ -3082,24 +3118,6 @@
 "new": true
 },
 {
-"term": "k리그1",
-"traffic": "200+",
-"time": "2026-12-12T02:20:00+00:00",
-"news": [
-{
-"title": "3전4기 첫 승격 도전 이랜드, 오늘 운명의 일전",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Sports/article/all/20261211/135187309/2"
-},
-{
-"title": "1부 막차 티켓 잡아라…광주-서울E ’단두대 매치’ 승자는?",
-"source": "연합뉴스TV",
-"link": "https://www.yonhapnewstv.co.kr/news/MYH20261211201806nuL"
-}
-],
-"new": true
-},
-{
 "term": "산업 재해",
 "traffic": "200+",
 "time": "2026-12-12T02:20:00+00:00",
@@ -3118,6 +3136,42 @@
 "new": true
 },
 {
+"term": "k리그1",
+"traffic": "200+",
+"time": "2026-12-12T02:20:00+00:00",
+"news": [
+{
+"title": "3전4기 첫 승격 도전 이랜드, 오늘 운명의 일전",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Sports/article/all/20261211/135187309/2"
+},
+{
+"title": "1부 막차 티켓 잡아라…광주-서울E ’단두대 매치’ 승자는?",
+"source": "연합뉴스TV",
+"link": "https://www.yonhapnewstv.co.kr/news/MYH20261211201806nuL"
+}
+],
+"new": true
+},
+{
+"term": "정승환 훨훨",
+"traffic": "100+",
+"time": "2026-12-12T02:20:00+00:00",
+"news": [
+{
+"title": "그 시절에게 보내는 안녕…정승환, 신곡 '훨훨' 발매",
+"source": "전자신문",
+"link": "https://www.etnews.com/20261211000069"
+},
+{
+"title": "정승환, 데뷔 10주년 맞아 신곡 ‘훨훨’ 발매…직접 작사·작곡·프로듀싱",
+"source": "조선일보",
+"link": "https://www.chosun.com/entertainments/music/2026/12/11/GNRWGMRRMY4TSYLCMRTDOYRSMI/"
+}
+],
+"new": true
+},
+{
 "term": "동국제강(포항공장)",
 "traffic": "100+",
 "time": "2026-12-12T02:00:00+00:00",
@@ -3131,60 +3185,6 @@
 "title": "포항 대송면 동국제강 공장서 보수작업 중 불…1시간 8분 만에 진화",
 "source": "경북매일",
 "link": "https://www.kbmaeil.com/article/20261211500086"
-}
-],
-"new": true
-},
-{
-"term": "집",
-"traffic": "1000+",
-"time": "2026-12-12T01:40:00+00:00",
-"news": [
-{
-"title": "\"강남보다 여기를 보세요\"…전문가가 말한 무주택자 내 집 마련 전략",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261210_0003904030"
-},
-{
-"title": "\"돈 부족하면 평수 줄여서라도 여기 사세요\"…전문가의 내 집 마련 조언",
-"source": "파이낸셜뉴스",
-"link": "https://www.fnnews.com/news/202612070000597973"
-}
-],
-"new": true
-},
-{
-"term": "김상식",
-"traffic": "200+",
-"time": "2026-12-12T01:30:00+00:00",
-"news": [
-{
-"title": "김상식 감독, 베트남과 동행 이어간다... 재계약 기본 합의 공식 발표, 계약 체결 행사도 예정",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/sports/2026/12/12/2026121211203631008"
-},
-{
-"title": "김상식 감독, 베트남 축구대표팀과 동행 이어간다…재계약 합의",
-"source": "뉴스1",
-"link": "https://www.news1.kr/sports/overseas-soccer/6384547"
-}
-],
-"new": true
-},
-{
-"term": "창고",
-"traffic": "100+",
-"time": "2026-12-12T01:30:00+00:00",
-"news": [
-{
-"title": "인천 창고서 난로 쓰다 불…작업자 1명 중상",
-"source": "경기일보",
-"link": "https://www.kyeonggi.com/article/20261212580064"
-},
-{
-"title": "인천 계양구 농산물 창고서 화목난로 쓰다 불‥20대 중상",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/news/2026/society/article/10000035_36918.html"
 }
 ],
 "new": true
