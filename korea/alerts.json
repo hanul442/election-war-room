@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T00:22:31.734724+00:00",
+"updated": "2026-12-12T00:24:48.225301+00:00",
 "errors": [],
 "events": [
 {
@@ -1228,7 +1228,7 @@
 },
 "붕괴": {
 "n30": 3,
-"base": 0.3,
+"base": 0.4,
 "spike": false
 },
 "대피": {
@@ -1248,7 +1248,7 @@
 },
 "지하철": {
 "n30": 4,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "사고": {
@@ -1489,7 +1489,7 @@
 "n30": 6,
 "base": 0.5,
 "spike": true,
-"since": "2026-12-12T00:22:31.734724+00:00"
+"since": "2026-12-12T00:24:48.225301+00:00"
 }
 ],
 "baseline": {
@@ -1497,14 +1497,14 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.13,
-"붕괴": 0.39,
+"폭발": 0.12,
+"붕괴": 0.45,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.48,
-"지하철": 0.33,
+"속보": 0.43,
+"지하철": 0.3,
 "사고": 0.05,
-"실종": 0.08,
+"실종": 0.07,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -1706,8 +1706,62 @@
 },
 "trends": [
 {
+"term": "고현정",
+"traffic": "500+",
+"time": "2026-12-11T23:20:00+00:00",
+"news": [
+{
+"title": "고현정 너무 앙상한 다리…2박3일 여행인데 옷 한가득",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261211_0003906144"
+},
+{
+"title": "고현정, 제주 2박 3일 여행인데 바지만 최소 5개",
+"source": "조선일보",
+"link": "https://www.chosun.com/entertainments/broadcast/2026/12/11/GYYDONJWHBRDANRTMI2TCMDCMY/"
+}
+],
+"new": true
+},
+{
+"term": "상장",
+"traffic": "500+",
+"time": "2026-12-11T23:20:00+00:00",
+"news": [
+{
+"title": "매출 1000억도 ‘주저’ 다산제약, 상장 도전 또 미룬다",
+"source": "이데일리",
+"link": "https://www.edaily.co.kr/News/Read?newsId=01646566645677864&mediaCodeNo=257"
+},
+{
+"title": "상장 첫날부터 일냈다…폭락장 뚫고 239% 폭등 [종목+]",
+"source": "한국경제",
+"link": "https://www.hankyung.com/article/2026121145866"
+}
+],
+"new": true
+},
+{
+"term": "유해란",
+"traffic": "200+",
+"time": "2026-12-11T23:20:00+00:00",
+"news": [
+{
+"title": "김주형-유해란, 혼성 골프대회 손턴 인비테이셔널 첫날 공동 3위",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261212010000007"
+},
+{
+"title": "김주형·유해란, 그랜트 손턴 인비테이셔널 첫날 공동 3위…선두와 1타 차",
+"source": "연합뉴스TV",
+"link": "https://www.yonhapnewstv.co.kr/news/AKR20261212074402N1L"
+}
+],
+"new": true
+},
+{
 "term": "손흥민",
-"traffic": "2000+",
+"traffic": "5000+",
 "time": "2026-12-11T23:10:00+00:00",
 "news": [
 {
@@ -1816,60 +1870,6 @@
 "title": "“서울 아파트값 하락 전환은 일시 조정… 상승 사이클은 이제 절반 도달”",
 "source": "동아일보",
 "link": "https://www.donga.com/news/Economy/article/all/20261212/135187887/1"
-}
-],
-"new": true
-},
-{
-"term": "상급종합병원",
-"traffic": "2000+",
-"time": "2026-12-11T22:30:00+00:00",
-"news": [
-{
-"title": "[단독] 아주대병원 1위·길병원 2위…제6기 상급종합병원 평가 지각변동",
-"source": "후생신보",
-"link": "https://m.whosaeng.com/a.html?uid=176074&page=&sc=&s_k=&s_t="
-},
-{
-"title": "이대목동·강남세브란스·강북삼성·고신대병원 ‘위태’",
-"source": "데일리메디",
-"link": "https://www.dailymedi.com/news/news_view.php?wr_id=943608"
-}
-],
-"new": true
-},
-{
-"term": "mu",
-"traffic": "200+",
-"time": "2026-12-11T22:30:00+00:00",
-"news": [
-{
-"title": "Micron’s Next Big AI Bet Has Nothing to Do With Data Centers",
-"source": "Barron's",
-"link": "https://www.barrons.com/articles/micron-stock-price-memory-data-center-529fd423"
-},
-{
-"title": "Micron First to Ship Automotive-Grade LPDDR6, Accelerating AI at the Intelligent Edge",
-"source": "Micron Investor Relations",
-"link": "https://investors.micron.com/news/press-release/2026/Micron-First-to-Ship-Automotive-Grade-LPDDR6-Accelerating-AI-at-the-Intelligent-Edge/default.aspx"
-}
-],
-"new": true
-},
-{
-"term": "gpt 6.3",
-"traffic": "200+",
-"time": "2026-12-11T22:10:00+00:00",
-"news": [
-{
-"title": "GPT-6.3 Astra System Card",
-"source": "OpenAI",
-"link": "https://deploymentsafety.openai.com/gpt-6-3-astra"
-},
-{
-"title": "GPT-6.3 Astra Benchmarks, Cost and Capabilities",
-"source": "Vals AI",
-"link": "https://www.vals.ai/models/openai_gpt-6.3-astra"
 }
 ],
 "new": true
