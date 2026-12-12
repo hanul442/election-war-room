@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T06:29:20.569947+00:00",
+"updated": "2026-12-12T06:31:35.599842+00:00",
 "errors": [],
 "events": [
 {
@@ -41,11 +41,12 @@
 "id": "DlQRXJTNWtsX3VZSzNFQQoc50553",
 "first": "2026-12-12T05:53:52+00:00",
 "last": "2026-12-12T06:21:00+00:00",
-"updated": "2026-12-12T06:22:36.380472+00:00",
+"updated": "2026-12-12T06:31:35.599842+00:00",
 "headline": "풀무원 고객 개인정보 유출…공동 현관 비밀번호까지 뚫렸다",
 "cat": "기타",
 "regions": [],
 "sources": [
+"KBS 뉴스",
 "MBC 뉴스",
 "SBS",
 "강원도민일보",
@@ -113,6 +114,13 @@
 "stage": "후속"
 },
 {
+"title": "풀무원 고객 57만 명 개인정보 유출…공동현관 비밀번호 5,800명 털려",
+"source": "KBS 뉴스",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94WDdyUEFRTTNtaUw2VTRpbHBBRFFDWnBVY3lKbHBmYjNuNzdsTno3QTZTdklNUWp1aDJxR1JieXdWYVRVMWh1V2NaaVJpNnlpOXJ4bWlaWkViT0E?oc=5",
+"time": "2026-12-12T06:12:00+00:00",
+"stage": "후속"
+},
+{
 "title": "'공동현관 비밀번호'까지 싹…풀무원 고객 개인정보 유출",
 "source": "SBS",
 "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889926&plink=RSSLINK&cooper=RSSREADER",
@@ -132,6 +140,7 @@
 "tok": [
 "5400여건",
 "57만명",
+"800명",
 "개인정보",
 "고객",
 "고객정보",
@@ -2805,12 +2814,12 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 1,
+"n30": 0,
 "base": 0.2,
 "spike": false
 },
 "화재": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -2825,13 +2834,13 @@
 "spike": false
 },
 "폭발": {
-"n30": 8,
+"n30": 1,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "붕괴": {
-"n30": 3,
-"base": 0.7,
+"n30": 2,
+"base": 0.8,
 "spike": false
 },
 "대피": {
@@ -2840,17 +2849,17 @@
 "spike": false
 },
 "미사일": {
-"n30": 2,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 4,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "지하철": {
-"n30": 3,
+"n30": 0,
 "base": 0.9,
 "spike": false
 },
@@ -2932,16 +2941,6 @@
 "time": "2026-12-12T06:01:59Z",
 "term": "폭발",
 "url": "https://www.youtube.com/watch?v=drPgBTXdL6Y"
-},
-{
-"text": "지하철 타고가는데 심심해서📷📸\nㅋㅋㅋ아래에서찍으면 턱살,턱네모로나오는 숏츠보고 바로따라해봤..🤭🤭🤭\nㅋㅋ남들이 지하철에서 사진찍고 노는 내모습 보면 웃겨보이겠지?ㅋㅋ그래서 안들키게 몰래ㅋㅋㅋ헿ㅋ\n#팔로우 #재게시차단 #리트윗차단 #사진저장차단 #각선미 #스타킹 #스타킹판매 #팬티판매 #가슴 #글래머 #섹블 #일상 #하이힐 #follow #섹트 #살스 #검스 #오피스룩 #밴드스타킹 #펨돔 #핀",
-"handle": "sumin2.bsky.social",
-"name": "칙촉냠냠",
-"time": "2026-12-12T06:01:23.249Z",
-"likes": 11,
-"reposts": 0,
-"url": "https://bsky.app/profile/sumin2.bsky.social/post/3n4ha6utj2s2g",
-"term": "지하철"
 },
 {
 "platform": "YouTube",
@@ -3097,28 +3096,20 @@
 "url": "https://www.youtube.com/watch?v=GsZHnutlVBw"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 8,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-12T06:29:20.569947+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.19,
+"지진": 0.17,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.1,
-"붕괴": 0.77,
-"대피": 0.13,
+"폭발": 0.09,
+"붕괴": 0.79,
+"대피": 0.12,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.94,
-"사고": 1.21,
-"실종": 0.74,
+"지하철": 0.85,
+"사고": 1.19,
+"실종": 0.77,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -3316,14 +3307,14 @@
 "time": "2026-12-12T05:20:00+00:00",
 "news": [
 {
-"title": "개발·라이브·AI 거친 강대현, 넥슨 총지휘한다",
-"source": "지디넷코리아",
-"link": "https://zdnet.co.kr/view/?no=20261209175046"
-},
-{
 "title": "‘메이플·던파’ 이끈 강대현, 넥슨 차기 수장 내정… 넥슨, ‘개발·AI 전문가’ 전면 글로벌 확장 박차",
 "source": "미주중앙일보",
 "link": "https://www.koreadaily.com/article/20261210153603470"
+},
+{
+"title": "'사업통'서 '개발통'으로···게임업계, 흥행 주역 경영 전면에",
+"source": "뉴스웨이",
+"link": "https://www.newsway.co.kr/news/view?ud=2026121015063036427"
 }
 ],
 "new": true
@@ -3454,9 +3445,9 @@
 "link": "https://www.donga.com/news/Sports/article/all/20261211/135187309/2"
 },
 {
-"title": "2부 절대 안 간다…광주-서울E ’단두대 매치’",
-"source": "연합뉴스TV",
-"link": "https://www.yonhapnewstv.co.kr/news/MYH202612120847130xg"
+"title": "광주서 열린 K리그 승강 PO 2차전",
+"source": "뉴시스",
+"link": "https://mobile.newsis.com/photo/NISI20261212_0002317921"
 }
 ],
 "new": true
