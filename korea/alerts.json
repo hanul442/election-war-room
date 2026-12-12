@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T05:03:25.835542+00:00",
+"updated": "2026-12-12T05:05:40.772812+00:00",
 "errors": [],
 "events": [
 {
@@ -2645,40 +2645,6 @@
 "한밤중",
 "화재"
 ]
-},
-{
-"id": "wNISX20261212_00039062262303",
-"first": "2026-12-11T23:03:44+00:00",
-"last": "2026-12-11T23:03:44+00:00",
-"updated": "2026-12-11T23:04:54.585439+00:00",
-"headline": "경주 한 주택서 화재, 목조 주택 1동 전소",
-"cat": "재난",
-"regions": [
-"경북"
-],
-"sources": [
-"뉴시스"
-],
-"updates": [
-{
-"title": "경주 한 주택서 화재, 목조 주택 1동 전소",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261212_0003906226",
-"time": "2026-12-11T23:03:44+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "경주 한 주택서 화재, 목조 주택 1동 전소",
-"tok": [
-"1동",
-"경주",
-"목조",
-"전소",
-"주택",
-"주택서",
-"화재"
-]
 }
 ],
 "sns": {
@@ -2710,7 +2676,7 @@
 },
 "붕괴": {
 "n30": 4,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "대피": {
@@ -2965,14 +2931,14 @@
 "n30": 5,
 "base": 1.4,
 "spike": true,
-"since": "2026-12-12T05:03:25.835542+00:00"
+"since": "2026-12-12T05:05:40.772812+00:00"
 },
 {
 "term": "속보",
 "n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-12T05:03:25.835542+00:00"
+"since": "2026-12-12T05:05:40.772812+00:00"
 }
 ],
 "baseline": {
@@ -2980,13 +2946,13 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.37,
-"붕괴": 0.45,
-"대피": 0.16,
+"폭발": 1.33,
+"붕괴": 0.51,
+"대피": 0.14,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.56,
-"사고": 1.88,
+"지하철": 0.5,
+"사고": 1.89,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3154,7 +3120,7 @@
 "trends": [
 {
 "term": "한준호 논란",
-"traffic": "500+",
+"traffic": "1000+",
 "time": "2026-12-12T04:00:00+00:00",
 "news": [
 {
@@ -3168,22 +3134,40 @@
 "link": "https://www.ytn.co.kr/_ln/0101_202612121230314858"
 }
 ],
+"new": false
+},
+{
+"term": "앤서니 조슈아",
+"traffic": "200+",
+"time": "2026-12-12T03:50:00+00:00",
+"news": [
+{
+"title": "영국 ‘복싱 영웅’ 맞대결에 영국 팬들 뿔났다",
+"source": "조선일보",
+"link": "https://www.chosun.com/international/international_general/2026/12/11/V4TGUCN5M5BLDFERHQBA2Q3NPY/"
+},
+{
+"title": "대전료 2억弗 빅매치… ‘英 최강 핵주먹’ 가린다",
+"source": "세계일보",
+"link": "https://www.segye.com/newsView/20261210516003"
+}
+],
 "new": true
 },
 {
 "term": "매일경제신문",
-"traffic": "1000+",
+"traffic": "2000+",
 "time": "2026-12-12T03:30:00+00:00",
 "news": [
 {
-"title": "“AI 할아버지가 와도 이건 못 뚫잖아”…해킹 위협 속 실물 金 관심 급증",
-"source": "매일경제 마켓",
-"link": "https://stock.mk.co.kr/news/view/1216184"
+"title": "\"제발 본전만 와라\" 덥석 팔았다간 후회?...내년 투자 전략은[부꾸미]",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/stock/2026/12/12/2026121115194313756"
 },
 {
-"title": "금값 떨어져도 실물 금괴 사들이는 세계 부자들…왜?",
-"source": "한국경제",
-"link": "https://www.hankyung.com/article/202612075190i"
+"title": "“1만피 간다더니 이젠 4000피라고?”…내년 코스피 운명 가를 세가지 변수",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/stock/12232450"
 }
 ],
 "new": true
@@ -3194,14 +3178,14 @@
 "time": "2026-12-12T03:20:00+00:00",
 "news": [
 {
-"title": "박서진, 국가대표 무대 앞두고 대참사…박효정 결국 눈물",
-"source": "스포츠동아",
-"link": "https://sports.donga.com/ent/article/all/20261211/135183525/1"
-},
-{
 "title": "‘살림남’ 박서진, 명품 장구 사라지자 발끈…박효정 눈물의 사과",
 "source": "제민일보",
 "link": "http://www.jemin.com/news/articleView.html?idxno=851352"
+},
+{
+"title": "박서진, 국가대표 무대 앞두고 대참사…박효정 결국 눈물",
+"source": "스포츠동아",
+"link": "https://sports.donga.com/ent/article/all/20261211/135183525/1"
 }
 ],
 "new": true
@@ -3238,24 +3222,6 @@
 "title": "靑 \"韓 자력 방위 충분…美 전략자산 전개 없어도 호들갑 필요 없어\"",
 "source": "연합뉴스TV",
 "link": "https://www.yonhapnewstv.co.kr/news/AKR20261211114831JQF"
-}
-],
-"new": true
-},
-{
-"term": "타이슨 퓨리",
-"traffic": "100+",
-"time": "2026-12-12T03:20:00+00:00",
-"news": [
-{
-"title": "영국 ‘복싱 영웅’ 맞대결에 영국 팬들 뿔났다",
-"source": "조선일보",
-"link": "https://www.chosun.com/international/international_general/2026/12/11/V4TGUCN5M5BLDFERHQBA2Q3NPY/"
-},
-{
-"title": "대전료 2억弗 빅매치… ‘英 최강 핵주먹’ 가린다",
-"source": "세계일보",
-"link": "https://www.segye.com/newsView/20261210516003"
 }
 ],
 "new": true
@@ -3307,27 +3273,27 @@
 "link": "https://www.nba.com/game/sas-vs-bos-0062600001"
 },
 {
-"title": "NBA Cup final: Live updates, top moments, highlights from Celtics' NBA Cup win",
-"source": "ESPN",
-"link": "https://www.espn.com/nba/story/_/id/50744972/nba-cup-final-live-updates-highlights"
+"title": "Boston Celtics Claim First NBA Cup Title",
+"source": "조선일보",
+"link": "https://www.chosun.com/english/sports-en/2026/12/12/6IKN7Y27G5BQBEDLU7EGJTGBRE/"
 }
 ],
 "new": true
 },
 {
 "term": "김정은",
-"traffic": "1000+",
+"traffic": "2000+",
 "time": "2026-12-12T02:50:00+00:00",
 "news": [
 {
-"title": "김정은, 올해 첫 지방발전 공장 준공식 참석…‘지방발전 20×10’ 점검",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Politics/article/all/20261212/135187977/1"
+"title": "김정은, 올해 첫 지방공장 준공식…“지역경제 자립발전 추동”",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8737054"
 },
 {
-"title": "北, 연말 성과 달성 독려",
-"source": "뉴스1",
-"link": "https://www.news1.kr/photos/8260252"
+"title": "김정은, 올해 첫 지방공장 준공식 참석…\"지역경제 자립발전\"",
+"source": "연합뉴스TV",
+"link": "https://www.yonhapnewstv.co.kr/news/AKR20261212110318sbI"
 }
 ],
 "new": true
