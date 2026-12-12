@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T22:01:40.377931+00:00",
+"updated": "2026-12-12T22:03:56.039528+00:00",
 "errors": [],
 "events": [
 {
@@ -502,9 +502,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 4,
 "base": 0.3,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 0,
@@ -522,7 +522,7 @@
 "spike": false
 },
 "속보": {
-"n30": 4,
+"n30": 3,
 "base": 0.1,
 "spike": false
 },
@@ -532,8 +532,8 @@
 "spike": false
 },
 "사고": {
-"n30": 0,
-"base": 0.8,
+"n30": 1,
+"base": 0.7,
 "spike": false
 },
 "실종": {
@@ -563,6 +563,16 @@
 }
 },
 "posts": [
+{
+"text": "근데 나는 언제 집사고 애기만들고 이직은 언제 하지?! 정말 불안하다",
+"handle": "quesiqueno.bsky.social",
+"name": "르네",
+"time": "2026-12-12T22:01:47.248Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/quesiqueno.bsky.social/post/3n4ivuaoyuk2b",
+"term": "사고"
+},
 {
 "platform": "YouTube",
 "text": "[로얄매치] 파워업 폭발반경을 이용한 슈+로 Royalmatch Boom Range Magic: SLB + Rocket!",
@@ -771,27 +781,19 @@
 "url": "https://www.youtube.com/watch?v=9phsjfzXxBI"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 5,
-"base": 0.3,
-"spike": true,
-"since": "2026-12-12T22:01:40.377931+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.29,
-"붕괴": 0.14,
+"폭발": 0.26,
+"붕괴": 0.13,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 0.71,
+"사고": 0.74,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -1012,6 +1014,24 @@
 },
 "trends": [
 {
+"term": "기소",
+"traffic": "100+",
+"time": "2026-12-12T21:00:00+00:00",
+"news": [
+{
+"title": "'홈플러스 사태' 사건 심의위 17일 개최‥MBK 김병주 기소 여부 논의",
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/news/2026/society/article/6872821_36918.html"
+},
+{
+"title": "공소청, ‘MBK 파트너스’ 사건 사건심의위원회 연다",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612111817001"
+}
+],
+"new": true
+},
+{
 "term": "천궁",
 "traffic": "100+",
 "time": "2026-12-12T20:40:00+00:00",
@@ -1158,24 +1178,6 @@
 "title": "프리미어리그 2026/27 경기 결과·일정: 라운드별 전체 경기 | All Football",
 "source": "懂球帝",
 "link": "https://m.dongqiudi.com/ko/season/27502"
-}
-],
-"new": true
-},
-{
-"term": "seoul weather",
-"traffic": "200+",
-"time": "2026-12-12T17:40:00+00:00",
-"news": [
-{
-"title": "MatÃ©rn Model Scores 99.87% at 3°C for Seoul Maximum Temperatures",
-"source": "Bioengineer.org",
-"link": "https://bioengineer.org/matarn-model-scores-99-87-at-3c-for-seoul-maximum-temperatures/"
-},
-{
-"title": "Seoul dips below freezing for first time in 13 days, more winter rain ahead",
-"source": "The Korea Herald",
-"link": "https://www.koreaherald.com/article/10967448"
 }
 ],
 "new": true
