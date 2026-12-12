@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T16:10:57.803541+00:00",
+"updated": "2026-12-12T16:13:16.060269+00:00",
 "errors": [],
 "events": [
 {
@@ -1600,7 +1600,7 @@
 "terms": {
 "지진": {
 "n30": 0,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "화재": {
@@ -1619,7 +1619,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 10,
+"n30": 8,
 "base": 1.0,
 "spike": true
 },
@@ -1650,12 +1650,12 @@
 },
 "사고": {
 "n30": 0,
-"base": 0.9,
+"base": 0.8,
 "spike": false
 },
 "실종": {
 "n30": 0,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "단수": {
@@ -1883,32 +1883,32 @@
 "spikes": [
 {
 "term": "폭발",
-"n30": 10,
+"n30": 8,
 "base": 1.0,
 "spike": true,
-"since": "2026-12-12T16:10:57.803541+00:00"
+"since": "2026-12-12T16:13:16.060269+00:00"
 },
 {
 "term": "속보",
 "n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-12T16:10:57.803541+00:00"
+"since": "2026-12-12T16:13:16.060269+00:00"
 }
 ],
 "baseline": {
-"지진": 0.62,
-"화재": 0.37,
+"지진": 0.56,
+"화재": 0.33,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.98,
-"붕괴": 0.37,
+"붕괴": 0.33,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 0.79,
-"실종": 0.32,
+"사고": 0.71,
+"실종": 0.29,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -2110,6 +2110,24 @@
 },
 "trends": [
 {
+"term": "ลิเวอร์พูล พบ ลีดส์",
+"traffic": "100+",
+"time": "2026-12-12T15:10:00+00:00",
+"news": [
+{
+"title": "Daniel Farke ชี้ Leeds United มีโอกาสแซง Liverpool ขึ้นท็อปโฟร์ หลังฟอร์มแรงในพรีเมียร์ลีก",
+"source": "懂球帝",
+"link": "https://m.dongqiudi.com/th/news/404902"
+},
+{
+"title": "ถ่ายทอดสดการแข่งขันระหว่างลิเวอร์พูลกับลีดส์ เวลา 22:00 น. วันที่ 12 ธันวาคม: ความท้าทายที่ยากลำบาก",
+"source": "Vietnam.vn",
+"link": "https://www.vietnam.vn/th/truc-tiep-liverpool-vs-leeds-22h00-ngay-12-12-thu-thach-kho-nhan"
+}
+],
+"new": true
+},
+{
 "term": "찰턴 대 스완지 시티",
 "traffic": "200+",
 "time": "2026-12-12T15:00:00+00:00",
@@ -2267,24 +2285,6 @@
 "title": "[오피셜 유력] 경악! 리버풀 완전 망했다! '월드클래스 센턱백' 반 다이크, EPL 결장 가능성 높다! 바르콜라, 맥알리스터는 징계로 출전 불가",
 "source": "Naver Blog",
 "link": "https://blog.naver.com/sports_complex/224513084860"
-}
-],
-"new": true
-},
-{
-"term": "슈투트가르트 대 우니온 베를린",
-"traffic": "200+",
-"time": "2026-12-12T14:10:00+00:00",
-"news": [
-{
-"title": "VfB 슈투트가르트 vs 유니온 베를린 예측: 두 팀 모두 승리에 대한 갈망이 큽니다.",
-"source": "Vietnam.vn",
-"link": "https://www.vietnam.vn/ko/nhan-dinh-vfb-stuttgart-vs-union-berlin-ca-hai-cung-khat-thang"
-},
-{
-"title": "유니온 베를린 vs 함부르크 SV 예측: 두 팀 모두 승리에 대한 갈망이 큽니다.",
-"source": "Vietnam.vn",
-"link": "https://www.vietnam.vn/ko/nhan-dinh-union-berlin-vs-hamburger-sv-ca-hai-cung-khat-thang"
 }
 ],
 "new": true
