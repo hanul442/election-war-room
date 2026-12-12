@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T00:52:16.327669+00:00",
+"updated": "2026-12-12T00:54:35.037874+00:00",
 "errors": [],
 "events": [
 {
@@ -1316,7 +1316,7 @@
 },
 "붕괴": {
 "n30": 4,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "대피": {
@@ -1340,8 +1340,8 @@
 "spike": false
 },
 "사고": {
-"n30": 2,
-"base": 0.7,
+"n30": 3,
+"base": 0.8,
 "spike": false
 },
 "실종": {
@@ -1371,6 +1371,16 @@
 }
 },
 "posts": [
+{
+"text": "오늘할일\n빨래하고\n자고 쓰레기정리하고 다이소가서 간잔지사고 잔다",
+"handle": "superstargimi.bsky.social",
+"name": "🪷",
+"time": "2026-12-12T00:52:21.243Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/superstargimi.bsky.social/post/3n4gowddyak2b",
+"term": "사고"
+},
 {
 "text": "모친께서 부친을 마땅찮게 여기시는 것 중 하나가ㅋㅋㅋ 이 때 A/S 받기 편하게 LG나 삼성 컴퓨터를 사고 싶어하셨는데, 부친께서 친구 찬스로 조립식 PC를 들고 오심. 모친 돈으로 샀던 거 같은데... 그런데 부친께서 아무튼 돈 아끼겠다고 + 친구 사업 돕는다고 조립식을... 예... 뭐, 몇 년 잘 썼습니다.\n\nA/S가 필요하기 전까지. 그 후로 결코 서비스센터 한 곳만 가도 되는 PC ",
 "handle": "kunwryu.bsky.social",
@@ -1552,7 +1562,7 @@
 "n30": 9,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-12T00:52:16.327669+00:00"
+"since": "2026-12-12T00:54:35.037874+00:00"
 }
 ],
 "baseline": {
@@ -1560,13 +1570,13 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.6,
-"붕괴": 0.5,
+"폭발": 0.64,
+"붕괴": 0.45,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.13,
-"지하철": 0.09,
-"사고": 0.83,
+"속보": 0.12,
+"지하철": 0.08,
+"사고": 1.05,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -1724,8 +1734,44 @@
 },
 "trends": [
 {
-"term": "광역철도",
+"term": "청주국제공항",
 "traffic": "100+",
+"time": "2026-12-11T23:50:00+00:00",
+"news": [
+{
+"title": "청주공항 500만 명 시대…개항 29년 만의 신기록",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736773"
+},
+{
+"title": "[설명] 인천공항 5단계 사업은 항공 수요, 공역, 관제 등을 종합 고려하여 시기를 검토할 예정입니다.",
+"source": "대한민국 정책브리핑",
+"link": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977720"
+}
+],
+"new": true
+},
+{
+"term": "로스앤젤레스 다저스",
+"traffic": "100+",
+"time": "2026-12-11T23:50:00+00:00",
+"news": [
+{
+"title": "The Greatest Dodgers by Uniform Number: 0-5",
+"source": "Yahoo Sports",
+"link": "https://sports.yahoo.com/mlb/articles/greatest-dodgers-uniform-number-0-002228754.html"
+},
+{
+"title": "Former Los Angeles Dodgers Star, World Series Champion Sends Out Heartfelt Post",
+"source": "Yahoo Sports",
+"link": "https://sports.yahoo.com/mlb/articles/former-los-angeles-dodgers-star-224859260.html"
+}
+],
+"new": true
+},
+{
+"term": "광역철도",
+"traffic": "200+",
 "time": "2026-12-11T23:40:00+00:00",
 "news": [
 {
@@ -1773,6 +1819,24 @@
 "title": "상장 첫날부터 일냈다…폭락장 뚫고 239% 폭등 [종목+]",
 "source": "한국경제",
 "link": "https://www.hankyung.com/article/2026121145866"
+}
+],
+"new": true
+},
+{
+"term": "김종민",
+"traffic": "100+",
+"time": "2026-12-11T23:20:00+00:00",
+"news": [
+{
+"title": "‘예비 아빠’ 김종민 “아들, 손흥민 선수처럼 되나” 설렘",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Entertainment/article/all/20261209/135173130/1"
+},
+{
+"title": "‘슈돌’ 김종민, 2027년 아빠 된다… 아들 ‘찡이’ 태동에 축구선수 꿈까지",
+"source": "천지일보",
+"link": "https://www.newscj.com/news/articleView.html?idxno=3455902"
 }
 ],
 "new": true
@@ -1845,49 +1909,6 @@
 "title": "배드민턴 백하나-이소희, 왕중왕전 준결승 진출…3연패 도전 계속",
 "source": "뉴시스",
 "link": "https://www.newsis.com/view/NISX20261212_0003906234"
-}
-],
-"new": true
-},
-{
-"term": "충주시",
-"traffic": "100+",
-"time": "2026-12-11T22:50:00+00:00",
-"news": [],
-"new": true
-},
-{
-"term": "vix",
-"traffic": "500+",
-"time": "2026-12-11T22:40:00+00:00",
-"news": [
-{
-"title": "VIX Rises to 21.65... Market Focuses on Volatility Amid AI Trading Reversal",
-"source": "재경일보",
-"link": "https://news.jkn.co.kr/editions/english/post/1158161"
-},
-{
-"title": "‘Fear Gauge’ Spikes as Markets Test Correction Levels",
-"source": "Barron's",
-"link": "https://www.barrons.com/livecoverage/stock-market-news-today-121126/card/wall-street-selloff-stokes-fear-gauge-spike-as-markets-test-correction-levels-LqmgqBtfVMSV1xWiHI5A"
-}
-],
-"new": true
-},
-{
-"term": "나스닥 100",
-"traffic": "200+",
-"time": "2026-12-11T22:40:00+00:00",
-"news": [
-{
-"title": "앤트로픽 나스닥100 입성…'25% 집중 투자' 국내 ETF 주목",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/stock/2026/12/11/2026121111064045159"
-},
-{
-"title": "Anthropic, 12일 오전 Russell 지수 편입…패시브 매수 기대",
-"source": "Investing.com 한국어",
-"link": "https://kr.investing.com/news/stock-market-news/article-2207983"
 }
 ],
 "new": true
