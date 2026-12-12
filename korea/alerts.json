@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T04:43:07.327111+00:00",
+"updated": "2026-12-12T04:45:21.975565+00:00",
 "errors": [],
 "events": [
 {
@@ -2634,8 +2634,8 @@
 "spike": false
 },
 "폭발": {
-"n30": 3,
-"base": 2.0,
+"n30": 1,
+"base": 1.9,
 "spike": false
 },
 "붕괴": {
@@ -2645,7 +2645,7 @@
 },
 "대피": {
 "n30": 0,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "미사일": {
@@ -2654,18 +2654,18 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 3,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
-"n30": 3,
-"base": 1.5,
+"n30": 1,
+"base": 1.4,
 "spike": false
 },
 "사고": {
 "n30": 1,
-"base": 2.4,
+"base": 2.2,
 "spike": false
 },
 "실종": {
@@ -2797,16 +2797,6 @@
 "url": "https://www.youtube.com/watch?v=x_wDMT3RSUg"
 },
 {
-"text": "외출할때 이어폰 까먹은자... 사이코패스 처럼 지하철에서 폰안보고 가만이있기 해보실까나",
-"handle": "nab-ee.bsky.social",
-"name": "사슴박이",
-"time": "2026-12-12T04:13:53.543Z",
-"likes": 1,
-"reposts": 0,
-"url": "https://bsky.app/profile/nab-ee.bsky.social/post/3n4h26pedk22e",
-"term": "지하철"
-},
-{
 "platform": "YouTube",
 "text": "반디이격! 끝빛!그게 무슨 소리니 반디야?【붕괴 스타레일】",
 "handle": "UCc_hskdGw_eM9IXb3d1LUBw",
@@ -2888,27 +2878,19 @@
 "url": "https://www.youtube.com/watch?v=AMjhum9qnVA"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-12T04:43:07.327111+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.09,
+"지진": 0.08,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.94,
+"폭발": 1.85,
 "붕괴": 0.05,
-"대피": 0.41,
+"대피": 0.37,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 1.44,
-"사고": 2.23,
+"지하철": 1.3,
+"사고": 2.11,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3120,24 +3102,6 @@
 "new": true
 },
 {
-"term": "유승민",
-"traffic": "100+",
-"time": "2026-12-12T03:20:00+00:00",
-"news": [
-{
-"title": "이 대통령 \"외국 군대가 안 도와주면 어쩌나 걱정 안 해도 돼\"",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/news/2026/politics/article/6872705_36911.html"
-},
-{
-"title": "靑 \"韓 자력 방위 충분…美 전략자산 전개 없어도 호들갑 필요 없어\"",
-"source": "연합뉴스TV",
-"link": "https://www.yonhapnewstv.co.kr/news/AKR20261211114831JQF"
-}
-],
-"new": true
-},
-{
 "term": "금융감독원",
 "traffic": "200+",
 "time": "2026-12-12T03:20:00+00:00",
@@ -3151,6 +3115,24 @@
 "title": "소송에 제재에 몇년씩 허송세월…\"이겨도 진 게임\" 기업들 한숨",
 "source": "한국경제",
 "link": "https://www.hankyung.com/article/202612074206g"
+}
+],
+"new": true
+},
+{
+"term": "유승민",
+"traffic": "100+",
+"time": "2026-12-12T03:20:00+00:00",
+"news": [
+{
+"title": "이 대통령 \"외국 군대가 안 도와주면 어쩌나 걱정 안 해도 돼\"",
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/news/2026/politics/article/6872705_36911.html"
+},
+{
+"title": "靑 \"韓 자력 방위 충분…美 전략자산 전개 없어도 호들갑 필요 없어\"",
+"source": "연합뉴스TV",
+"link": "https://www.yonhapnewstv.co.kr/news/AKR20261211114831JQF"
 }
 ],
 "new": true
@@ -3174,24 +3156,6 @@
 "new": true
 },
 {
-"term": "celtics vs spurs",
-"traffic": "500+",
-"time": "2026-12-12T03:00:00+00:00",
-"news": [
-{
-"title": "LIVE | Spurs 84, Celtics 94",
-"source": "NBA.com",
-"link": "https://www.nba.com/game/sas-vs-bos-0062600001"
-},
-{
-"title": "NBA Cup final: Live updates, top moments, highlights from Celtics' NBA Cup win",
-"source": "ESPN",
-"link": "https://www.espn.com/nba/story/_/id/50744972/nba-cup-final-live-updates-highlights"
-}
-],
-"new": true
-},
-{
 "term": "australia vs new zealand",
 "traffic": "100+",
 "time": "2026-12-12T03:00:00+00:00",
@@ -3205,6 +3169,24 @@
 "title": "Australia v New Zealand: first men’s cricket Test, day three – as it happened",
 "source": "The Guardian",
 "link": "https://www.theguardian.com/sport/live/2026/dec/11/australia-v-new-zealand-first-test-day-three-cricket-optus-stadium-perth-live-updates"
+}
+],
+"new": true
+},
+{
+"term": "celtics vs spurs",
+"traffic": "500+",
+"time": "2026-12-12T03:00:00+00:00",
+"news": [
+{
+"title": "LIVE | Spurs 84, Celtics 94",
+"source": "NBA.com",
+"link": "https://www.nba.com/game/sas-vs-bos-0062600001"
+},
+{
+"title": "NBA Cup final: Live updates, top moments, highlights from Celtics' NBA Cup win",
+"source": "ESPN",
+"link": "https://www.espn.com/nba/story/_/id/50744972/nba-cup-final-live-updates-highlights"
 }
 ],
 "new": true
