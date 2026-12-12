@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T18:28:34.050102+00:00",
+"updated": "2026-12-12T18:30:51.703813+00:00",
 "errors": [],
 "events": [
 {
@@ -946,9 +946,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 3,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 1,
@@ -966,13 +966,13 @@
 "spike": false
 },
 "속보": {
-"n30": 6,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 1,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "사고": {
@@ -1002,7 +1002,7 @@
 },
 "산불": {
 "n30": 2,
-"base": 1.0,
+"base": 1.1,
 "spike": false
 }
 },
@@ -1237,24 +1237,9 @@
 "url": "https://www.youtube.com/watch?v=0CVJkzFj10M"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-12T18:28:34.050102+00:00"
-},
-{
-"term": "속보",
-"n30": 6,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-12T18:28:34.050102+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.08,
+"지진": 0.07,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
@@ -1262,14 +1247,14 @@
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.15,
-"지하철": 0.48,
-"사고": 0.28,
+"속보": 0.24,
+"지하철": 0.53,
+"사고": 0.25,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
-"산불": 1.11
+"산불": 1.2
 },
 "errors": [],
 "ytPosts": [
@@ -1472,14 +1457,14 @@
 "time": "2026-12-12T17:00:00+00:00",
 "news": [
 {
+"title": "Alineación confirmada del Barça ante el Málaga: los mismos que ante el City",
+"source": "Diario AS",
+"link": "https://as.com/futbol/alineacion-confirmada-del-barca-ante-el-malaga-los-mismos-que-ante-el-city-f202612-n/"
+},
+{
 "title": "Málaga - Barcelona, en vivo, el partido de LaLiga en directo | Fermín amplia la ventaja para los azulgrana",
 "source": "EL PAÍS",
 "link": "https://elpais.com/deportes/futbol/2026-12-12/malaga-barcelona-en-vivo-el-partido-de-laliga-en-directo.html"
-},
-{
-"title": "Sin cambios: Hansi Flick no se guarda nada en La Rosaleda",
-"source": "Yahoo",
-"link": "https://es-us.noticias.yahoo.com/deportes/cambios-hansi-flick-guarda-rosaleda-165400675.html"
 }
 ],
 "new": true
@@ -1508,14 +1493,14 @@
 "time": "2026-12-12T16:50:00+00:00",
 "news": [
 {
-"title": "Le Derby de Paris en direct ! PSG - PFC sur ICI Paris Ile de France",
-"source": "ici.fr",
-"link": "https://www.ici.fr/ile-de-france/paris-75/paris/le-derby-de-paris-en-direct-psg-pfc-sur-ici-paris-ile-de-france-5409210"
+"title": "PSG-Paris FC : Marquinhos revient, Dembélé sur le banc",
+"source": "Tu Futbolero",
+"link": "https://www.tufutbolero.com/fr/actualites/psg-paris-fc-marquinhos-revient-dembele-sur-le-banc-0dc175"
 },
 {
-"title": "Infos, enjeux et pronostics Ligue 1 : le PSG roi de Paris, les Lensois solides à Nice",
-"source": "www.433foot.fr",
-"link": "https://www.433foot.fr/infos-enjeux-et-pronostics-ligue-1-le-psg-roi-de-paris-les-lensois-solides-a-nice/"
+"title": "🎙️[14J-L1] PFC : le PSG, Trapp d’accord avec Kebbal (Ligue 1+)",
+"source": "Les Titis du PSG",
+"link": "https://www.lestitisdupsg.fr/a-la-une/%F0%9F%8E%99%EF%B8%8F14j-l1-pfc-le-psg-trapp-daccord-avec-kebbal-ligue-1/"
 }
 ],
 "new": true
@@ -1605,7 +1590,7 @@
 {
 "title": "Licensable picture: Saudi Pro League - Al Nassr v Al Shabab",
 "source": "Reuters Connect",
-"link": "https://www.reutersconnect.com/item/saudi-pro-league-al-nassr-v-al-shabab/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0MxN1dOQjc"
+"link": "https://www.reutersconnect.com/item/saudi-pro-league-al-nassr-v-al-shabab/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0MxRFQ4Sk4"
 }
 ],
 "new": true
