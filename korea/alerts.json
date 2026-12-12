@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-12T16:22:26.347478+00:00",
+"updated": "2026-12-12T16:24:45.131216+00:00",
 "errors": [],
 "events": [
 {
 "id": "nkRSSLINKcooperRSSREADER0805",
 "first": "2026-12-12T08:05:13+00:00",
 "last": "2026-12-12T16:06:42+00:00",
-"updated": "2026-12-12T16:15:34.058650+00:00",
+"updated": "2026-12-12T16:24:45.131216+00:00",
 "headline": "세르비아 폭발물 공장서 대규모 폭발…수백 명 부상·주민 대피령",
 "cat": "재난",
 "regions": [],
@@ -14,6 +14,7 @@
 "SBS",
 "경향신문",
 "뉴스1",
+"동아일보",
 "연합뉴스",
 "조선일보"
 ],
@@ -68,6 +69,13 @@
 "stage": "후속"
 },
 {
+"title": "세르비아 폭약 공장 폭발 1300여명 부상…소방관 등 최소 7명 사망",
+"source": "동아일보",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XTGlLdGIzOGQ5M2hZRHljRjlQNHo5c3FvOTdsd1VWNlFQajZlME1RQ3FBUVFNTlUxV3g0d3lsS3VFZFB1QzZEUG1SR1VWdWdRSnRGTnBPMG9qemMyQldBRk55VVIxQ0o2U0V1Nk9sazJSb2PSAWZBVV95cUxPanY1TUpZNEVLQXIyN1lsdEZsZlZ3bkRHR28zQTNsakd4S3pHMmpPOGFFb3ZNNXNTdm1IcmdHQWtRd3pVTHdQcjlUSkM1YXJPcWdKb05kQjhTRFJOemVGeUNadkVwc3c?oc=5",
+"time": "2026-12-12T13:47:29+00:00",
+"stage": "후속"
+},
+{
 "title": "세르비아 폭약 공장서 연쇄 폭발…최소 11명 사망·1600명 부상(종합)",
 "source": "뉴스1",
 "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50RXVpRXBZMGp0LVpzYVVSeFFxc051b1o3LS1DeDVYdEl6ZTlrZGp3Y3BEcGxIX0FDR3FPMFUwZU5yRHdYUUdhSW9pN25Wa3RQYW9v?oc=5",
@@ -93,10 +101,12 @@
 "latest": "세르비아 공장 폭발 11명 사망·1600명 부상…\"사보타주도 의심\"",
 "tok": [
 "11명",
+"1300여명",
 "1600명",
 "300여",
 "3시",
 "700여명",
+"7명",
 "공장",
 "공장서",
 "대규모",
@@ -109,6 +119,7 @@
 "사상",
 "새벽",
 "세르비아",
+"소방관",
 "수백",
 "수백명",
 "연쇄",
@@ -1649,12 +1660,12 @@
 "spike": false
 },
 "폭발": {
-"n30": 6,
+"n30": 5,
 "base": 1.0,
 "spike": true
 },
 "붕괴": {
-"n30": 3,
+"n30": 2,
 "base": 0.2,
 "spike": false
 },
@@ -1913,32 +1924,32 @@
 "spikes": [
 {
 "term": "폭발",
-"n30": 6,
+"n30": 5,
 "base": 1.0,
 "spike": true,
-"since": "2026-12-12T16:22:26.347478+00:00"
+"since": "2026-12-12T16:24:45.131216+00:00"
 },
 {
 "term": "속보",
 "n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-12T16:22:26.347478+00:00"
+"since": "2026-12-12T16:24:45.131216+00:00"
 }
 ],
 "baseline": {
-"지진": 0.37,
-"화재": 0.22,
+"지진": 0.33,
+"화재": 0.2,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.98,
-"붕괴": 0.22,
+"붕괴": 0.2,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 0.47,
-"실종": 0.19,
+"사고": 0.42,
+"실종": 0.17,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -2140,8 +2151,26 @@
 },
 "trends": [
 {
+"term": "엄지원",
+"traffic": "500+",
+"time": "2026-12-12T15:20:00+00:00",
+"news": [
+{
+"title": "엄지원 20년째 51kg…10년째 해온 관리법 공개 (전참시)",
+"source": "스포츠동아",
+"link": "https://sports.donga.com/ent/article/all/20261212/135188318/1"
+},
+{
+"title": "엄지원, ‘드레스 엉뽕 논란’에 입 열었다 “볼륨 좋아 보여서..늘 51kg 유지”",
+"source": "Chosunbiz",
+"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/13/G42GGYJXGVRGEYJRMZQTSM3BGQ/"
+}
+],
+"new": true
+},
+{
 "term": "ลิเวอร์พูล พบ ลีดส์",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-12T15:10:00+00:00",
 "news": [
 {
@@ -2186,9 +2215,9 @@
 "link": "https://www.chosun.com/entertainments/broadcast/2026/12/13/HEYDOYTFGUZDEM3DGQ3TSMDFGI/"
 },
 {
-"title": "'아어가' 훌쩍 큰 윤후·이준수, 父와 술자리…폭탄주 제조까지",
-"source": "뉴스1",
-"link": "https://www.news1.kr/entertain/broadcast-tv/6384646"
+"title": "훌쩍 성장한 윤후-이준수, 아빠들과 첫 술자리 (전참시)",
+"source": "iMBC 연예",
+"link": "https://enews.imbc.com/News/RetrieveNewsInfo/527894"
 }
 ],
 "new": true
@@ -2297,24 +2326,6 @@
 "title": "“아들 6채, 딸 6채 증여” 윤문식 본인도 6채…요즘 서울 집주인들 증여 ‘54% 급증’",
 "source": "서울경제",
 "link": "https://www.sedaily.com/article/20125877"
-}
-],
-"new": true
-},
-{
-"term": "리버풀 대 리즈 유나이티드",
-"traffic": "5000+",
-"time": "2026-12-12T14:10:00+00:00",
-"news": [
-{
-"title": "[오피셜 유력] 경악! 리버풀 완전 망했다! '월드클래스 센턱백' 반 다이크, EPL 결장 가능성 높다! 바르콜라, 맥알리스터는 징계로 출전 불가",
-"source": "Naver Blog",
-"link": "https://blog.naver.com/sports_complex/224513084860"
-},
-{
-"title": "선발 라인업 리버풀 대 리즈 유나이티드: 팀 소식·부상자 명단 | 프리미어리그",
-"source": "懂球帝",
-"link": "https://m.dongqiudi.com/ko/lineups/54483734"
 }
 ],
 "new": true
