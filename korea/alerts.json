@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T22:22:15.029055+00:00",
+"updated": "2026-12-12T22:24:33.962583+00:00",
 "errors": [],
 "events": [
 {
@@ -564,7 +564,7 @@
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.3,
+"base": 0.4,
 "spike": false
 },
 "화재": {
@@ -608,7 +608,7 @@
 "spike": false
 },
 "지하철": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -874,17 +874,17 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.39,
+"지진": 0.45,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.12,
+"폭발": 0.11,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 0.88,
+"사고": 0.89,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -1105,21 +1105,82 @@
 },
 "trends": [
 {
-"term": "기소",
+"term": "박상원",
+"traffic": "200+",
+"time": "2026-12-12T21:20:00+00:00",
+"news": [
+{
+"title": "한화, 투수 박상원과 4년 총액 27억 원 계약",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8736832"
+},
+{
+"title": "이글스 새 역사까지 딱 18개… \"기록 하나씩 경신하겠다\" 27억 잔류 계약, 목표도 확실하다",
+"source": "조선일보",
+"link": "https://www.chosun.com/sports/baseball/2026/12/12/GJTGINRZHEYGEYJUG4ZDSMBRMQ/"
+}
+],
+"new": true
+},
+{
+"term": "조선소",
 "traffic": "100+",
+"time": "2026-12-12T21:10:00+00:00",
+"news": [
+{
+"title": "군산시, 해상풍력 전주기 산업생태계 구축 박차",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/RPR20261210003000353"
+},
+{
+"title": "내년 터빈공장 착공…군산시, 해상풍력 산업생태계 구축 박차",
+"source": "매일경제 마켓",
+"link": "https://stock.mk.co.kr/news/view/1214820"
+}
+],
+"new": true
+},
+{
+"term": "티비",
+"traffic": "100+",
+"time": "2026-12-12T21:10:00+00:00",
+"news": [
+{
+"title": "His reality TV antics were mocked. Now, they power his real estate empire",
+"source": "CNN",
+"link": "https://www.cnn.com/2026/12/12/business/serhant-real-estate-owning-manhattan"
+},
+{
+"title": "The 50 best TV shows of 2026: 50-11",
+"source": "The Guardian",
+"link": "https://www.theguardian.com/tv-and-radio/ng-interactive/2026/dec/08/50-best-tv-shows-of-2026"
+}
+],
+"new": true
+},
+{
+"term": "기소",
+"traffic": "200+",
 "time": "2026-12-12T21:00:00+00:00",
 "news": [
 {
-"title": "'홈플러스 사태' 사건 심의위 17일 개최‥MBK 김병주 기소 여부 논의",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/news/2026/society/article/6872821_36918.html"
+"title": "로펌 대표 변호사가 반도체 기술 유출 주도…구속 기소",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/MYH20261212000900038"
 },
 {
-"title": "공소청, ‘MBK 파트너스’ 사건 사건심의위원회 연다",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202612111817001"
+"title": "\"중국 매출 5100억 원 노린 삼성전자 기술 유출 사건 전말\"",
+"source": "국제뉴스",
+"link": "https://www.gukjenews.com/news/articleView.html?idxno=3780161"
 }
 ],
+"new": true
+},
+{
+"term": "다시보기",
+"traffic": "100+",
+"time": "2026-12-12T21:00:00+00:00",
+"news": [],
 "new": true
 },
 {
@@ -1149,7 +1210,7 @@
 },
 {
 "term": "제시 린가드",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-12T20:00:00+00:00",
 "news": [
 {
@@ -1167,7 +1228,7 @@
 },
 {
 "term": "김세진",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-12T19:40:00+00:00",
 "news": [
 {
@@ -1197,78 +1258,6 @@
 "title": "12월 12일 생중계 축구 경기: 콩 푸옹 대 호앙 득, 바르셀로나의 말라가 원정 경기.",
 "source": "Vietnam.vn",
 "link": "https://www.vietnam.vn/ko/truc-tiep-bong-da-ngay-12-12-cong-phuong-so-tai-hoang-duc-barcelona-lam-khach-truoc-malaga"
-}
-],
-"new": true
-},
-{
-"term": "묀헨글라트바흐 대 아인트라흐트",
-"traffic": "100+",
-"time": "2026-12-12T18:40:00+00:00",
-"news": [
-{
-"title": "[bundes.review] ‘韓 국가대표’ 옌스 풀타임 활약! 묀헨글라트바흐, 프랑크푸르트와 2-2 비기며 꼴찌 탈출엔 실패",
-"source": "포포투",
-"link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102207"
-},
-{
-"title": "보루시아 묀헨글라드바흐 vs 아인트라흐트 프랑크푸르트 예측: 우승 경쟁의 뜨거운 대결",
-"source": "Vietnam.vn",
-"link": "https://www.vietnam.vn/ko/nhan-dinh-borussia-monchengladbach-vs-eintracht-frankfurt-diem-nong-cuoc-dua-top-dau"
-}
-],
-"new": true
-},
-{
-"term": "แมนซิตี พบ เชลซี",
-"traffic": "200+",
-"time": "2026-12-12T18:30:00+00:00",
-"news": [
-{
-"title": "คอมเมนต์แฟนบอล: เอ็นโซ มาเรสก้า: ผมบอกนักเตะไปว่าทุกอย่างจะพลิกกลับมา เรายังโชคร้ายไปหน่อย",
-"source": "懂球帝",
-"link": "https://m.dongqiudi.com/th/article/100088184/comments"
-},
-{
-"title": "แมนฯ ซิตี้ เสมอ เชลซี 3-3 พรีเมียร์ลีก อังกฤษ 12 ธันวาคม",
-"source": "Head Topics",
-"link": "https://th.headtopics.com/news/364936173609363156260-90688706"
-}
-],
-"new": true
-},
-{
-"term": "엄지성",
-"traffic": "500+",
-"time": "2026-12-12T18:00:00+00:00",
-"news": [
-{
-"title": "엄지성, 시즌 5호골에 MOM까지…평점 8.92점 스완지시티 해결사",
-"source": "제민일보",
-"link": "http://www.jemin.com/news/articleView.html?idxno=851511"
-},
-{
-"title": "`와` 韓 국대 윙어 미쳤다! 시즌 5호 골 폭발→기회 창출 5회 맹활약…팀 패배 막았다",
-"source": "마이데일리",
-"link": "https://www.mydaily.co.kr/page/view/2026121306121489928"
-}
-],
-"new": true
-},
-{
-"term": "seoul weather",
-"traffic": "200+",
-"time": "2026-12-12T17:40:00+00:00",
-"news": [
-{
-"title": "MatÃ©rn Model Scores 99.87% at 3°C for Seoul Maximum Temperatures",
-"source": "Bioengineer.org",
-"link": "https://bioengineer.org/matarn-model-scores-99-87-at-3c-for-seoul-maximum-temperatures/"
-},
-{
-"title": "Seoul dips below freezing for first time in 13 days, more winter rain ahead",
-"source": "The Korea Herald",
-"link": "https://www.koreaherald.com/article/10967448"
 }
 ],
 "new": true
