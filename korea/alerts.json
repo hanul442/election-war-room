@@ -1,18 +1,19 @@
 {
-"updated": "2026-12-12T09:00:00.691640+00:00",
+"updated": "2026-12-12T09:02:14.551394+00:00",
 "errors": [],
 "events": [
 {
 "id": "wNISX20261212_00039064450823",
 "first": "2026-12-12T08:23:17+00:00",
-"last": "2026-12-12T08:58:00+00:00",
-"updated": "2026-12-12T09:00:00.691640+00:00",
+"last": "2026-12-12T08:59:28+00:00",
+"updated": "2026-12-12T09:02:14.551394+00:00",
 "headline": "경찰, '3명 사상' 약수역 돌진 운전자 구속영장 신청",
 "cat": "사회",
 "regions": [],
 "sources": [
 "MBC 뉴스",
 "SBS",
+"강원일보",
 "국제신문",
 "뉴시스",
 "연합뉴스"
@@ -59,10 +60,17 @@
 "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOak9DemZveXhJWnBwSmhZVEhJeUUyMks4WnlKSXpIQjJYME11cTZCbl92MXhmVktOOGdLNnR2SkpjWURRV1Q5d3VFaVJpMWZRdE5jSERZM185R01na3pKRkQzNV8zODhOMEZWRVBWdDhGX1hJSFRmS2JwOFI1a3hzSHhyRDM1bUptdjZldzJR?oc=5",
 "time": "2026-12-12T08:58:00+00:00",
 "stage": "속보"
+},
+{
+"title": "[속보] 약수역 사거리서 급가속 사고로 2명 숨지게 한 60대 운전자 구속영장",
+"source": "강원일보",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96bFpPOHpXQ2lLXzlDWExjUzFwVjJpaE0wLXRrT3k4M2JWc24yeGc4QnJPWXhHM3o5QmdYSlpoR04wcjdWbUxjMVU4SHlDSEJXTEpwbEtJdUZEWHc?oc=5",
+"time": "2026-12-12T08:59:28+00:00",
+"stage": "속보"
 }
 ],
 "level": "BULLETIN",
-"latest": "약수역 사거리 급가속 보행자 2명 사망사고 60대 운전자에 구속영장 신청",
+"latest": "약수역 사거리서 급가속 사고로 2명 숨지게 한 60대 운전자 구속영장",
 "tok": [
 "2명",
 "3명",
@@ -75,10 +83,12 @@
 "돌진사고",
 "보행자",
 "사거리",
+"사거리서",
 "사고",
 "사망",
 "사망사고",
 "사상",
+"숨지게",
 "숨진",
 "신청",
 "약수역",
@@ -3365,9 +3375,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 2,
 "base": 0.7,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 0,
@@ -3380,23 +3390,23 @@
 "spike": false
 },
 "미사일": {
-"n30": 2,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 5,
-"base": 0.6,
-"spike": true
+"n30": 2,
+"base": 0.7,
+"spike": false
 },
 "지하철": {
-"n30": 4,
-"base": 0.3,
+"n30": 3,
+"base": 0.4,
 "spike": false
 },
 "사고": {
 "n30": 1,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "실종": {
@@ -3431,7 +3441,7 @@
 "handle": "deepgreendrop.bsky.social",
 "name": "김식물",
 "time": "2026-12-12T08:56:49.347Z",
-"likes": 0,
+"likes": 1,
 "reposts": 0,
 "url": "https://bsky.app/profile/deepgreendrop.bsky.social/post/3n4hjymv5r22w",
 "term": "지하철"
@@ -3610,34 +3620,19 @@
 "url": "https://www.youtube.com/watch?v=9niFcE2Dz8Y"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 5,
-"base": 0.7,
-"spike": true,
-"since": "2026-12-12T09:00:00.691640+00:00"
-},
-{
-"term": "속보",
-"n30": 5,
-"base": 0.6,
-"spike": true,
-"since": "2026-12-12T09:00:00.691640+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.72,
+"폭발": 0.75,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.68,
-"지하철": 0.39,
-"사고": 0.49,
+"속보": 0.71,
+"지하철": 0.45,
+"사고": 0.54,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
