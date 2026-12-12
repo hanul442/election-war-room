@@ -1,46 +1,12 @@
 {
-"updated": "2026-12-12T20:39:15.645554+00:00",
+"updated": "2026-12-12T20:41:32.327199+00:00",
 "errors": [],
 "events": [
 {
-"id": "wNISX20261212_00039064442000",
-"first": "2026-12-12T20:00:00+00:00",
-"last": "2026-12-12T20:00:00+00:00",
-"updated": "2026-12-12T20:02:41.521681+00:00",
-"headline": "제주, 일요일 오전부터 비…\"강풍·높은 물결 유의\"",
-"cat": "재난",
-"regions": [
-"제주"
-],
-"sources": [
-"뉴시스"
-],
-"updates": [
-{
-"title": "제주, 일요일 오전부터 비…\"강풍·높은 물결 유의\"",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261212_0003906444",
-"time": "2026-12-12T20:00:00+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "제주, 일요일 오전부터 비…\"강풍·높은 물결 유의\"",
-"tok": [
-"강풍",
-"높은",
-"물결",
-"오전부터",
-"유의",
-"일요일",
-"제주"
-]
-},
-{
 "id": "nkRSSLINKcooperRSSREADER0805",
 "first": "2026-12-12T08:05:13+00:00",
-"last": "2026-12-12T19:15:31+00:00",
-"updated": "2026-12-12T19:17:02.485446+00:00",
+"last": "2026-12-12T20:19:00+00:00",
+"updated": "2026-12-12T20:41:32.327199+00:00",
 "headline": "세르비아 폭발물 공장서 대규모 폭발…수백 명 부상·주민 대피령",
 "cat": "재난",
 "regions": [],
@@ -52,7 +18,8 @@
 "동아일보",
 "연합뉴스",
 "조선일보",
-"토큰포스트"
+"토큰포스트",
+"한겨레"
 ],
 "updates": [
 {
@@ -145,10 +112,17 @@
 "link": "https://www.newsis.com/view/NISX20261213_0003906552",
 "time": "2026-12-12T19:15:31+00:00",
 "stage": "후속"
+},
+{
+"title": "세르비아 화약공장 연쇄 폭발로 최소 11명 숨져…“사보타주 배제 안 해”",
+"source": "한겨레",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLS1OMFd3dTNMc2NCOGx1dURVLU50OGhvWXhzUWNLWks5bFFsOGxEMHpXbHZtY3ZTb1Q1Z2djN0gzNi1NNzRyU0hHYlFtV2pBZXJSTUpEQXh0UEFvUGQxVVJFRzYtLU1CeENxemVYeXp5bGdHbEhpSzdxeUk1QTMtZWFB?oc=5",
+"time": "2026-12-12T20:19:00+00:00",
+"stage": "후속"
 }
 ],
 "level": "FLASH",
-"latest": "세르비아 폭약 공장 폭발 부상자 최소 1772명…\"11명 사망\"",
+"latest": "세르비아 화약공장 연쇄 폭발로 최소 11명 숨져…“사보타주 배제 안 해”",
 "tok": [
 "11명",
 "1300여명",
@@ -164,6 +138,7 @@
 "대규모",
 "대피령",
 "모두",
+"배제",
 "부상",
 "부상자",
 "사고",
@@ -175,6 +150,7 @@
 "소방관",
 "수백",
 "수백명",
+"숨져",
 "연쇄",
 "의심",
 "잠든",
@@ -185,7 +161,42 @@
 "쾅쾅쾅",
 "폭발",
 "폭발물",
-"폭약"
+"폭약",
+"화약공장"
+]
+},
+{
+"id": "wNISX20261212_00039064442000",
+"first": "2026-12-12T20:00:00+00:00",
+"last": "2026-12-12T20:00:00+00:00",
+"updated": "2026-12-12T20:02:41.521681+00:00",
+"headline": "제주, 일요일 오전부터 비…\"강풍·높은 물결 유의\"",
+"cat": "재난",
+"regions": [
+"제주"
+],
+"sources": [
+"뉴시스"
+],
+"updates": [
+{
+"title": "제주, 일요일 오전부터 비…\"강풍·높은 물결 유의\"",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261212_0003906444",
+"time": "2026-12-12T20:00:00+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "제주, 일요일 오전부터 비…\"강풍·높은 물결 유의\"",
+"tok": [
+"강풍",
+"높은",
+"물결",
+"오전부터",
+"유의",
+"일요일",
+"제주"
 ]
 },
 {
@@ -511,9 +522,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 3,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 0,
@@ -781,15 +792,7 @@
 "url": "https://www.youtube.com/watch?v=SAUDSmi7vQs"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-12T20:39:15.645554+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
@@ -801,11 +804,11 @@
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 1.17,
+"사고": 1.15,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.3,
+"먹통": 0.27,
 "산불": 0.05
 },
 "errors": [],
@@ -1108,9 +1111,9 @@
 "time": "2026-12-12T17:00:00+00:00",
 "news": [
 {
-"title": "Match Summary",
+"title": "Man City 3-3 Chelsea: Palmer and Rogers score and Colwill nets at both ends",
 "source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/crx20pngwyd5t"
+"link": "https://www.bbc.com/sport/football/live/cq7025dp5nj2t"
 },
 {
 "title": "(3) Manchester City v Chelsea: Premier League – live",
@@ -1131,9 +1134,9 @@
 "link": "https://wedjfm.com/malaga-barcelona-en-vivo-el-partido-de-laliga-en-directoflick-repite-el-once-de-champions-ante-el-manchester-city/"
 },
 {
-"title": "Fermín López firma doblete en La Rosaleda antes del descanso",
-"source": "Tu Futbolero",
-"link": "https://www.tufutbolero.com/novedades/fermin-lopez-firma-doblete-en-la-rosaleda-antes-del-descanso-060cc3"
+"title": "Chico maravilla: Fermín López firma un doblete de oportunista ante Málaga 🤩",
+"source": "Yahoo",
+"link": "https://es-us.noticias.yahoo.com/deportes/chico-maravilla-ferm%C3%ADn-l%C3%B3pez-firma-184800635.html"
 }
 ],
 "new": true
@@ -1185,9 +1188,9 @@
 "link": "https://sports.khan.co.kr/article/202612120853003"
 },
 {
-"title": "고아성 \"배우 '쓴다'는 말에 긁혀, 우리가 이용당하는 사람이냐\"",
-"source": "스포츠조선",
-"link": "https://www.sportschosun.com/entertainment/2026-12-12/202612120100072390005586"
+"title": "김수민, 고아성 결혼 소신에 복잡한 심경 \"이른 결혼, 자격미달\"",
+"source": "엑스포츠뉴스",
+"link": "https://www.xportsnews.com/article/2228520"
 }
 ],
 "new": true
