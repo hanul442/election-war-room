@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T06:22:36.380472+00:00",
+"updated": "2026-12-12T06:24:50.958035+00:00",
 "errors": [],
 "events": [
 {
@@ -2771,7 +2771,7 @@
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "화재": {
@@ -2796,7 +2796,7 @@
 },
 "붕괴": {
 "n30": 3,
-"base": 0.6,
+"base": 0.7,
 "spike": false
 },
 "대피": {
@@ -3068,22 +3068,22 @@
 "n30": 8,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-12T06:22:36.380472+00:00"
+"since": "2026-12-12T06:24:50.958035+00:00"
 }
 ],
 "baseline": {
-"지진": 0.25,
+"지진": 0.23,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.13,
-"붕괴": 0.68,
-"대피": 0.18,
+"폭발": 0.12,
+"붕괴": 0.71,
+"대피": 0.16,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.91,
-"사고": 1.28,
-"실종": 0.64,
+"지하철": 0.92,
+"사고": 1.25,
+"실종": 0.68,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -3276,6 +3276,60 @@
 },
 "trends": [
 {
+"term": "넥슨라이브",
+"traffic": "500+",
+"time": "2026-12-12T05:20:00+00:00",
+"news": [
+{
+"title": "개발·라이브·AI 거친 강대현, 넥슨 총지휘한다",
+"source": "지디넷코리아",
+"link": "https://zdnet.co.kr/view/?no=20261209175046"
+},
+{
+"title": "‘메이플·던파’ 이끈 강대현, 넥슨 차기 수장 내정… 넥슨, ‘개발·AI 전문가’ 전면 글로벌 확장 박차",
+"source": "미주중앙일보",
+"link": "https://www.koreadaily.com/article/20261210153603470"
+}
+],
+"new": true
+},
+{
+"term": "핫픽스",
+"traffic": "200+",
+"time": "2026-12-12T05:20:00+00:00",
+"news": [
+{
+"title": "Subnautica 2 Early Access Tar Trek Hotfix 2",
+"source": "Unknown Worlds",
+"link": "https://unknownworlds.com/en/news/subnautica-2-tar-trek-hotfix-2"
+},
+{
+"title": "Every New Creature & Biomod Added to Subnautica 2 in the Tar Trek Update",
+"source": "Yahoo Tech",
+"link": "https://tech.yahoo.com/gaming/articles/every-creature-biomod-added-subnautica-084025953.html"
+}
+],
+"new": false
+},
+{
+"term": "음주 운전",
+"traffic": "200+",
+"time": "2026-12-12T05:20:00+00:00",
+"news": [
+{
+"title": "‘면허취소 3배’ 만취 상태서 260km 달린 운전자 집행유예…法 “사고 안 났다”",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Society/article/all/20261212/135187932/1"
+},
+{
+"title": "술에 만취해 고속도로 260㎞ 달린 40대...징역형 집행유예",
+"source": "경기일보",
+"link": "https://www.kyeonggi.com/article/20261212580005"
+}
+],
+"new": true
+},
+{
 "term": "육상 경기",
 "traffic": "1000+",
 "time": "2026-12-12T05:10:00+00:00",
@@ -3295,7 +3349,7 @@
 },
 {
 "term": "천무 다연장로켓",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-12T05:10:00+00:00",
 "news": [
 {
@@ -3322,9 +3376,9 @@
 "link": "https://www.newspim.com/news/view/20261211000795"
 },
 {
-"title": "[AI프리뷰] 12일 KBL 창원 LG-울산 현대모비스전, 마레이 vs 돌아온 베즐리",
-"source": "뉴스핌",
-"link": "https://www.newspim.com/news/view/20261211000795"
+"title": "[KBL 2라운드 리뷰] 집으로 돌아온 LG, 연승은 아직",
+"source": "바스켓코리아",
+"link": "https://m.basketkorea.com/news/newsview.php?ncode=1065621344322322"
 }
 ],
 "new": true
@@ -3347,16 +3401,16 @@
 "link": "https://www.khan.co.kr/article/202612121150001"
 },
 {
-"title": "어머니 간절한 연락에도 끝내...A씨가 회사에서 당한 일 [자막뉴스]",
-"source": "YTN",
-"link": "https://www.ytn.co.kr/_ln/0134_202612121337543521"
+"title": "‘직장 내 괴롭힘’ 호소하던 금호타이어 30대 직원, 사무소 건물서 쓰러져 숨져",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Society/article/all/20261212/135188154/1"
 }
 ],
 "new": true
 },
 {
 "term": "광주 대 서울e",
-"traffic": "2000+",
+"traffic": "5000+",
 "time": "2026-12-12T04:40:00+00:00",
 "news": [
 {
@@ -3386,60 +3440,6 @@
 "title": "'기프트' 김우빈, 올블랙 카리스마...파격적인 덕천고 리빌딩 선언",
 "source": "머니투데이",
 "link": "https://www.mt.co.kr/entertainment/2026/12/12/2026121208377289412"
-}
-],
-"new": true
-},
-{
-"term": "신인감독 김연경 2",
-"traffic": "2000+",
-"time": "2026-12-12T04:30:00+00:00",
-"news": [
-{
-"title": "'신인감독 김연경2' 단체 기합 무슨 일…다음 상대는 대학부 강팀",
-"source": "이데일리",
-"link": "https://www.edaily.co.kr/News/Read?newsId=01902406645677864&mediaCodeNo=257"
-},
-{
-"title": "[MBC예능결산] 시청률·화제성·작품성…'신인감독 김연경2'에 다 있다",
-"source": "iMBC 연예",
-"link": "https://enews.imbc.com/News/RetrieveNewsInfo/527741"
-}
-],
-"new": true
-},
-{
-"term": "로베르토 마르티네스",
-"traffic": "200+",
-"time": "2026-12-12T04:30:00+00:00",
-"news": [
-{
-"title": "'임시 감독' 모레노에 굴욕당하더니, 거물급 데려온다... 카타르, 마르티네스 전격 영입 '임박'",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/sports/2026/12/11/2026121113462116840"
-},
-{
-"title": "‘벨기에·포르투갈’ 이끈 마르티네스 감독, 카타르 사령탑으로? “구두 합의 완료. 곧 공식 발표”",
-"source": "스포츠경향",
-"link": "https://sports.khan.co.kr/article/202612111542003"
-}
-],
-"new": true
-},
-{
-"term": "교보생명보험",
-"traffic": "100+",
-"time": "2026-12-12T04:30:00+00:00",
-"news": [
-{
-"title": "교보생명, 교보증권서 브랜드 사용료 139억 받는다",
-"source": "보험매일",
-"link": "https://www.fins.co.kr/news/articleView.html?idxno=110931"
-},
-{
-"title": "[11월 GA 생보사 실적 M/S] BNP카디프생명…영진에셋 선두 자리 지켜내, 톱3 비중 47.3% 집중",
-"source": "보험저널",
-"link": "https://www.insjournal.co.kr/news/articleView.html?idxno=34360"
 }
 ],
 "new": true
