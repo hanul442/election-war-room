@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T22:02:00.970469+00:00",
+"updated": "2026-12-13T22:04:13.787081+00:00",
 "errors": [],
 "events": [
 {
@@ -1102,9 +1102,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 4,
-"base": 0.4,
-"spike": false
+"n30": 5,
+"base": 0.6,
+"spike": true
 },
 "붕괴": {
 "n30": 1,
@@ -1112,7 +1112,7 @@
 "spike": false
 },
 "대피": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -1128,12 +1128,12 @@
 },
 "지하철": {
 "n30": 1,
-"base": 0.7,
+"base": 0.8,
 "spike": false
 },
 "사고": {
 "n30": 2,
-"base": 0.4,
+"base": 0.6,
 "spike": false
 },
 "실종": {
@@ -1163,6 +1163,16 @@
 }
 },
 "posts": [
+{
+"text": "'우크라 영웅' 훈장 받은 장성, 키이우 한복판 차량 폭발로 사망(종합2보)\n\n주님, 세상을 떠난 이들에게 영원한 안식을 주소서.\n위령기도 전문은 아래 글에서 함께 기도하실 수 있습니다.",
+"handle": "jspenzer14.bsky.social",
+"name": "jspenzer14.bsky.social",
+"time": "2026-12-13T22:03:35.756Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/jspenzer14.bsky.social/post/3n4lggdynvgta",
+"term": "폭발"
+},
 {
 "text": "여기에 골때리게, 미국은 핵무기 안전조치에 대해 별도의 규정이 있는데, 육군EOD는 권한이 없고(...), 해군과 공군EOD는 핵무기 안전조치 권한이 있음.\n\n그런데 모든 EOD가 권한을 가지는건 아니고 별도의 교육을 받아야 하는데\n\n해 : 별도의 WMD교육이수를 받아야함.\n공 : 모든 EOD가 NQ와 NC중 하나를 담당함. NQ는 초기대응, NC는 회수와 안전전문조치를 담당하며, 특히 NC",
 "handle": "nfsc.bsky.social",
@@ -1413,19 +1423,27 @@
 "url": "https://www.youtube.com/watch?v=MCSsxnVVuXQ"
 }
 ],
-"spikes": [],
+"spikes": [
+{
+"term": "폭발",
+"n30": 5,
+"base": 0.6,
+"spike": true,
+"since": "2026-12-13T22:04:13.787081+00:00"
+}
+],
 "baseline": {
-"지진": 0.51,
+"지진": 0.56,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.59,
+"폭발": 0.83,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.77,
-"사고": 0.59,
+"지하철": 0.79,
+"사고": 0.73,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -1628,8 +1646,62 @@
 },
 "trends": [
 {
-"term": "프리미어리그 순위",
+"term": "스페인 u-17 축구 국가대표팀",
+"traffic": "500+",
+"time": "2026-12-13T21:00:00+00:00",
+"news": [
+{
+"title": "이탈리아, 프랑스 완파하고 U-17 월드컵 결승행",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISI20261211_0002317082"
+},
+{
+"title": "사상 첫 우승 놓고 격돌…스페인·이탈리아, U-17 월드컵 결승 대진 성사",
+"source": "스포츠경향",
+"link": "https://sports.khan.co.kr/article/202612110903003"
+}
+],
+"new": true
+},
+{
+"term": "신인감독 김연경",
+"traffic": "500+",
+"time": "2026-12-13T21:00:00+00:00",
+"news": [
+{
+"title": "‘신인감독 김연경’ 원더독스, 현대건설 맞아 막내들의 반란…무패 행진 이어갈까",
+"source": "제민일보",
+"link": "https://www.jemin.com/news/articleView.html?idxno=851575"
+},
+{
+"title": "'신인감독 김연경2' 김연경&원더독스, 이번엔 전승 우승팀과 맞붙",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/entertainment/2026/12/13/2026121313327253138"
+}
+],
+"new": true
+},
+{
+"term": "버스",
 "traffic": "100+",
+"time": "2026-12-13T21:00:00+00:00",
+"news": [
+{
+"title": "Multiple people injured in Baltimore Light Rail, school bus crash",
+"source": "Baltimore Sun",
+"link": "https://www.baltimoresun.com/2026/12/12/6-injured-in-saturday-morning-light-rail-school-bus-collision/"
+},
+{
+"title": "SUN: Multiple people injured in Baltimore Light Rail, school bus crash",
+"source": "WBFF",
+"link": "https://foxbaltimore.com/news/local/people-injured-baltimore-light-rail-school-bus-crash"
+}
+],
+"new": true
+},
+{
+"term": "프리미어리그 순위",
+"traffic": "200+",
 "time": "2026-12-13T20:50:00+00:00",
 "news": [
 {
@@ -1710,9 +1782,9 @@
 "link": "https://www.wnp.pl/rynki/domanski-przejelismy-panstwo-w-marazmie-dzis-polska-to-najszybciej-rosnaca-gospodarka-w-ue,1129523.html"
 },
 {
-"title": "Moment potężnej eksplozji w Serbii nagrany przez świadków",
-"source": "TVN24",
-"link": "https://tvn24.pl/swiat/serbia-belgrad-moment-poteznej-eksplozji-w-fabryce-zbrojeniowej-nagrany-przez-swiadkow-st9386237"
+"title": "Wyniki badań były, ale nie tego towaru. Polska zawraca przetwory owocowe z Ukrainy",
+"source": "SAD24",
+"link": "https://www.sad24.pl/rynek/wyniki-badan-byly-ale-nie-tego-towaru-polska-zawraca-przetwory-owocowe-z-ukrainy-2697120"
 }
 ],
 "new": true
@@ -1749,60 +1821,6 @@
 "title": "김광현 신인 때부터 함께했는데, 이별 준비…\"섭섭하지만 잘 보내줘야\" 마지막 랜필 시즌 어떨까",
 "source": "SPOTV NEWS",
 "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025057"
-}
-],
-"new": true
-},
-{
-"term": "나폴리 대 밀란",
-"traffic": "500+",
-"time": "2026-12-13T19:40:00+00:00",
-"news": [
-{
-"title": "나폴리 vs AC 밀란 경기 예측: 원정팀 나폴리가 연승 행진을 이어갈 수 있을까?",
-"source": "Vietnam.vn",
-"link": "https://www.vietnam.vn/ko/nhan-dinh-napoli-vs-ac-milan-khach-tiep-tuc-bay-cao"
-},
-{
-"title": "나폴리-AC 밀란, 14일 오전 4시 45분 맞대결…리그 전적과 주요 득점 기록 비교",
-"source": "재경일보",
-"link": "https://news.jkn.co.kr/post/1162975"
-}
-],
-"new": true
-},
-{
-"term": "คริสตัลพาเลซ พบ แมนยู",
-"traffic": "500+",
-"time": "2026-12-13T19:40:00+00:00",
-"news": [
-{
-"title": "เงาของปี 1972 และ \"การต่อสู้เพื่อหนีตกชั้น\" ระหว่างแมนเชสเตอร์ ยูไนเต็ด และคริสตัล พาเลซ",
-"source": "Vietnam.vn",
-"link": "https://www.vietnam.vn/th/bong-ma-1972-va-tran-chung-ket-nguoc-man-united-crystal-palace"
-},
-{
-"title": "Mauricio Pochettino ย้ำ Man Utd ต้องสานต่อสายสัมพันธ์กับอะคาเดมี",
-"source": "懂球帝",
-"link": "https://m.dongqiudi.com/th/news/407844"
-}
-],
-"new": true
-},
-{
-"term": "레알 마드리드 대 오사수나",
-"traffic": "5000+",
-"time": "2026-12-13T19:30:00+00:00",
-"news": [
-{
-"title": "레알 마드리드 vs 오사수나 경기 프리뷰: 반드시 승리해야 한다.",
-"source": "Vietnam.vn",
-"link": "https://www.vietnam.vn/ko/soi-tran-real-madrid-vs-osasuna-menh-lenh-phai-thang"
-},
-{
-"title": "레알 마드리드 vs 오사수나 축구 경기 예측: 디오망데가 비니시우스를 압도할 것이다",
-"source": "Vietnam.vn",
-"link": "https://www.vietnam.vn/ko/nhan-dinh-bong-da-real-madrid-vs-osasuna-diomande-che-mo-vinicius"
 }
 ],
 "new": true
