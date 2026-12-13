@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T00:22:05.932530+00:00",
+"updated": "2026-12-13T00:24:22.885365+00:00",
 "errors": [],
 "events": [
 {
@@ -890,8 +890,8 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 2,
-"base": 0.7,
+"n30": 1,
+"base": 0.8,
 "spike": false
 },
 "화재": {
@@ -910,13 +910,13 @@
 "spike": false
 },
 "폭발": {
-"n30": 9,
+"n30": 10,
 "base": 0.1,
 "spike": true
 },
 "붕괴": {
 "n30": 2,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "대피": {
@@ -971,6 +971,16 @@
 }
 },
 "posts": [
+{
+"text": "세르비아 화약공장 폭발 사망 11명, 러시아 사보타주 배후설까지 번진 까닭\n\n세르비아 바리치 국영 폭발물공장에서 연쇄 폭발로 최소 11명 사망, 1,772명 부상. 임시 국방장관이 사보타주 가능성을 배제하지 않으면서 러시아 배후설이 국제적으로 확산되고 있습니다.\n\nm.blog.naver.com/hampi2/22451...",
+"handle": "hampi2.bsky.social",
+"name": "hampi2.bsky.social",
+"time": "2026-12-13T00:22:26.953Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/hampi2.bsky.social/post/3n4j5pn26wk2v",
+"term": "폭발"
+},
 {
 "text": "붕괴 스타레일 에이언즈★아하 픽업 뽑기🌠🕹✨️\n#붕괴스타레일 #HonkaiStarRail #崩坏星穹铁道 #스타레일 #에이언즈아하 #AeonAha #星神アッハ #アイオーンアッハ #환락",
 "handle": "redwine369.bsky.social",
@@ -1190,47 +1200,37 @@
 "reposts": 0,
 "url": "https://bsky.app/profile/pyurad.bsky.social/post/3n4j4fjr3s22w",
 "term": "사고"
-},
-{
-"text": "【지진 정보】일본 시간 12월 13일 08:48경\n진원: Amakusa and Ashikita Region, Kumamoto Prefecture (M2.9, 깊이 약 10km)\n최대 진도: 1\n진도 1: 구마모토현\n이 지진으로 인한 쓰나미 걱정은 없습니다.\n(일본 기상청 발표)\n#일본 #지진 #방재",
-"handle": "ko.soramoyou.yk-planning.jp",
-"name": "Soramoyou 한국어",
-"time": "2026-12-12T23:53:34.449Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/ko.soramoyou.yk-planning.jp/post/3n4j445k6o62s",
-"term": "지진"
 }
 ],
 "spikes": [
 {
 "term": "폭발",
-"n30": 9,
+"n30": 10,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-13T00:22:05.932530+00:00"
+"since": "2026-12-13T00:24:22.885365+00:00"
 },
 {
 "term": "속보",
 "n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-13T00:22:05.932530+00:00"
+"since": "2026-12-13T00:24:22.885365+00:00"
 }
 ],
 "baseline": {
-"지진": 0.77,
+"지진": 0.69,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.05,
-"붕괴": 0.45,
+"폭발": 0.15,
+"붕괴": 0.51,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.1,
-"지하철": 0.13,
-"사고": 1.34,
-"실종": 0.6,
+"속보": 0.09,
+"지하철": 0.12,
+"사고": 1.41,
+"실종": 0.64,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -1423,19 +1423,37 @@
 },
 "trends": [
 {
+"term": "노화",
+"traffic": "1000+",
+"time": "2026-12-12T23:20:00+00:00",
+"news": [
+{
+"title": "맛있어서 매일 아침 퍼먹었는데 “노화 느려져”…美 연구진이 발견한 뜻밖의 음식 [헬시타임]",
+"source": "서울경제",
+"link": "https://www.sedaily.com/article/20125881"
+},
+{
+"title": "같은 초가공식품인데… 요거트 먹으면 ‘느리게’ 늙고 소시지 먹으면 ‘빠르게’ 늙는다",
+"source": "동아일보",
+"link": "https://www.donga.com/news/It/article/all/20261211/135180005/2"
+}
+],
+"new": true
+},
+{
 "term": "치어리더",
-"traffic": "500+",
+"traffic": "1000+",
 "time": "2026-12-12T23:10:00+00:00",
 "news": [
 {
-"title": "[포토] 이상민 감독 '지금이 슛 타임'",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/sports/2026/12/11/2026121119230840758"
+"title": "[AI프리뷰] 13일 KBL KCC-한국가스공사전, 연승 가스공사 KCC전 고비",
+"source": "뉴스핌",
+"link": "https://www.newspim.com/news/view/20261212000069"
 },
 {
-"title": "‘에이스 모드’ 다시 장작한 허훈, 득점·리바운드·어시스트 모두 커리어 하이 페이스…디펜딩 챔피언 KCC를 지탱하는 힘",
-"source": "스포츠동아",
-"link": "https://sports.donga.com/sports/article/all/20261210/135175305/1"
+"title": "'겁 없는 신인' 이주영 돌풍…\"MVP 이정현 넘고 싶다\"",
+"source": "SBS 뉴스",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889399"
 }
 ],
 "new": true
@@ -1500,14 +1518,14 @@
 "time": "2026-12-12T22:50:00+00:00",
 "news": [
 {
-"title": "일요일 전국 흐리고 곳곳 비·눈···밤부터 강원 산지 많은 눈",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202612122141001"
+"title": "[날씨] 오늘 남부·동해안 눈비...이번 주도 포근한 겨울",
+"source": "YTN",
+"link": "https://www.ytn.co.kr/_ln/0108_202612130340356037"
 },
 {
-"title": "[날씨] 전국 강한 바람‥강원·남부에는 눈",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/news/2026/society/article/10000134_36918.html"
+"title": "남부·동해안 비…밤부터 강원 산지 최대 40cm 대설",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8737272"
 }
 ],
 "new": true
@@ -1580,24 +1598,6 @@
 "title": "손흥민 동료 요리스, LA서 축구 인생 마침표",
 "source": "미주중앙일보",
 "link": "https://www.koreadaily.com/article/20261211134035091"
-}
-],
-"new": true
-},
-{
-"term": "코디 폰세",
-"traffic": "200+",
-"time": "2026-12-12T22:30:00+00:00",
-"news": [
-{
-"title": "한국 떠나 이렇게 불운할 수가…1G 만에 끝, 내년도 강제 시즌 아웃 위기 \"2028년 폰세 선발 보장 어렵다\"",
-"source": "조선일보",
-"link": "https://www.chosun.com/sports/world-baseball/2026/12/13/G42TCYZSHA2WMOBVGE3TMMBTHA/"
-},
-{
-"title": "NPB ERA 6.72→KBO MVP→397억 대박→2⅓이닝 만에 시즌 아웃…美 매체가 주목한 폰세의 재도전, 성공의 열쇠는",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/sports/2026/12/12/202612120612774981O"
 }
 ],
 "new": true
