@@ -1,7 +1,42 @@
 {
-"updated": "2026-12-13T00:59:23.336715+00:00",
+"updated": "2026-12-13T01:01:41.734394+00:00",
 "errors": [],
 "events": [
+{
+"id": "wNISX20261209_00039024970100",
+"first": "2026-12-13T01:00:00+00:00",
+"last": "2026-12-13T01:00:00+00:00",
+"updated": "2026-12-13T01:01:41.734394+00:00",
+"headline": "다음 화재를 막는 법…위험을 먼저 읽고, 예방으로 답한다[내일을 지키는 안전망⑦]",
+"cat": "재난",
+"regions": [],
+"sources": [
+"뉴시스"
+],
+"updates": [
+{
+"title": "다음 화재를 막는 법…위험을 먼저 읽고, 예방으로 답한다[내일을 지키는 안전망⑦]",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261209_0003902497",
+"time": "2026-12-13T01:00:00+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "다음 화재를 막는 법…위험을 먼저 읽고, 예방으로 답한다[내일을 지키는 안전망⑦]",
+"tok": [
+"다음",
+"답한다",
+"막는",
+"먼저",
+"안전망⑦",
+"예방으",
+"위험",
+"읽고",
+"지키",
+"화재"
+]
+},
 {
 "id": "wNISX20261213_00039066490057",
 "first": "2026-12-13T00:57:29+00:00",
@@ -71,7 +106,7 @@
 "id": "rMEhYcnNBQl9WUm5COUpnoc50019",
 "first": "2026-12-13T00:19:00+00:00",
 "last": "2026-12-13T00:53:20+00:00",
-"updated": "2026-12-13T00:57:05.769823+00:00",
+"updated": "2026-12-13T01:01:41.734394+00:00",
 "headline": "李대통령 “부동산 불법투기 전담기구 설치…투기 이익 이상 환수”",
 "cat": "정치",
 "regions": [],
@@ -80,6 +115,7 @@
 "YTN",
 "국제신문",
 "뉴시스",
+"대전일보",
 "동아일보",
 "문화일보",
 "미주중앙일보",
@@ -166,6 +202,13 @@
 "stage": "후속"
 },
 {
+"title": "[속보] 李대통령 \"부동산 투기 전담기구 설치…고액과징금 시행\"",
+"source": "대전일보",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RMXVhak5aY2lqQk84S2YxTEhJOFRORHI1VWh1aWZoZmVsVlVKcEEzUUszblZKRkUxMkZMRXBiektkR0lrbjFBMVJib3puNWVYdXNSMXllVUV4b1FsTUJZbWhfVG83RGVtbDRpYWtCMA?oc=5",
+"time": "2026-12-13T00:50:00+00:00",
+"stage": "속보"
+},
+{
 "title": "[속보]李 “불법 부동산 투기, 전담 기구 설치…예외없는 형사처벌”",
 "source": "문화일보",
 "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mOWN2cUt1RkRJdVh2M05VU2tZWEMtNVFHUzJHV1hnT1VpS2pFbVVTdnVDOFpVTk9ua2JyWlNJQjd0QjdfRm1kT1duY3NsdkpT?oc=5",
@@ -192,6 +235,7 @@
 "설치",
 "설치할",
 "세무조사",
+"시행",
 "신설",
 "예외없",
 "이상",
@@ -1168,7 +1212,7 @@
 "terms": {
 "지진": {
 "n30": 0,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "화재": {
@@ -1187,9 +1231,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 6,
+"n30": 3,
 "base": 0.5,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 0,
@@ -1202,13 +1246,13 @@
 "spike": false
 },
 "미사일": {
-"n30": 3,
-"base": 0.3,
+"n30": 1,
+"base": 0.4,
 "spike": false
 },
 "속보": {
-"n30": 4,
-"base": 0.1,
+"n30": 2,
+"base": 0.3,
 "spike": false
 },
 "지하철": {
@@ -1218,12 +1262,12 @@
 },
 "사고": {
 "n30": 5,
-"base": 3.2,
+"base": 3.4,
 "spike": false
 },
 "실종": {
 "n30": 0,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "단수": {
@@ -1248,6 +1292,26 @@
 }
 },
 "posts": [
+{
+"text": "갑분 1999년 12월 31일 11시 54분,,, Y2K 버그로 핵폭발이 일어나는 세계선이라니",
+"handle": "maryo-kmkt.bsky.social",
+"name": "maryo-kmkt.bsky.social",
+"time": "2026-12-13T01:00:17.552Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/maryo-kmkt.bsky.social/post/3n4j7tccpe226",
+"term": "폭발"
+},
+{
+"text": "아이구, 수술하신 곳은 문제 없다니 다행입니다. 사고 후유증이 크지 않기를... 잘 챙겨 드세요.",
+"handle": "maendol.bsky.social",
+"name": "맨돌",
+"time": "2026-12-13T01:00:15.651Z",
+"likes": 1,
+"reposts": 0,
+"url": "https://bsky.app/profile/maendol.bsky.social/post/3n4j7th2bws2g",
+"term": "사고"
+},
 {
 "text": "속보: 네타냐후, '이스라엘 국가를 유대인과 그들의 충실한 파트너들에게 되돌려주기 위한 투쟁의 시작' 발표",
 "handle": "spectatorindexko.bsky.social",
@@ -1293,7 +1357,7 @@
 "handle": "togonine.bsky.social",
 "name": "ฅ^•ﻌ•^ฅ6°⍢°1-Episode 2ฅ^•ﻌ•^ฅ",
 "time": "2026-12-13T00:39:48.047Z",
-"likes": 0,
+"likes": 1,
 "reposts": 0,
 "url": "https://bsky.app/profile/togonine.bsky.social/post/3n4j6osdy5c2l",
 "term": "사고"
@@ -1303,19 +1367,9 @@
 "handle": "togonine.bsky.social",
 "name": "ฅ^•ﻌ•^ฅ6°⍢°1-Episode 2ฅ^•ﻌ•^ฅ",
 "time": "2026-12-13T00:38:23.147Z",
-"likes": 3,
+"likes": 5,
 "reposts": 0,
 "url": "https://bsky.app/profile/togonine.bsky.social/post/3n4j6mbg4622l",
-"term": "사고"
-},
-{
-"text": "남존여비가 명확한 사고방식이네여 진짜 ㅋㅋㅋ 나는 남자를 위해 쓰여진다는 ㅋㅋ",
-"handle": "boebam.bsky.social",
-"name": "boebam.bsky.social",
-"time": "2026-12-13T00:36:10.050Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/boebam.bsky.social/post/3n4j6icgmw22n",
 "term": "사고"
 },
 {
@@ -1508,28 +1562,20 @@
 "url": "https://www.youtube.com/watch?v=cAjlO7f0n-Q"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 6,
-"base": 0.5,
-"spike": true,
-"since": "2026-12-13T00:59:23.336715+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.14,
+"지진": 0.13,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.49,
-"붕괴": 0.29,
+"폭발": 0.54,
+"붕괴": 0.26,
 "대피": 0.05,
-"미사일": 0.39,
-"속보": 0.34,
+"미사일": 0.45,
+"속보": 0.51,
 "지하철": 0.05,
-"사고": 3.43,
-"실종": 0.24,
+"사고": 3.59,
+"실종": 0.22,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
