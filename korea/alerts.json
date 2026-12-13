@@ -1,19 +1,37 @@
 {
-"updated": "2026-12-13T00:10:35.554914+00:00",
+"updated": "2026-12-13T00:12:56.265780+00:00",
 "errors": [],
 "events": [
 {
 "id": "00yREpWanVCaVlDVVhSdAoc50008",
 "first": "2026-12-13T00:08:46+00:00",
 "last": "2026-12-13T00:08:46+00:00",
-"updated": "2026-12-13T00:10:35.554914+00:00",
+"updated": "2026-12-13T00:12:56.265780+00:00",
 "headline": "조희대 탄핵심판 본격화…전국 법원 잇단 판사회의 '주목'",
 "cat": "정치",
-"regions": [],
+"regions": [
+"서울"
+],
 "sources": [
-"KBC광주방송"
+"KBC광주방송",
+"SBS",
+"연합뉴스"
 ],
 "updates": [
+{
+"title": "조희대 탄핵심판 내주 본격화…일선 법원 판사들 잇단 회의",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261212037700004",
+"time": "2026-12-12T23:00:03+00:00",
+"stage": "후속"
+},
+{
+"title": "조희대 탄핵심판 내주 본격화…서울고법 등 잇따라 판사회의 예정",
+"source": "SBS",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890313&plink=RSSLINK&cooper=RSSREADER",
+"time": "2026-12-12T23:58:35+00:00",
+"stage": "후속"
+},
 {
 "title": "[속보] 조희대 탄핵심판 본격화…전국 법원 잇단 판사회의 '주목'",
 "source": "KBC광주방송",
@@ -25,14 +43,20 @@
 "level": "BULLETIN",
 "latest": "조희대 탄핵심판 본격화…전국 법원 잇단 판사회의 '주목'",
 "tok": [
+"내주",
 "법원",
 "본격화",
+"서울고법",
+"일선",
 "잇단",
+"잇따라",
 "전국",
 "조희대",
 "주목",
 "탄핵심판",
-"판사회"
+"판사들",
+"판사회",
+"회의"
 ]
 },
 {
@@ -819,7 +843,7 @@
 "spike": true
 },
 "붕괴": {
-"n30": 1,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
@@ -835,7 +859,7 @@
 },
 "속보": {
 "n30": 5,
-"base": 0.2,
+"base": 0.1,
 "spike": true
 },
 "지하철": {
@@ -845,12 +869,12 @@
 },
 "사고": {
 "n30": 2,
-"base": 0.8,
+"base": 0.9,
 "spike": false
 },
 "실종": {
 "n30": 1,
-"base": 0.2,
+"base": 0.3,
 "spike": false
 },
 "단수": {
@@ -875,6 +899,16 @@
 }
 },
 "posts": [
+{
+"text": "붕괴 스타레일 에이언즈★아하 픽업 뽑기🌠🕹✨️\n#붕괴스타레일 #HonkaiStarRail #崩坏星穹铁道 #스타레일 #에이언즈아하 #AeonAha #星神アッハ #アイオーンアッハ #환락",
+"handle": "redwine369.bsky.social",
+"name": "렌",
+"time": "2026-12-13T00:10:28.147Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/redwine369.bsky.social/post/3n4j52cwmj22u",
+"term": "붕괴"
+},
 {
 "text": "다들 랜덤외국인만나기 이거 ㄱ재밋어서 하는가겟지\n나는 가자마자 님 게이임? 하길래 no 으ㅏ고 대화 끝난거 이후로 흥미 실종뵘",
 "handle": "somegreatday.bsky.social",
@@ -1102,29 +1136,29 @@
 "n30": 9,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-13T00:10:35.554914+00:00"
+"since": "2026-12-13T00:12:56.265780+00:00"
 },
 {
 "term": "속보",
 "n30": 5,
-"base": 0.2,
+"base": 0.1,
 "spike": true,
-"since": "2026-12-13T00:10:35.554914+00:00"
+"since": "2026-12-13T00:12:56.265780+00:00"
 }
 ],
 "baseline": {
-"지진": 0.6,
+"지진": 0.64,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.05,
+"붕괴": 0.15,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.15,
-"지하철": 0.22,
-"사고": 0.89,
-"실종": 0.32,
+"속보": 0.14,
+"지하철": 0.2,
+"사고": 1.0,
+"실종": 0.39,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -1317,6 +1351,42 @@
 },
 "trends": [
 {
+"term": "백지영",
+"traffic": "200+",
+"time": "2026-12-12T23:10:00+00:00",
+"news": [
+{
+"title": "정석원, 1년 기른 수염 싹 밀었는데…♥백지영 “다시 기르자”",
+"source": "스포츠동아",
+"link": "https://sports.donga.com/ent/article/all/20261212/135188167/1"
+},
+{
+"title": "정석원, ♥백지영 달라진 모습에 서운함 토로 \"자신감 떨어지고 불편해\"",
+"source": "조선일보",
+"link": "https://www.chosun.com/entertainments/broadcast/2026/12/12/G5SDCY3FMFRDKNLBMQYTCNTCMY/"
+}
+],
+"new": true
+},
+{
+"term": "치어리더",
+"traffic": "500+",
+"time": "2026-12-12T23:10:00+00:00",
+"news": [
+{
+"title": "[포토] 이상민 감독 '지금이 슛 타임'",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/sports/2026/12/11/2026121119230840758"
+},
+{
+"title": "‘에이스 모드’ 다시 장작한 허훈, 득점·리바운드·어시스트 모두 커리어 하이 페이스…디펜딩 챔피언 KCC를 지탱하는 힘",
+"source": "스포츠동아",
+"link": "https://sports.donga.com/sports/article/all/20261210/135175305/1"
+}
+],
+"new": true
+},
+{
 "term": "홍주연",
 "traffic": "200+",
 "time": "2026-12-12T23:00:00+00:00",
@@ -1358,9 +1428,9 @@
 "time": "2026-12-12T22:50:00+00:00",
 "news": [
 {
-"title": "일요일 전국 흐리고 곳곳 비·눈···밤부터 강원 산지 많은 눈",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202612122141001"
+"title": "[날씨] 전국 강한 바람‥강원·남부에는 눈",
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/news/2026/society/article/10000134_36918.html"
 },
 {
 "title": "[날씨] 남부·동해안·제주 비...강원 산간 최고 40cm 폭설",
@@ -1413,8 +1483,8 @@
 "news": [
 {
 "title": "손흥민과 토트넘·LAFC서 함께 뛴 골키퍼 요리스 은퇴",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737072"
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261212026900007"
 },
 {
 "title": "손흥민 동료 요리스, LA서 축구 인생 마침표",
@@ -1456,42 +1526,6 @@
 "title": "Nhận định Real Betis vs Racing Santander: Điểm tựa sân nhà",
 "source": "Vietnam.vn",
 "link": "https://www.vietnam.vn/ko/nhan-dinh-real-betis-vs-racing-santander-diem-tua-san-nha"
-}
-],
-"new": true
-},
-{
-"term": "나는 solo, 그 후 사랑은 계속된다",
-"traffic": "1000+",
-"time": "2026-12-12T22:20:00+00:00",
-"news": [
-{
-"title": "20기 영철→30기 상철까지…'나솔사계' 출격",
-"source": "이데일리",
-"link": "https://www.edaily.co.kr/News/Read?newsId=02056566645677864&mediaCodeNo=257"
-},
-{
-"title": "“보통 멘탈 아니네” ‘정숙 파혼’ 20기 영호, ‘나솔사계’ 등장에 ‘시끌’",
-"source": "스포츠경향",
-"link": "https://sports.khan.co.kr/article/202612111457003"
-}
-],
-"new": true
-},
-{
-"term": "징역형",
-"traffic": "200+",
-"time": "2026-12-12T22:20:00+00:00",
-"news": [
-{
-"title": "‘대장동 돈 거래’ 한겨레·중앙일보 전직 간부 징역형에 법정구속···김만배는 징역 3년",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202612111336001"
-},
-{
-"title": "'김만배 돈거래' 한겨레·중앙일보 전 기자들 법정구속‥1심 실형",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/news/2026/society/article/6872776_36918.html"
 }
 ],
 "new": true
