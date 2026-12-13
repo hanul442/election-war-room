@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T15:01:19.233053+00:00",
+"updated": "2026-12-13T15:03:36.380927+00:00",
 "errors": [],
 "events": [
 {
@@ -3069,17 +3069,17 @@
 },
 "정전": {
 "n30": 0,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "폭발": {
 "n30": 7,
-"base": 1.8,
+"base": 1.9,
 "spike": true
 },
 "붕괴": {
 "n30": 1,
-"base": 1.3,
+"base": 1.2,
 "spike": false
 },
 "대피": {
@@ -3099,12 +3099,12 @@
 },
 "지하철": {
 "n30": 1,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "사고": {
 "n30": 0,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "실종": {
@@ -3359,25 +3359,25 @@
 {
 "term": "폭발",
 "n30": 7,
-"base": 1.8,
+"base": 1.9,
 "spike": true,
-"since": "2026-12-13T15:01:19.233053+00:00"
+"since": "2026-12-13T15:03:36.380927+00:00"
 }
 ],
 "baseline": {
-"지진": 0.74,
+"지진": 0.77,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.24,
-"폭발": 1.85,
-"붕괴": 1.2,
+"정전": 0.22,
+"폭발": 1.86,
+"붕괴": 1.08,
 "대피": 0.05,
-"미사일": 0.11,
+"미사일": 0.1,
 "속보": 0.05,
-"지하철": 0.53,
-"사고": 0.74,
-"실종": 0.45,
-"단수": 0.6,
+"지하철": 0.48,
+"사고": 0.67,
+"실종": 0.41,
+"단수": 0.64,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
@@ -3569,26 +3569,62 @@
 },
 "trends": [
 {
+"term": "실버팰리스 사전예약",
+"traffic": "100+",
+"time": "2026-12-13T14:00:00+00:00",
+"news": [
+{
+"title": "엘리멘타 ‘실버 팰리스’, 글로벌 사전예약 3500만명 돌파",
+"source": "지디넷코리아",
+"link": "https://zdnet.co.kr/view/?no=20261211174928"
+},
+{
+"title": "[커밍쑨] 액션 RPG에 추리까지…3500만이 기다린 ‘실버 팰리스’",
+"source": "에너지경제신문",
+"link": "https://m.ekn.kr/view.php?key=20261211022282051"
+}
+],
+"new": true
+},
+{
+"term": "아틀레티코 마드리드",
+"traffic": "200+",
+"time": "2026-12-13T14:00:00+00:00",
+"news": [
+{
+"title": "\"이강인의 시간이다, 그래야만 한다\" 스페인도 집중조명! '7번의 자격' 증명할 때...\"지금까지는 기대에 미치지 못하고 있어\"",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/sports/2026/12/13/202612131721775758O"
+},
+{
+"title": "[오피셜]아틀레티코 마드리드 충격 '공식발표'! 이강인 '독박축구' 확정…알렉스 바에나→훌리안 알바레즈 부상 OUT '별도 훈련'",
+"source": "조선일보",
+"link": "https://www.chosun.com/sports/world-football/2026/12/13/MEZGIYJXMVSWEMBQGU3WCNZRGY/"
+}
+],
+"new": true
+},
+{
 "term": "마인츠 05 대 sc 프라이부르크",
 "traffic": "1000+",
 "time": "2026-12-13T13:50:00+00:00",
 "news": [
 {
-"title": "Preview: Mainz 05 vs Freiburg - prediction, team news, lineups",
-"source": "Sports Mole",
-"link": "https://www.sportsmole.co.uk/football/mainz-05/bundesliga-title-race/preview/mainz-vs-freiburg-prediction-team-news-lineups_611021.html"
+"title": "Mavericks 129-95 Trail Blazers (Dec 10, 2026) Box Score",
+"source": "ESPN",
+"link": "https://www.espn.com/nba/boxscore/_/gameId/401938765"
 },
 {
-"title": "Mainz 05 vs Freiburg: German Bundesliga stats & head-to-head",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/c9zr52p86023t"
+"title": "Birmingham vs. Liverpool (Dec 13, 2026) Team Stats",
+"source": "ESPN",
+"link": "https://www.espn.com/soccer/team-stats/_/gameId/401902849/league/eng.w.1"
 }
 ],
 "new": true
 },
 {
 "term": "at마드리드",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-13T13:50:00+00:00",
 "news": [
 {
@@ -3628,9 +3664,9 @@
 "time": "2026-12-13T13:40:00+00:00",
 "news": [
 {
-"title": "북, 일 홋카이도 장사정미사일 배치에 “무력 목표 추가” 위협",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/view.do?ncd=8737285"
+"title": "北, 日 홋카이도 장사정미사일 배치에 \"무력 목표 추가\" 위협",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261212047900504"
 },
 {
 "title": "북한, 일본 장거리 미사일 배치에 강력 반발…전략무기 대응 조치 예고",
@@ -3708,42 +3744,6 @@
 "title": "아스널 vs 본머스 중계 – 프리미어리그 실시간 무료 생중계 | All Football",
 "source": "懂球帝",
 "link": "https://m.dongqiudi.com/ko/live/4558625"
-}
-],
-"new": true
-},
-{
-"term": "선덜랜드 대 노팅엄 포레스트",
-"traffic": "1000+",
-"time": "2026-12-13T13:10:00+00:00",
-"news": [
-{
-"title": "경기 프리뷰: 선덜랜드 vs 노팅엄, 12월 13일 21시: 근소한 우세.",
-"source": "Vietnam.vn",
-"link": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-sunderland-vs-nottingham-21h00-ngay-13-12-loi-the-mong-manh"
-},
-{
-"title": "선덜랜드 vs 노팅엄 포레스트 경기 예측: 홈팀 선수단 분석",
-"source": "Vietnam.vn",
-"link": "https://www.vietnam.vn/ko/nhan-dinh-sunderland-vs-nottingham-forest-bai-toan-luc-luong-cua-chu-nha"
-}
-],
-"new": true
-},
-{
-"term": "대한민국 대법관",
-"traffic": "1000+",
-"time": "2026-12-13T13:00:00+00:00",
-"news": [
-{
-"title": "대법관 5명중 4명이 ‘서오남’…권한 막대한데 이대로 괜찮나",
-"source": "한겨레",
-"link": "https://www.hani.co.kr/arti/society/society_general/1291802.html"
-},
-{
-"title": "[Issue Pick] 견고한 韓 ‘대학 계급도’…신임법관 43%가 서울대 출신",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/culture/12232537"
 }
 ],
 "new": true
