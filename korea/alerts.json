@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T17:42:57.019384+00:00",
+"updated": "2026-12-13T17:45:15.228094+00:00",
 "errors": [],
 "events": [
 {
@@ -1640,7 +1640,7 @@
 "terms": {
 "지진": {
 "n30": 0,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "화재": {
@@ -1659,9 +1659,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
-"base": 0.5,
-"spike": true
+"n30": 4,
+"base": 0.4,
+"spike": false
 },
 "붕괴": {
 "n30": 3,
@@ -1690,7 +1690,7 @@
 },
 "사고": {
 "n30": 1,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "실종": {
@@ -1938,27 +1938,19 @@
 "url": "https://www.youtube.com/watch?v=UZV7euXBKm0"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 5,
-"base": 0.5,
-"spike": true,
-"since": "2026-12-13T17:42:57.019384+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.41,
+"지진": 0.37,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.41,
+"폭발": 0.37,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 0.47,
+"사고": 0.52,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2179,6 +2171,42 @@
 },
 "trends": [
 {
+"term": "bangladesh vs south africa",
+"traffic": "100+",
+"time": "2026-12-13T16:40:00+00:00",
+"news": [
+{
+"title": "Ball by Ball Commentary & Live Score - SA vs BAN, 2nd T20I",
+"source": "Cricinfo",
+"link": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-2nd-t20i-1525668/ball-by-ball-commentary"
+},
+{
+"title": "South african centurion",
+"source": "Taipei Times",
+"link": "https://www.taipeitimes.com/News/sport/archives/2026/12/14/2003869427"
+}
+],
+"new": true
+},
+{
+"term": "데포르티보 대 아틀레틱",
+"traffic": "500+",
+"time": "2026-12-13T14:50:00+00:00",
+"news": [
+{
+"title": "데포르티보 라코루냐 대 아틀레틱 빌바오 경기 결과 (1-1): 선발 라인업·순위·통계 – 라리가 | All Football",
+"source": "懂球帝",
+"link": "https://m.dongqiudi.com/ko/match/54493502"
+},
+{
+"title": "Nhận định Deportivo La Coruna vs Athletic Club: Hứa hẹn màn đôi công",
+"source": "Vietnam.vn",
+"link": "https://www.vietnam.vn/ko/nhan-dinh-deportivo-la-coruna-vs-athletic-club-hua-hen-man-doi-cong"
+}
+],
+"new": true
+},
+{
 "term": "arsenal đấu với bournemouth",
 "traffic": "200+",
 "time": "2026-12-13T14:20:00+00:00",
@@ -2305,24 +2333,6 @@
 "new": true
 },
 {
-"term": "그랜드 테프트 오토",
-"traffic": "200+",
-"time": "2026-12-13T13:20:00+00:00",
-"news": [
-{
-"title": "GTA6 바이스시티로 취재 다녀왔습니다",
-"source": "전남일보|진일보",
-"link": "https://www.jnilbo.com/news/articleView.html?idxno=90000090507"
-},
-{
-"title": "새로운 17분 분량의 1인칭 시점 게임플레이 영상에서 그랜드 테프트 오토 VI가 공개되었습니다.",
-"source": "GameGPU",
-"link": "https://ko.gamegpu.com/news/igry/grand-theft-auto-vi-pokazali-v-novom-17-minutnom-gejmplee-ot-pervogo-litsa"
-}
-],
-"new": true
-},
-{
 "term": "arsenal vs bournemouth",
 "traffic": "1000+",
 "time": "2026-12-13T13:20:00+00:00",
@@ -2336,24 +2346,6 @@
 "title": "Licensable picture: Premier League - Arsenal v AFC Bournemouth",
 "source": "Reuters Connect",
 "link": "https://www.reutersconnect.com/item/premier-league-arsenal-v-afc-bournemouth/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0QxNjhPRkw"
-}
-],
-"new": true
-},
-{
-"term": "아스널 대 본머스",
-"traffic": "10000+",
-"time": "2026-12-13T13:10:00+00:00",
-"news": [
-{
-"title": "외데가르드, 본머스전서 아스널 네 번째 골…동료들과 기쁨",
-"source": "국제뉴스",
-"link": "https://www.gukjenews.com/news/articleView.html?idxno=3780699"
-},
-{
-"title": "“아스널 9번 공격수의 무게, 알고 있지?”… ‘EPL 11경기 0골’ 요케레스 향한 아르테타 감독의 조언, “외부 얘기 신경 쓰지 마”",
-"source": "베스트일레븐",
-"link": "https://www.besteleven.com/news/articleView.html?idxno=314853"
 }
 ],
 "new": true
