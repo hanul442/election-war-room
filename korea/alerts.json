@@ -1,7 +1,53 @@
 {
-"updated": "2026-12-13T04:51:59.208079+00:00",
+"updated": "2026-12-13T04:54:18.167473+00:00",
 "errors": [],
 "events": [
+{
+"id": "viewAKR202612130313000510447",
+"first": "2026-12-13T04:47:24+00:00",
+"last": "2026-12-13T04:51:13+00:00",
+"updated": "2026-12-13T04:54:18.167473+00:00",
+"headline": "부산 청사포 앞바다서 낚시어선 침수…승선원 모두 구조",
+"cat": "재난",
+"regions": [
+"부산"
+],
+"sources": [
+"뉴시스",
+"연합뉴스"
+],
+"updates": [
+{
+"title": "부산 청사포 앞바다서 낚시어선 침수…승선원 모두 구조",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261213031300051",
+"time": "2026-12-13T04:47:24+00:00",
+"stage": "1보"
+},
+{
+"title": "부산 청사포 해상서 낚시어선 침수…7명 전원 구조",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261213_0003906796",
+"time": "2026-12-13T04:51:13+00:00",
+"stage": "후속"
+}
+],
+"level": "ALERT",
+"latest": "부산 청사포 해상서 낚시어선 침수…7명 전원 구조",
+"tok": [
+"7명",
+"구조",
+"낚시어선",
+"모두",
+"부산",
+"승선원",
+"앞바다서",
+"전원",
+"청사포",
+"침수",
+"해상서"
+]
+},
 {
 "id": "RSNHhtUVY5aHRlMUxRTlEoc50213",
 "first": "2026-12-13T02:13:00+00:00",
@@ -2809,7 +2855,7 @@
 },
 "대피": {
 "n30": 0,
-"base": 1.0,
+"base": 0.9,
 "spike": false
 },
 "미사일": {
@@ -2818,18 +2864,18 @@
 "spike": false
 },
 "속보": {
-"n30": 7,
+"n30": 5,
 "base": 0.1,
 "spike": true
 },
 "지하철": {
 "n30": 2,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "사고": {
 "n30": 1,
-"base": 2.6,
+"base": 2.5,
 "spike": false
 },
 "실종": {
@@ -3044,10 +3090,10 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 7,
+"n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-13T04:51:59.208079+00:00"
+"since": "2026-12-13T04:54:18.167473+00:00"
 }
 ],
 "baseline": {
@@ -3057,11 +3103,11 @@
 "정전": 0.05,
 "폭발": 0.05,
 "붕괴": 0.05,
-"대피": 0.92,
+"대피": 0.83,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.68,
-"사고": 2.47,
+"지하철": 0.61,
+"사고": 2.32,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3246,6 +3292,42 @@
 },
 "trends": [
 {
+"term": "황민호",
+"traffic": "200+",
+"time": "2026-12-13T03:50:00+00:00",
+"news": [
+{
+"title": "박지현·황민호에 신승태까지…트롯 프린스들 '전국노래자랑' 충주시 편 출격",
+"source": "Chosunbiz",
+"link": "https://biz.chosun.com/entertainment/tv/2026/12/13/GYYDINDDMZRTOOJRGFTDKMRXGQ/"
+},
+{
+"title": "‘전국노래자랑’ 충주, 박지현·신승태·황민호·미스김·조성희 출격",
+"source": "국제뉴스",
+"link": "https://www.gukjenews.com/news/articleView.html?idxno=3780399"
+}
+],
+"new": true
+},
+{
+"term": "스테픈 커리",
+"traffic": "200+",
+"time": "2026-12-13T03:50:00+00:00",
+"news": [
+{
+"title": "농구만 잘하는 줄 알았는데... 커리, 영화 제작자 됐다",
+"source": "조선일보",
+"link": "https://www.chosun.com/culture-life/culture_general/2026/12/12/QFBOIKNYKNEWDIBIFNYUBXAIPA/"
+},
+{
+"title": "‘커리 23점’ NBA 골든스테이트, 덴버 꺾고 2연승 질주",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Sports/article/all/20261211/135184542/1"
+}
+],
+"new": true
+},
+{
 "term": "차정원",
 "traffic": "200+",
 "time": "2026-12-13T03:40:00+00:00",
@@ -3348,14 +3430,14 @@
 "time": "2026-12-13T02:30:00+00:00",
 "news": [
 {
-"title": "[딥파이낸셜] 유로 스테이블코인 점유율 0.3% 못 미쳐, 문제는 공급 아닌 수요",
-"source": "The Economy Korea",
-"link": "https://kr.economy.ac/review/2026/12/202612291080"
+"title": "“똑같은 100만원인데”…디지털로 바뀐 내 돈, 누가 지켜주나?",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/stock/12232766"
 },
 {
-"title": "[스테이블코인 확장] 가상자산 시장 위축에 스테이블코인 시총 감소",
-"source": "넘버스",
-"link": "https://www.numbers.co.kr/news/articleView.html?idxno=23404"
+"title": "[인터뷰] \"예금이 '토큰'으로 바뀌면 우리 삶은 어떻게 달라질까?\"",
+"source": "디지털애셋",
+"link": "https://www.digitalasset.works/news/articleView.html?idxno=44914"
 }
 ],
 "new": true
@@ -3377,46 +3459,9 @@
 }
 ],
 "new": true
-},
-{
-"term": "한국거래소",
-"traffic": "500+",
-"time": "2026-12-13T02:20:00+00:00",
-"news": [
-{
-"title": "금값 올들어 20%대↓…金현물시장 출범이래 연간 최대폭 하락",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261212026200008"
-},
-{
-"title": "[뉴욕 금가격] 유가 급락에 상승 후 반락…0.4%↓",
-"source": "연합인포맥스",
-"link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449270"
-}
-],
-"new": false
-},
-{
-"term": "티빙",
-"traffic": "1000+",
-"time": "2026-12-13T02:20:00+00:00",
-"news": [
-{
-"title": "개인정보 유출 신고 2배로 급증…개인정보위 조사인력 43% 늘린다",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261211148300530"
-},
-{
-"title": "개인정보위, 2027년도 예산 1,099억 원 확정",
-"source": "서울Pn",
-"link": "https://go.seoul.co.kr/news/prnewsView.php?id=461733"
-}
-],
-"new": true
 }
 ],
 "trendSeen": [
-"푸틴",
 "풀럼 대 뉴캐슬",
 "풀무원",
 "풍자",
@@ -3680,6 +3725,7 @@
 "환자",
 "환호공원 스페이스워크",
 "황교안",
+"황민호",
 "황보라",
 "황성빈",
 "황영묵",
