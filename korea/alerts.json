@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T14:38:06.762112+00:00",
+"updated": "2026-12-13T14:40:22.759599+00:00",
 "errors": [],
 "events": [
 {
@@ -3079,7 +3079,7 @@
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "화재": {
@@ -3094,17 +3094,17 @@
 },
 "정전": {
 "n30": 0,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "폭발": {
-"n30": 6,
-"base": 1.3,
+"n30": 5,
+"base": 1.4,
 "spike": true
 },
 "붕괴": {
 "n30": 2,
-"base": 1.1,
+"base": 1.2,
 "spike": false
 },
 "대피": {
@@ -3118,18 +3118,18 @@
 "spike": false
 },
 "속보": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "지하철": {
-"n30": 6,
+"n30": 3,
 "base": 0.8,
-"spike": true
+"spike": false
 },
 "사고": {
 "n30": 0,
-"base": 2.3,
+"base": 2.1,
 "spike": false
 },
 "실종": {
@@ -3404,32 +3404,25 @@
 "spikes": [
 {
 "term": "폭발",
-"n30": 6,
-"base": 1.3,
+"n30": 5,
+"base": 1.4,
 "spike": true,
-"since": "2026-12-13T14:38:06.762112+00:00"
-},
-{
-"term": "지하철",
-"n30": 6,
-"base": 0.8,
-"spike": true,
-"since": "2026-12-13T14:38:06.762112+00:00"
+"since": "2026-12-13T14:40:22.759599+00:00"
 }
 ],
 "baseline": {
-"지진": 0.24,
+"지진": 0.32,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.69,
-"폭발": 1.4,
-"붕괴": 1.16,
+"정전": 0.62,
+"폭발": 1.46,
+"붕괴": 1.24,
 "대피": 0.05,
-"미사일": 0.3,
+"미사일": 0.27,
 "속보": 0.05,
-"지하철": 0.85,
-"사고": 2.11,
-"실종": 0.6,
+"지하철": 0.86,
+"사고": 1.9,
+"실종": 0.64,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -3618,14 +3611,14 @@
 "time": "2026-12-13T13:30:00+00:00",
 "news": [
 {
-"title": "조나현 치어리더, 시선강탈 개미허리[O! SPORTS 숏폼]",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/sports/2026/12/12/202612121258770780O"
-},
-{
 "title": "메가 공백 메우는 현대건설의 ‘경력직 같은 새내기’ 조던, 아포짓 스파이커로 깜짝 변신…낯선 역할에도 빛나는 존재감",
 "source": "스포츠동아",
 "link": "https://sports.donga.com/sports/article/all/20261213/135190136/1"
+},
+{
+"title": "조나현 치어리더, 시선강탈 개미허리[O! SPORTS 숏폼]",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/sports/2026/12/12/202612121258770780O"
 }
 ],
 "new": true
@@ -3780,14 +3773,14 @@
 "time": "2026-12-13T12:30:00+00:00",
 "news": [
 {
-"title": "Con el Cuti Romero y Giuliano titulares, Atlético de Madrid ya juega frente a Valencia :: Olé - ole.com.ar",
-"source": "Olé",
-"link": "https://www.ole.com.ar/futbol-internacional/espana/cuti-romero-giuliano-titulares-atletico-madrid-enfrenta-valencia_0_dcxx2LgnvJ.html"
-},
-{
 "title": "🤯 ¿Otra locura en el Metropolitano? Atleti y Valencia, un primer tiempo de muchos goles",
 "source": "Yahoo",
 "link": "https://es-us.noticias.yahoo.com/deportes/locura-metropolitano-atleti-valencia-tiempo-135300532.html"
+},
+{
+"title": "Aguirre sienta a Pepelu para romper la estadística en el campo maldito para el Valencia",
+"source": "Las Provincias",
+"link": "https://www.lasprovincias.es/valenciacf/aguirre-sienta-pepelu-romper-estadistica-campo-maldito-20261213131341-nt.html"
 }
 ],
 "new": true
