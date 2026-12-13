@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T16:52:30.681186+00:00",
+"updated": "2026-12-13T16:54:56.596777+00:00",
 "errors": [],
 "events": [
 {
@@ -2013,7 +2013,7 @@
 "terms": {
 "지진": {
 "n30": 0,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "화재": {
@@ -2032,13 +2032,13 @@
 "spike": false
 },
 "폭발": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "붕괴": {
 "n30": 0,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "대피": {
@@ -2052,18 +2052,18 @@
 "spike": false
 },
 "속보": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "지하철": {
 "n30": 0,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "사고": {
 "n30": 2,
-"base": 1.0,
+"base": 1.1,
 "spike": false
 },
 "실종": {
@@ -2296,17 +2296,17 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.62,
+"지진": 0.56,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.08,
-"폭발": 0.07,
-"붕괴": 0.15,
+"정전": 0.07,
+"폭발": 0.06,
+"붕괴": 0.14,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.14,
-"사고": 1.07,
+"지하철": 0.13,
+"사고": 1.16,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2554,6 +2554,24 @@
 "new": true
 },
 {
+"term": "세리에 a",
+"traffic": "1000+",
+"time": "2026-12-13T14:00:00+00:00",
+"news": [
+{
+"title": "교황 레오 14세, 로마·라치오 선수단 만나…\"상호 존중 없는 승리 없다\"",
+"source": "이투데이",
+"link": "https://m.etoday.co.kr/news/view/2659816?trc=right_categori_news"
+},
+{
+"title": "세리에A 순위 2026/27 – 최신 리그 순위표·승점 | All Football",
+"source": "懂球帝",
+"link": "https://m.dongqiudi.com/ko/standings/9"
+}
+],
+"new": true
+},
+{
 "term": "마인츠 05 대 sc 프라이부르크",
 "traffic": "2000+",
 "time": "2026-12-13T13:50:00+00:00",
@@ -2582,16 +2600,16 @@
 "link": "https://www.edaily.co.kr/News/Read?newsId=01902406645677864&mediaCodeNo=257"
 },
 {
-"title": "'언니쿠시' 재등장! 인쿠시, 츠바키-김윤하 멘탈 챙기는 언니 모멘트 (김연경2)",
-"source": "iMBC 연예",
-"link": "https://enews.imbc.com/News/RetrieveNewsInfo/527976"
+"title": "'신인감독 김연경2' 김연경&원더독스, 이번엔 전승 우승팀과 맞붙",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/entertainment/2026/12/13/2026121313327253138"
 }
 ],
 "new": true
 },
 {
 "term": "일본",
-"traffic": "1000+",
+"traffic": "2000+",
 "time": "2026-12-13T13:40:00+00:00",
 "news": [
 {
@@ -2618,9 +2636,9 @@
 "link": "https://sports.donga.com/sports/article/all/20261213/135190136/1"
 },
 {
-"title": "[사진]조나현 치어리더, 개미허리",
-"source": "조선일보",
-"link": "https://www.chosun.com/sports/sports_photo/2026/12/12/HFSWMM3BHFSGENDCMEYDCNJVHE/"
+"title": "[사진]조나현 치어리더, 배꼽 피어싱",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/sports/2026/12/12/202612121244775555O"
 }
 ],
 "new": true
@@ -2636,9 +2654,9 @@
 "link": "https://www.bbc.com/sport/football/live/c6vg29dnv97rt"
 },
 {
-"title": "Arsenal vs Bournemouth LIVE! Premier League score updates, news, prediction, line-ups",
-"source": "Sky Sports",
-"link": "https://www.skysports.com/football/live-blog/13610608/arsenal-vs-bournemouth-live-premier-league-score-updates-news-prediction-line-ups"
+"title": "Arsenal v Bournemouth: Premier League – live",
+"source": "The Guardian",
+"link": "https://www.theguardian.com/football/live/2026/dec/13/arsenal-v-bournemouth-premier-league-live"
 }
 ],
 "new": true
@@ -2657,24 +2675,6 @@
 "title": "새로운 17분 분량의 1인칭 시점 게임플레이 영상에서 그랜드 테프트 오토 VI가 공개되었습니다.",
 "source": "GameGPU",
 "link": "https://ko.gamegpu.com/news/igry/grand-theft-auto-vi-pokazali-v-novom-17-minutnom-gejmplee-ot-pervogo-litsa"
-}
-],
-"new": true
-},
-{
-"term": "아스널 대 본머스",
-"traffic": "10000+",
-"time": "2026-12-13T13:10:00+00:00",
-"news": [
-{
-"title": "외데가르드, 본머스전서 아스널 네 번째 골…동료들과 기쁨",
-"source": "국제뉴스",
-"link": "https://www.gukjenews.com/news/articleView.html?idxno=3780699"
-},
-{
-"title": "“아스널 9번 공격수의 무게, 알고 있지?”… ‘EPL 11경기 0골’ 요케레스 향한 아르테타 감독의 조언, “외부 얘기 신경 쓰지 마”",
-"source": "베스트일레븐",
-"link": "https://www.besteleven.com/news/articleView.html?idxno=314853"
 }
 ],
 "new": true
