@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T15:58:08.847642+00:00",
+"updated": "2026-12-13T16:00:25.988744+00:00",
 "errors": [],
 "events": [
 {
@@ -2861,39 +2861,6 @@
 "페루",
 "회담할까"
 ]
-},
-{
-"id": "wNISX20261213_00039069700958",
-"first": "2026-12-13T09:58:43+00:00",
-"last": "2026-12-13T09:58:43+00:00",
-"updated": "2026-12-13T10:01:53.319586+00:00",
-"headline": "강원 대설 예비특보…최고 30㎝이상 폭설",
-"cat": "재난",
-"regions": [
-"강원"
-],
-"sources": [
-"뉴시스"
-],
-"updates": [
-{
-"title": "강원 대설 예비특보…최고 30㎝이상 폭설",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261213_0003906970",
-"time": "2026-12-13T09:58:43+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "강원 대설 예비특보…최고 30㎝이상 폭설",
-"tok": [
-"강원",
-"대설",
-"예비특보",
-"이상",
-"최고",
-"폭설"
-]
 }
 ],
 "sns": {
@@ -2915,17 +2882,17 @@
 },
 "정전": {
 "n30": 0,
-"base": 1.0,
+"base": 0.9,
 "spike": false
 },
 "폭발": {
-"n30": 4,
-"base": 0.9,
+"n30": 3,
+"base": 0.8,
 "spike": false
 },
 "붕괴": {
 "n30": 1,
-"base": 1.4,
+"base": 1.3,
 "spike": false
 },
 "대피": {
@@ -2939,18 +2906,18 @@
 "spike": false
 },
 "속보": {
-"n30": 6,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
-"n30": 4,
+"n30": 3,
 "base": 1.1,
 "spike": false
 },
 "사고": {
 "n30": 1,
-"base": 2.4,
+"base": 2.3,
 "spike": false
 },
 "실종": {
@@ -3191,29 +3158,21 @@
 "url": "https://www.youtube.com/watch?v=6QHCkffLWNc"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 6,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-13T15:58:08.847642+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.06,
+"지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.92,
-"폭발": 0.85,
-"붕괴": 1.34,
+"정전": 0.83,
+"폭발": 0.77,
+"붕괴": 1.31,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 1.05,
-"사고": 2.27,
+"사고": 2.14,
 "실종": 0.05,
-"단수": 0.1,
+"단수": 0.09,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
@@ -3541,9 +3500,9 @@
 "link": "https://www.bbc.com/sport/football/live/crgj3p18ydgvt"
 },
 {
-"title": "Licensable picture: Premier League - Arsenal v AFC Bournemouth",
-"source": "Reuters Connect",
-"link": "https://www.reutersconnect.com/item/premier-league-arsenal-v-afc-bournemouth/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0QxM0xEQzE"
+"title": "Team news: Saliba returns as Arteta makes five changes",
+"source": "Arsenal.com",
+"link": "https://www.arsenal.com/news/team-news-saliba-returns-as-arteta-makes-five-changes-aVd3F9y1Si4V"
 }
 ],
 "new": true
