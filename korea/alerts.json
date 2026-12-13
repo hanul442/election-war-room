@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T20:25:43.355391+00:00",
+"updated": "2026-12-13T20:27:57.901093+00:00",
 "errors": [],
 "events": [
 {
@@ -104,6 +104,44 @@
 "잦아져",
 "지각",
 "통합"
+]
+},
+{
+"id": "nZvNFdxNDdLNHY3cy15dwoc52000",
+"first": "2026-12-13T20:00:00+00:00",
+"last": "2026-12-13T20:00:00+00:00",
+"updated": "2026-12-13T20:27:57.901093+00:00",
+"headline": "[기상속보]오늘날씨 출근길 남부 비·강원산지 폭설 주의 서울 낮 8도...주간예보",
+"cat": "재난",
+"regions": [
+"서울",
+"강원"
+],
+"sources": [
+"퍼블릭타임스"
+],
+"updates": [
+{
+"title": "[기상속보]오늘날씨 출근길 남부 비·강원산지 폭설 주의 서울 낮 8도...주간예보",
+"source": "퍼블릭타임스",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3S3NScHZvcHBHT0IyZlVkcjg5bTJTUC1DSXUtOXVqbXVRTjJqanNGaVV5TUxkMWQySmZjWXpidTFCSHNlbGtWcjdDaVMyeE1OMDd0LVZuSEx3U1RxOEp4aVVGeW9MTTIzUEHSAW5BVV95cUxQR1YtM1pqZl9vN2h2eDVOUkFGT0JuTWpjSmJGelNTeWdINHAxeUU2amNWNk5LVEE1NFF4ZGliN1VxdVZjTmhlWmJZSVdaMVc2ZzQycFNVb3VDVUliVHo4RnZvNFdxNDdLNHY3cy15dw?oc=5",
+"time": "2026-12-13T20:00:00+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "[기상속보]오늘날씨 출근길 남부 비·강원산지 폭설 주의 서울 낮 8도...주간예보",
+"tok": [
+"8도",
+"강원산지",
+"기상속보",
+"남부",
+"서울",
+"오늘날씨",
+"주간예보",
+"주의",
+"출근길",
+"폭설"
 ]
 },
 {
@@ -802,13 +840,13 @@
 "spike": false
 },
 "정전": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "폭발": {
 "n30": 3,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "붕괴": {
@@ -827,8 +865,8 @@
 "spike": false
 },
 "속보": {
-"n30": 13,
-"base": 1.4,
+"n30": 12,
+"base": 1.2,
 "spike": true
 },
 "지하철": {
@@ -1089,10 +1127,10 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 13,
-"base": 1.4,
+"n30": 12,
+"base": 1.2,
 "spike": true,
-"since": "2026-12-13T20:25:43.355391+00:00"
+"since": "2026-12-13T20:27:57.901093+00:00"
 }
 ],
 "baseline": {
@@ -1100,11 +1138,11 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.5,
+"폭발": 0.45,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 1.24,
+"속보": 1.12,
 "지하철": 0.05,
 "사고": 0.95,
 "실종": 0.05,
