@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T09:41:25.618491+00:00",
+"updated": "2026-12-13T09:43:41.947334+00:00",
 "errors": [],
 "events": [
 {
@@ -4216,8 +4216,8 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 3,
-"base": 1.0,
+"n30": 2,
+"base": 1.1,
 "spike": false
 },
 "화재": {
@@ -4236,7 +4236,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 1,
+"n30": 0,
 "base": 1.1,
 "spike": false
 },
@@ -4251,7 +4251,7 @@
 "spike": false
 },
 "미사일": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -4267,7 +4267,7 @@
 },
 "사고": {
 "n30": 2,
-"base": 3.2,
+"base": 3.1,
 "spike": false
 },
 "실종": {
@@ -4419,16 +4419,6 @@
 "url": "https://www.youtube.com/watch?v=7hpi0LDJ504"
 },
 {
-"text": "증인이 폭발했다",
-"handle": "gudockbb.bsky.social",
-"name": "구독",
-"time": "2026-12-13T09:13:24.547Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/gudockbb.bsky.social/post/3n4k3fbdo622y",
-"term": "폭발"
-},
-{
 "platform": "YouTube",
 "text": "북한 \"핵 절대 포기 못 해\" G20 앞두고 미사일 쏘고 김여정 담화까지",
 "handle": "UCNv5V_8PECAT_OKcAbOG7Cg",
@@ -4534,21 +4524,21 @@
 "n30": 7,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-13T09:41:25.618491+00:00"
+"since": "2026-12-13T09:43:41.947334+00:00"
 }
 ],
 "baseline": {
-"지진": 1.07,
+"지진": 1.16,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.12,
+"폭발": 1.01,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.11,
-"사고": 3.09,
+"지하철": 0.1,
+"사고": 2.98,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4742,6 +4732,42 @@
 },
 "trends": [
 {
+"term": "구조조정",
+"traffic": "100+",
+"time": "2026-12-13T08:40:00+00:00",
+"news": [
+{
+"title": "월급 500만원 넘어도 안심 못 한다…직장인 3명 중 1명 ‘구조조정 공포’",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/society/12232841"
+},
+{
+"title": "직장인 5명 중 1명 \"회사서 희망퇴직·권고사직 추진 중\"",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261213016100004"
+}
+],
+"new": true
+},
+{
+"term": "유영우",
+"traffic": "200+",
+"time": "2026-12-13T08:40:00+00:00",
+"news": [
+{
+"title": "김희선, 왕리본·호피 미니스커트로 90년대 소환…\"좀 창피하다\"",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/entertainment/2026/12/13/2026121311381314648"
+},
+{
+"title": "놀면 뭐하니?",
+"source": "MBC",
+"link": "https://m.imbc.com/VOD/VodView?progCode=1004711100000100000&broadcastID=1004711101385100006&type=Clip"
+}
+],
+"new": true
+},
+{
 "term": "디스코드 피닉스",
 "traffic": "100+",
 "time": "2026-12-13T08:20:00+00:00",
@@ -4873,42 +4899,6 @@
 "time": "2026-12-13T07:10:00+00:00",
 "news": [],
 "new": true
-},
-{
-"term": "유가",
-"traffic": "200+",
-"time": "2026-12-13T07:10:00+00:00",
-"news": [
-{
-"title": "네타냐후 퇴진에 국제유가 4개월만 최저…중동 긴장 완화 기대감",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Economy/article/all/20261213/135189994/1"
-},
-{
-"title": "국제유가 4개월 만에 최저…주식시장 반전 트리거 될까",
-"source": "한겨레",
-"link": "https://www.hani.co.kr/arti/economy/finance/1291776.html"
-}
-],
-"new": true
-},
-{
-"term": "홍준표",
-"traffic": "500+",
-"time": "2026-12-13T07:00:00+00:00",
-"news": [
-{
-"title": "홍준표 “조희대 탄핵, 가짜인생 한준호…청년 분노 들불처럼 번질 것”",
-"source": "한겨레",
-"link": "https://www.hani.co.kr/arti/politics/politics_general/1291742.html"
-},
-{
-"title": "홍준표, 조국 겨냥 “사법시험 출신 아닌 콤플렉스로 사법 시스템 파괴 주장”",
-"source": "경기일보",
-"link": "https://www.kyeonggi.com/article/20261213580007"
-}
-],
-"new": false
 }
 ],
 "trendSeen": [
