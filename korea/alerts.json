@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T10:26:50.169519+00:00",
+"updated": "2026-12-13T10:29:07.196802+00:00",
 "errors": [],
 "events": [
 {
@@ -4049,52 +4049,6 @@
 "질문",
 "투기"
 ]
-},
-{
-"id": "TdITUZSbGEtY0t3WEJxZwoc50343",
-"first": "2026-12-13T03:43:33+00:00",
-"last": "2026-12-13T04:28:24+00:00",
-"updated": "2026-12-13T04:36:00.013738+00:00",
-"headline": "서해안고속도로 승용차 관련 사고처리중",
-"cat": "교통",
-"regions": [
-"강원",
-"서울"
-],
-"sources": [
-"스페셜타임스"
-],
-"updates": [
-{
-"title": "[속보] 서해안고속도로 승용차 관련 사고처리중",
-"source": "스페셜타임스",
-"link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCOE5LQnVpT2wySEs4M3pQYkhqVERrWW1oWVVyTEdEQTNlR25jcWlseUl6WjFOaWtDTGc4TUZ5WEhYWTVJbFJOczQzMllHYTc4S0RNRzhQNU1RQzhnWWxrLTB2MTdITUZSbGEtY0t3WEJxZw?oc=5",
-"time": "2026-12-13T03:43:33+00:00",
-"stage": "얼럿"
-},
-{
-"title": "[속보] 서해안고속도로 승용차 관련 사고처리중",
-"source": "스페셜타임스",
-"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qSUJ4R015c3hodDRaTnA3X1ZYb0VIQlh4ZVFpcExqSlBjVEhQMDJRQXBXc1J2RTBiTzI0Y193Njh6aURjSy1tVENNNWEzMmxEWG1Ndi1MbW1KdHhWZlJ5ZjF0WW1RX04yOWlTNWdDX0Q0eFU?oc=5",
-"time": "2026-12-13T03:43:33+00:00",
-"stage": "속보"
-},
-{
-"title": "[속보] 서울양양고속도로 승용차 관련 사고처리중",
-"source": "스페셜타임스",
-"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15dnpKT3ZnOWtZTElNeS1IQm1zTFdPdEdnSVB5bVp6Yi1wNVotcFpUVUdoWkw5N2RhYlpGaGRsZWkzcUhkU0FHeHFVMVlIYl9yd0RJMjV2NHBaUzU2WC1ZMWZlc3c2ZFU3R3l2MUk3b0xsUWc?oc=5",
-"time": "2026-12-13T04:28:24+00:00",
-"stage": "속보"
-}
-],
-"level": "URGENT",
-"latest": "서울양양고속도로 승용차 관련 사고처리중",
-"tok": [
-"사고처리중",
-"서울양양고속도",
-"서해안고속도",
-"승용차"
-]
 }
 ],
 "sns": {
@@ -4120,9 +4074,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 0,
@@ -4145,12 +4099,12 @@
 "spike": false
 },
 "지하철": {
-"n30": 4,
-"base": 0.6,
-"spike": false
+"n30": 6,
+"base": 0.5,
+"spike": true
 },
 "사고": {
-"n30": 2,
+"n30": 3,
 "base": 3.0,
 "spike": false
 },
@@ -4181,6 +4135,26 @@
 }
 },
 "posts": [
+{
+"text": "15일부터 서울 국토발전전시관에서 국립도시건축박물관 사전 전시를 한대. 청계천에서 숭례문까지 길 위 풍경이랑 그 밑의 지하철, 수도관을 같이 보여주는 축소 모형도 나온다고. 평소엔 지도에서 어디로 꺾나만 봤는데, 이거 보고 나면 신호 기다리면서 발밑부터 궁금해질 듯.",
+"handle": "hermion2.bsky.social",
+"name": "혜림이언니",
+"time": "2026-12-13T10:27:43.643Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/hermion2.bsky.social/post/3n4k7k3rtbbav",
+"term": "지하철"
+},
+{
+"text": "저도 나중에 대형 마트 가서 사고 싶은데 요즘 집에서 그나마 가까운 대형 마트는 다 망했어...\n지하철 역 두개는 지나야하기도 해서 그리 가까운거도 아니였는데 ._.)",
+"handle": "12feray.bsky.social",
+"name": "페라이🌃",
+"time": "2026-12-13T10:27:02.143Z",
+"likes": 1,
+"reposts": 0,
+"url": "https://bsky.app/profile/12feray.bsky.social/post/3n4k7ipnd3s23",
+"term": "지하철"
+},
 {
 "text": "너무 어떤 고양이 같아서 사고시퍼..",
 "handle": "pomme-alien.bsky.social",
@@ -4349,25 +4323,25 @@
 ],
 "spikes": [
 {
-"term": "폭발",
-"n30": 5,
-"base": 0.1,
+"term": "지하철",
+"n30": 6,
+"base": 0.5,
 "spike": true,
-"since": "2026-12-13T10:26:50.169519+00:00"
+"since": "2026-12-13T10:29:07.196802+00:00"
 }
 ],
 "baseline": {
-"지진": 0.91,
+"지진": 0.92,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.14,
+"폭발": 0.13,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.5,
-"사고": 2.95,
+"지하철": 0.65,
+"사고": 2.96,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
