@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T22:30:29.839635+00:00",
+"updated": "2026-12-14T22:32:44.445086+00:00",
 "errors": [],
 "events": [
 {
@@ -39,7 +39,7 @@
 "id": "4MjBaRC1lN213bXdGZGp1oc52220",
 "first": "2026-12-14T22:20:00+00:00",
 "last": "2026-12-14T22:20:00+00:00",
-"updated": "2026-12-14T22:23:47.092250+00:00",
+"updated": "2026-12-14T22:32:44.445086+00:00",
 "headline": "수도권제1순환고속도로 호원 부근 사고 발생",
 "cat": "교통",
 "regions": [],
@@ -53,6 +53,13 @@
 "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBXQTNpekRJZ2xPUzlPVmVFbXFQWGxpZHZQU1daWmJJTEhTSE0tN0FkdlRIbXE3cURGQXJnTjdPaWdkWnFfaW1uVWxTdHhvbE1xaUszUEVVVmp5VlJtLUpKaENIOUU4MjBaRC1lN213bXdGZGp1?oc=5",
 "time": "2026-12-14T22:20:00+00:00",
 "stage": "얼럿"
+},
+{
+"title": "[속보] 수도권제1순환고속도로 호원 부근 사고 발생",
+"source": "이투데이",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ya1laaEJxbklReXhBTERHQm9nS25rSVdyZVBDSUFTT0RjVGpsSnRXMnh4c2hhQUpwMmdwb0h0T1NIUklpMS1sTm90R2JIYVhVajBQYQ?oc=5",
+"time": "2026-12-14T22:20:00+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
@@ -69,7 +76,7 @@
 "id": "wNISX20261214_00039086671226",
 "first": "2026-12-14T12:26:10+00:00",
 "last": "2026-12-14T22:19:48+00:00",
-"updated": "2026-12-14T22:21:31.945890+00:00",
+"updated": "2026-12-14T22:32:44.445086+00:00",
 "headline": "사다리차 전도에 멈췄던 1호선 운행 재개…정전도 복구(종합2보)",
 "cat": "재난",
 "regions": [
@@ -81,6 +88,7 @@
 "SBS",
 "경향신문",
 "뉴시스",
+"데일리안",
 "연합뉴스"
 ],
 "updates": [
@@ -148,6 +156,13 @@
 "stage": "후속"
 },
 {
+"title": "\"출근길 대란 피했다\" 1호선 의정부∼창동 양방향 운행 9시간만 재개…오전 6시 정상 운행",
+"source": "데일리안",
+"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9teGJBOEsyMGVNU2psMGZPUENUS25xV0lqZHVKM2piR2RVTmZQTHVoVUoxTjJaM21BWTlPWlc4d0l6Q3VVNUNUOHF4ZFhqY2hyWEpJ?oc=5",
+"time": "2026-12-14T22:01:00+00:00",
+"stage": "후속"
+},
+{
 "title": "1호선 의정부∼창동 양방향 정상 운행…사다리차 사고 수습 완료",
 "source": "SBS",
 "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893005&plink=RSSLINK&cooper=RSSREADER",
@@ -160,10 +175,12 @@
 "tok": [
 "1호선",
 "4시간",
+"6시",
 "9시간",
 "귀가",
 "기다리",
 "단선으",
+"대란",
 "대체",
 "만에",
 "멈춘",
@@ -179,6 +196,7 @@
 "시민들",
 "양방향",
 "열차",
+"오전",
 "완료",
 "운행",
 "의정부",
@@ -193,6 +211,7 @@
 "중단",
 "지하철",
 "창동",
+"출근길",
 "퇴근길"
 ]
 },
@@ -3162,7 +3181,7 @@
 "spike": false
 },
 "화재": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -3177,12 +3196,12 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 0,
 "base": 0.2,
-"spike": true
+"spike": false
 },
 "붕괴": {
-"n30": 4,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -3192,23 +3211,23 @@
 "spike": false
 },
 "미사일": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "지하철": {
-"n30": 4,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "사고": {
-"n30": 3,
-"base": 1.2,
+"n30": 4,
+"base": 1.4,
 "spike": false
 },
 "실종": {
@@ -3238,6 +3257,16 @@
 }
 },
 "posts": [
+{
+"text": "최근 30분간의 주제 🧭:\n\n1. 오늘은 🆕\n2. 시발 🆕\n3. 하루종일 🆕\n4. 원 🆕\n5. 사고 🆕\n6. 듣는 🆕\n7. 어느 🆕\n8. 아름다워 🆕\n9. 기상 🆕\n10. 디게 🆕",
+"handle": "trending-ko.bsky.social",
+"name": "지금 화제의 토픽 - 한국",
+"time": "2026-12-14T22:30:45.341Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/trending-ko.bsky.social/post/3n4nyfvokpj2c",
+"term": "사고"
+},
 {
 "text": "나도 시유 리보이스 패키지 사고 싶었는데 조교는커녕 음악에 대해 쥐뿔도 잘 몰라서 사지 않았다. 엥제가해요님처럼 폐급 조교로 웃기고 재미있게 할 재능도 없어서리 괜히 투고했다간 폐급 조교로 매도당할 거 같고.",
 "handle": "bsd0619.bsky.social",
@@ -3467,27 +3496,19 @@
 "url": "https://www.youtube.com/watch?v=evk_14XlMpQ"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 5,
-"base": 0.2,
-"spike": true,
-"since": "2026-12-14T22:30:29.839635+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.38,
+"지진": 0.34,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.22,
+"폭발": 0.2,
 "붕괴": 0.05,
-"대피": 0.37,
+"대피": 0.33,
 "미사일": 0.05,
-"속보": 0.08,
-"지하철": 0.13,
-"사고": 1.36,
+"속보": 0.07,
+"지하철": 0.12,
+"사고": 1.62,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3723,8 +3744,8 @@
 "news": [
 {
 "title": "한국계 미국인 영화인 단체, 이창동·신민아·이성진 시상",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261214090900075"
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/news/2026/world/article/10000371_36925.html"
 },
 {
 "title": "역시 신민아, 美 시상식 휘잡은 드레스룩의 정석 '고혹의 블랙 드레스+레드립'",
@@ -3776,14 +3797,14 @@
 "time": "2026-12-14T21:10:00+00:00",
 "news": [
 {
-"title": "FBI, 사이버범죄 혐의 북한인 24명 공개수배",
-"source": "YTN",
-"link": "https://www.ytn.co.kr/_ln/0101_202612122312243982"
+"title": "VOA \"미 FBI, 사이버범죄 혐의 북한 국적자 24명 수배 중\"",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261212019500504"
 },
 {
-"title": "\"美 FBI, 사이버범죄 혐의 北 국적자 24명 공개수배\"",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261212_0003906387"
+"title": "FBI “북한 사이버 범죄자 끝까지 추적”…공개수배 24명",
+"source": "VOA 한국어 홈페이지",
+"link": "https://www.voakorea.com/a/fbi-korean-cyber-suspects/8233958.html"
 }
 ],
 "new": true
