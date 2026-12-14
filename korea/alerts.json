@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T03:42:38.782199+00:00",
+"updated": "2026-12-14T03:44:51.443190+00:00",
 "errors": [],
 "events": [
 {
@@ -4452,7 +4452,7 @@
 "terms": {
 "지진": {
 "n30": 2,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "화재": {
@@ -4472,7 +4472,7 @@
 },
 "폭발": {
 "n30": 2,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "붕괴": {
@@ -4773,17 +4773,17 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.5,
+"지진": 0.55,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.5,
+"폭발": 0.45,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.37,
-"지하철": 0.33,
-"사고": 0.91,
+"속보": 0.33,
+"지하철": 0.4,
+"사고": 0.92,
 "실종": 0.05,
 "단수": 0.95,
 "통신 장애": 0.05,
@@ -4995,26 +4995,62 @@
 },
 "trends": [
 {
+"term": "인사청문회",
+"traffic": "200+",
+"time": "2026-12-14T02:40:00+00:00",
+"news": [
+{
+"title": "[단독] 한준호 청문보고서 초안에도 \"소명 불충분‥자료제출 미흡\"",
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/news/2026/politics/article/10000295_36911.html"
+},
+{
+"title": "“한준호 거짓말, 이재명 정부의 얼굴 돼” “여론조사도 안 보나”... 여야 격돌 끝에 한준호 보고서 채택",
+"source": "JTBC",
+"link": "https://news.jtbc.co.kr/article/NB12332853"
+}
+],
+"new": true
+},
+{
+"term": "낙원",
+"traffic": "100+",
+"time": "2026-12-14T02:40:00+00:00",
+"news": [
+{
+"title": "‘낙원: 라스트 파라다이스’, 내년 3월 글로벌 베타 테스트 실시… 신규 트레일러 공개",
+"source": "OSEN",
+"link": "https://www.osen.co.kr/article/G1112922797"
+},
+{
+"title": "‘서울’ 무대 삼은 PC·콘솔 신작 잇따라…넥슨·엔씨·크래프톤, 글로벌 테스트 채비",
+"source": "메트로신문",
+"link": "https://www.metroseoul.co.kr/article/20261213500381"
+}
+],
+"new": true
+},
+{
 "term": "유방암",
 "traffic": "200+",
 "time": "2026-12-14T02:30:00+00:00",
 "news": [
 {
-"title": "셀트리온 ‘허쥬마’ SC제형 유럽 승인 권고 획득",
+"title": "ABL바이오, 최신 ADC 치료 후 진행된 유방암서도 부분관해 확인",
 "source": "팜이데일리",
-"link": "https://pharm.edaily.co.kr/News/Read?newsId=01564566645678520"
+"link": "https://pharm.edaily.co.kr/News/Read?newsId=02230406645678520"
 },
 {
-"title": "셀트리온 '허쥬마' 피하주사 제형, 유럽서 '승인 권고' 획득",
-"source": "전자신문",
-"link": "https://www.etnews.com/20261214000017"
+"title": "에이비엘바이오, 유방암 신약 병용 임상서 환자 8명 중 7명 종양 감소",
+"source": "Chosunbiz",
+"link": "https://biz.chosun.com/science-chosun/bio/2026/12/14/4AMVIUI23VHRDKN4XEEHXWADZM/"
 }
 ],
 "new": true
 },
 {
 "term": "김상수",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-14T02:30:00+00:00",
 "news": [
 {
@@ -5134,42 +5170,6 @@
 "title": "강원도, 유엔관광기구 회의 유치…16일 강릉서 개막",
 "source": "파이낸셜뉴스",
 "link": "https://www.fnnews.com/news/202612141109484986"
-}
-],
-"new": true
-},
-{
-"term": "정부",
-"traffic": "200+",
-"time": "2026-12-14T02:00:00+00:00",
-"news": [
-{
-"title": "전기차 생태계 경쟁력 높인다…산업부·현대차 등 맞손",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261214046800003"
-},
-{
-"title": "현대차·기아, 전기차 세액공제 효과 고객·협력사에 돌려준다",
-"source": "마켓인",
-"link": "https://marketin.edaily.co.kr/News/ReadE?newsId=02069686645678520"
-}
-],
-"new": true
-},
-{
-"term": "12월 14일",
-"traffic": "200+",
-"time": "2026-12-14T01:20:00+00:00",
-"news": [
-{
-"title": "12월 13일 캐시워크 돈버는퀴즈 정답 공개",
-"source": "위키트리",
-"link": "https://www.wikitree.co.kr/articles/1182812"
-},
-{
-"title": "13일 앱스토리몰 럭키백 캐시워크 돈버는퀴즈 정답 공개",
-"source": "한스경제",
-"link": "https://www.hansbiz.co.kr/news/articleView.html?idxno=893401"
 }
 ],
 "new": true
