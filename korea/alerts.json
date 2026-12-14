@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T13:58:03.457143+00:00",
+"updated": "2026-12-14T14:00:20.048901+00:00",
 "errors": [],
 "events": [
 {
@@ -4519,13 +4519,13 @@
 "spike": false
 },
 "정전": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "폭발": {
-"n30": 1,
-"base": 0.5,
+"n30": 0,
+"base": 0.4,
 "spike": false
 },
 "붕괴": {
@@ -4544,19 +4544,19 @@
 "spike": false
 },
 "속보": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "지하철": {
-"n30": 1,
+"n30": 0,
 "base": 0.7,
 "spike": false
 },
 "사고": {
-"n30": 4,
-"base": 1.8,
-"spike": false
+"n30": 6,
+"base": 2.0,
+"spike": true
 },
 "실종": {
 "n30": 0,
@@ -4586,6 +4586,26 @@
 },
 "posts": [
 {
+"text": "엑박 밴사고를 보니 포르자의 모더레이션이 개똥같았던 이유를 알겠군..",
+"handle": "heardark.bsky.social",
+"name": "해물케이크a.k.a.해케",
+"time": "2026-12-14T13:58:51.044Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/heardark.bsky.social/post/3n4n3sjkdpk2l",
+"term": "사고"
+},
+{
+"text": "세라핌들 에고 강하겠지만\n은근히 와니핌 의견따라 행동 바뀌는거 보고싶다 와니핌은 단순히 일 생기고 귀찮아서 사고 못치게 초석 깔 뿐인거지",
+"handle": "ssssingkyu.bsky.social",
+"name": "싱큐",
+"time": "2026-12-14T13:58:43.150Z",
+"likes": 1,
+"reposts": 0,
+"url": "https://bsky.app/profile/ssssingkyu.bsky.social/post/3n4n3sbzxdc2z",
+"term": "사고"
+},
+{
 "text": "저도 당근이라도 좀 하면서\n용돈 벌이를 해야하나\n이거 참 텅장 상태가\n너무 곤란함요··· \n\n충동 조절이 안되면\n하는 것 중 하나가\n\n대출 조회하기임\n물론 갈아타기에 좋은 게\n하나도 안 떴기에\n다행히 사고는 안 침",
 "handle": "dodoma.bsky.social",
 "name": "벼무",
@@ -4600,29 +4620,9 @@
 "handle": "kimssme.bsky.social",
 "name": "K I M🔒",
 "time": "2026-12-14T13:55:24.244Z",
-"likes": 2,
+"likes": 3,
 "reposts": 1,
 "url": "https://bsky.app/profile/kimssme.bsky.social/post/3n4n3mckgbk2g",
-"term": "사고"
-},
-{
-"text": "갑자기 든 무지막지한 생각\n\n: 아콘의 백부... 젊은 시절에 백발 장발이면 어떡하지. 심지어 나름 둘이 사이가 좋았다면...?! 그런데 소가주 경합 이후 자기를 부른 아버지가 너의 삶을 살라면서 앞으로 동생을 보좌하라고 했다면...? 이야, 장남한테 너에게 건 기대가 많다. 해놓고 이제와서 너는 이제부터 동생 보좌하래. 근데 그 동생이? 훗날 아들(=아콘의 사촌 형)이 사고로 죽은 그 날 ",
-"handle": "dnjfsjt.bsky.social",
-"name": "호두나무🕊",
-"time": "2026-12-14T13:40:44.143Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/dnjfsjt.bsky.social/post/3n4n2s5c6pk22",
-"term": "사고"
-},
-{
-"text": "쌤이 오랜만에 왔다고 하셔서 그간의 일을 압축해서 말씀드리는데 교통사고에 이석증에... 한달 반 사이에 굵직한 일들이 많았네...😂",
-"handle": "torykkw.bsky.social",
-"name": "토리🔒",
-"time": "2026-12-14T13:31:33.840Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/torykkw.bsky.social/post/3n4n2bpwsts24",
 "term": "사고"
 },
 {
@@ -4806,19 +4806,27 @@
 "url": "https://www.youtube.com/watch?v=pCCsF3sjbEM"
 }
 ],
-"spikes": [],
+"spikes": [
+{
+"term": "사고",
+"n30": 6,
+"base": 2.0,
+"spike": true,
+"since": "2026-12-14T14:00:20.048901+00:00"
+}
+],
 "baseline": {
-"지진": 0.48,
+"지진": 0.43,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.44,
+"폭발": 0.4,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.67,
-"사고": 2.02,
+"지하철": 0.6,
+"사고": 2.42,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
