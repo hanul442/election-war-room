@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T14:32:09.919113+00:00",
+"updated": "2026-12-14T14:34:24.508004+00:00",
 "errors": [],
 "events": [
 {
@@ -4484,9 +4484,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
-"base": 0.5,
-"spike": true
+"n30": 2,
+"base": 0.6,
+"spike": false
 },
 "붕괴": {
 "n30": 0,
@@ -4500,7 +4500,7 @@
 },
 "미사일": {
 "n30": 1,
-"base": 0.2,
+"base": 0.3,
 "spike": false
 },
 "속보": {
@@ -4514,8 +4514,8 @@
 "spike": false
 },
 "사고": {
-"n30": 0,
-"base": 4.7,
+"n30": 1,
+"base": 4.2,
 "spike": false
 },
 "실종": {
@@ -4545,6 +4545,16 @@
 }
 },
 "posts": [
+{
+"text": "크로커다일 바보들한테 약해서 루피랑 버기가 돌아가면서 사고 한 번 씩 쳐주면 갑자기 해탈해서 선역 될 듯",
+"handle": "kimssme.bsky.social",
+"name": "K I M🔒",
+"time": "2026-12-14T14:32:07.751Z",
+"likes": 2,
+"reposts": 0,
+"url": "https://bsky.app/profile/kimssme.bsky.social/post/3n4n5o2a4c22g",
+"term": "사고"
+},
 {
 "text": "ㅆㅂ 뭐지??  백식 손가락에서 미사일나가네  백식그렇게안봤는데 존나 야한 모빌슈트였네 미쳤네",
 "handle": "sasal05.bsky.social",
@@ -4683,27 +4693,19 @@
 "url": "https://www.youtube.com/watch?v=OzcRGdJVSR0"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 5,
-"base": 0.5,
-"spike": true,
-"since": "2026-12-14T14:32:09.919113+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.11,
+"지진": 0.1,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.56,
+"폭발": 0.6,
 "붕괴": 0.05,
 "대피": 0.05,
-"미사일": 0.32,
+"미사일": 0.39,
 "속보": 0.05,
-"지하철": 0.14,
-"사고": 4.19,
+"지하철": 0.13,
+"사고": 3.87,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4834,8 +4836,26 @@
 },
 "trends": [
 {
+"term": "벌금",
+"traffic": "100+",
+"time": "2026-12-14T13:30:00+00:00",
+"news": [
+{
+"title": "\"회식비로 쓰시라\"며 직속상관에 100만원 건넨 공무원 벌금형",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261214108500053"
+},
+{
+"title": "'회식비 쓰세요' 직속상관에 100만원 건넨 공무원 별금형",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261214_0003908259"
+}
+],
+"new": true
+},
+{
 "term": "우리들의 발라드2",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-14T13:20:00+00:00",
 "news": [
 {
@@ -4898,9 +4918,9 @@
 "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780900"
 },
 {
-"title": "예산 내포신도시 하수처리 능력 2배 확대…하루 4만4000톤 처리 체계 구축",
-"source": "중도일보",
-"link": "https://www.joongdo.co.kr/web/view.php?key=20261214010004445"
+"title": "예산 내포하수처리장 용량 두 배로…하루 4만 4000톤 처리",
+"source": "아시아뉴스통신",
+"link": "https://m.anewsa.com/article_sub3.php?number=3227681&type=&mobile="
 }
 ],
 "new": true
@@ -4982,24 +5002,6 @@
 "traffic": "200+",
 "time": "2026-12-14T12:10:00+00:00",
 "news": [],
-"new": true
-},
-{
-"term": "세율",
-"traffic": "2000+",
-"time": "2026-12-14T11:50:00+00:00",
-"news": [
-{
-"title": "“식당 장사는 망하란 말인가”…日 37년 만에 식료품 소비세 8%→1%",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/world/12233969"
-},
-{
-"title": "'다카이치 숙원' 日 식료품 소비세율 8→1%로 2년간 감면‥본회의 통과",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/news/2026/world/article/10000448_36925.html"
-}
-],
 "new": true
 }
 ],
