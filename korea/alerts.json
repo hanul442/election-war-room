@@ -1,7 +1,58 @@
 {
-"updated": "2026-12-14T22:50:54.587140+00:00",
+"updated": "2026-12-14T22:53:09.654862+00:00",
 "errors": [],
 "events": [
+{
+"id": "wNISX20261215_00039088042241",
+"first": "2026-12-14T22:41:18+00:00",
+"last": "2026-12-14T22:49:20+00:00",
+"updated": "2026-12-14T22:53:09.654862+00:00",
+"headline": "\"SK하이닉스, 日미야기현에 첫 반도체 후공정 공장 추진\" 닛케이",
+"cat": "경제",
+"regions": [],
+"sources": [
+"뉴시스",
+"문화일보",
+"연합뉴스"
+],
+"updates": [
+{
+"title": "\"SK하이닉스, 日미야기현에 반도체 후공정 공장 신설계획\"",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261215014900073",
+"time": "2026-12-14T22:10:32+00:00",
+"stage": "후속"
+},
+{
+"title": "[속보]\"SK하이닉스, 日미야기현에 첫 반도체 후공정 공장 추진\" 닛케이",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261215_0003908804",
+"time": "2026-12-14T22:41:18+00:00",
+"stage": "얼럿"
+},
+{
+"title": "[속보]“SK하이닉스, 日 미야기현에 반도체 후공정 공장 설립 추진”-닛케이",
+"source": "문화일보",
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mZWFabU1ISGRxQ3JjQjhYRlVGLVA1MXB0aklHSG9CSzJ4QmIyMEJIYXhDem1UUXZremtLcUh3VDk4MDEzSVQwb1lrS3JsTVlF?oc=5",
+"time": "2026-12-14T22:49:20+00:00",
+"stage": "속보"
+}
+],
+"level": "URGENT",
+"latest": "“SK하이닉스, 日 미야기현에 반도체 후공정 공장 설립 추진”-닛케이",
+"tok": [
+"SK하이닉스",
+"日미야기현",
+"공장",
+"닛케",
+"미야기현",
+"반도체",
+"설립",
+"신설계획",
+"추진",
+"후공정"
+]
+},
 {
 "id": "5oaVk3eWJCZC13NGJfelUoc52102",
 "first": "2026-12-14T21:02:57+00:00",
@@ -284,47 +335,6 @@
 "설악산",
 "온다",
 "폭탄"
-]
-},
-{
-"id": "wNISX20261215_00039088042241",
-"first": "2026-12-14T22:41:18+00:00",
-"last": "2026-12-14T22:41:18+00:00",
-"updated": "2026-12-14T22:46:25.244544+00:00",
-"headline": "\"SK하이닉스, 日미야기현에 첫 반도체 후공정 공장 추진\" 닛케이",
-"cat": "경제",
-"regions": [],
-"sources": [
-"뉴시스",
-"연합뉴스"
-],
-"updates": [
-{
-"title": "\"SK하이닉스, 日미야기현에 반도체 후공정 공장 신설계획\"",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261215014900073",
-"time": "2026-12-14T22:10:32+00:00",
-"stage": "후속"
-},
-{
-"title": "[속보]\"SK하이닉스, 日미야기현에 첫 반도체 후공정 공장 추진\" 닛케이",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261215_0003908804",
-"time": "2026-12-14T22:41:18+00:00",
-"stage": "얼럿"
-}
-],
-"level": "URGENT",
-"latest": "\"SK하이닉스, 日미야기현에 첫 반도체 후공정 공장 추진\" 닛케이",
-"tok": [
-"SK하이닉스",
-"日미야기현",
-"공장",
-"닛케",
-"반도체",
-"신설계획",
-"추진",
-"후공정"
 ]
 },
 {
@@ -3311,7 +3321,7 @@
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "화재": {
@@ -3341,7 +3351,7 @@
 },
 "대피": {
 "n30": 0,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "미사일": {
@@ -3356,12 +3366,12 @@
 },
 "지하철": {
 "n30": 6,
-"base": 0.2,
+"base": 0.4,
 "spike": true
 },
 "사고": {
 "n30": 3,
-"base": 2.5,
+"base": 2.6,
 "spike": false
 },
 "실종": {
@@ -3628,28 +3638,28 @@
 "n30": 10,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-14T22:50:54.587140+00:00"
+"since": "2026-12-14T22:53:09.654862+00:00"
 },
 {
 "term": "지하철",
 "n30": 6,
-"base": 0.2,
+"base": 0.4,
 "spike": true,
-"since": "2026-12-14T22:50:54.587140+00:00"
+"since": "2026-12-14T22:53:09.654862+00:00"
 }
 ],
 "baseline": {
-"지진": 0.15,
+"지진": 0.14,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.09,
+"폭발": 0.08,
 "붕괴": 0.05,
-"대피": 0.14,
+"대피": 0.13,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.42,
-"사고": 2.56,
+"지하철": 0.58,
+"사고": 2.6,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3843,19 +3853,91 @@
 },
 "trends": [
 {
+"term": "삼전 닉스",
+"traffic": "1000+",
+"time": "2026-12-14T21:50:00+00:00",
+"news": [
+{
+"title": "마이크론發 주주환원 경쟁…삼전닉스 반등 돌파구 되나",
+"source": "한국경제",
+"link": "https://www.hankyung.com/article/202612148544i"
+},
+{
+"title": "삼전하닉에 밀린 만년 3등의 반전…‘세계최초’ 들고나온 마이크론",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/business/12234175"
+}
+],
+"new": true
+},
+{
+"term": "수비수",
+"traffic": "200+",
+"time": "2026-12-14T21:50:00+00:00",
+"news": [
+{
+"title": "[공식발표] '승격 완료' 대구FC, 홍재석 완전 영입...2029시즌까지 동행한다 \"K리그1 우승 도전에 기여할 것\"",
+"source": "조선일보",
+"link": "https://www.chosun.com/sports/football/2026/12/14/MUZWMOLEMZRTSZBVHBRTCZJZMY/"
+},
+{
+"title": "대구FC, 수비수 홍재석 임대→완전 영입",
+"source": "매일신문",
+"link": "https://www.imaeil.com/page/view/2026121414055136573"
+}
+],
+"new": true
+},
+{
+"term": "klasemen persib bandung vs pss sleman",
+"traffic": "500+",
+"time": "2026-12-14T21:50:00+00:00",
+"news": [
+{
+"title": "PERSIB Tetapkan 11 Starter Hadapi PSS Sleman",
+"source": "شبكة تواصل الإخبارية",
+"link": "https://twaslnews1.twaslnews.com/9550671/"
+},
+{
+"title": "Jadwal Ekstrem Desember, Persib Bandung Rotasi Pemain Jaga Kebugaran",
+"source": "republika.co.id",
+"link": "https://news.republika.co.id/berita/tq20do2730000/jadwal-ekstrem-desember-persib-bandung-rotasi-pemain-jaga-kebugaran"
+}
+],
+"new": true
+},
+{
+"term": "天気",
+"traffic": "100+",
+"time": "2026-12-14T21:50:00+00:00",
+"news": [
+{
+"title": "天気は回復 北日本と東日本は冬の寒さ続く（2026年12月14日掲載）",
+"source": "日テレNEWS NNN",
+"link": "https://news.ntv.co.jp/category/weather/9ce4e9f2673a49ceb12cccb40f409ca5"
+},
+{
+"title": "日差しがあっても風が冷たい 関東から北海道は寒さが続く 今日15日(火)の天気",
+"source": "愛媛新聞",
+"link": "https://www.ehime-np.co.jp/article/tenkijp35723"
+}
+],
+"new": true
+},
+{
 "term": "ai 에이전트",
 "traffic": "2000+",
 "time": "2026-12-14T21:40:00+00:00",
 "news": [
 {
+"title": "‘AI 비서’들의 천하쟁패…글로벌 빅테크·토종 플랫폼 격돌",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612142054005"
+},
+{
 "title": "쿠팡·네이버 시대의 종말‥AI 에이전트 패권 전쟁 [분석 이 뉴스]",
 "source": "MBC 뉴스",
 "link": "https://imnews.imbc.com/news/2026/econo/article/10000187_36932.html"
-},
-{
-"title": "결제·민원까지 대행…오작동·정보유출 땐 누가 책임지나[1인 1 AI 시대]",
-"source": "이투데이",
-"link": "https://www.etoday.co.kr/news/view/2660651"
 }
 ],
 "new": true
@@ -3946,78 +4028,6 @@
 "title": "첫 준비기일 지정…수명재판관에 보수·진보 1명씩",
 "source": "SBS 뉴스",
 "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892877"
-}
-],
-"new": true
-},
-{
-"term": "암호화폐",
-"traffic": "500+",
-"time": "2026-12-14T21:10:00+00:00",
-"news": [
-{
-"title": "'작년말부터 폭락 경고했던' 분석가 \"비트코인 대규모 매도 끝났다\"",
-"source": "마켓인",
-"link": "https://marketin.edaily.co.kr/News/ReadE?newsId=03975366645678520"
-},
-{
-"title": "[코인이담] ‘양자 공포’에 휘청인 비트코인…내 지갑은 안전할까",
-"source": "Daum",
-"link": "https://v.daum.net/v/77l2t3UZj7"
-}
-],
-"new": true
-},
-{
-"term": "택배",
-"traffic": "200+",
-"time": "2026-12-14T21:10:00+00:00",
-"news": [
-{
-"title": "한진·GS건설, 로봇으로 아파트 택배 문 앞까지 배송한다",
-"source": "물류신문",
-"link": "https://www.klnews.co.kr/news/articleView.html?idxno=323985"
-},
-{
-"title": "한진 조현민-GS건설 허윤홍 '현관 앞 배송 로봇' 맞손…휴머노이드 시연도 참관",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261214_0003907259"
-}
-],
-"new": true
-},
-{
-"term": "이자",
-"traffic": "500+",
-"time": "2026-12-14T21:10:00+00:00",
-"news": [
-{
-"title": "신용카드 캐시백·마일리지 혜택 사라지나…이자율 제한에 우려 확산",
-"source": "라디오코리아",
-"link": "https://www.radiokorea.com/news/article.php?uid=512518"
-},
-{
-"title": "트럼프·워런, 카드 금리 10% 상한 지지…은행권 저지 로비",
-"source": "토큰포스트",
-"link": "https://www.tokenpost.kr/news/policy/454868"
-}
-],
-"new": true
-},
-{
-"term": "hull vs spurs",
-"traffic": "200+",
-"time": "2026-12-14T21:10:00+00:00",
-"news": [
-{
-"title": "Hull City 2-0 Tottenham Hotspur: Hosts move into Premier League top six with with against wasteful visitors",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/cwlyl7n7j2yet"
-},
-{
-"title": "Hull City v Tottenham: Premier League – live",
-"source": "The Guardian",
-"link": "https://www.theguardian.com/football/live/2026/dec/14/hull-city-v-tottenham-premier-league-live-score-updates"
 }
 ],
 "new": true
