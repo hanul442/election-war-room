@@ -1,7 +1,40 @@
 {
-"updated": "2026-12-14T10:44:55.141142+00:00",
+"updated": "2026-12-14T10:47:10.725335+00:00",
 "errors": [],
 "events": [
+{
+"id": "wNISX20261214_00039086241042",
+"first": "2026-12-14T10:42:47+00:00",
+"last": "2026-12-14T10:42:47+00:00",
+"updated": "2026-12-14T10:47:10.725335+00:00",
+"headline": "법무부 홈페이지서 외국인 1만2000명 여행허가 신청 정보 유출",
+"cat": "기타",
+"regions": [],
+"sources": [
+"뉴시스"
+],
+"updates": [
+{
+"title": "[속보]법무부 홈페이지서 외국인 1만2000명 여행허가 신청 정보 유출",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261214_0003908624",
+"time": "2026-12-14T10:42:47+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "법무부 홈페이지서 외국인 1만2000명 여행허가 신청 정보 유출",
+"tok": [
+"1만2000명",
+"법무부",
+"신청",
+"여행허",
+"외국인",
+"유출",
+"정보",
+"홈페이지서"
+]
+},
 {
 "id": "ssutm_campaigntotal_news1039",
 "first": "2026-12-14T10:39:00+00:00",
@@ -4321,48 +4354,13 @@
 "하행선",
 "호소"
 ]
-},
-{
-"id": "YTAMZSHAZTINBTGA4GGZBWHE0757",
-"first": "2026-12-14T07:57:14+00:00",
-"last": "2026-12-14T07:57:14+00:00",
-"updated": "2026-12-14T08:04:04.311888+00:00",
-"headline": "실험 데이터서 컴퓨터 생성 흔적… 노벨상 수상자 사과, 韓 연구진도 도마에",
-"cat": "기타",
-"regions": [],
-"sources": [
-"조선일보"
-],
-"updates": [
-{
-"title": "[단독] 실험 데이터서 컴퓨터 생성 흔적… 노벨상 수상자 사과, 韓 연구진도 도마에",
-"source": "조선일보",
-"link": "https://www.chosun.com/economy/science/2026/12/14/GAYTAMZSHAZTINBTGA4GGZBWHE/",
-"time": "2026-12-14T07:57:14+00:00",
-"stage": "단독"
-}
-],
-"level": "URGENT",
-"latest": "실험 데이터서 컴퓨터 생성 흔적… 노벨상 수상자 사과, 韓 연구진도 도마에",
-"tok": [
-"노벨상",
-"데이터서",
-"도마",
-"사과",
-"생성",
-"수상자",
-"실험",
-"연구진",
-"컴퓨터",
-"흔적"
-]
 }
 ],
 "sns": {
 "terms": {
 "지진": {
 "n30": 1,
-"base": 1.2,
+"base": 1.1,
 "spike": false
 },
 "화재": {
@@ -4382,7 +4380,7 @@
 },
 "폭발": {
 "n30": 0,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "붕괴": {
@@ -4396,23 +4394,23 @@
 "spike": false
 },
 "미사일": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 2,
-"base": 0.4,
+"n30": 1,
+"base": 0.3,
 "spike": false
 },
 "지하철": {
-"n30": 1,
+"n30": 2,
 "base": 0.8,
 "spike": false
 },
 "사고": {
 "n30": 3,
-"base": 1.9,
+"base": 2.0,
 "spike": false
 },
 "실종": {
@@ -4442,6 +4440,16 @@
 }
 },
 "posts": [
+{
+"text": "아 웃긴다 ㅋㅋㅋㅋㅋ진료보고 밥 먹고 집 가는데 지하철이 떠나가길래 아악!했다가 바로 안정됨ㅋㅋㅋㅋㅋ\n안정수준이 아님ㅋㅋㅋㅋㅋㅋ 우짜다 이런 운행이?",
+"handle": "stopoverkor.bsky.social",
+"name": "요롱이",
+"time": "2026-12-14T10:46:21.550Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/stopoverkor.bsky.social/post/3n4mr2aqcw22a",
+"term": "지하철"
+},
 {
 "text": "역시 이거 아니면 저거, 라는 사고방식이 제일 지긋지긋한 것 같다. 그건 예전이나 지금이나 마찬가지인 듯.",
 "handle": "lovewriter.bsky.social",
@@ -4666,17 +4674,17 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 1.09,
+"지진": 0.98,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.44,
+"폭발": 0.4,
 "붕괴": 0.05,
-"대피": 0.64,
+"대피": 0.68,
 "미사일": 0.05,
-"속보": 0.33,
-"지하철": 0.81,
-"사고": 2.0,
+"속보": 0.3,
+"지하철": 0.93,
+"사고": 2.1,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4902,14 +4910,14 @@
 "time": "2026-12-14T09:00:00+00:00",
 "news": [
 {
-"title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-"source": "Cricbuzz",
-"link": "https://www.cricbuzz.com/player-match-performance/match/178260/player/6808/batting"
-},
-{
 "title": "ICC Cricket World Cup Qualifier Play-off 2026: Day 3 wrap",
 "source": "ICC",
 "link": "https://www.icc-cricket.com/news/icc-cricket-world-cup-qualifier-play-off-2026-day-3-wrap"
+},
+{
+"title": "Eagles bowl Jersey out for 163 in Kathmandu Sports Reporter THE FNB Eagles bowled Jersey out for 163 runs in 41.5 overs in their fifth match of the ICC Men's Cricket World Cup Qualifier Play-Off in Kathmandu today, leaving Namibia needing 164 runs to se",
+"source": "Instagram",
+"link": "https://www.instagram.com/p/Dg63cJ7Id6z/"
 }
 ],
 "new": true
