@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T23:42:56.005859+00:00",
+"updated": "2026-12-14T23:45:13.256441+00:00",
 "errors": [],
 "events": [
 {
@@ -3483,12 +3483,12 @@
 "terms": {
 "지진": {
 "n30": 3,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "화재": {
 "n30": 0,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "불났": {
@@ -3502,7 +3502,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 6,
+"n30": 5,
 "base": 0.5,
 "spike": true
 },
@@ -3522,13 +3522,13 @@
 "spike": false
 },
 "속보": {
-"n30": 8,
-"base": 0.7,
+"n30": 6,
+"base": 0.6,
 "spike": true
 },
 "지하철": {
 "n30": 2,
-"base": 2.1,
+"base": 1.9,
 "spike": false
 },
 "사고": {
@@ -3796,30 +3796,30 @@
 "spikes": [
 {
 "term": "폭발",
-"n30": 6,
+"n30": 5,
 "base": 0.5,
 "spike": true,
-"since": "2026-12-14T23:42:56.005859+00:00"
+"since": "2026-12-14T23:45:13.256441+00:00"
 },
 {
 "term": "속보",
-"n30": 8,
-"base": 0.7,
+"n30": 6,
+"base": 0.6,
 "spike": true,
-"since": "2026-12-14T23:42:56.005859+00:00"
+"since": "2026-12-14T23:45:13.256441+00:00"
 }
 ],
 "baseline": {
-"지진": 0.45,
-"화재": 0.33,
+"지진": 0.51,
+"화재": 0.3,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.45,
+"폭발": 0.41,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.62,
-"지하철": 1.95,
+"속보": 0.56,
+"지하철": 1.85,
 "사고": 1.99,
 "실종": 0.05,
 "단수": 0.05,
@@ -4023,8 +4023,44 @@
 },
 "trends": [
 {
-"term": "대한항공",
+"term": "표절",
 "traffic": "200+",
+"time": "2026-12-14T22:40:00+00:00",
+"news": [
+{
+"title": "'하얀겨울' 이민규, 표절논란에 활동중단까지..알고보니 '피해자' 였다 ('물어보살')",
+"source": "Chosunbiz",
+"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/14/MQ3TANDGGM4GKOLDGVQTGNJRME/"
+},
+{
+"title": "사업 실패로 무려 '-30억' 손해..이민규 \"하얀겨울 이후, 가수재기 원해\" ('물어보살')",
+"source": "미주중앙일보",
+"link": "https://www.koreadaily.com/article/20261214042846365"
+}
+],
+"new": true
+},
+{
+"term": "법원행정처",
+"traffic": "100+",
+"time": "2026-12-14T22:40:00+00:00",
+"news": [
+{
+"title": "[속보] 특검, 前중앙선관위 사무총장 금품수수 정황 포착…자택 압수수색",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261214108400004"
+},
+{
+"title": "소년범 기준 낮춘 정부…보호시설 태부족",
+"source": "인천일보",
+"link": "https://www.incheonilbo.com/news/articleView.html?idxno=1339362"
+}
+],
+"new": true
+},
+{
+"term": "대한항공",
+"traffic": "500+",
 "time": "2026-12-14T22:30:00+00:00",
 "news": [
 {
@@ -4033,9 +4069,9 @@
 "link": "https://www.koreadaily.com/article/20261213190022133"
 },
 {
-"title": "인천공항 T2 대한항공 카운터 분산…출국장 혼잡 줄인다",
-"source": "전기신문",
-"link": "https://www.electimes.com/news/articleView.html?idxno=376014"
+"title": "한가인·이보영도 ‘여기’서 떴는데…38년 만에 날개 접는 아시아나항공",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/business/12232798"
 }
 ],
 "new": true
@@ -4044,7 +4080,18 @@
 "term": "강사",
 "traffic": "2000+",
 "time": "2026-12-14T22:20:00+00:00",
-"news": [],
+"news": [
+{
+"title": "50만 뷰 터진 ‘인형 미모’ 영어 강사, 성형 의혹에 직접 입 열었다",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Society/article/all/20261215/135200558/1"
+},
+{
+"title": "\"AI인 줄 알았다? 그 정도 아닙니다\" 미모로 화제된 영어 강사, '성형 의혹' 직접 해명",
+"source": "파이낸셜뉴스",
+"link": "https://www.fnnews.com/news/202612150642585816"
+}
+],
 "new": true
 },
 {
@@ -4064,6 +4111,24 @@
 }
 ],
 "new": true
+},
+{
+"term": "필라델피아 반도체 지수",
+"traffic": "500+",
+"time": "2026-12-14T22:20:00+00:00",
+"news": [
+{
+"title": "엔비디아 19개월 만 최저가, 은행주도 털썩...S&P 7000선 붕괴[뉴욕마감]",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/world/2026/12/15/2026121507102424119"
+},
+{
+"title": "삼성전자·SK하이닉스, 프리마켓서 1%대 약세…美 반도체주 급락 여파",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Economy/article/all/20261215/135200974/1"
+}
+],
+"new": false
 },
 {
 "term": "s&p 500",
@@ -4089,14 +4154,14 @@
 "time": "2026-12-14T22:10:00+00:00",
 "news": [
 {
-"title": "김우빈, 서은수 실물 감탄 \"처음 봤을 때 깜짝… 너무 예쁘더라\"",
-"source": "한국일보",
-"link": "https://www.hankookilbo.com/news/article/A2026121217100003691"
+"title": "서은수, 김우빈과 제대로 맞붙었다…'기프트'",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261214_0003907408"
 },
 {
-"title": "서은수, 데뷔 전 지식인에 “얼짱되도 손색 없나요?” 친구 질문글 공개 (헬‘s클럽)",
-"source": "뉴스엔",
-"link": "https://www.newsen.com/news_view.php?uid=202612121522502410&code=100100"
+"title": "'기프트' 김우빈, 차빈에게 새 가능성 열어줬다...자체 최고 시청률 7.0% [종합]",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/entertainment/2026/12/14/2026121408347224789"
 }
 ],
 "new": true
@@ -4120,24 +4185,6 @@
 "new": true
 },
 {
-"term": "삼전 닉스",
-"traffic": "2000+",
-"time": "2026-12-14T21:50:00+00:00",
-"news": [
-{
-"title": "AI 투자 지연 현실화…금주 실적·기술규제 향방이 관건 [글로벌 레이더]",
-"source": "에너지경제신문",
-"link": "https://www.ekn.kr/web/view.php?key=20261214020482956"
-},
-{
-"title": "삼전닉스 내년 물량 완판이라더니…AI 투자 '돈줄' 괜찮나",
-"source": "데일리안",
-"link": "https://www.dailian.co.kr/news/view/1727149/%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4-%EB%82%B4%EB%85%84-%EB%AC%BC%EB%9F%89-%EC%99%84%ED%8C%90%EC%9D%B4%EB%9D%BC%EB%8D%94%EB%8B%88AI-2026"
-}
-],
-"new": true
-},
-{
 "term": "수비수",
 "traffic": "200+",
 "time": "2026-12-14T21:50:00+00:00",
@@ -4151,42 +4198,6 @@
 "title": "'K리그1 복귀' 수원FC, 부주장 이재원·베스트11 서재민과 재계약",
 "source": "뉴시스",
 "link": "https://www.newsis.com/view/NISX20261214_0003908341"
-}
-],
-"new": true
-},
-{
-"term": "감기",
-"traffic": "100+",
-"time": "2026-12-14T21:50:00+00:00",
-"news": [
-{
-"title": "질병청 \"독감 유행 아직 정점 안 와…지금이라도 백신 맞아야\"",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261214085900530"
-},
-{
-"title": "질병청 “독감 입원·사망 급증…고령층 백신 접종 서둘러야”",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Society/article/all/20261214/135195395/1"
-}
-],
-"new": true
-},
-{
-"term": "天気",
-"traffic": "100+",
-"time": "2026-12-14T21:50:00+00:00",
-"news": [
-{
-"title": "日差しがあっても風が冷たい 関東から北海道は寒さが続く 今日15日(火)の天気(気象予報士 日直主任)",
-"source": "tenki.jp",
-"link": "https://tenki.jp/forecaster/deskpart/2026/12/15/41641.html"
-},
-{
-"title": "天気は回復 北日本と東日本は冬の寒さ続く",
-"source": "au Webポータル",
-"link": "https://article.auone.jp/44d6a1a2-a253-4f0c-adbc-6acb14787478"
 }
 ],
 "new": true
