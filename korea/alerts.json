@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T06:21:14.151457+00:00",
+"updated": "2026-12-14T06:23:27.985101+00:00",
 "errors": [],
 "events": [
 {
@@ -5268,7 +5268,7 @@
 },
 "화재": {
 "n30": 2,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "불났": {
@@ -5282,7 +5282,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 3,
+"n30": 2,
 "base": 0.8,
 "spike": false
 },
@@ -5303,13 +5303,13 @@
 },
 "속보": {
 "n30": 8,
-"base": 2.3,
+"base": 2.1,
 "spike": true
 },
 "지하철": {
 "n30": 5,
-"base": 1.7,
-"spike": false
+"base": 1.6,
+"spike": true
 },
 "사고": {
 "n30": 3,
@@ -5323,7 +5323,7 @@
 },
 "단수": {
 "n30": 1,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "통신 장애": {
@@ -5343,6 +5343,16 @@
 }
 },
 "posts": [
+{
+"text": "이거 뭐 다른 거 사고 사은품으로 받았는데 겁나 좋음..\n에이지투웨니스인데 발색도 적당히 되고\n입술화장을 뭘로 하든 조금 있으면 각질이 우수수 일어나는데(입술이 되게 민감함)\n이거는 진짜 립밤 역할을 하는지 각질이 안일어난다\n대박\nK뷰티 짱...\n블프때 산 맥은 이제서야 비행기 탄 모양인데, 거기서도 립제품 사은품으로 줬는데 안써봐도 어차피 이걸 못 따라올것 같아..\n\n몰랐는데 에이지투웨니스",
+"handle": "zxb.bsky.social",
+"name": "린 lin",
+"time": "2026-12-14T06:21:38.047Z",
+"likes": 1,
+"reposts": 0,
+"url": "https://bsky.app/profile/zxb.bsky.social/post/3n4mcavtl3k2w",
+"term": "사고"
+},
 {
 "text": "지하철 남자 화장실",
 "handle": "aodenfk.bsky.social",
@@ -5566,26 +5576,6 @@
 "term": "사고"
 },
 {
-"text": "시험문제를 푸는 것도 아니고 그냥 진짜 내가 뭘 느꼈는지를 쓰는 것도 AI한테 외주를 줄 정도로 사고를 하고싶지 않다는 건지??",
-"handle": "treej.bsky.social",
-"name": "출근하는 팔룸주민",
-"time": "2026-12-14T05:53:05.748Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/treej.bsky.social/post/3n4manykzx22n",
-"term": "사고"
-},
-{
-"text": "후기: 쓰촨의 매운맛에 당해서 콧물폭발함\n맛있었다",
-"handle": "damdam13.bsky.social",
-"name": "제아",
-"time": "2026-12-14T05:52:42.841Z",
-"likes": 1,
-"reposts": 0,
-"url": "https://bsky.app/profile/damdam13.bsky.social/post/3n4manak4i225",
-"term": "폭발"
-},
-{
 "platform": "YouTube",
 "text": "[속보] 이재명 대통령, 한준호 행정안전부 장관 후보자 임명 - [MBC뉴스속보] MBC뉴스 2026년 12월 14일",
 "handle": "UCF4Wxdo3inmxP-Y59wXDsFw",
@@ -5599,27 +5589,34 @@
 {
 "term": "속보",
 "n30": 8,
-"base": 2.3,
+"base": 2.1,
 "spike": true,
-"since": "2026-12-14T06:21:14.151457+00:00"
+"since": "2026-12-14T06:23:27.985101+00:00"
+},
+{
+"term": "지하철",
+"n30": 5,
+"base": 1.6,
+"spike": true,
+"since": "2026-12-14T06:23:27.985101+00:00"
 }
 ],
 "baseline": {
-"지진": 0.77,
-"화재": 0.33,
-"불났": 0.74,
+"지진": 0.69,
+"화재": 0.3,
+"불났": 0.77,
 "정전": 0.05,
-"폭발": 0.78,
-"붕괴": 0.19,
+"폭발": 0.7,
+"붕괴": 0.17,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 2.15,
-"지하철": 1.62,
-"사고": 2.74,
+"속보": 2.04,
+"지하철": 1.56,
+"사고": 2.77,
 "실종": 0.05,
-"단수": 0.47,
+"단수": 0.52,
 "통신 장애": 0.05,
-"먹통": 0.18,
+"먹통": 0.16,
 "산불": 0.05
 },
 "errors": [],
@@ -5800,6 +5797,24 @@
 },
 "trends": [
 {
+"term": "한준호 임명",
+"traffic": "200+",
+"time": "2026-12-14T05:20:00+00:00",
+"news": [
+{
+"title": "[속보] 이 대통령, 한준호 행안부 장관 임명안 재가",
+"source": "연합뉴스TV",
+"link": "https://www.yonhapnewstv.co.kr/news/MYH20261214142121qZu"
+},
+{
+"title": "이 대통령, 미국서 한준호 행안장관·강유정 문체장관 임명…청문보고서 채택 당일",
+"source": "JTBC",
+"link": "https://news.jtbc.co.kr/article/NB12332877"
+}
+],
+"new": true
+},
+{
 "term": "신민아",
 "traffic": "500+",
 "time": "2026-12-14T05:10:00+00:00",
@@ -5841,14 +5856,14 @@
 "time": "2026-12-14T04:50:00+00:00",
 "news": [
 {
-"title": "[속보] 인스타그램·페이스북 등 오류 발생…이용자 접속 불편 호소",
-"source": "부산일보",
-"link": "https://www.busan.com/view/busan/view.php?code=2026121414185704258"
-},
-{
 "title": "[속보] 인스타그램·페이스북 접속 장애…오류 잇따라",
 "source": "영남일보",
 "link": "https://www.yeongnam.com/web/view.php?key=20261214023536617"
+},
+{
+"title": "인스타·페북에 뮤즈까지…메타 서비스 전반 오류로 먹통(상보)",
+"source": "뉴스1",
+"link": "https://www.news1.kr/it-science/internet-platform/6386118"
 }
 ],
 "new": true
@@ -5859,14 +5874,14 @@
 "time": "2026-12-14T04:50:00+00:00",
 "news": [
 {
-"title": "‘최대 30cm’ 강원 산지 대설특보…이 시각 강원도",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/view.do?ncd=8737534"
-},
-{
 "title": "[날씨] 1m 넘게 쌓인 눈 위로 또 '습설'...내일까지 20cm 더 내린다",
 "source": "YTN",
 "link": "https://www.ytn.co.kr/_ln/0108_202612141445424400"
+},
+{
+"title": "[날씨] 남부 비, 강원 산지 폭설…주 중반 전국 비 소식",
+"source": "연합뉴스TV",
+"link": "https://www.yonhapnewstv.co.kr/news/MYH20261214144816R0U"
 }
 ],
 "new": true
@@ -5895,14 +5910,14 @@
 "time": "2026-12-14T04:30:00+00:00",
 "news": [
 {
-"title": "한수아, 카리나와 찍은 생일 투샷 삭제·댓글창 폐쇄 왜?",
-"source": "국제뉴스",
-"link": "https://www.gukjenews.com/news/articleView.html?idxno=3781152"
+"title": "“카리나 그만 팔아” 악플 세례에…한수아, 사진 삭제·댓글창 폐쇄",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/hot-issues/12233611"
 },
 {
-"title": "카리나가 직접 나섰는데도…한수아, ‘친분 팔이’ 악플에 결국 투샷 삭제·댓글창 폐쇄 [스경X이슈]",
-"source": "스포츠경향",
-"link": "https://sports.khan.co.kr/article/202612141413003"
+"title": "한수아 생일 사진 삭제…카리나 친분 비난 댓글 여파",
+"source": "제주교통복지신문",
+"link": "https://www.jejutwn.com/news/article.html?no=465549"
 }
 ],
 "new": false
@@ -5960,28 +5975,9 @@
 }
 ],
 "new": true
-},
-{
-"term": "연금 개혁",
-"traffic": "500+",
-"time": "2026-12-14T04:00:00+00:00",
-"news": [
-{
-"title": "국민연금 203만원 내고 5400만원 받았다…초창기 가입자 대박",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Economy/article/all/20261214/135194672/1"
-},
-{
-"title": "[속보] 국민연금 초기 가입자, 낸 돈의 26배 넘게 받아갔다…'역대급 수익비'",
-"source": "경기일보",
-"link": "https://www.kyeonggi.com/article/20261214580213"
-}
-],
-"new": true
 }
 ],
 "trendSeen": [
-"프놈펜 크라운 fc 대 강원",
 "프라페",
 "프랑스",
 "프로게이머",
@@ -6106,6 +6102,7 @@
 "한준호",
 "한준호 논란",
 "한준호 아나운서",
+"한준호 임명",
 "한지민",
 "한지현",
 "한진그룹",
