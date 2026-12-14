@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T23:06:41.806312+00:00",
+"updated": "2026-12-14T23:08:58.592298+00:00",
 "errors": [],
 "events": [
 {
@@ -78,6 +78,48 @@
 "일본",
 "추진",
 "후공정"
+]
+},
+{
+"id": "viewAKR202612150249005272303",
+"first": "2026-12-14T23:03:21+00:00",
+"last": "2026-12-14T23:03:42+00:00",
+"updated": "2026-12-14T23:08:58.592298+00:00",
+"headline": "전남 서해 먼바다에 풍랑주의보 해제",
+"cat": "재난",
+"regions": [
+"전남",
+"제주"
+],
+"sources": [
+"연합뉴스"
+],
+"updates": [
+{
+"title": "전남 서해 먼바다에 풍랑주의보 해제",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261215024900527",
+"time": "2026-12-14T23:03:21+00:00",
+"stage": "1보"
+},
+{
+"title": "제주 남쪽 먼바다에 풍랑주의보",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261215025000527",
+"time": "2026-12-14T23:03:42+00:00",
+"stage": "후속"
+}
+],
+"level": "ALERT",
+"latest": "제주 남쪽 먼바다에 풍랑주의보",
+"tok": [
+"남쪽",
+"먼바다",
+"서해",
+"전남",
+"제주",
+"풍랑주의보",
+"해제"
 ]
 },
 {
@@ -3358,52 +3400,18 @@
 "불합리한",
 "자율주행"
 ]
-},
-{
-"id": "Uw0SVZYZXVJX3NGSDhodwoc51709",
-"first": "2026-12-14T17:09:29+00:00",
-"last": "2026-12-14T17:09:29+00:00",
-"updated": "2026-12-14T17:16:54.008175+00:00",
-"headline": "李대통령 \"7대시드·K문샷 프로젝트 미래 성장동력 국가 역량 집중\"",
-"cat": "정치",
-"regions": [],
-"sources": [
-"파이낸셜뉴스"
-],
-"updates": [
-{
-"title": "[속보]李대통령 \"7대시드·K문샷 프로젝트 미래 성장동력 국가 역량 집중\"",
-"source": "파이낸셜뉴스",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GblpQOVVWS1BRd01HX2F1N3REMzk4eHNtQ0ozZ3d5Nl9BVGl3MTdtLUw1aThOV1lqeGdBX291Tl9aQnVDLTZxTi1UTUw0SVZYZXVJX3NGSDhodw?oc=5",
-"time": "2026-12-14T17:09:29+00:00",
-"stage": "얼럿"
-}
-],
-"level": "URGENT",
-"latest": "李대통령 \"7대시드·K문샷 프로젝트 미래 성장동력 국가 역량 집중\"",
-"tok": [
-"7대시드",
-"K문샷",
-"李대통령",
-"국가",
-"미래",
-"성장동력",
-"역량",
-"집중",
-"프로젝트"
-]
 }
 ],
 "sns": {
 "terms": {
 "지진": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "화재": {
-"n30": 1,
-"base": 0.4,
+"n30": 2,
+"base": 0.5,
 "spike": false
 },
 "불났": {
@@ -3412,17 +3420,17 @@
 "spike": false
 },
 "정전": {
-"n30": 0,
-"base": 0.1,
-"spike": false
-},
-"폭발": {
 "n30": 1,
 "base": 0.1,
 "spike": false
 },
+"폭발": {
+"n30": 5,
+"base": 0.2,
+"spike": true
+},
 "붕괴": {
-"n30": 0,
+"n30": 3,
 "base": 0.1,
 "spike": false
 },
@@ -3432,23 +3440,23 @@
 "spike": false
 },
 "미사일": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 2,
-"base": 0.8,
-"spike": false
+"n30": 7,
+"base": 0.9,
+"spike": true
 },
 "지하철": {
-"n30": 4,
-"base": 1.4,
-"spike": false
+"n30": 11,
+"base": 1.7,
+"spike": true
 },
 "사고": {
 "n30": 1,
-"base": 2.1,
+"base": 2.0,
 "spike": false
 },
 "실종": {
@@ -3479,6 +3487,60 @@
 },
 "posts": [
 {
+"platform": "YouTube",
+"text": "뉴욕 지하철 희생자 추모… B.C. 곳곳 촛불집회",
+"handle": "UC8xgNTC9CM8YqjbqRKxJ99g",
+"name": "단풍국 벤쿠버",
+"time": "2026-12-14T23:08:23Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=hUSSZkiZDHo"
+},
+{
+"platform": "YouTube",
+"text": "이재명 탄핵 빨라져!!건들면 폭발 터진다!!청와대 큰일났다!!",
+"handle": "UCgaR4MxS4ZNOxUk5au12HUA",
+"name": "IBS News",
+"time": "2026-12-14T23:05:32Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=3tGa-zUzwi8"
+},
+{
+"platform": "YouTube",
+"text": "지하철 빌런 유형 4종, 뭐가 최악? 😤 Who's the Worst on the Subway? #shorts",
+"handle": "UCIfp9Ar7FZqquLHX7Wn12_Q",
+"name": "Who's the Worst",
+"time": "2026-12-14T23:05:15Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=dFTnz7WrUZg"
+},
+{
+"platform": "YouTube",
+"text": "[속보] 아비트럼 급락 -3.7% - 2026.12.15 코인뉴스 #Shorts",
+"handle": "UCNLq8RqxYU-0Ck-J5adoHdQ",
+"name": "PlzFineM",
+"time": "2026-12-14T23:04:43Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=jMCoo06DvzM"
+},
+{
+"platform": "YouTube",
+"text": "엔비디아 19개월 최저가! 3조 달러도 붕괴한 날 테슬라만 4% 독주 ㅋㅋ #shorts",
+"handle": "UCVd6gVPJSp73fC-dpq4ZVDw",
+"name": "웃긴금융이야기",
+"time": "2026-12-14T23:04:16Z",
+"term": "붕괴",
+"url": "https://www.youtube.com/watch?v=XAN_GnkOxbY"
+},
+{
+"platform": "YouTube",
+"text": "속보: 엘리베이터에서 눈 마주치면 인사 시행됨",
+"handle": "UCtN_GPW25jFrkQ4z8zcpyXg",
+"name": "헛소리에서 살아남기",
+"time": "2026-12-14T23:04:08Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=OAfXnYUEtUE"
+},
+{
 "text": "아 지하철에서 뿜음 ㅋㅋㅋ",
 "handle": "cookyrin.bsky.social",
 "name": "쿠키한입",
@@ -3487,6 +3549,15 @@
 "reposts": 0,
 "url": "https://bsky.app/profile/cookyrin.bsky.social/post/3n4o2ayh4rk2b",
 "term": "지하철"
+},
+{
+"platform": "YouTube",
+"text": "오늘 밤 강풍, 정전되면 어디로? | K-RADIO",
+"handle": "UCmsv4APvmOh8qXVifSaxCzw",
+"name": "KRADIO LIVE",
+"time": "2026-12-14T23:03:34Z",
+"term": "정전",
+"url": "https://www.youtube.com/watch?v=pqBgd0O63S4"
 },
 {
 "text": "이명 폭발한다 ㅎㅎ",
@@ -3499,6 +3570,15 @@
 "term": "폭발"
 },
 {
+"platform": "YouTube",
+"text": "비트코인 4만 6천 달러 붕괴, 이더리움 1,400달러 아래로 하락 | 이더리움 15분봉 #이더리움 #ETH #Shorts",
+"handle": "UCRwb3Z9n3cF7emnhwFo2swQ",
+"name": "eth15kr",
+"time": "2026-12-14T23:01:25Z",
+"term": "붕괴",
+"url": "https://www.youtube.com/watch?v=33P_zO0DKu8"
+},
+{
 "text": "일찍 일정이 있어 나왔는데\n출근시간때 지하철은 가혹하네",
 "handle": "daemeoli9.bsky.social",
 "name": "daemeoli9.bsky.social",
@@ -3507,6 +3587,141 @@
 "reposts": 0,
 "url": "https://bsky.app/profile/daemeoli9.bsky.social/post/3n4nzzyuglc22",
 "term": "지하철"
+},
+{
+"platform": "YouTube",
+"text": "[속보] 오라클 실적 / 산타랠리 가능? / 삼전 최초 HBM4E 양산 / 하이닉스 일본에 후공정 건설 / 금값,  매수 타이밍?  #오라클 #반도체 #엔비디아 #삼전 #하이닉스",
+"handle": "UCHgGA3zVu3yPRT7arDRed8Q",
+"name": "서정덕TV",
+"time": "2026-12-14T23:01:02Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=hF64g9UHNBc"
+},
+{
+"platform": "YouTube",
+"text": "👶🏻 이건 화산 폭발하는 모습이야🌋 무서워?! #34개월아기 #화산폭발 #하원후일상 #육아 #아기쇼츠",
+"handle": "UC3SW3ZJbMZWD2bY798ar8pQ",
+"name": "못말리는 수호",
+"time": "2026-12-14T23:00:37Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=vOIG6qk74vk"
+},
+{
+"platform": "YouTube",
+"text": "지하철은 핸들이 없는데, 왜 좌우로 흔들릴까? #shorts",
+"handle": "UC9FXCgNUFake0E3uf5UcjKQ",
+"name": "이유탐험대",
+"time": "2026-12-14T23:00:37Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=mhkj_q2GQ60"
+},
+{
+"platform": "YouTube",
+"text": "全, 결국 폭발했다..",
+"handle": "UC_iT-dQV96rPviS4G4p5b9A",
+"name": "1waynews 한길뉴스",
+"time": "2026-12-14T23:00:34Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=OYK6Vpdnmog"
+},
+{
+"platform": "YouTube",
+"text": "토론토 온타리오 라인 돈 밸리 크로싱, 38m 높이 지하철 교량 공사 한창 | 토론토 지하철 역세권",
+"handle": "UCZmx41ZW37m81uuFzGPrC_Q",
+"name": "토론토 부동산 Jay Kim | Remax YC Realty",
+"time": "2026-12-14T23:00:26Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=5aF91Vx-e5g"
+},
+{
+"platform": "YouTube",
+"text": "S&P 6,984 붕괴 뒤 오라클 +4.5%, 외국인 8일째 매도 끊길까?",
+"handle": "UCXI2TlL7YgMsTW5UXocKCFg",
+"name": "은다이쿤",
+"time": "2026-12-14T23:00:26Z",
+"term": "붕괴",
+"url": "https://www.youtube.com/watch?v=0Iq1uYyS78o"
+},
+{
+"platform": "YouTube",
+"text": "🥇2027년 쥐띠운세 상반기 이것만 조심하면 재물운 폭발🔥96년생/84년생/72년생/60년생 [연화신궁 강남점집] #shorts",
+"handle": "UCyWxELp-xZFqiSXmLNqzWyw",
+"name": "연화신궁 강남점집",
+"time": "2026-12-14T23:00:20Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=L652vdR0D3k"
+},
+{
+"platform": "YouTube",
+"text": "지진은 몇 분 만에 끝났는데 바다 밑 케이블은 13시간 동안 하나씩 끊어졌다",
+"handle": "UC8FueJ6ZZgb2fgyR7oKDrwg",
+"name": "지구다큐관",
+"time": "2026-12-14T23:00:15Z",
+"term": "지진",
+"url": "https://www.youtube.com/watch?v=noWr9wDW5Lc"
+},
+{
+"platform": "YouTube",
+"text": "[12·14 임명 속보] 이 대통령 한준호 임명 확정… 검증한다더니 홍익표 청문회 걷어찬 국힘!",
+"handle": "UCEwxLXNZSKdosRsrvGNgJ_Q",
+"name": "팡팡정치",
+"time": "2026-12-14T23:00:11Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=lwCc4KPPlV0"
+},
+{
+"platform": "YouTube",
+"text": "동국제강 포항 CS공장 1월 10일까지 중단 | 화재로 연장 #shorts",
+"handle": "UCWAjNg41-dw8LtMbNBZBVEQ",
+"name": "고철연구소",
+"time": "2026-12-14T23:00:09Z",
+"term": "화재",
+"url": "https://www.youtube.com/watch?v=pJg31wKNMVI"
+},
+{
+"platform": "YouTube",
+"text": "日, 수송기서 미사일 투하... 전수방위 원칙 깨지나?",
+"handle": "UCv5qAeve5QqPwR7I4NiaCpg",
+"name": "시사코드 K : 세상을 푸는 열쇠",
+"time": "2026-12-14T23:00:08Z",
+"term": "미사일",
+"url": "https://www.youtube.com/watch?v=oPS_zj63qDw"
+},
+{
+"platform": "YouTube",
+"text": "\"선로를 보고 서지 마세요\" 방송까지 나온 일본, 서울 지하철 유리문 앞에서 발칵 뒤집힌 상황",
+"handle": "UCKnd1VCDM-bkR4bQo8_uVfQ",
+"name": "코리아야호",
+"time": "2026-12-14T23:00:08Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=dYLRi8xAygw"
+},
+{
+"platform": "YouTube",
+"text": "지하철 셰프 살해 17세…성인 재판 확정·무죄 주장, 오늘 밤 비 100%·돌풍 55mph, 테슬라 +3.84% [12월 14일 뉴욕·뉴저지 한인뉴스]",
+"handle": "UC5rxmbsZviH2_xafXmmZNWA",
+"name": "HUDSON NEWS",
+"time": "2026-12-14T23:00:04Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=sTx05EorrZw"
+},
+{
+"platform": "YouTube",
+"text": "지하철에서 대본 읽던 배우가 남긴 한마디",
+"handle": "UCq9YV0pllgnf9O1pps63JQg",
+"name": "한순간",
+"time": "2026-12-14T23:00:00Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=wxoYHo-hy9A"
+},
+{
+"platform": "YouTube",
+"text": "[속보] 영국, 에너지 해킹 배후 FSB 제재…2027년 위협 경고 | HRN",
+"handle": "UCDG6mHNFXn2N1f8r8vQ7HhQ",
+"name": "헤르츠 래피드 뉴스",
+"time": "2026-12-14T23:00:00Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=bDb1QJEodDQ"
 },
 {
 "text": "엑스에서 맠다 추천에 혼불 있어서\n악\n나 전에 사고 안봤는데 더 싸게 파는걸까 그럼 나 넘 슬픈데 그랬는대 왜 검색 안되지…? ㅜㅜ ㅋㅋㅋ 맠다에 포함안되면 조켓어",
@@ -3557,201 +3772,43 @@
 "reposts": 0,
 "url": "https://bsky.app/profile/nirreadthebooks.bsky.social/post/3n4nza3lc422i",
 "term": "지하철"
-},
-{
-"platform": "YouTube",
-"text": "이재명 재판 받아랏 #긴급속보 #뉴스 #정치 #이재명 #장동혁 #신동욱 #주진우 #김태규 #정청래 #김어준 #한동훈 #이재명#국민의힘 #더불어민주당 #속보 #전한길#윤석열#이진숙",
-"handle": "UCDEhd_Fo4TXtAv2HwnJNPQQ",
-"name": "김선애 박사TV",
-"time": "2026-12-14T22:32:45Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=WAvf5iIfAGM"
-},
-{
-"platform": "YouTube",
-"text": "4,800만 원 물어내! 보험사 소송 이긴 반전 #shorts #화재사고 #화재소송 #전기화재",
-"handle": "UCoyvurCsbq3gljs6hwOVJ8g",
-"name": "도시와사람 이승태의 사람사는 법",
-"time": "2026-12-14T22:30:39Z",
-"term": "화재",
-"url": "https://www.youtube.com/watch?v=Kj50-bQx-pA"
-},
-{
-"platform": "YouTube",
-"text": "출근길 만원 지하철…흰 바지 직장인의 대참사 #shorts",
-"handle": "UCOwObgduJbf3p_ImjKFybZw",
-"name": "짤있슈",
-"time": "2026-12-14T22:30:37Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=snEsmt0FZm0"
-},
-{
-"platform": "YouTube",
-"text": "AI 버블 붕괴 확률 72%,폭락 후 진짜 승자는?",
-"handle": "UCpawkohlbS490M0B-KfjIBA",
-"name": "피셔인베스트",
-"time": "2026-12-14T22:30:34Z",
-"term": "붕괴",
-"url": "https://www.youtube.com/watch?v=lmm55pValxQ"
-},
-{
-"platform": "YouTube",
-"text": "어머니만 챙기는 남편 참던 아내가 폭발한 이유",
-"handle": "UCSBjuTOPE6_mw5VPRXk5Few",
-"name": "스타의온도",
-"time": "2026-12-14T22:30:26Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=RB_9kG71m4w"
-},
-{
-"platform": "YouTube",
-"text": "국민의힘 국회 전면 보이콧·거리 대여투쟁 돌입, 오늘 강남역 출근투쟁 #정치 #속보 #쇼츠",
-"handle": "UCz8fx3BovR0edEhRssfrKbA",
-"name": "정치버스킹",
-"time": "2026-12-14T22:30:22Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=dxLR3I9BWzg"
-},
-{
-"platform": "YouTube",
-"text": "홍익표 청문회 파행 국힘 보이콧 논문 표절 인정 #정치 #속보 정치뉴스",
-"handle": "UCGp3mFZ18KKYvE_HTUkB0dg",
-"name": "정치조조",
-"time": "2026-12-14T22:30:21Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=CSjihvOGPWM"
-},
-{
-"platform": "YouTube",
-"text": "[AI 속보] 24시간 혼자 일하는 GPT-6.3 아스트라 출시?! 경고 무시 논란까지 #Shorts | GPT-6.3 Astra",
-"handle": "UC0vHxtsTS_AYPRLJhyWWhYQ",
-"name": "1분 AI 톡",
-"time": "2026-12-14T22:30:20Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=tUbvgHOXpcw"
-},
-{
-"platform": "YouTube",
-"text": "식용유 화재 대처법, 물 대신 뚜껑 덮기 [생존훈련 #18] #shorts",
-"handle": "UCYhY0idTSVJb4ryjlx9PITQ",
-"name": "아파트 생존연구소",
-"time": "2026-12-14T22:30:14Z",
-"term": "화재",
-"url": "https://www.youtube.com/watch?v=u_Fps43hEFY"
-},
-{
-"platform": "YouTube",
-"text": "모로코 아가씨를 딸 삼고 싶다던 할머니 | 1974 서울 첫 지하철",
-"handle": "UCLFwnFWAngP86FFih__-RaA",
-"name": "특급한국",
-"time": "2026-12-14T22:30:12Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=obfh1nm34Lc"
-},
-{
-"platform": "YouTube",
-"text": "73세에 지하철 처음 탄 윤미라가 충격받은 이유",
-"handle": "UCrmNgMiHNVcvLZl5KMiyJiQ",
-"name": "놓친이야기",
-"time": "2026-12-14T22:30:07Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=hoWylz2lqIY"
-},
-{
-"platform": "YouTube",
-"text": "※긴급뉴스※ [리플 XRP]리플 아침속보 연준 핵심 시그널",
-"handle": "UCDBniJtWmmDbGiJ68UbBrUw",
-"name": "오늘의 코인뉴스",
-"time": "2026-12-14T22:30:05Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=FHRM4fZmUI0"
-},
-{
-"platform": "YouTube",
-"text": "지하철 난방, 누구한테 맞춰야할까?",
-"handle": "UC5x5W1ofysDFBfkSdjLSUmw",
-"name": "과학 1UP",
-"time": "2026-12-14T22:30:05Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=KKwz8r96bQY"
-},
-{
-"platform": "YouTube",
-"text": "[SK하이닉스 주가전망] *장전 속보* 298만원 고점 이후 끝난 줄 알았는데 달라졌습니다. 개미 털어내는 진짜 함정, 여기서 갈립니다.",
-"handle": "UCDxcUb833NGzX543SrpZY0g",
-"name": "아테나 주식",
-"time": "2026-12-14T22:28:35Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=ZchQWZ0SOXM"
-},
-{
-"platform": "YouTube",
-"text": "[유진테크 주가전망] AI 반도체·차세대 증착장비 기대감 폭발! 연말 강력한 상승 랠리 오나?",
-"handle": "UCPRnOrSpsoXWaDBQA2WMqlw",
-"name": "N3Y FOOTBALL ",
-"time": "2026-12-14T22:28:12Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=DOiVUXkUww4"
-},
-{
-"platform": "YouTube",
-"text": "[기아 주가전망] *새벽 속보* 전기차 협약 호재에도 윗꼬리 달린 진짜 이유, 지금 자리 현명하게 보세요.",
-"handle": "UCDD7F65-TmhV8BIPe0_yDWg",
-"name": "주식대첩TV",
-"time": "2026-12-14T22:28:03Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=-m9ZOjvos-s"
-},
-{
-"platform": "YouTube",
-"text": "수능 전날 포항 지진 범인은 발전소 물이었다 💧 | 반전 실화",
-"handle": "UCxnvkssuWPLL_W3EEVmiztQ",
-"name": "어메이징 세상",
-"time": "2026-12-14T22:26:43Z",
-"term": "지진",
-"url": "https://www.youtube.com/watch?v=oo4eog5zgxo"
-},
-{
-"platform": "YouTube",
-"text": "최욱, 생방송 속보에 준비한 내용이 틀어졌다 #최욱 #최욱돋보기 #매불쇼 #속보 #생방송",
-"handle": "UCw7V1lgA7tQPveSN16L9DHA",
-"name": "최욱 돋보기",
-"time": "2026-12-14T22:25:44Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=SF8Tn_m1PMY"
-},
-{
-"platform": "YouTube",
-"text": "속보 오라클 실적 대박? 매출 +38%, 클라우드 +80% 시간외 급등 #오라클 #ORCL #실적",
-"handle": "UC3wGRtUfGOxuHEd8wh2z3Ow",
-"name": "주코박스",
-"time": "2026-12-14T22:25:40Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=KPZ4NyMKIpo"
-},
-{
-"platform": "YouTube",
-"text": "[한화시스템 주가전망] *개장전 속보* 설마했던 기관 80만주 매집 포착, 지금 갭상승 쫓으면 피눈물 흘립니다",
-"handle": "UCPra9EtDvIBalESjd4X6H6A",
-"name": "PINTU PLB",
-"time": "2026-12-14T22:25:06Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=wnWzWZhUvo8"
 }
 ],
-"spikes": [],
+"spikes": [
+{
+"term": "폭발",
+"n30": 5,
+"base": 0.2,
+"spike": true,
+"since": "2026-12-14T23:08:58.592298+00:00"
+},
+{
+"term": "속보",
+"n30": 7,
+"base": 0.9,
+"spike": true,
+"since": "2026-12-14T23:08:58.592298+00:00"
+},
+{
+"term": "지하철",
+"n30": 11,
+"base": 1.7,
+"spike": true,
+"since": "2026-12-14T23:08:58.592298+00:00"
+}
+],
 "baseline": {
-"지진": 0.08,
-"화재": 0.45,
+"지진": 0.07,
+"화재": 0.51,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.24,
+"폭발": 0.32,
 "붕괴": 0.05,
-"대피": 0.07,
+"대피": 0.06,
 "미사일": 0.05,
-"속보": 0.91,
-"지하철": 1.71,
-"사고": 1.99,
+"속보": 1.02,
+"지하철": 1.94,
+"사고": 1.89,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3762,186 +3819,213 @@
 "ytPosts": [
 {
 "platform": "YouTube",
-"text": "이재명 재판 받아랏 #긴급속보 #뉴스 #정치 #이재명 #장동혁 #신동욱 #주진우 #김태규 #정청래 #김어준 #한동훈 #이재명#국민의힘 #더불어민주당 #속보 #전한길#윤석열#이진숙",
-"handle": "UCDEhd_Fo4TXtAv2HwnJNPQQ",
-"name": "김선애 박사TV",
-"time": "2026-12-14T22:32:45Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=WAvf5iIfAGM"
-},
-{
-"platform": "YouTube",
-"text": "식용유 화재 대처법, 물 대신 뚜껑 덮기 [생존훈련 #18] #shorts",
-"handle": "UCYhY0idTSVJb4ryjlx9PITQ",
-"name": "아파트 생존연구소",
-"time": "2026-12-14T22:30:14Z",
-"term": "화재",
-"url": "https://www.youtube.com/watch?v=u_Fps43hEFY"
-},
-{
-"platform": "YouTube",
-"text": "※긴급뉴스※ [리플 XRP]리플 아침속보 연준 핵심 시그널",
-"handle": "UCDBniJtWmmDbGiJ68UbBrUw",
-"name": "오늘의 코인뉴스",
-"time": "2026-12-14T22:30:05Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=FHRM4fZmUI0"
-},
-{
-"platform": "YouTube",
-"text": "출근길 만원 지하철…흰 바지 직장인의 대참사 #shorts",
-"handle": "UCOwObgduJbf3p_ImjKFybZw",
-"name": "짤있슈",
-"time": "2026-12-14T22:30:37Z",
+"text": "뉴욕 지하철 희생자 추모… B.C. 곳곳 촛불집회",
+"handle": "UC8xgNTC9CM8YqjbqRKxJ99g",
+"name": "단풍국 벤쿠버",
+"time": "2026-12-14T23:08:23Z",
 "term": "지하철",
-"url": "https://www.youtube.com/watch?v=snEsmt0FZm0"
+"url": "https://www.youtube.com/watch?v=hUSSZkiZDHo"
 },
 {
 "platform": "YouTube",
-"text": "어머니만 챙기는 남편 참던 아내가 폭발한 이유",
-"handle": "UCSBjuTOPE6_mw5VPRXk5Few",
-"name": "스타의온도",
-"time": "2026-12-14T22:30:26Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=RB_9kG71m4w"
-},
-{
-"platform": "YouTube",
-"text": "AI 버블 붕괴 확률 72%,폭락 후 진짜 승자는?",
-"handle": "UCpawkohlbS490M0B-KfjIBA",
-"name": "피셔인베스트",
-"time": "2026-12-14T22:30:34Z",
+"text": "엔비디아 19개월 최저가! 3조 달러도 붕괴한 날 테슬라만 4% 독주 ㅋㅋ #shorts",
+"handle": "UCVd6gVPJSp73fC-dpq4ZVDw",
+"name": "웃긴금융이야기",
+"time": "2026-12-14T23:04:16Z",
 "term": "붕괴",
-"url": "https://www.youtube.com/watch?v=lmm55pValxQ"
+"url": "https://www.youtube.com/watch?v=XAN_GnkOxbY"
 },
 {
 "platform": "YouTube",
-"text": "모로코 아가씨를 딸 삼고 싶다던 할머니 | 1974 서울 첫 지하철",
-"handle": "UCLFwnFWAngP86FFih__-RaA",
-"name": "특급한국",
-"time": "2026-12-14T22:30:12Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=obfh1nm34Lc"
-},
-{
-"platform": "YouTube",
-"text": "[AI 속보] 24시간 혼자 일하는 GPT-6.3 아스트라 출시?! 경고 무시 논란까지 #Shorts | GPT-6.3 Astra",
-"handle": "UC0vHxtsTS_AYPRLJhyWWhYQ",
-"name": "1분 AI 톡",
-"time": "2026-12-14T22:30:20Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=tUbvgHOXpcw"
-},
-{
-"platform": "YouTube",
-"text": "73세에 지하철 처음 탄 윤미라가 충격받은 이유",
-"handle": "UCrmNgMiHNVcvLZl5KMiyJiQ",
-"name": "놓친이야기",
-"time": "2026-12-14T22:30:07Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=hoWylz2lqIY"
-},
-{
-"platform": "YouTube",
-"text": "4,800만 원 물어내! 보험사 소송 이긴 반전 #shorts #화재사고 #화재소송 #전기화재",
-"handle": "UCoyvurCsbq3gljs6hwOVJ8g",
-"name": "도시와사람 이승태의 사람사는 법",
-"time": "2026-12-14T22:30:39Z",
-"term": "화재",
-"url": "https://www.youtube.com/watch?v=Kj50-bQx-pA"
-},
-{
-"platform": "YouTube",
-"text": "홍익표 청문회 파행 국힘 보이콧 논문 표절 인정 #정치 #속보 정치뉴스",
-"handle": "UCGp3mFZ18KKYvE_HTUkB0dg",
-"name": "정치조조",
-"time": "2026-12-14T22:30:21Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=CSjihvOGPWM"
-},
-{
-"platform": "YouTube",
-"text": "지하철 난방, 누구한테 맞춰야할까?",
-"handle": "UC5x5W1ofysDFBfkSdjLSUmw",
-"name": "과학 1UP",
-"time": "2026-12-14T22:30:05Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=KKwz8r96bQY"
-},
-{
-"platform": "YouTube",
-"text": "국민의힘 국회 전면 보이콧·거리 대여투쟁 돌입, 오늘 강남역 출근투쟁 #정치 #속보 #쇼츠",
-"handle": "UCz8fx3BovR0edEhRssfrKbA",
-"name": "정치버스킹",
-"time": "2026-12-14T22:30:22Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=dxLR3I9BWzg"
-},
-{
-"platform": "YouTube",
-"text": "[SK하이닉스 주가전망] *장전 속보* 298만원 고점 이후 끝난 줄 알았는데 달라졌습니다. 개미 털어내는 진짜 함정, 여기서 갈립니다.",
-"handle": "UCDxcUb833NGzX543SrpZY0g",
-"name": "아테나 주식",
-"time": "2026-12-14T22:28:35Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=ZchQWZ0SOXM"
-},
-{
-"platform": "YouTube",
-"text": "[기아 주가전망] *새벽 속보* 전기차 협약 호재에도 윗꼬리 달린 진짜 이유, 지금 자리 현명하게 보세요.",
-"handle": "UCDD7F65-TmhV8BIPe0_yDWg",
-"name": "주식대첩TV",
-"time": "2026-12-14T22:28:03Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=-m9ZOjvos-s"
-},
-{
-"platform": "YouTube",
-"text": "[유진테크 주가전망] AI 반도체·차세대 증착장비 기대감 폭발! 연말 강력한 상승 랠리 오나?",
-"handle": "UCPRnOrSpsoXWaDBQA2WMqlw",
-"name": "N3Y FOOTBALL ",
-"time": "2026-12-14T22:28:12Z",
+"text": "이재명 탄핵 빨라져!!건들면 폭발 터진다!!청와대 큰일났다!!",
+"handle": "UCgaR4MxS4ZNOxUk5au12HUA",
+"name": "IBS News",
+"time": "2026-12-14T23:05:32Z",
 "term": "폭발",
-"url": "https://www.youtube.com/watch?v=DOiVUXkUww4"
+"url": "https://www.youtube.com/watch?v=3tGa-zUzwi8"
 },
 {
 "platform": "YouTube",
-"text": "[한화시스템 주가전망] *개장전 속보* 설마했던 기관 80만주 매집 포착, 지금 갭상승 쫓으면 피눈물 흘립니다",
-"handle": "UCPra9EtDvIBalESjd4X6H6A",
-"name": "PINTU PLB",
-"time": "2026-12-14T22:25:06Z",
+"text": "속보: 엘리베이터에서 눈 마주치면 인사 시행됨",
+"handle": "UCtN_GPW25jFrkQ4z8zcpyXg",
+"name": "헛소리에서 살아남기",
+"time": "2026-12-14T23:04:08Z",
 "term": "속보",
-"url": "https://www.youtube.com/watch?v=wnWzWZhUvo8"
+"url": "https://www.youtube.com/watch?v=OAfXnYUEtUE"
 },
 {
 "platform": "YouTube",
-"text": "최욱, 생방송 속보에 준비한 내용이 틀어졌다 #최욱 #최욱돋보기 #매불쇼 #속보 #생방송",
-"handle": "UCw7V1lgA7tQPveSN16L9DHA",
-"name": "최욱 돋보기",
-"time": "2026-12-14T22:25:44Z",
+"text": "[속보] 아비트럼 급락 -3.7% - 2026.12.15 코인뉴스 #Shorts",
+"handle": "UCNLq8RqxYU-0Ck-J5adoHdQ",
+"name": "PlzFineM",
+"time": "2026-12-14T23:04:43Z",
 "term": "속보",
-"url": "https://www.youtube.com/watch?v=SF8Tn_m1PMY"
+"url": "https://www.youtube.com/watch?v=jMCoo06DvzM"
 },
 {
 "platform": "YouTube",
-"text": "수능 전날 포항 지진 범인은 발전소 물이었다 💧 | 반전 실화",
-"handle": "UCxnvkssuWPLL_W3EEVmiztQ",
-"name": "어메이징 세상",
-"time": "2026-12-14T22:26:43Z",
+"text": "지하철 빌런 유형 4종, 뭐가 최악? 😤 Who's the Worst on the Subway? #shorts",
+"handle": "UCIfp9Ar7FZqquLHX7Wn12_Q",
+"name": "Who's the Worst",
+"time": "2026-12-14T23:05:15Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=dFTnz7WrUZg"
+},
+{
+"platform": "YouTube",
+"text": "오늘 밤 강풍, 정전되면 어디로? | K-RADIO",
+"handle": "UCmsv4APvmOh8qXVifSaxCzw",
+"name": "KRADIO LIVE",
+"time": "2026-12-14T23:03:34Z",
+"term": "정전",
+"url": "https://www.youtube.com/watch?v=pqBgd0O63S4"
+},
+{
+"platform": "YouTube",
+"text": "비트코인 4만 6천 달러 붕괴, 이더리움 1,400달러 아래로 하락 | 이더리움 15분봉 #이더리움 #ETH #Shorts",
+"handle": "UCRwb3Z9n3cF7emnhwFo2swQ",
+"name": "eth15kr",
+"time": "2026-12-14T23:01:25Z",
+"term": "붕괴",
+"url": "https://www.youtube.com/watch?v=33P_zO0DKu8"
+},
+{
+"platform": "YouTube",
+"text": "全, 결국 폭발했다..",
+"handle": "UC_iT-dQV96rPviS4G4p5b9A",
+"name": "1waynews 한길뉴스",
+"time": "2026-12-14T23:00:34Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=OYK6Vpdnmog"
+},
+{
+"platform": "YouTube",
+"text": "지진은 몇 분 만에 끝났는데 바다 밑 케이블은 13시간 동안 하나씩 끊어졌다",
+"handle": "UC8FueJ6ZZgb2fgyR7oKDrwg",
+"name": "지구다큐관",
+"time": "2026-12-14T23:00:15Z",
 "term": "지진",
-"url": "https://www.youtube.com/watch?v=oo4eog5zgxo"
+"url": "https://www.youtube.com/watch?v=noWr9wDW5Lc"
 },
 {
 "platform": "YouTube",
-"text": "속보 오라클 실적 대박? 매출 +38%, 클라우드 +80% 시간외 급등 #오라클 #ORCL #실적",
-"handle": "UC3wGRtUfGOxuHEd8wh2z3Ow",
-"name": "주코박스",
-"time": "2026-12-14T22:25:40Z",
+"text": "토론토 온타리오 라인 돈 밸리 크로싱, 38m 높이 지하철 교량 공사 한창 | 토론토 지하철 역세권",
+"handle": "UCZmx41ZW37m81uuFzGPrC_Q",
+"name": "토론토 부동산 Jay Kim | Remax YC Realty",
+"time": "2026-12-14T23:00:26Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=5aF91Vx-e5g"
+},
+{
+"platform": "YouTube",
+"text": "지하철에서 대본 읽던 배우가 남긴 한마디",
+"handle": "UCq9YV0pllgnf9O1pps63JQg",
+"name": "한순간",
+"time": "2026-12-14T23:00:00Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=wxoYHo-hy9A"
+},
+{
+"platform": "YouTube",
+"text": "🥇2027년 쥐띠운세 상반기 이것만 조심하면 재물운 폭발🔥96년생/84년생/72년생/60년생 [연화신궁 강남점집] #shorts",
+"handle": "UCyWxELp-xZFqiSXmLNqzWyw",
+"name": "연화신궁 강남점집",
+"time": "2026-12-14T23:00:20Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=L652vdR0D3k"
+},
+{
+"platform": "YouTube",
+"text": "👶🏻 이건 화산 폭발하는 모습이야🌋 무서워?! #34개월아기 #화산폭발 #하원후일상 #육아 #아기쇼츠",
+"handle": "UC3SW3ZJbMZWD2bY798ar8pQ",
+"name": "못말리는 수호",
+"time": "2026-12-14T23:00:37Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=vOIG6qk74vk"
+},
+{
+"platform": "YouTube",
+"text": "[속보] 오라클 실적 / 산타랠리 가능? / 삼전 최초 HBM4E 양산 / 하이닉스 일본에 후공정 건설 / 금값,  매수 타이밍?  #오라클 #반도체 #엔비디아 #삼전 #하이닉스",
+"handle": "UCHgGA3zVu3yPRT7arDRed8Q",
+"name": "서정덕TV",
+"time": "2026-12-14T23:01:02Z",
 "term": "속보",
-"url": "https://www.youtube.com/watch?v=KPZ4NyMKIpo"
+"url": "https://www.youtube.com/watch?v=hF64g9UHNBc"
+},
+{
+"platform": "YouTube",
+"text": "동국제강 포항 CS공장 1월 10일까지 중단 | 화재로 연장 #shorts",
+"handle": "UCWAjNg41-dw8LtMbNBZBVEQ",
+"name": "고철연구소",
+"time": "2026-12-14T23:00:09Z",
+"term": "화재",
+"url": "https://www.youtube.com/watch?v=pJg31wKNMVI"
+},
+{
+"platform": "YouTube",
+"text": "[12·14 임명 속보] 이 대통령 한준호 임명 확정… 검증한다더니 홍익표 청문회 걷어찬 국힘!",
+"handle": "UCEwxLXNZSKdosRsrvGNgJ_Q",
+"name": "팡팡정치",
+"time": "2026-12-14T23:00:11Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=lwCc4KPPlV0"
+},
+{
+"platform": "YouTube",
+"text": "日, 수송기서 미사일 투하... 전수방위 원칙 깨지나?",
+"handle": "UCv5qAeve5QqPwR7I4NiaCpg",
+"name": "시사코드 K : 세상을 푸는 열쇠",
+"time": "2026-12-14T23:00:08Z",
+"term": "미사일",
+"url": "https://www.youtube.com/watch?v=oPS_zj63qDw"
+},
+{
+"platform": "YouTube",
+"text": "S&P 6,984 붕괴 뒤 오라클 +4.5%, 외국인 8일째 매도 끊길까?",
+"handle": "UCXI2TlL7YgMsTW5UXocKCFg",
+"name": "은다이쿤",
+"time": "2026-12-14T23:00:26Z",
+"term": "붕괴",
+"url": "https://www.youtube.com/watch?v=0Iq1uYyS78o"
+},
+{
+"platform": "YouTube",
+"text": "지하철 셰프 살해 17세…성인 재판 확정·무죄 주장, 오늘 밤 비 100%·돌풍 55mph, 테슬라 +3.84% [12월 14일 뉴욕·뉴저지 한인뉴스]",
+"handle": "UC5rxmbsZviH2_xafXmmZNWA",
+"name": "HUDSON NEWS",
+"time": "2026-12-14T23:00:04Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=sTx05EorrZw"
+},
+{
+"platform": "YouTube",
+"text": "\"선로를 보고 서지 마세요\" 방송까지 나온 일본, 서울 지하철 유리문 앞에서 발칵 뒤집힌 상황",
+"handle": "UCKnd1VCDM-bkR4bQo8_uVfQ",
+"name": "코리아야호",
+"time": "2026-12-14T23:00:08Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=dYLRi8xAygw"
+},
+{
+"platform": "YouTube",
+"text": "[속보] 영국, 에너지 해킹 배후 FSB 제재…2027년 위협 경고 | HRN",
+"handle": "UCDG6mHNFXn2N1f8r8vQ7HhQ",
+"name": "헤르츠 래피드 뉴스",
+"time": "2026-12-14T23:00:00Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=bDb1QJEodDQ"
+},
+{
+"platform": "YouTube",
+"text": "지하철은 핸들이 없는데, 왜 좌우로 흔들릴까? #shorts",
+"handle": "UC9FXCgNUFake0E3uf5UcjKQ",
+"name": "이유탐험대",
+"time": "2026-12-14T23:00:37Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=mhkj_q2GQ60"
 }
 ],
-"ytAt": "2026-12-14T22:37:24.585488+00:00"
+"ytAt": "2026-12-14T23:08:58.592298+00:00"
 },
 "trends": [
 {
@@ -3968,14 +4052,14 @@
 "time": "2026-12-14T21:50:00+00:00",
 "news": [
 {
-"title": "삼전하닉에 밀린 만년 3등의 반전…‘세계최초’ 들고나온 마이크론",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/business/12234175"
+"title": "AI 투자 지연 현실화…금주 실적·기술규제 향방이 관건 [글로벌 레이더]",
+"source": "에너지경제신문",
+"link": "https://www.ekn.kr/web/view.php?key=20261214020482956"
 },
 {
-"title": "마이크론發 주주환원 경쟁…삼전닉스 반등 돌파구 되나",
-"source": "한국경제",
-"link": "https://www.hankyung.com/article/202612148544i"
+"title": "삼전닉스 내년 물량 완판이라더니…AI 투자 '돈줄' 괜찮나",
+"source": "데일리안",
+"link": "https://www.dailian.co.kr/news/view/1727149/%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4-%EB%82%B4%EB%85%84-%EB%AC%BC%EB%9F%89-%EC%99%84%ED%8C%90%EC%9D%B4%EB%9D%BC%EB%8D%94%EB%8B%88AI-2026"
 }
 ],
 "new": true
