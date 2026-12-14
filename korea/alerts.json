@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T11:30:27.908769+00:00",
+"updated": "2026-12-14T11:32:43.023458+00:00",
 "errors": [],
 "events": [
 {
@@ -650,6 +650,38 @@
 "주행",
 "탈출",
 "화재"
+]
+},
+{
+"id": "3VEN0dZeEI3eHA2UlFSdwoc51116",
+"first": "2026-12-14T11:16:00+00:00",
+"last": "2026-12-14T11:16:00+00:00",
+"updated": "2026-12-14T11:32:43.023458+00:00",
+"headline": "술자리 잦은 연말… '침묵의 장기' 간 손상 주의보",
+"cat": "재난",
+"regions": [],
+"sources": [
+"울산제일일보"
+],
+"updates": [
+{
+"title": "술자리 잦은 연말… '침묵의 장기' 간 손상 주의보",
+"source": "울산제일일보",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zaGR4V1VJWHBsUnNHbnZscWtkVkZFbU5zLVZXTmxnNGVGSVY1M1paekF6Y29yMi1aU2g2d2hyWmZXdjVrVkVpaTJsYncyODlQTnU0R0FMb3VEN0dZeEI3eHA2UlFSdw?oc=5",
+"time": "2026-12-14T11:16:00+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "술자리 잦은 연말… '침묵의 장기' 간 손상 주의보",
+"tok": [
+"손상",
+"술자리",
+"연말",
+"장기",
+"잦은",
+"주의보",
+"침묵"
 ]
 },
 {
@@ -4421,77 +4453,18 @@
 "자사주",
 "주가"
 ]
-},
-{
-"id": "xEWjg1R0tRWmJFMWpBSmMoc50640",
-"first": "2026-12-14T06:40:29+00:00",
-"last": "2026-12-14T08:22:40+00:00",
-"updated": "2026-12-14T08:26:47.899702+00:00",
-"headline": "여주 도로서 사고 뒤 도주한 50대 선관위 직원, 숨진 채 발견",
-"cat": "사회",
-"regions": [
-"경기"
-],
-"sources": [
-"경기일보",
-"뉴시스",
-"연합뉴스"
-],
-"updates": [
-{
-"title": "[속보] 여주 도로서 사고 뒤 도주한 50대 선관위 직원, 숨진 채 발견",
-"source": "경기일보",
-"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pa3hyVmhIUlptVVp6X0xoYXFMZXJPQ0xZZmRJOUVoU0szVi1LTFBBckFnbDNpdXQ2SDdZWURhQ0x6cnRvZjg3bmpLOExEWjg1R0tRWmJFMWpBSmM?oc=5",
-"time": "2026-12-14T06:40:29+00:00",
-"stage": "얼럿"
-},
-{
-"title": "여주서 단독사고 후 사라진 선관위 직원, 당일 숨진 채 발견",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261214148300061",
-"time": "2026-12-14T08:12:27+00:00",
-"stage": "후속"
-},
-{
-"title": "여주서 교통 사고 내고 사라진 선관위 직원…야산서 숨진 채 발견",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261214_0003908457",
-"time": "2026-12-14T08:22:40+00:00",
-"stage": "후속"
-}
-],
-"level": "URGENT",
-"latest": "여주서 교통 사고 내고 사라진 선관위 직원…야산서 숨진 채 발견",
-"tok": [
-"50대",
-"교통",
-"내고",
-"단독사고",
-"당일",
-"도로서",
-"도주한",
-"발견",
-"사고",
-"사라진",
-"선관위",
-"숨진",
-"야산서",
-"여주",
-"여주서",
-"직원"
-]
 }
 ],
 "sns": {
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "화재": {
 "n30": 0,
-"base": 1.2,
+"base": 1.1,
 "spike": false
 },
 "불났": {
@@ -4500,14 +4473,14 @@
 "spike": false
 },
 "정전": {
-"n30": 3,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 4,
 "base": 1.4,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 1,
@@ -4516,7 +4489,7 @@
 },
 "대피": {
 "n30": 0,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "미사일": {
@@ -4525,13 +4498,13 @@
 "spike": false
 },
 "속보": {
-"n30": 4,
+"n30": 3,
 "base": 0.1,
 "spike": false
 },
 "지하철": {
 "n30": 1,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "사고": {
@@ -4561,11 +4534,21 @@
 },
 "산불": {
 "n30": 0,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 }
 },
 "posts": [
+{
+"text": "방학역 근처에서 발생한 사고로 창동역에서 의정부 방면 퇴근길이 아주 난리가 났다. 평소 20분이면 귀가 완료인데 40분이 넘게 걸렸음. 집에 왔더니 인터넷도 안 되네?",
+"handle": "rebelofreversal.bsky.social",
+"name": "역전의 역적 🇵🇸",
+"time": "2026-12-14T11:32:07.642Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/rebelofreversal.bsky.social/post/3n4mtm6cm6c2a",
+"term": "사고"
+},
 {
 "platform": "YouTube",
 "text": "[알테오젠 주가전망] 12-14 (월) 늦은밤속보! 결국 터질줄 알았습니다! 파격적 발표! 필수시청!",
@@ -4694,26 +4677,6 @@
 "url": "https://www.youtube.com/watch?v=Z3tnzA7bKQE"
 },
 {
-"text": "강동 암사동 [와카노키친]\n\n아롱사태 뭉티기 쫜득한 식감이 미침\n한판 시키면 부위별로 썰어줘서 기름진 고소함 폭발❤️\n\n#강동맛집 #강동구맛집 #암사맛집 암사역맛집 암사동맛집 와카노키친 뭉티기맛집 한우뭉티기 강동술집 암사역술집 #개인돈 #급전 월변 비상금대출 사업자대출 직장인대출 대출 자영업자 직장인 프리랜서 일용직 알바생 소액대출",
-"handle": "ywue8382.bsky.social",
-"name": "급전 월변가능 (한도800)",
-"time": "2026-12-14T11:02:35.753Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/ywue8382.bsky.social/post/3n4mrwjnnom2d",
-"term": "폭발"
-},
-{
-"text": "비 오는 날엔 제한속도가 내려가요. 최고속도 시속 50km 도로라면 빗길 제한속도는 40km, 그래서 시속 61km로 달리다 사고를 내도 12대 중과실이 돼요.\n\n· 비·눈 20mm 미만: 최고속도의 20%를 줄인 속도\n· 결빙·폭우·폭설, 가시거리 100m 이내: 최고속도의 절반\n· 제한속도를 시속 20km 넘겨 낸 사고: 12대 중과실\n· 12대 중과실 사고: 종합보험·처벌불원이 있어도 ",
-"handle": "habi24news.bsky.social",
-"name": "habi24news.bsky.social",
-"time": "2026-12-14T11:01:27.148Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/habi24news.bsky.social/post/3n4mrvcnwtu2y",
-"term": "사고"
-},
-{
 "platform": "YouTube",
 "text": "[속보] 대법원장 탄핵후 이재명 지지율 폭망",
 "handle": "UCDCZDKkIYTzGD1WNUladrLg",
@@ -4759,32 +4722,24 @@
 "url": "https://www.youtube.com/watch?v=H_m3UR8KnTU"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 5,
-"base": 1.4,
-"spike": true,
-"since": "2026-12-14T11:30:27.908769+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.62,
-"화재": 1.07,
+"지진": 0.56,
+"화재": 0.96,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.45,
+"폭발": 1.41,
 "붕괴": 0.05,
-"대피": 0.64,
+"대피": 0.58,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.5,
-"사고": 1.3,
+"지하철": 0.45,
+"사고": 1.27,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
-"산불": 0.52
+"산불": 0.47
 },
 "errors": [],
 "ytPosts": [
@@ -4978,14 +4933,14 @@
 "time": "2026-12-14T09:40:00+00:00",
 "news": [
 {
-"title": "\"카스트로 망명하라\"… 트럼프, 쿠바 정권교체 작전 카운트다운",
-"source": "조선일보",
-"link": "https://www.chosun.com/international/mideast-africa-latin/2026/12/14/ZRFVXWCABBCJBFFMY4VMZOPG6E/"
-},
-{
 "title": "“미, 쿠바 정권 교체 군사작전 준비”…트럼프 “차기 후보 찾았다”",
 "source": "한겨레",
 "link": "https://www.hani.co.kr/arti/international/america/1291898.html"
+},
+{
+"title": "\"카스트로 망명하라\"… 트럼프, 쿠바 정권교체 작전 카운트다운",
+"source": "조선일보",
+"link": "https://www.chosun.com/international/mideast-africa-latin/2026/12/14/ZRFVXWCABBCJBFFMY4VMZOPG6E/"
 }
 ],
 "new": true
@@ -5037,9 +4992,9 @@
 "link": "https://www.cricketworld.com/match-predictions-icc-cricket-world-cup-qualifier-playoff-2026-19th-20th-match-uganda-vs-italy-uae-vs-kuwait-15th-december-2026/114799.htm"
 },
 {
-"title": "ICC Cricket World Cup Qualifier Play-off 2026: Day 3 wrap",
-"source": "ICC",
-"link": "https://www.icc-cricket.com/news/icc-cricket-world-cup-qualifier-play-off-2026-day-3-wrap"
+"title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+"source": "Cricbuzz",
+"link": "https://www.cricbuzz.com/player-match-performance/match/178260/player/6808/batting"
 }
 ],
 "new": true
