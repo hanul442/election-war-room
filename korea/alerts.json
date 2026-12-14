@@ -1,7 +1,39 @@
 {
-"updated": "2026-12-14T11:44:05.000464+00:00",
+"updated": "2026-12-14T11:46:23.296717+00:00",
 "errors": [],
 "events": [
+{
+"id": "nkRSSLINKcooperRSSREADER1140",
+"first": "2026-12-14T11:40:53+00:00",
+"last": "2026-12-14T11:40:53+00:00",
+"updated": "2026-12-14T11:46:23.296717+00:00",
+"headline": "내부망 협박 편지 쓰더니…'관리자 비밀번호'도 바꿨다?",
+"cat": "기타",
+"regions": [],
+"sources": [
+"SBS"
+],
+"updates": [
+{
+"title": "[단독] 내부망 협박 편지 쓰더니…'관리자 비밀번호'도 바꿨다?",
+"source": "SBS",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892596&plink=RSSLINK&cooper=RSSREADER",
+"time": "2026-12-14T11:40:53+00:00",
+"stage": "단독"
+}
+],
+"level": "URGENT",
+"latest": "내부망 협박 편지 쓰더니…'관리자 비밀번호'도 바꿨다?",
+"tok": [
+"관리자",
+"내부망",
+"바꿨다",
+"비밀번호",
+"쓰더니",
+"편지",
+"협박"
+]
+},
 {
 "id": "k0QkZKSUtGNGlsTElHTncoc50833",
 "first": "2026-12-14T08:33:00+00:00",
@@ -594,7 +626,7 @@
 "id": "wNISX20261214_00039086241042",
 "first": "2026-12-14T10:42:47+00:00",
 "last": "2026-12-14T11:26:43+00:00",
-"updated": "2026-12-14T11:30:27.908769+00:00",
+"updated": "2026-12-14T11:46:23.296717+00:00",
 "headline": "법무부 홈페이지서 외국인 1만2000명 여행허가 신청 정보 유출",
 "cat": "기타",
 "regions": [],
@@ -606,6 +638,7 @@
 "연합뉴스",
 "연합뉴스TV",
 "조선일보",
+"파이낸셜뉴스",
 "한국경제"
 ],
 "updates": [
@@ -622,6 +655,13 @@
 "link": "https://www.newsis.com/view/NISX20261214_0003908624",
 "time": "2026-12-14T10:42:47+00:00",
 "stage": "얼럿"
+},
+{
+"title": "[속보] 외국인 1만2000명 법무부 전자여행허가 신청 정보 유출",
+"source": "파이낸셜뉴스",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5Z0NIR3RSNkllUXZBUzZFQ2gzWEdTMzgxckc2ejZucU1qVXV3NXBwVXE0ZGVOcFZXMGgwdlA4Y2xMd0hBdUxLeEEzVzhmTEhYWDRxamxtc3NWdw?oc=5",
+"time": "2026-12-14T10:46:32+00:00",
+"stage": "속보"
 },
 {
 "title": "[속보] 외국인 1만2000명 법무부 전자여행허가 신청 정보 유출",
@@ -4385,48 +4425,13 @@
 "헌재",
 "회의"
 ]
-},
-{
-"id": "viewAKR202612141538000620830",
-"first": "2026-12-14T08:30:03+00:00",
-"last": "2026-12-14T08:30:03+00:00",
-"updated": "2026-12-14T08:33:39.755069+00:00",
-"headline": "'차량서 비바크하다 폭설에 발 묶여'…안반데기 야영객 2명 구조",
-"cat": "재난",
-"regions": [
-"강원"
-],
-"sources": [
-"연합뉴스"
-],
-"updates": [
-{
-"title": "'차량서 비바크하다 폭설에 발 묶여'…안반데기 야영객 2명 구조",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261214153800062",
-"time": "2026-12-14T08:30:03+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "'차량서 비바크하다 폭설에 발 묶여'…안반데기 야영객 2명 구조",
-"tok": [
-"2명",
-"구조",
-"묶여",
-"비바크하다",
-"안반데기",
-"야영객",
-"차량서",
-"폭설"
-]
 }
 ],
 "sns": {
 "terms": {
 "지진": {
-"n30": 1,
-"base": 0.4,
+"n30": 0,
+"base": 0.3,
 "spike": false
 },
 "화재": {
@@ -4445,12 +4450,12 @@
 "spike": false
 },
 "폭발": {
-"n30": 1,
-"base": 1.1,
+"n30": 0,
+"base": 1.0,
 "spike": false
 },
 "붕괴": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -4460,7 +4465,7 @@
 "spike": false
 },
 "미사일": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -4471,13 +4476,13 @@
 },
 "지하철": {
 "n30": 1,
-"base": 0.3,
+"base": 0.4,
 "spike": false
 },
 "사고": {
-"n30": 4,
-"base": 1.3,
-"spike": false
+"n30": 5,
+"base": 1.6,
+"spike": true
 },
 "실종": {
 "n30": 0,
@@ -4507,6 +4512,16 @@
 },
 "posts": [
 {
+"text": "유명한 명대사가 있죠 \n빵(교도소)은 나오는맛에 들어가는거라고....\n\n사고는 또 수습하는맛에 치는거 아니겠습니까 ㅎㅎㅎㅎㅋㅋㅋㅋ",
+"handle": "8charles8.bsky.social",
+"name": "_I_Charles_I_(부부계정)",
+"time": "2026-12-14T11:43:56.542Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/8charles8.bsky.social/post/3n4mubbd6wc22",
+"term": "사고"
+},
+{
 "text": "GTA 6, 50%\n\n- 제이슨/루시아 보트/지하철 양동 작전 서브퀘 재밌군요. 골동품 상인 추적하는 서브퀘도 잘 만든듯. \n\n- 일단 미니 게임 류 (비행기,드론,경주,사격 등) 는 패스하고 서브퀘는 거의 다 하고 있습니다. 검색해보니 보상 좀 있고, 스토리 연계는 별로 없는듯 \n\n- 도도새 구하기 연퀘도 완료된듯. 보상 5만골은 주나 했는데 5천골 주더군요\n\n- 워샘 W-10 정확도 너무",
 "handle": "lunamoth.bsky.social",
 "name": "lunamoth",
@@ -4531,7 +4546,7 @@
 "handle": "y-jb.bsky.social",
 "name": "YJ☁️JB의 두번째 이야기🎬",
 "time": "2026-12-14T11:42:12.147Z",
-"likes": 0,
+"likes": 1,
 "reposts": 0,
 "url": "https://bsky.app/profile/y-jb.bsky.social/post/3n4mu65rhks2v",
 "term": "사고"
@@ -4555,16 +4570,6 @@
 "reposts": 0,
 "url": "https://bsky.app/profile/aeravera.bsky.social/post/3n4mtrlbw2k2m",
 "term": "대피"
-},
-{
-"text": "방학역 근처에서 발생한 사고로 창동역에서 의정부 방면 퇴근길이 아주 난리가 났다. 평소 20분이면 귀가 완료인데 40분이 넘게 걸렸음. 집에 왔더니 인터넷도 안 되네?",
-"handle": "rebelofreversal.bsky.social",
-"name": "역전의 역적 🇵🇸",
-"time": "2026-12-14T11:32:07.642Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/rebelofreversal.bsky.social/post/3n4mtm6cm6c2a",
-"term": "사고"
 },
 {
 "platform": "YouTube",
@@ -4729,24 +4734,32 @@
 "url": "https://www.youtube.com/watch?v=H_m3UR8KnTU"
 }
 ],
-"spikes": [],
+"spikes": [
+{
+"term": "사고",
+"n30": 5,
+"base": 1.6,
+"spike": true,
+"since": "2026-12-14T11:46:23.296717+00:00"
+}
+],
 "baseline": {
-"지진": 0.33,
-"화재": 0.56,
+"지진": 0.3,
+"화재": 0.5,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.97,
+"폭발": 0.87,
 "붕괴": 0.05,
-"대피": 0.69,
+"대피": 0.72,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.37,
-"사고": 1.55,
+"지하철": 0.43,
+"사고": 1.9,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
-"산불": 0.28
+"산불": 0.25
 },
 "errors": [],
 "ytPosts": [
@@ -5017,9 +5030,9 @@
 "link": "https://www.cricketworld.com/match-predictions-icc-cricket-world-cup-qualifier-playoff-2026-19th-20th-match-uganda-vs-italy-uae-vs-kuwait-15th-december-2026/114799.htm"
 },
 {
-"title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-"source": "Cricbuzz",
-"link": "https://www.cricbuzz.com/player-match-performance/match/178260/player/6808/batting"
+"title": "ICC Cricket World Cup Qualifier Play-off 2026: Day 3 wrap",
+"source": "ICC",
+"link": "https://www.icc-cricket.com/news/icc-cricket-world-cup-qualifier-play-off-2026-day-3-wrap"
 }
 ],
 "new": true
@@ -5030,14 +5043,14 @@
 "time": "2026-12-14T08:30:00+00:00",
 "news": [
 {
-"title": "[속보] 서울지하철 1호선 방학역 선로 위로 사다리차 레일 쓰러져‥1호선 운행 차질",
+"title": "서울지하철 1호선 방학역 선로 위로 사다리차 레일 쓰러져‥1호선 운행 차질",
 "source": "MBC 뉴스",
 "link": "https://imnews.imbc.com/news/2026/society/article/10000447_36918.html"
 },
 {
-"title": "'웅'하더니 철로 덮친 사다리차…1호선 일부 '운행 중단'",
-"source": "SBS 뉴스",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892591"
+"title": "강풍에 사다리차 전도…아파트 827세대 정전·1호선 운행 차질",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISI20261214_0021568168"
 }
 ],
 "new": true
