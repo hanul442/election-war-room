@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T09:39:33.011964+00:00",
+"updated": "2026-12-14T09:41:49.215710+00:00",
 "errors": [],
 "events": [
 {
@@ -801,11 +801,12 @@
 "id": "ZYTA3SS1zdGpMOHhmdWR3oc50900",
 "first": "2026-12-14T09:00:00+00:00",
 "last": "2026-12-14T09:14:51+00:00",
-"updated": "2026-12-14T09:35:01.888510+00:00",
+"updated": "2026-12-14T09:41:49.215710+00:00",
 "headline": "헌재, 조희대 탄핵심판 수명재판관에 정형식·정계선 지정... 첫 변론준비기일 12월 29일",
 "cat": "정치",
 "regions": [],
 "sources": [
+"KBS 뉴스",
 "뉴데일리",
 "더팩트",
 "동아일보",
@@ -824,6 +825,20 @@
 "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45ZGRfZ3FzMFBoWDB3aE05a2xtWEhPT19YdG9pZXVuRW9lUlhxM0lkYWNleENqdXJGYWhrQ2NlR3E1b0dKUFVZYTA3SS1zdGpMOHhmdWR3?oc=5",
 "time": "2026-12-14T09:00:00+00:00",
 "stage": "얼럿"
+},
+{
+"title": "[속보] 헌재, 조희대 대법원장 탄핵심판 29일 첫 준비기일…수명재판관 정형식·정계선",
+"source": "KBS 뉴스",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxUk1LUmVNT2lzT0JYNV9LNndjUWR5bDByR3V3QWZSTzBCX0M0YmVIS091dHRLZUs2dkFRWFg0VkZIOVpVZFM4OVQ3UGd6aTc4WUNYdDh4eEU4blE?oc=5",
+"time": "2026-12-14T09:02:00+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보] 헌재, 조희대 탄핵심판 첫 변론준비기일 29일 오후 3시 지정",
+"source": "이투데이",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyZnA0MFFvSmpNWTQ3UzdBYVoxemZFMmI1ODlONXpuenJaenNNdm5PdDVCTFJGM0VBRHdjTDltLW1KV2FsUTdVWmRQTlVWcEd1R1JVcQ?oc=5",
+"time": "2026-12-14T09:06:00+00:00",
+"stage": "속보"
 },
 {
 "title": "[속보]조희대 탄핵심판 수명재판관에 정형식·정계선…1차 변론준비기일 29일",
@@ -925,6 +940,7 @@
 "29일",
 "3시",
 "구성",
+"대법원장",
 "변론준비기일",
 "본격화",
 "수명재판관",
@@ -4468,7 +4484,7 @@
 "terms": {
 "지진": {
 "n30": 3,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "화재": {
@@ -4488,7 +4504,7 @@
 },
 "폭발": {
 "n30": 0,
-"base": 0.9,
+"base": 0.8,
 "spike": false
 },
 "붕괴": {
@@ -4507,9 +4523,9 @@
 "spike": false
 },
 "속보": {
-"n30": 6,
+"n30": 3,
 "base": 0.2,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 2,
@@ -4517,8 +4533,8 @@
 "spike": false
 },
 "사고": {
-"n30": 3,
-"base": 3.4,
+"n30": 2,
+"base": 3.3,
 "spike": false
 },
 "실종": {
@@ -4777,27 +4793,19 @@
 "url": "https://www.youtube.com/watch?v=9YHdcLR91tI"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 6,
-"base": 0.2,
-"spike": true,
-"since": "2026-12-14T09:39:33.011964+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.5,
+"지진": 0.45,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.85,
+"폭발": 0.77,
 "붕괴": 0.05,
-"대피": 0.45,
+"대피": 0.41,
 "미사일": 0.05,
-"속보": 0.2,
-"지하철": 0.84,
-"사고": 3.26,
+"속보": 0.18,
+"지하철": 0.86,
+"사고": 3.13,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
