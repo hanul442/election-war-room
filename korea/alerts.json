@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T07:52:49.889491+00:00",
+"updated": "2026-12-14T07:55:04.096023+00:00",
 "errors": [],
 "events": [
 {
@@ -5456,7 +5456,7 @@
 },
 "붕괴": {
 "n30": 0,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "대피": {
@@ -5476,12 +5476,12 @@
 },
 "지하철": {
 "n30": 5,
-"base": 0.1,
+"base": 0.2,
 "spike": true
 },
 "사고": {
-"n30": 2,
-"base": 4.1,
+"n30": 1,
+"base": 3.9,
 "spike": false
 },
 "실종": {
@@ -5731,16 +5731,6 @@
 "url": "https://www.youtube.com/watch?v=bPRziW2PGIw"
 },
 {
-"text": "For me, drawing is sort of synonymous with thinking\n나에게 그림을 그린다는 것은 일종의 사고(思考)와 같은 것이다\n\nVictor Alfred Lundy",
-"handle": "paperwe1ght.bsky.social",
-"name": "문진  MoonJin",
-"time": "2026-12-14T07:23:14.048Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/paperwe1ght.bsky.social/post/3n4mfp4nuvs2a",
-"term": "사고"
-},
-{
 "platform": "YouTube",
 "text": "[뉴스속보] 주식시장 '폭락 후 반등'...\"이스라엘이 살렸네요\" [정완진TV]",
 "handle": "UCGF6SQDqskBZXubOiHiuq8Q",
@@ -5756,29 +5746,29 @@
 "n30": 10,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-14T07:52:49.889491+00:00"
+"since": "2026-12-14T07:55:04.096023+00:00"
 },
 {
 "term": "지하철",
 "n30": 5,
-"base": 0.1,
+"base": 0.2,
 "spike": true,
-"since": "2026-12-14T07:52:49.889491+00:00"
+"since": "2026-12-14T07:55:04.096023+00:00"
 }
 ],
 "baseline": {
-"지진": 0.49,
-"화재": 0.71,
+"지진": 0.44,
+"화재": 0.74,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.23,
-"붕괴": 0.5,
+"폭발": 0.21,
+"붕괴": 0.45,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.16,
-"사고": 3.91,
-"실종": 0.06,
+"지하철": 0.24,
+"사고": 3.62,
+"실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -5989,6 +5979,60 @@
 },
 "trends": [
 {
+"term": "성심당",
+"traffic": "500+",
+"time": "2026-12-14T06:50:00+00:00",
+"news": [
+{
+"title": "[포토] 임은성 청주시의회 의장, 사랑의열매 나눔리더 가입",
+"source": "뉴데일리 충청세종",
+"link": "https://cc.newdaily.co.kr/site/data/html/2026/12/13/2026121350106.html"
+},
+{
+"title": "대전 중구, ‘희망2027 나눔캠페인’ 순회모금 행사 성료",
+"source": "충청매일",
+"link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1117450"
+}
+],
+"new": true
+},
+{
+"term": "배치표",
+"traffic": "200+",
+"time": "2026-12-14T06:50:00+00:00",
+"news": [
+{
+"title": "“결과보다 중요한 건 스스로 떳떳한 과정”…수능 만점자가 전한 이야기",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737057"
+},
+{
+"title": "정시, '상아탑'을 향한 또 하나의 도전",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/PYH20261213070000013"
+}
+],
+"new": true
+},
+{
+"term": "무명전설",
+"traffic": "100+",
+"time": "2026-12-14T06:50:00+00:00",
+"news": [
+{
+"title": "'무명전설2' 트로트 4대 천왕·더 강력한 우승 특전…내년 1월 첫 방송",
+"source": "YTN",
+"link": "https://www.ytn.co.kr/_ln/0117_202612141000540302"
+},
+{
+"title": "[방송소식] MBN 트로트 오디션 '무명전설2' 내년 1월 첫선",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261214033400005"
+}
+],
+"new": true
+},
+{
 "term": "조영수",
 "traffic": "500+",
 "time": "2026-12-14T06:30:00+00:00",
@@ -6113,60 +6157,6 @@
 }
 ],
 "new": false
-},
-{
-"term": "농작물",
-"traffic": "200+",
-"time": "2026-12-14T05:30:00+00:00",
-"news": [
-{
-"title": "겨울철 이상기후 농작물 생육 관리 철저히",
-"source": "충청매일",
-"link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1117381"
-},
-{
-"title": "충북 제천시농업기술센터, 한파·습설 대비 농작물 관리 요령 당부",
-"source": "충청매일",
-"link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1117314"
-}
-],
-"new": true
-},
-{
-"term": "한준호 임명",
-"traffic": "5000+",
-"time": "2026-12-14T05:20:00+00:00",
-"news": [
-{
-"title": "[속보]이 대통령, 한준호 행안장관 임명…순방 중 재가",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202612141418001"
-},
-{
-"title": "[연합뉴스 이 시각 헤드라인] - 14:30",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261214104800011"
-}
-],
-"new": false
-},
-{
-"term": "사회복무요원",
-"traffic": "100+",
-"time": "2026-12-14T05:20:00+00:00",
-"news": [
-{
-"title": "인천 미추홀구, 모범사회복무요원 10명 표창…소양교육도 실시",
-"source": "매일일보",
-"link": "https://www.m-i.kr/news/articleView.html?idxno=2030756"
-},
-{
-"title": "미추홀구, 모범사회복무요원 표창 및 소양 교육 실시",
-"source": "세정포커스",
-"link": "https://www.sejungfocus.com/news/articleView.html?idxno=24497"
-}
-],
-"new": true
 }
 ],
 "trendSeen": [
