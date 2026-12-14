@@ -1,7 +1,41 @@
 {
-"updated": "2026-12-14T23:29:19.285072+00:00",
+"updated": "2026-12-14T23:31:36.405075+00:00",
 "errors": [],
 "events": [
+{
+"id": "wNISX20261215_00039088682328",
+"first": "2026-12-14T23:28:27+00:00",
+"last": "2026-12-14T23:28:27+00:00",
+"updated": "2026-12-14T23:31:36.405075+00:00",
+"headline": "강릉시, 특별교부세 39억원 확보…\"재난·안전 투입\"",
+"cat": "재난",
+"regions": [
+"강원"
+],
+"sources": [
+"뉴시스"
+],
+"updates": [
+{
+"title": "강릉시, 특별교부세 39억원 확보…\"재난·안전 투입\"",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261215_0003908868",
+"time": "2026-12-14T23:28:27+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "강릉시, 특별교부세 39억원 확보…\"재난·안전 투입\"",
+"tok": [
+"39억원",
+"강릉시",
+"안전",
+"재난",
+"투입",
+"특별교부세",
+"확보"
+]
+},
 {
 "id": "wNISX20261215_00039088042241",
 "first": "2026-12-14T22:41:18+00:00",
@@ -620,6 +654,34 @@
 "쓰더니",
 "편지",
 "협박"
+]
+},
+{
+"id": "HcENad3gzOVo5SEJfYnNnoc52250",
+"first": "2026-12-14T22:50:57+00:00",
+"last": "2026-12-14T22:50:57+00:00",
+"updated": "2026-12-14T23:31:36.405075+00:00",
+"headline": "중앙지법 부장판사회의 개의…",
+"cat": "기타",
+"regions": [],
+"sources": [
+"이투데이"
+],
+"updates": [
+{
+"title": "[속보] 중앙지법 부장판사회의 개의…",
+"source": "이투데이",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94bThrQlRYeUptcXBkVjg1VnFmaXBTUkFpV3NFNUVQWUtuU0hjRExhRkJaSmNyZkx2cFhrZEJuaUtsbkZLM3B3VDd3NHBWSmplel9tVk5IOHhHcENad3gzOVo5SEJfYnNn?oc=5",
+"time": "2026-12-14T22:50:57+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "중앙지법 부장판사회의 개의…",
+"tok": [
+"개의",
+"부장판사회",
+"중앙지법"
 ]
 },
 {
@@ -3391,13 +3453,13 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "화재": {
-"n30": 1,
-"base": 0.7,
+"n30": 0,
+"base": 0.6,
 "spike": false
 },
 "불났": {
@@ -3411,12 +3473,12 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 2,
 "base": 0.7,
-"spike": true
+"spike": false
 },
 "붕괴": {
-"n30": 3,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -3426,19 +3488,19 @@
 "spike": false
 },
 "미사일": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 5,
-"base": 1.3,
-"spike": true
+"n30": 2,
+"base": 1.2,
+"spike": false
 },
 "지하철": {
-"n30": 10,
-"base": 2.6,
-"spike": true
+"n30": 4,
+"base": 2.7,
+"spike": false
 },
 "사고": {
 "n30": 2,
@@ -3595,16 +3657,6 @@
 "url": "https://www.youtube.com/watch?v=33P_zO0DKu8"
 },
 {
-"text": "일찍 일정이 있어 나왔는데\n출근시간때 지하철은 가혹하네",
-"handle": "daemeoli9.bsky.social",
-"name": "daemeoli9.bsky.social",
-"time": "2026-12-14T23:01:12.148Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/daemeoli9.bsky.social/post/3n4nzzyuglc22",
-"term": "지하철"
-},
-{
 "platform": "YouTube",
 "text": "[속보] 오라클 실적 / 산타랠리 가능? / 삼전 최초 HBM4E 양산 / 하이닉스 일본에 후공정 건설 / 금값,  매수 타이밍?  #오라클 #반도체 #엔비디아 #삼전 #하이닉스",
 "handle": "UCHgGA3zVu3yPRT7arDRed8Q",
@@ -3740,40 +3792,18 @@
 "url": "https://www.youtube.com/watch?v=bDb1QJEodDQ"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 5,
-"base": 0.7,
-"spike": true,
-"since": "2026-12-14T23:29:19.285072+00:00"
-},
-{
-"term": "속보",
-"n30": 5,
-"base": 1.3,
-"spike": true,
-"since": "2026-12-14T23:29:19.285072+00:00"
-},
-{
-"term": "지하철",
-"n30": 10,
-"base": 2.6,
-"spike": true,
-"since": "2026-12-14T23:29:19.285072+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.62,
+"화재": 0.56,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.74,
+"폭발": 0.77,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 1.16,
-"지하철": 2.68,
+"속보": 1.04,
+"지하철": 2.61,
 "사고": 1.99,
 "실종": 0.05,
 "단수": 0.05,
@@ -4012,9 +4042,9 @@
 "link": "https://www.news1.kr/local/daegu-gyeongbuk/6386620"
 },
 {
-"title": "몸값 5000억 거론되는 대동…LS엠트론·PEF 등 물망 : 네이버 블로그",
-"source": "Naver Blog",
-"link": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224513109706&redirect=Dlog"
+"title": "대동, 비상 경영 돌입…임원 보수 최대 50% 삭감·희망퇴직 시행",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261208185800030"
 }
 ],
 "new": true
