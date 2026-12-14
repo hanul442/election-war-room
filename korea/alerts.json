@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T22:55:25.097169+00:00",
+"updated": "2026-12-14T22:57:39.483694+00:00",
 "errors": [],
 "events": [
 {
@@ -3385,12 +3385,12 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "화재": {
-"n30": 2,
+"n30": 3,
 "base": 0.1,
 "spike": false
 },
@@ -3425,18 +3425,18 @@
 "spike": false
 },
 "속보": {
-"n30": 10,
+"n30": 9,
 "base": 0.1,
 "spike": true
 },
 "지하철": {
 "n30": 6,
-"base": 0.6,
+"base": 0.7,
 "spike": true
 },
 "사고": {
-"n30": 2,
-"base": 2.6,
+"n30": 1,
+"base": 2.5,
 "spike": false
 },
 "실종": {
@@ -3466,6 +3466,16 @@
 }
 },
 "posts": [
+{
+"text": "속보: 예루살렘의 고층 건물에서 화재 발생, 많은 사람들이 건물 안에 남아있을 것으로 우려.",
+"handle": "spectatorindexko.bsky.social",
+"name": "The Spectator Index 한국어",
+"time": "2026-12-14T22:55:51.256Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n4nzsrwuti2e",
+"term": "화재"
+},
 {
 "text": "속보: 매출 예상치 상회로 오라클 주가 5% 이상 급등",
 "handle": "spectatorindexko.bsky.social",
@@ -3660,16 +3670,6 @@
 "url": "https://www.youtube.com/watch?v=oo4eog5zgxo"
 },
 {
-"text": "나도 시유 리보이스 패키지 사고 싶었는데 조교는커녕 음악에 대해 쥐뿔도 잘 몰라서 사지 않았다. 엥제가해요님처럼 폐급 조교로 웃기고 재미있게 할 재능도 없어서리 괜히 투고했다간 폐급 조교로 매도당할 거 같고.",
-"handle": "bsd0619.bsky.social",
-"name": "페퍼민트 캔디",
-"time": "2026-12-14T22:26:21.143Z",
-"likes": 1,
-"reposts": 0,
-"url": "https://bsky.app/profile/bsd0619.bsky.social/post/3n4ny5z5pes2v",
-"term": "사고"
-},
-{
 "platform": "YouTube",
 "text": "최욱, 생방송 속보에 준비한 내용이 틀어졌다 #최욱 #최욱돋보기 #매불쇼 #속보 #생방송",
 "handle": "UCw7V1lgA7tQPveSN16L9DHA",
@@ -3700,31 +3700,31 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 10,
+"n30": 9,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-14T22:55:25.097169+00:00"
+"since": "2026-12-14T22:57:39.483694+00:00"
 },
 {
 "term": "지하철",
 "n30": 6,
-"base": 0.6,
+"base": 0.7,
 "spike": true,
-"since": "2026-12-14T22:55:25.097169+00:00"
+"since": "2026-12-14T22:57:39.483694+00:00"
 }
 ],
 "baseline": {
-"지진": 0.13,
-"화재": 0.05,
+"지진": 0.12,
+"화재": 0.15,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.07,
+"폭발": 0.06,
 "붕괴": 0.05,
-"대피": 0.12,
+"대피": 0.11,
 "미사일": 0.05,
-"속보": 0.15,
-"지하철": 0.72,
-"사고": 2.54,
+"속보": 0.34,
+"지하철": 0.85,
+"사고": 2.39,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4090,9 +4090,9 @@
 "link": "https://www.busan.com/view/busan/view.php?code=2026121416243308763"
 },
 {
-"title": "2027년 영남일보 신춘문예 3천790편 응모 ‘역대 최다’",
-"source": "영남일보",
-"link": "https://www.yeongnam.com/web/view.php?key=20261213021306391"
+"title": "문청 3000명이 쏟아낸 ‘인고의 글’… 5명 중 1명은 ‘AI 활용’",
+"source": "서울신문",
+"link": "https://www.seoul.co.kr/news/life/publication-literature/2026/12/15/20261215014002"
 }
 ],
 "new": true
