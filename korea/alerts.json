@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-15T10:55:21.480787+00:00",
+"updated": "2026-12-15T10:57:32.591465+00:00",
 "errors": [],
 "events": [
 {
 "id": "viewAKR202612151818000531034",
 "first": "2026-12-15T10:34:34+00:00",
-"last": "2026-12-15T10:52:00+00:00",
-"updated": "2026-12-15T10:55:21.480787+00:00",
+"last": "2026-12-15T10:55:34+00:00",
+"updated": "2026-12-15T10:57:32.591465+00:00",
 "headline": "경찰 \"한동훈 얼굴에 물건 던진 70대 여성 신병확보…수사 중\"",
 "cat": "사회",
 "regions": [
@@ -15,6 +15,7 @@
 "sources": [
 "경향신문",
 "뉴시스",
+"문화일보",
 "아이뉴스24",
 "연합뉴스",
 "파이낸셜뉴스",
@@ -76,15 +77,23 @@
 "link": "https://www.khan.co.kr/article/202612151952001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
 "time": "2026-12-15T10:52:00+00:00",
 "stage": "속보"
+},
+{
+"title": "[속보]경찰, 한동훈 얼굴에 핫팩 던진 여성 신병확보…韓 “전 괜찮다”",
+"source": "문화일보",
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5hbFNPNllIVHhua2R0Rm5Zb05sajg3a3EySjlSajBfQjNFWUpoWHg4SHY2Q2VjdEctZVhDck9NZnBCR1RkZy1GcE9oOEFQd0t1?oc=5",
+"time": "2026-12-15T10:55:34+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
-"latest": "경찰, 한동훈 폭행 혐의 70대 여성 임의동행해 수사···“에코백 휘둘러”",
+"latest": "경찰, 한동훈 얼굴에 핫팩 던진 여성 신병확보…韓 “전 괜찮다”",
 "tok": [
 "70대",
 "70대女",
 "가해자",
 "경찰",
+"괜찮다",
 "던진",
 "물건",
 "물체",
@@ -99,6 +108,7 @@
 "조사",
 "폭행",
 "한동훈",
+"핫팩",
 "혐의",
 "확보",
 "휘둘러"
@@ -4542,7 +4552,7 @@
 },
 "폭발": {
 "n30": 2,
-"base": 2.0,
+"base": 1.9,
 "spike": false
 },
 "붕괴": {
@@ -4561,14 +4571,14 @@
 "spike": false
 },
 "속보": {
-"n30": 2,
+"n30": 1,
 "base": 0.9,
 "spike": false
 },
 "지하철": {
-"n30": 5,
-"base": 1.6,
-"spike": true
+"n30": 4,
+"base": 1.5,
+"spike": false
 },
 "사고": {
 "n30": 3,
@@ -4715,26 +4725,6 @@
 "url": "https://www.youtube.com/watch?v=DPrC-whwBNg"
 },
 {
-"text": "www.fnnews.com/news/2026121...\n\n[속보] 한동훈, '탄핵 규탄' 영남대 집회서 폭행 당해 쓰러져\n문영진 기자\n\n#츠타뉴스공유\n\n?",
-"handle": "tsuta.bsky.social",
-"name": "츠타蔦_漸龑",
-"time": "2026-12-15T10:27:13.148Z",
-"likes": 0,
-"reposts": 2,
-"url": "https://bsky.app/profile/tsuta.bsky.social/post/3n4pagxtfz224",
-"term": "속보"
-},
-{
-"text": "지하철에 구걸하는 거지들도 그렇게 많고… 특히 청량리역부터.",
-"handle": "hirmeyrabbit.bsky.social",
-"name": "혦",
-"time": "2026-12-15T10:26:24.046Z",
-"likes": 1,
-"reposts": 0,
-"url": "https://bsky.app/profile/hirmeyrabbit.bsky.social/post/3n4pafl2y4k2b",
-"term": "지하철"
-},
-{
 "platform": "YouTube",
 "text": "곰생각 : 출입문 닫습니다!!! (사당역 실화) #일상 #공감 #지하철 #4호선 #쇼츠",
 "handle": "UCOu8dpqoVQIZvQMXJEsrYkA",
@@ -4861,26 +4851,18 @@
 "url": "https://www.youtube.com/watch?v=rnAGLbzk6Ac"
 }
 ],
-"spikes": [
-{
-"term": "지하철",
-"n30": 5,
-"base": 1.6,
-"spike": true,
-"since": "2026-12-15T10:55:21.480787+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.12,
+"지진": 0.11,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.93,
-"붕괴": 0.58,
+"폭발": 1.84,
+"붕괴": 0.52,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.87,
-"지하철": 1.54,
+"속보": 0.78,
+"지하철": 1.39,
 "사고": 2.96,
 "실종": 0.05,
 "단수": 0.05,
