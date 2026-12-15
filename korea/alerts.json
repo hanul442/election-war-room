@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-15T04:34:06.783718+00:00",
+"updated": "2026-12-15T04:36:25.601780+00:00",
 "errors": [],
 "events": [
 {
 "id": "wNISX20261215_00039090870045",
 "first": "2026-12-15T00:45:39+00:00",
-"last": "2026-12-15T04:26:14+00:00",
-"updated": "2026-12-15T04:27:13.041742+00:00",
+"last": "2026-12-15T04:31:00+00:00",
+"updated": "2026-12-15T04:36:25.601780+00:00",
 "headline": "코스피, 美 기술주 급락 여파에 5100선 붕괴…장 초반 1.6%↓",
 "cat": "재난",
 "regions": [],
@@ -14,6 +14,7 @@
 "강원도민일보",
 "남도일보",
 "뉴스1",
+"뉴스핌",
 "뉴시스",
 "대구MBC",
 "더팩트",
@@ -199,16 +200,24 @@
 "link": "https://www.chosun.com/economy/money/2026/12/15/GA7T7XLZ6NBY5LAGWQ2HTZW2DM/",
 "time": "2026-12-15T04:26:14+00:00",
 "stage": "후속"
+},
+{
+"title": "[속보] 코스피, 4%대 급락에 장중 4900선 붕괴",
+"source": "뉴스핌",
+"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94NjhON2xMZnNvME54Z05ka3dqWXYwQXRMYmlRcV9mdzJhSGlHX2hrZGJKRTlyU2dWTG1Sa1liZUthanVoVEFsVldBaG9XX2JmSFZfdWtpVDNKQ2VT?oc=5",
+"time": "2026-12-15T04:31:00+00:00",
+"stage": "속보"
 }
 ],
 "level": "BULLETIN",
-"latest": "코스피, 4%대 하락에 5000선 아래로...삼성전자 3%, SK하이닉스 5.5% 급락",
+"latest": "코스피, 4%대 급락에 장중 4900선 붕괴",
 "tok": [
 "000선",
 "12거래일",
 "12거래일만",
 "1조원",
 "1조원대",
+"4900선",
 "5000선",
 "5100선",
 "5천선",
@@ -3348,7 +3357,7 @@
 },
 "붕괴": {
 "n30": 6,
-"base": 1.0,
+"base": 0.9,
 "spike": true
 },
 "대피": {
@@ -3372,8 +3381,8 @@
 "spike": false
 },
 "사고": {
-"n30": 3,
-"base": 2.6,
+"n30": 2,
+"base": 2.7,
 "spike": false
 },
 "실종": {
@@ -3403,6 +3412,16 @@
 }
 },
 "posts": [
+{
+"text": "속보: 비트코인이 다시 45,000달러 아래로 하락했습니다",
+"handle": "spectatorindexko.bsky.social",
+"name": "The Spectator Index 한국어",
+"time": "2026-12-15T04:35:55.548Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n4omsuwopv2n",
+"term": "속보"
+},
 {
 "text": "잘하는 적마 보면 딜도 사고수습도 잘하고 이동기도 멋있고 마법사치고 물리적으로도 강한 느낌?? 시룬티아 생각도 나고 아무튼 멋있음",
 "handle": "aggroff.bsky.social",
@@ -3534,16 +3553,6 @@
 "url": "https://www.youtube.com/watch?v=JyCaul8shJ0"
 },
 {
-"text": "인외 BJ 가이드라인 추가 항목: \n\n“얼굴 비공개 컨셉이라도 방송사고를 대비해 온전한 머리를 형성해주세요.\n가면 및 마스크 사용도 추천합니다.”\n\n-얼굴에 마스크까지 쓰는 건 마치 안경을 두 겹 쓰는 것 아닌가요?\n-이럴 때만 인간적인 비유 하지 마세요.",
-"handle": "huoguoparty.bsky.social",
-"name": "🌷🌸샹궈탐정🌼🌷",
-"time": "2026-12-15T04:05:58.650Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/huoguoparty.bsky.social/post/3n4ol5ctbfs25",
-"term": "사고"
-},
-{
 "platform": "YouTube",
 "text": "속보) 속보!! 속보!! 속보!!조희대 기쁜소식!!민주당 끝장났다!!어떻게 이럴수가!!",
 "handle": "UCrBML79auXt-4UuWt9byqbw",
@@ -3647,9 +3656,9 @@
 {
 "term": "붕괴",
 "n30": 6,
-"base": 1.0,
+"base": 0.9,
 "spike": true,
-"since": "2026-12-15T04:34:06.783718+00:00"
+"since": "2026-12-15T04:36:25.601780+00:00"
 }
 ],
 "baseline": {
@@ -3657,13 +3666,13 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.65,
-"붕괴": 0.94,
+"폭발": 1.68,
+"붕괴": 0.85,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.05,
-"지하철": 0.13,
-"사고": 2.67,
+"속보": 0.15,
+"지하철": 0.12,
+"사고": 2.6,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3871,14 +3880,14 @@
 "time": "2026-12-15T03:30:00+00:00",
 "news": [
 {
+"title": "쇼핑몰 갖춘 돔, 콘서트장 품은 축구장…북항 돔이 갈 길",
+"source": "국제신문",
+"link": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261214.22008004253"
+},
+{
 "title": "[대구소식] 달서구, 두류공원 돔구장 유치 기원 SNS 홍보",
 "source": "연합뉴스",
 "link": "https://www.yna.co.kr/view/AKR20261215082000053"
-},
-{
-"title": "[패트롤] 광명시-군포시-부천시-시흥시-안양시",
-"source": "에너지경제신문",
-"link": "https://m.ekn.kr/view.php?key=20261215028513349"
 }
 ],
 "new": true
@@ -3894,9 +3903,9 @@
 "link": "https://www.mt.co.kr/sports/2026/12/14/2026121414513836850"
 },
 {
-"title": "[SW포커스] 허인서 성장 이끈 ‘선배의 힘’… FA 최재훈이 그려갈 다음 챕터는",
-"source": "스포츠월드",
-"link": "https://www.sportsworldi.com/newsView/20261213504425"
+"title": "오리무중인 ‘FA 박동원’ 다음 목적지…‘일단’ LG·박동원은 서로에게 ‘니즈’가 맞다 [SS포커스]",
+"source": "스포츠서울",
+"link": "https://www.sportsseoul.com/news/read/1656630"
 }
 ],
 "new": true
@@ -3926,8 +3935,8 @@
 "news": [
 {
 "title": "허훈, 6시즌 만에 프로농구 라운드 MVP…통산 4번째 수상",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261214105800007"
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8737996"
 },
 {
 "title": "'무려 6시즌 만에 수상' KCC 허훈, KT 배스 제치고 KBL 2R MVP 선정",
