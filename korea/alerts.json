@@ -1,16 +1,17 @@
 {
-"updated": "2026-12-15T10:39:57.643468+00:00",
+"updated": "2026-12-15T10:42:10.661606+00:00",
 "errors": [],
 "events": [
 {
 "id": "viewAKR202612151818000531034",
 "first": "2026-12-15T10:34:34+00:00",
-"last": "2026-12-15T10:34:34+00:00",
-"updated": "2026-12-15T10:39:57.643468+00:00",
+"last": "2026-12-15T10:39:37+00:00",
+"updated": "2026-12-15T10:42:10.661606+00:00",
 "headline": "경찰 \"한동훈 얼굴에 물건 던진 70대 여성 신병확보…수사 중\"",
 "cat": "사회",
 "regions": [],
 "sources": [
+"아이뉴스24",
 "연합뉴스"
 ],
 "updates": [
@@ -20,10 +21,17 @@
 "link": "https://www.yna.co.kr/view/AKR20261215181800053",
 "time": "2026-12-15T10:34:34+00:00",
 "stage": "얼럿"
+},
+{
+"title": "[속보] 경찰 \"한동훈 얼굴에 물건 던진 70대 여성 신병확보\"",
+"source": "아이뉴스24",
+"link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9uazA3REF3YTVUbjNTRERCMGN1WUVKMHhWb0pqMFRWUkY2N1pBOEVXcV9JRm80MG41Uk9FY0Ywem1OM2N1Z3NZ?oc=5",
+"time": "2026-12-15T10:39:37+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
-"latest": "경찰 \"한동훈 얼굴에 물건 던진 70대 여성 신병확보…수사 중\"",
+"latest": "경찰 \"한동훈 얼굴에 물건 던진 70대 여성 신병확보\"",
 "tok": [
 "70대",
 "경찰",
@@ -4438,7 +4446,7 @@
 "terms": {
 "지진": {
 "n30": 0,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "화재": {
@@ -4463,7 +4471,7 @@
 },
 "붕괴": {
 "n30": 4,
-"base": 0.6,
+"base": 0.7,
 "spike": false
 },
 "대피": {
@@ -4477,9 +4485,9 @@
 "spike": false
 },
 "속보": {
-"n30": 6,
+"n30": 3,
 "base": 0.7,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 9,
@@ -4488,7 +4496,7 @@
 },
 "사고": {
 "n30": 3,
-"base": 3.4,
+"base": 3.3,
 "spike": false
 },
 "실종": {
@@ -4523,7 +4531,7 @@
 "handle": "halfradish.bsky.social",
 "name": "반무",
 "time": "2026-12-15T10:31:48.141Z",
-"likes": 0,
+"likes": 1,
 "reposts": 0,
 "url": "https://bsky.app/profile/halfradish.bsky.social/post/3n4papa2khk2o",
 "term": "사고"
@@ -4691,7 +4699,7 @@
 "handle": "mmmr0.bsky.social",
 "name": "m",
 "time": "2026-12-15T10:17:03.540Z",
-"likes": 1,
+"likes": 2,
 "reposts": 0,
 "url": "https://bsky.app/profile/mmmr0.bsky.social/post/3n4p7uvichs2n",
 "term": "폭발"
@@ -4809,32 +4817,25 @@
 ],
 "spikes": [
 {
-"term": "속보",
-"n30": 6,
-"base": 0.7,
-"spike": true,
-"since": "2026-12-15T10:39:57.643468+00:00"
-},
-{
 "term": "지하철",
 "n30": 9,
 "base": 1.4,
 "spike": true,
-"since": "2026-12-15T10:39:57.643468+00:00"
+"since": "2026-12-15T10:42:10.661606+00:00"
 }
 ],
 "baseline": {
-"지진": 0.24,
+"지진": 0.22,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 2.23,
-"붕괴": 0.68,
+"폭발": 2.21,
+"붕괴": 0.71,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.72,
-"지하철": 1.45,
-"사고": 3.34,
+"속보": 0.75,
+"지하철": 1.5,
+"사고": 3.31,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
