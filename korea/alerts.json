@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T18:02:51.302578+00:00",
+"updated": "2026-12-15T18:05:07.942453+00:00",
 "errors": [],
 "events": [
 {
@@ -2112,7 +2112,7 @@
 "terms": {
 "지진": {
 "n30": 0,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "화재": {
@@ -2126,12 +2126,12 @@
 "spike": false
 },
 "정전": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "폭발": {
-"n30": 7,
+"n30": 6,
 "base": 0.1,
 "spike": true
 },
@@ -2162,12 +2162,12 @@
 },
 "사고": {
 "n30": 1,
-"base": 0.7,
+"base": 0.8,
 "spike": false
 },
 "실종": {
 "n30": 0,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "단수": {
@@ -2416,18 +2416,18 @@
 "n30": 9,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-15T18:02:51.302578+00:00"
+"since": "2026-12-15T18:05:07.942453+00:00"
 },
 {
 "term": "폭발",
-"n30": 7,
+"n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-15T18:02:51.302578+00:00"
+"since": "2026-12-15T18:05:07.942453+00:00"
 }
 ],
 "baseline": {
-"지진": 0.24,
+"지진": 0.22,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
@@ -2437,8 +2437,8 @@
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 0.76,
-"실종": 0.14,
+"사고": 0.78,
+"실종": 0.13,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -2715,7 +2715,18 @@
 "term": "생계",
 "traffic": "1000+",
 "time": "2026-12-15T14:50:00+00:00",
-"news": [],
+"news": [
+{
+"title": "생계급여 대상자 선정 기준…어떤 요건을 갖춰야 하나",
+"source": "한국사회복지저널",
+"link": "http://www.ksw-news.com/news/articleView.html?idxno=3076447"
+},
+{
+"title": "경제적으로 어려운 여성들이 더 나은 삶을 향해 나아갈 수 있도록 번식용 암소 4마리를 기증합니다.",
+"source": "Vietnam.vn",
+"link": "https://www.vietnam.vn/ko/trao-tang-4-con-bo-sinh-san-tiep-suc-phu-nu-kho-khan-vuon-len"
+}
+],
 "new": true
 },
 {
@@ -2773,6 +2784,24 @@
 "new": true
 },
 {
+"term": "박상용 면직",
+"traffic": "5000+",
+"time": "2026-12-15T14:00:00+00:00",
+"news": [
+{
+"title": "'진술 회유 의혹' 박상용 검사 면직‥\"끝까지 싸우겠다\"",
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/news/2026/society/article/10000755_36918.html"
+},
+{
+"title": "대북 송금 수사했다고... 박상용 검사 면직 처분",
+"source": "조선일보",
+"link": "https://www.chosun.com/national/court_law/2026/12/15/P2GI2DXD7VE4TP5QJM6ZEHTFQQ/"
+}
+],
+"new": true
+},
+{
 "term": "재판",
 "traffic": "500+",
 "time": "2026-12-15T13:30:00+00:00",
@@ -2804,24 +2833,6 @@
 "title": "'징역 13년' 전청조 \"나 좀 사기꾼같은데\" 투자 강의→울부짖던 체포 현장 '충격'('악인 취재기')",
 "source": "SPOTV NEWS",
 "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025168"
-}
-],
-"new": true
-},
-{
-"term": "김도현",
-"traffic": "200+",
-"time": "2026-12-15T13:10:00+00:00",
-"news": [
-{
-"title": "단독 김도현, '피라밋' 합류…'100일의 거짓말'·'문무' 이어 열일 행보",
-"source": "YTN",
-"link": "https://www.ytn.co.kr/_sn/0117_202612150800012247"
-},
-{
-"title": "[단독]황찬성, 윤계상 만난다…SBS '피라밋' 합류",
-"source": "SPOTV NEWS",
-"link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024533"
 }
 ],
 "new": true
