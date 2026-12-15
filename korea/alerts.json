@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T01:33:54.369662+00:00",
+"updated": "2026-12-15T01:36:08.304330+00:00",
 "errors": [],
 "events": [
 {
@@ -3672,12 +3672,12 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "화재": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -3692,7 +3692,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 3,
+"n30": 2,
 "base": 1.3,
 "spike": false
 },
@@ -3712,18 +3712,18 @@
 "spike": false
 },
 "속보": {
-"n30": 6,
-"base": 0.2,
-"spike": true
+"n30": 4,
+"base": 0.3,
+"spike": false
 },
 "지하철": {
-"n30": 1,
-"base": 1.8,
+"n30": 0,
+"base": 1.7,
 "spike": false
 },
 "사고": {
 "n30": 2,
-"base": 3.1,
+"base": 3.0,
 "spike": false
 },
 "실종": {
@@ -3865,16 +3865,6 @@
 "url": "https://www.youtube.com/watch?v=DkaWBjQbC-o"
 },
 {
-"text": "김치폭발안하게 조심하길",
-"handle": "sokujin.bsky.social",
-"name": "하몽죠아",
-"time": "2026-12-15T01:05:59.346Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/sokujin.bsky.social/post/3n4ob3hnmxk24",
-"term": "폭발"
-},
-{
 "platform": "YouTube",
 "text": "(속보) 한준호 현충원 참배 장관직 시작...방명록에 적은 글은?",
 "handle": "UCWGk_-J9WJxgFBAgJXi4ilA",
@@ -3900,16 +3890,6 @@
 "time": "2026-12-15T01:05:08Z",
 "term": "속보",
 "url": "https://www.youtube.com/watch?v=HPgIDsFO45Y"
-},
-{
-"text": "아니 왜 그…. 앉을 자리가 없어서 곤란하다는\n 어정쩡한 노인 특유의 발디딤이었단 말이야… 산에 올라갈 힘은 있는데 지하철에서 서 있을 힘은 없는 거야?",
-"handle": "sp-alcoholfree.bsky.social",
-"name": "sp-alcoholfree",
-"time": "2026-12-15T01:04:10.650Z",
-"likes": 1,
-"reposts": 0,
-"url": "https://bsky.app/profile/sp-alcoholfree.bsky.social/post/3n4oaya5zbsnc",
-"term": "지하철"
 },
 {
 "platform": "YouTube",
@@ -3948,27 +3928,19 @@
 "url": "https://www.youtube.com/watch?v=P9CBPackelY"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 6,
-"base": 0.2,
-"spike": true,
-"since": "2026-12-15T01:33:54.369662+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.27,
+"폭발": 1.14,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.32,
-"지하철": 1.69,
-"사고": 2.99,
+"속보": 0.39,
+"지하철": 1.52,
+"사고": 2.89,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4131,7 +4103,7 @@
 "time": "2026-12-15T00:20:00+00:00",
 "news": [
 {
-"title": "한파 대비해 패딩 준비했는데…정작 불티나게 팔린 '이것' [장서우의 하입:hype]",
+"title": "\"12월에 이게 웬일이야\"…여름용품 때아닌 특수 맞은 까닭 [장서우의 하입:hype]",
 "source": "한국경제",
 "link": "https://www.hankyung.com/article/202612149227i"
 },
@@ -4162,6 +4134,24 @@
 "new": true
 },
 {
+"term": "지상파",
+"traffic": "500+",
+"time": "2026-12-15T00:10:00+00:00",
+"news": [
+{
+"title": "한국 방송사 100년 앞두고…지상파 3사 모두 ‘여성 보도국장’ 시대",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612150110001"
+},
+{
+"title": "100년만 처음? KBS 첫 女보도국장…지상파 모두 女수장",
+"source": "문화일보",
+"link": "https://www.munhwa.com/article/11638646"
+}
+],
+"new": true
+},
+{
 "term": "윤태화",
 "traffic": "200+",
 "time": "2026-12-15T00:10:00+00:00",
@@ -4180,24 +4170,6 @@
 "new": true
 },
 {
-"term": "지상파",
-"traffic": "200+",
-"time": "2026-12-15T00:10:00+00:00",
-"news": [
-{
-"title": "한국 방송사 100년 앞두고…지상파 3사 모두 ‘여성 보도국장’ 시대",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202612150110001"
-},
-{
-"title": "100년만 처음? KBS 첫 女보도국장…지상파 모두 女수장",
-"source": "문화일보",
-"link": "https://www.munhwa.com/article/11638646"
-}
-],
-"new": true
-},
-{
 "term": "정형식",
 "traffic": "1000+",
 "time": "2026-12-15T00:10:00+00:00",
@@ -4208,9 +4180,9 @@
 "link": "https://www.donga.com/news/Society/article/all/20261215/135200225/2"
 },
 {
-"title": "‘조희대 탄핵심판’ 본격화…29일 첫 변론준비기일",
-"source": "JTBC",
-"link": "https://news.jtbc.co.kr/article/NB12332993"
+"title": "조희대 탄핵 집중심리?…김형두 재판관 \"과거 탄핵심판과 비슷\"",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261215050700004"
 }
 ],
 "new": true
@@ -4235,18 +4207,18 @@
 },
 {
 "term": "변호사",
-"traffic": "200+",
+"traffic": "2000+",
 "time": "2026-12-15T00:00:00+00:00",
 "news": [
 {
-"title": "광주변호사회 신임 회장에 최정희 변호사",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261214170700054"
+"title": "진보성향 교수들까지 성명…변호사 895명도 ‘시국선언’",
+"source": "JTBC",
+"link": "https://news.jtbc.co.kr/article/NB12332934"
 },
 {
-"title": "광주지방변호사회 제59대 회장에 최정희 변호사 당선",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261214_0003908605"
+"title": "오늘 제주지법 판사회의서 대법원장 탄핵소추 관련 논의",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261215038200056"
 }
 ],
 "new": true
