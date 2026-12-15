@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T06:29:40.298540+00:00",
+"updated": "2026-12-15T06:32:00.064539+00:00",
 "errors": [],
 "events": [
 {
@@ -405,7 +405,7 @@
 "id": "Gs1QzZqbW5ubFV5YVl2YQoc50618",
 "first": "2026-12-15T06:18:00+00:00",
 "last": "2026-12-15T06:18:00+00:00",
-"updated": "2026-12-15T06:20:25.813576+00:00",
+"updated": "2026-12-15T06:32:00.064539+00:00",
 "headline": "강남 언주로서 4중 추돌사고 발생",
 "cat": "교통",
 "regions": [
@@ -421,6 +421,13 @@
 "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMODc1eVd6bVo0enZqUmp3VGVGOHVYU1J1RGtINDBZdS1FckFHd0d3N0Via19Xa21YdkZ0b2hpSmlxaWpQLWRrclUyLWtwOWZpcTJOQ2JZNHIyaVp2aGs1QzZqbW5ubFV5YVl2YQ?oc=5",
 "time": "2026-12-15T06:18:00+00:00",
 "stage": "얼럿"
+},
+{
+"title": "[속보] 강남 언주로서 4중 추돌사고 발생",
+"source": "이투데이",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1fc25XWG92MDZ6TkRiM3V1STQ0bTVwUWJrbHNlelhMVTNNMUc4cHJqVFROWk4zRUExR1cxTmdUNUIwRVcyQ1lmMGdPTVA2dk1ISE5mUA?oc=5",
+"time": "2026-12-15T06:18:00+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
@@ -3424,8 +3431,8 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 2,
-"base": 0.3,
+"n30": 1,
+"base": 0.2,
 "spike": false
 },
 "화재": {
@@ -3444,9 +3451,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 4,
+"n30": 5,
 "base": 0.1,
-"spike": false
+"spike": true
 },
 "붕괴": {
 "n30": 2,
@@ -3460,11 +3467,11 @@
 },
 "미사일": {
 "n30": 0,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 6,
+"n30": 5,
 "base": 0.1,
 "spike": true
 },
@@ -3475,11 +3482,11 @@
 },
 "사고": {
 "n30": 2,
-"base": 2.6,
+"base": 2.5,
 "spike": false
 },
 "실종": {
-"n30": 2,
+"n30": 1,
 "base": 1.6,
 "spike": false
 },
@@ -3505,6 +3512,16 @@
 }
 },
 "posts": [
+{
+"text": "펜 초신성폭발후에 중성자별될까 블랙홀될까... 몰르겟음",
+"handle": "rin5507.bsky.social",
+"name": "잡탕계",
+"time": "2026-12-15T06:29:33.239Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/rin5507.bsky.social/post/3n4ot62idfc2p",
+"term": "폭발"
+},
 {
 "platform": "YouTube",
 "text": "[미증시 라이브 세로방송]  드디어 증시 붕괴되나! 버블장 단초는?! 전태룡대표 #버블붕괴 #닷컴버블 #imf #금융위기",
@@ -3689,16 +3706,6 @@
 "url": "https://www.youtube.com/watch?v=3hcJYUAv50Q"
 },
 {
-"text": "겨울마다 가습기 실종 사건은 왜 반복되는 걸까요😭",
-"handle": "jaetech82.bsky.social",
-"name": "오늘의 쇼핑픽",
-"time": "2026-12-15T06:00:55.440Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/jaetech82.bsky.social/post/3n4orkuksxs2o",
-"term": "실종"
-},
-{
 "platform": "YouTube",
 "text": "(속보) 신동욱 최고위원 \"책임을 지고 즉각 사퇴하시기 바랍니다\"… \"그렇게 자신 있습니까\"",
 "handle": "UC92NvAYOELbxnnBwEjjEGHQ",
@@ -3710,26 +3717,33 @@
 ],
 "spikes": [
 {
-"term": "속보",
-"n30": 6,
+"term": "폭발",
+"n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-15T06:29:40.298540+00:00"
+"since": "2026-12-15T06:32:00.064539+00:00"
+},
+{
+"term": "속보",
+"n30": 5,
+"base": 0.1,
+"spike": true,
+"since": "2026-12-15T06:32:00.064539+00:00"
 }
 ],
 "baseline": {
-"지진": 0.24,
+"지진": 0.22,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.11,
-"폭발": 0.05,
+"정전": 0.1,
+"폭발": 0.15,
 "붕괴": 0.05,
 "대피": 0.05,
-"미사일": 0.15,
+"미사일": 0.14,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 2.55,
-"실종": 1.63,
+"사고": 2.5,
+"실종": 1.57,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -4076,9 +4090,9 @@
 "link": "https://www.mt.co.kr/sports/2026/12/14/2026121414513836850"
 },
 {
-"title": "6경기 무승 끝낸 아스널, 본머스에 4-1 완승",
-"source": "시사매거진",
-"link": "https://www.sisamagazine.co.kr/hot/6bb58414-3fe2-4743-988b-117f357ebb8c"
+"title": "[SW포커스] 허인서 성장 이끈 ‘선배의 힘’… FA 최재훈이 그려갈 다음 챕터는",
+"source": "스포츠월드",
+"link": "https://www.sportsworldi.com/newsView/20261213504425"
 }
 ],
 "new": true
