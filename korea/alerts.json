@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T20:05:21.071309+00:00",
+"updated": "2026-12-15T20:07:39.955096+00:00",
 "errors": [],
 "events": [
 {
@@ -1559,38 +1559,6 @@
 "정전",
 "현장"
 ]
-},
-{
-"id": "kTGN3emZwbmE5WXd0bFZOoc51407",
-"first": "2026-12-15T14:07:29+00:00",
-"last": "2026-12-15T14:07:29+00:00",
-"updated": "2026-12-15T15:00:10.447935+00:00",
-"headline": "서울 성수동 건물 화재 발생…",
-"cat": "재난",
-"regions": [
-"서울"
-],
-"sources": [
-"이투데이"
-],
-"updates": [
-{
-"title": "[속보] 서울 성수동 건물 화재 발생…",
-"source": "이투데이",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13aGdSN181bjJfdmYwVHFPYVE3dTd2T2ZYVlNYc2pXSmcyQzBuMlktTnBnQWp0bWVDM0FFcFM5MnMwM01GQjBtM2ZWWF93amhFRWZER1loS1JkTGN3emZwbmE5WXd0bFZO?oc=5",
-"time": "2026-12-15T14:07:29+00:00",
-"stage": "얼럿"
-}
-],
-"level": "URGENT",
-"latest": "서울 성수동 건물 화재 발생…",
-"tok": [
-"건물",
-"발생",
-"서울",
-"성수동",
-"화재"
-]
 }
 ],
 "sns": {
@@ -1626,8 +1594,8 @@
 "spike": false
 },
 "대피": {
-"n30": 1,
-"base": 0.7,
+"n30": 0,
+"base": 0.8,
 "spike": false
 },
 "미사일": {
@@ -1641,13 +1609,13 @@
 "spike": true
 },
 "지하철": {
-"n30": 3,
+"n30": 4,
 "base": 0.1,
 "spike": false
 },
 "사고": {
 "n30": 0,
-"base": 1.0,
+"base": 0.9,
 "spike": false
 },
 "실종": {
@@ -1677,6 +1645,16 @@
 }
 },
 "posts": [
+{
+"text": "지하철에서 내리지 못한 사람 | 새벽 감성 로파이\n\n“Let it go, let me stay”\n새벽 감성 로파이 · 11번 곡 「지하철에서 내리지 못한 사람」\n\n▶ 풀버전 듣기 (전체 플레이리스트 35:38 · 이 곡은 29:47부터)\nhttps://youtu.be/B5qU_Tuf5HU?t=1787\n\n일 끝내고 돌아온 새벽, 불 다 끄고 노트북 불빛만 남긴 방에 듣기 좋은 로파이 플레이리…",
+"handle": "aiamedia.bsky.social",
+"name": "알파스타그룹",
+"time": "2026-12-15T20:06:41.245Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/aiamedia.bsky.social/post/3n4qat6zvc62a",
+"term": "지하철"
+},
 {
 "platform": "YouTube",
 "text": "장갑을 끼면 왜 스마트폰 터치가 안 될까? | 정전식 터치스크린의 비밀",
@@ -1901,16 +1879,6 @@
 "time": "2026-12-15T19:53:08Z",
 "term": "속보",
 "url": "https://www.youtube.com/watch?v=9wtmQ6ud6Lk"
-},
-{
-"text": "모에까리는 대침공당시 아직 c급이었을듯 그러니까 저건 모에율이 아직 전투원이던시절 일\n모에까리가 모에루일한테 코게츠 기초 배우던 시절이었는데 시민들 대피시키면서 전투하는 모에율 모에루일 보고 자기도 저기 끼고싶고 저렇게 같이 싸우고싶다는 생각을 했음\n그리고 침공 끝나고 진짜 미친듯이 야차뜨고 엄청 빠르게 포인트 올려서 b급으로 올라가고 모에율 있는 부대에 들어갔다",
-"handle": "rhrhal.bsky.social",
-"name": "🍠",
-"time": "2026-12-15T19:37:06.949Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/rhrhal.bsky.social/post/3n4q76cpous2l",
-"term": "대피"
 }
 ],
 "spikes": [
@@ -1919,14 +1887,14 @@
 "n30": 8,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-15T20:05:21.071309+00:00"
+"since": "2026-12-15T20:07:39.955096+00:00"
 },
 {
 "term": "속보",
 "n30": 12,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-15T20:05:21.071309+00:00"
+"since": "2026-12-15T20:07:39.955096+00:00"
 }
 ],
 "baseline": {
@@ -1936,11 +1904,11 @@
 "정전": 0.05,
 "폭발": 0.05,
 "붕괴": 0.05,
-"대피": 0.77,
+"대피": 0.69,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.05,
-"사고": 0.92,
+"지하철": 0.15,
+"사고": 0.83,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
