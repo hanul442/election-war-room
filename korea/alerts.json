@@ -1,16 +1,17 @@
 {
-"updated": "2026-12-15T14:24:47.425432+00:00",
+"updated": "2026-12-15T14:27:03.015310+00:00",
 "errors": [],
 "events": [
 {
 "id": "wNISX20261215_00039104381334",
 "first": "2026-12-15T13:34:24+00:00",
-"last": "2026-12-15T14:20:56+00:00",
-"updated": "2026-12-15T14:24:47.425432+00:00",
+"last": "2026-12-15T14:23:50+00:00",
+"updated": "2026-12-15T14:27:03.015310+00:00",
 "headline": "美 11월 생산자물가지수 전월 대비 0.1% 하락…휘발유 급락 영향",
 "cat": "경제",
 "regions": [],
 "sources": [
+"SBS",
 "국제뉴스",
 "뉴시스",
 "블록미디어",
@@ -73,10 +74,17 @@
 "link": "https://www.newsis.com/view/NISX20261215_0003910439",
 "time": "2026-12-15T14:20:56+00:00",
 "stage": "후속"
+},
+{
+"title": "미국 11월 생산자물가 0.1% 하락…휘발유 15.6% 급락",
+"source": "SBS",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894646&plink=RSSLINK&cooper=RSSREADER",
+"time": "2026-12-15T14:23:50+00:00",
+"stage": "후속"
 }
 ],
 "level": "URGENT",
-"latest": "美 11월 생산자물가지수 전월비 0.1% ↓…에너지 가격 하락 영향",
+"latest": "미국 11월 생산자물가 0.1% 하락…휘발유 15.6% 급락",
 "tok": [
 "11월",
 "PPI",
@@ -4038,58 +4046,13 @@
 "한해",
 "회사"
 ]
-},
-{
-"id": "ZOGdBWks5VEM4TXl5UzNBoc50826",
-"first": "2026-12-15T08:26:00+00:00",
-"last": "2026-12-15T08:26:00+00:00",
-"updated": "2026-12-15T08:32:01.279014+00:00",
-"headline": "국힘 \"모두의AI, 李 대통령 포함 질문엔 '답변 거부'…온라인 입틀막 수준\"",
-"cat": "정치",
-"regions": [],
-"sources": [
-"연합뉴스",
-"이코노미스트"
-],
-"updates": [
-{
-"title": "국힘 \"모두의AI, 李대통령 관련질문 답변 거부…온라인 입틀막\"",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261215159900001",
-"time": "2026-12-15T07:56:42+00:00",
-"stage": "후속"
-},
-{
-"title": "[속보] 국힘 \"모두의AI, 李 대통령 포함 질문엔 '답변 거부'…온라인 입틀막 수준\"",
-"source": "이코노미스트",
-"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91YnptaWo2NUp3Nlh5cWpCaHpmelhJSV8tclV3bDNpMUQxaW9pOUstZFU4NHJ2WWtQTnR6OU9HTkYwUkwtQW5ZLWRZTHJUdGl1Y3RZOGdBWks5VEM4TXl5UzNB?oc=5",
-"time": "2026-12-15T08:26:00+00:00",
-"stage": "얼럿"
-}
-],
-"level": "URGENT",
-"latest": "국힘 \"모두의AI, 李 대통령 포함 질문엔 '답변 거부'…온라인 입틀막 수준\"",
-"tok": [
-"거부",
-"관련질문",
-"국힘",
-"답변",
-"대통령",
-"모두의AI",
-"수준",
-"온라인",
-"입틀막",
-"질문엔",
-"포함",
-"李대통령"
-]
 }
 ],
 "sns": {
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "화재": {
@@ -4108,13 +4071,13 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
-"base": 1.1,
-"spike": true
+"n30": 4,
+"base": 1.2,
+"spike": false
 },
 "붕괴": {
 "n30": 3,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "대피": {
@@ -4134,17 +4097,17 @@
 },
 "지하철": {
 "n30": 3,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "사고": {
 "n30": 3,
-"base": 1.0,
+"base": 1.1,
 "spike": false
 },
 "실종": {
 "n30": 1,
-"base": 0.7,
+"base": 0.8,
 "spike": false
 },
 "단수": {
@@ -4401,16 +4364,6 @@
 "url": "https://www.youtube.com/watch?v=CULmAZnivWU"
 },
 {
-"text": "영화를 보다 보면 영화의 이야기가 고전의 틀에 올라타 부유한다는 느낌이 듭니다. 우연히 만난 사람들의 관계가 헐거운 상태에서 계속 이어지고. 좀 꿈과 같은데. 근데 생각해 보면 한트케의 초기 소설들도 그런 경우가 많잖아요. 문학적 흐름이라는 게 그렇게 쉽게 끊기는 게 아니라. \n\n젊은 사람들과 노인들의 관계에는 당연히 긴장감이 돕니다. 1970년대이고 노인네들은 나치 시절을 거쳤죠. 그게 맥",
-"handle": "djuna01.bsky.social",
-"name": "djuna",
-"time": "2026-12-15T13:56:10.048Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/djuna01.bsky.social/post/3n4pm4nolvk2e",
-"term": "폭발"
-},
-{
 "platform": "YouTube",
 "text": "[속보] '대북송금 진술 회유 의혹' 박상용 검사 \"면직 통보받아\"/2026년 12월 15일(화)/KBS",
 "handle": "UCcQTRi69dsVYHN3exePtZ1A",
@@ -4422,33 +4375,26 @@
 ],
 "spikes": [
 {
-"term": "폭발",
-"n30": 5,
-"base": 1.1,
-"spike": true,
-"since": "2026-12-15T14:24:47.425432+00:00"
-},
-{
 "term": "속보",
 "n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-15T14:24:47.425432+00:00"
+"since": "2026-12-15T14:27:03.015310+00:00"
 }
 ],
 "baseline": {
-"지진": 0.35,
-"화재": 0.51,
+"지진": 0.32,
+"화재": 0.56,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.2,
-"붕괴": 0.56,
+"폭발": 1.18,
+"붕괴": 0.6,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.53,
-"사고": 1.07,
-"실종": 0.77,
+"지하철": 0.48,
+"사고": 1.16,
+"실종": 0.79,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -4660,7 +4606,7 @@
 },
 {
 "term": "김도현",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-15T13:10:00+00:00",
 "news": [
 {
@@ -4672,6 +4618,24 @@
 "title": "[단독]황찬성, 윤계상 만난다…SBS '피라밋' 합류",
 "source": "SPOTV NEWS",
 "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024533"
+}
+],
+"new": true
+},
+{
+"term": "김희애",
+"traffic": "100+",
+"time": "2026-12-15T13:10:00+00:00",
+"news": [
+{
+"title": "\"주름 자글자글, 김희애 맞아?\" 급노화 지적에…관계자들 해명",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/entertainment/2026/12/15/2026121517473321861"
+},
+{
+"title": "59세 김희애 급 노화 영상에 “역광·조명 탓”…전문가가 본 시선",
+"source": "스포츠동아",
+"link": "https://sports.donga.com/ent/article/all/20261215/135207278/1"
 }
 ],
 "new": true
@@ -4714,7 +4678,7 @@
 },
 {
 "term": "이마트 트레이더스",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-15T12:10:00+00:00",
 "news": [
 {
@@ -4736,9 +4700,9 @@
 "time": "2026-12-15T11:50:00+00:00",
 "news": [
 {
-"title": "강원 산간 적설 1.5m...고립에 시설물 붕괴 위험",
-"source": "YTN 사이언스",
-"link": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612151603368407"
+"title": "내일 전국 최대 80㎜ ‘겨울 비’…1m 눈 쌓인 강원도엔 또 ‘폭설 예보’",
+"source": "경기일보",
+"link": "https://www.kyeonggi.com/article/20261215580112"
 },
 {
 "title": "[날씨] 수~목 전국 비…강원 산지 또 폭설",
@@ -4790,32 +4754,14 @@
 "time": "2026-12-15T11:40:00+00:00",
 "news": [
 {
+"title": "Winter weather advisory issued for parts of area as snow continues to fall",
+"source": "NBC 5 Chicago",
+"link": "https://www.nbcchicago.com/news/local/significant-weather-alert-issued-for-parts-of-chicago-area-as-snow-continues-to-fall/4029379/"
+},
+{
 "title": "News flash: First flurries of the season",
 "source": "Evanston RoundTable",
 "link": "https://evanstonroundtable.com/2026/12/14/news-flash-first-flurries-of-the-season/"
-},
-{
-"title": "NW Indiana businesses that rely on snow navigate warm temperatures",
-"source": "CBS News",
-"link": "https://www.cbsnews.com/chicago/video/nw-indiana-businesses-that-rely-on-snow-navigate-warm-temperatures/"
-}
-],
-"new": true
-},
-{
-"term": "cuaca besok",
-"traffic": "1000+",
-"time": "2026-12-15T11:40:00+00:00",
-"news": [
-{
-"title": "BMKG: Peringatan Dini Cuaca Jakarta dan Sekitarnya, 15 Desember 2026",
-"source": "Dataloka.id",
-"link": "https://dataloka.id/berita/21396/peringatan-dini-cuaca-jakarta-15-desember-2026/"
-},
-{
-"title": "Waspada! Hujan Disertai Petir dan Angin Kencang Berpotensi Melanda Jabodetabek Hari Ini",
-"source": "JPNN.com",
-"link": "https://jabar.jpnn.com/jabar-terkini/34890/waspada-hujan-disertai-petir-dan-angin-kencang-berpotensi-melanda-jabodetabek-hari-ini"
 }
 ],
 "new": true
