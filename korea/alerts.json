@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T14:20:33.599939+00:00",
+"updated": "2026-12-16T14:22:48.861196+00:00",
 "errors": [],
 "events": [
 {
@@ -3706,40 +3706,6 @@
 "확대할",
 "회담서"
 ]
-},
-{
-"id": "nkRSSLINKcooperRSSREADER0821",
-"first": "2026-12-16T08:21:18+00:00",
-"last": "2026-12-16T08:21:18+00:00",
-"updated": "2026-12-16T08:26:37.008518+00:00",
-"headline": "[날씨] 강원 산지 대설 예비특보…안전사고 유의",
-"cat": "재난",
-"regions": [
-"강원"
-],
-"sources": [
-"SBS"
-],
-"updates": [
-{
-"title": "[날씨] 강원 산지 대설 예비특보…안전사고 유의",
-"source": "SBS",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896058&plink=RSSLINK&cooper=RSSREADER",
-"time": "2026-12-16T08:21:18+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "[날씨] 강원 산지 대설 예비특보…안전사고 유의",
-"tok": [
-"강원",
-"날씨",
-"대설",
-"산지",
-"안전사고",
-"예비특보",
-"유의"
-]
 }
 ],
 "sns": {
@@ -3766,7 +3732,7 @@
 },
 "폭발": {
 "n30": 3,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "붕괴": {
@@ -3790,13 +3756,13 @@
 "spike": false
 },
 "지하철": {
-"n30": 4,
+"n30": 5,
 "base": 0.2,
-"spike": false
+"spike": true
 },
 "사고": {
 "n30": 2,
-"base": 2.8,
+"base": 2.7,
 "spike": false
 },
 "실종": {
@@ -3826,6 +3792,16 @@
 }
 },
 "posts": [
+{
+"text": "비엣젯 회장 타오의 소비코 그룹이 호치민시 메트로 4호선(Metro số 4, 호치민 지하철 4호선) 45km를 204조 동에 짓겠다고 제안했습니다. 역 31곳 노선과 2027~2032년 일정, 4억 달러 이익 계산과 BT 방식의 뜻이 나옵니다.\nyoutube.com/shorts/Nqvz3...",
+"handle": "factcheckvietnam.bsky.social",
+"name": "베트남읽어보기(FactCheckVietnam)",
+"time": "2026-12-16T14:22:02.841Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/factcheckvietnam.bsky.social/post/3n4s5zmmslc2a",
+"term": "지하철"
+},
 {
 "platform": "YouTube",
 "text": "\"완전 동감\"이라던 머스크가 AI 10배 폭발 경고에 대해 한 말은? #일론머스크 #인공지능 #그록 #Shorts",
@@ -4018,19 +3994,27 @@
 "url": "https://www.youtube.com/watch?v=M62UOon-uek"
 }
 ],
-"spikes": [],
+"spikes": [
+{
+"term": "지하철",
+"n30": 5,
+"base": 0.2,
+"spike": true,
+"since": "2026-12-16T14:22:48.861196+00:00"
+}
+],
 "baseline": {
-"지진": 0.56,
+"지진": 0.5,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.33,
+"폭발": 0.3,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.16,
-"사고": 2.68,
+"지하철": 0.24,
+"사고": 2.61,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4215,6 +4199,24 @@
 },
 "trends": [
 {
+"term": "이재명",
+"traffic": "200+",
+"time": "2026-12-16T13:20:00+00:00",
+"news": [
+{
+"title": "정상회의 3세션 및 폐회식 - 사진 | 멀티미디어",
+"source": "정책브리핑",
+"link": "https://www.korea.kr/news/policyPhotoView.do?bbsKey=74839"
+},
+{
+"title": "\"트럼프, 마러라고로 李 초청\"‥안보현안 '급물살' 기대",
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001107_37004.html"
+}
+],
+"new": true
+},
+{
 "term": "압구정 현대 3 차 아파트",
 "traffic": "1000+",
 "time": "2026-12-16T13:10:00+00:00",
@@ -4243,9 +4245,9 @@
 "link": "https://sports.donga.com/ent/article/all/20261216/135209982/1"
 },
 {
-"title": "'50세 싱글맘' 서유정 \"육아는 가족이 함께 해야..매일같이 혼자\"[핫피플]",
-"source": "Chosunbiz",
-"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/16/GQ3DQYLEGM2TSMRZMRQTGNTFMM/"
+"title": "'50세 싱글맘' 서유정 \"육아는 가족과 함께 해야 한다더니…\"",
+"source": "뉴시스",
+"link": "https://mobile.newsis.com/view.html?ar_id=NISX20261216_0003911069"
 }
 ],
 "new": true
@@ -4335,7 +4337,7 @@
 {
 "title": "‘공공기관’ 이르면 다음 주…‘우주항공 특별법’은 연기",
 "source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/view.do?ncd=8738900"
+"link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738900"
 }
 ],
 "new": true
@@ -4346,14 +4348,14 @@
 "time": "2026-12-16T11:40:00+00:00",
 "news": [
 {
-"title": "\"구글 AI, 10대 소녀에 부모와 관계 끊어라 권고\"…미국서 소송",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261216143200009"
-},
-{
 "title": "'부모 신고하라' 부추긴 제미나이‥미국 학부모 구글에 소송 제기",
 "source": "MBC 뉴스",
 "link": "https://imnews.imbc.com/news/2026/world/article/10001079_36925.html"
+},
+{
+"title": "\"엄마가 널 통제하는 거야\"…10대 딸 가출 조장 논란 제미나이 피소",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261216_0003912216"
 }
 ],
 "new": true
@@ -4372,24 +4374,6 @@
 "title": "이화영, 성탄절 가석방 제외... \"법무부에 깊은 유감 느껴\"",
 "source": "조선일보",
 "link": "https://www.chosun.com/national/court_law/2026/12/16/LJOAE5SGJVD4VFVKDRL2PGOSBM/"
-}
-],
-"new": true
-},
-{
-"term": "lck 어워즈",
-"traffic": "100+",
-"time": "2026-12-16T11:30:00+00:00",
-"news": [
-{
-"title": "'쵸비' 정지훈 \"기인·캐니언, 적으로 만나면 까다로울 것\"",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261216185900017"
-},
-{
-"title": "LCK '올해의 선수'에 '쵸비' 정지훈…5관왕 등극",
-"source": "매일경제 마켓",
-"link": "https://stock.mk.co.kr/news/view/1218663"
 }
 ],
 "new": true
