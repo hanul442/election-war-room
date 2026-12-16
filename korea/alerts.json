@@ -1,19 +1,29 @@
 {
-"updated": "2026-12-16T06:02:34.443409+00:00",
+"updated": "2026-12-16T06:04:46.289717+00:00",
 "errors": [],
 "events": [
 {
 "id": "G9wUV9VcTNzVnhoc1NwYwoc50554",
 "first": "2026-12-16T05:54:08+00:00",
 "last": "2026-12-16T05:54:08+00:00",
-"updated": "2026-12-16T06:02:34.443409+00:00",
+"updated": "2026-12-16T06:04:46.289717+00:00",
 "headline": "‘배달 갈등’ 청담동 아파트, 경찰에 “집회 막아달라” 공문",
 "cat": "경제",
-"regions": [],
+"regions": [
+"서울"
+],
 "sources": [
+"SBS",
 "서울신문"
 ],
 "updates": [
+{
+"title": "'배달 출입제한 논란' 청담 아파트, 강남경찰서에 \"집회 막아달라\" 공문",
+"source": "SBS",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008895832&plink=RSSLINK&cooper=RSSREADER",
+"time": "2026-12-16T05:24:58+00:00",
+"stage": "후속"
+},
 {
 "title": "[속보] ‘배달 갈등’ 청담동 아파트, 경찰에 “집회 막아달라” 공문",
 "source": "서울신문",
@@ -26,13 +36,16 @@
 "latest": "‘배달 갈등’ 청담동 아파트, 경찰에 “집회 막아달라” 공문",
 "tok": [
 "갈등",
+"강남경찰서",
 "경찰",
 "공문",
 "막아달라",
 "배달",
 "아파트",
 "집회",
-"청담동"
+"청담",
+"청담동",
+"출입제한"
 ]
 },
 {
@@ -4068,18 +4081,18 @@
 "spike": false
 },
 "정전": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "폭발": {
 "n30": 2,
-"base": 1.6,
+"base": 1.5,
 "spike": false
 },
 "붕괴": {
 "n30": 3,
-"base": 0.8,
+"base": 0.9,
 "spike": false
 },
 "대피": {
@@ -4099,12 +4112,12 @@
 },
 "지하철": {
 "n30": 0,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "사고": {
 "n30": 3,
-"base": 2.0,
+"base": 2.1,
 "spike": false
 },
 "실종": {
@@ -4135,11 +4148,21 @@
 },
 "posts": [
 {
+"text": "6시까지 정전이라서 도서관 왔고 책 다섯권 (빌렸던 것 2권 포함) 가져와 앉아서 읽는데 넘므 잠이 쏟아진다 아 잠자기 너무 좋은 환경😂",
+"handle": "reverie.bsky.social",
+"name": "라라",
+"time": "2026-12-16T06:03:30.844Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/reverie.bsky.social/post/3n4rc6fs7es2k",
+"term": "정전"
+},
+{
 "text": ">>수아보다멤버들과더오래\n(여기서부터수아붕괴)",
 "handle": "30egg06.bsky.social",
 "name": "외계인🔒",
 "time": "2026-12-16T06:01:31.745Z",
-"likes": 0,
+"likes": 1,
 "reposts": 0,
 "url": "https://bsky.app/profile/30egg06.bsky.social/post/3n4rc2u3c2s2o",
 "term": "붕괴"
@@ -4215,7 +4238,7 @@
 "handle": "togonine.bsky.social",
 "name": "ฅ^•ﻌ•^ฅ6°⍢°1-Episode 2ฅ^•ﻌ•^ฅ",
 "time": "2026-12-16T05:45:10.353Z",
-"likes": 0,
+"likes": 1,
 "reposts": 0,
 "url": "https://bsky.app/profile/togonine.bsky.social/post/3n4rb5lln7s27",
 "term": "폭발"
@@ -4391,21 +4414,21 @@
 "n30": 7,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-16T06:02:34.443409+00:00"
+"since": "2026-12-16T06:04:46.289717+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.05,
-"폭발": 1.54,
-"붕괴": 0.92,
+"정전": 0.15,
+"폭발": 1.49,
+"붕괴": 1.03,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.42,
-"사고": 2.15,
+"지하철": 0.38,
+"사고": 2.24,
 "실종": 1.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4600,7 +4623,7 @@
 "trends": [
 {
 "term": "변호사",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-16T04:50:00+00:00",
 "news": [
 {
@@ -4636,7 +4659,7 @@
 },
 {
 "term": "평택시",
-"traffic": "500+",
+"traffic": "1000+",
 "time": "2026-12-16T04:40:00+00:00",
 "news": [
 {
@@ -4681,9 +4704,9 @@
 "link": "https://www.donga.com/news/Sports/article/all/20261215/135207378/2"
 },
 {
-"title": "'무쇠팔' 최동원, 대한민국 스포츠영웅 헌액…야구인 최초",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/MYH20261215024500038"
+"title": "불멸의 에이스 최동원…야구 최초 ‘스포츠 영웅’",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739492"
 }
 ],
 "new": true
@@ -4695,13 +4718,13 @@
 "news": [
 {
 "title": "송혜교·공유 오작교, 알고보니 최민식 오른팔..이해우, '카지노'→'천천히 강렬하게' 활약",
-"source": "Chosunbiz",
-"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/16/G42TSYTEGZSTAZLGGJTGIZJTMI/"
+"source": "조선일보",
+"link": "https://www.chosun.com/entertainments/broadcast/2026/12/16/ME3GIYJUGM2GKNTEMMYDKOBRGY/"
 },
 {
-"title": "흥행은 ‘천천히’, 논란은 ‘강렬하게’…노희경의 아쉬운 귀환 [한현정의 직구리뷰]",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/hot-issues/12235493"
+"title": "가진 게 없어 꿈을 꾸던 그시절… 격동 속에서 움튼 ‘K팝’",
+"source": "문화일보",
+"link": "https://www.munhwa.com/article/11639047"
 }
 ],
 "new": true
@@ -4712,14 +4735,14 @@
 "time": "2026-12-16T04:20:00+00:00",
 "news": [
 {
-"title": "[단독] ‘랜섬웨어 피해’ 본죽…임직원 이름·연락처·주소도 털렸다",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/business/12235269"
+"title": "인천국제공항보안, ERP 애플리케이션 서버 랜섬웨어에 개인정보 유출 의심",
+"source": "보안뉴스",
+"link": "https://www.boannews.com/news/articleView.html?idxno=148035"
 },
 {
-"title": "본그룹 \"랜섬웨어 공격…개인정보 유출 가능성\"",
-"source": "연합뉴스TV",
-"link": "https://www.yonhapnewstv.co.kr/news/MYH20261216143105ZU6"
+"title": "인천공항 자회사 2곳 연이어 해킹···“항공·여객 정보 유출 없어”",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612161359001"
 }
 ],
 "new": true
