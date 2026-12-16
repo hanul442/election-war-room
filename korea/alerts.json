@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T12:58:17.482695+00:00",
+"updated": "2026-12-16T13:00:36.890500+00:00",
 "errors": [],
 "events": [
 {
@@ -3684,7 +3684,7 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -3704,12 +3704,12 @@
 "spike": false
 },
 "폭발": {
-"n30": 4,
+"n30": 2,
 "base": 0.8,
 "spike": false
 },
 "붕괴": {
-"n30": 2,
+"n30": 1,
 "base": 0.7,
 "spike": false
 },
@@ -3724,18 +3724,18 @@
 "spike": false
 },
 "속보": {
-"n30": 9,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
-"n30": 3,
+"n30": 4,
 "base": 1.4,
 "spike": false
 },
 "사고": {
 "n30": 5,
-"base": 3.8,
+"base": 3.9,
 "spike": false
 },
 "실종": {
@@ -3765,6 +3765,16 @@
 }
 },
 "posts": [
+{
+"text": "젤나가 맙소사 이 시간에 지하철에 자리가 없다니",
+"handle": "darling8605.bsky.social",
+"name": "✨️해양생물🐯",
+"time": "2026-12-16T12:58:48.849Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/darling8605.bsky.social/post/3n4rzeztchs2m",
+"term": "지하철"
+},
 {
 "text": "누이 외에 아크릴은 잘 안사겠다고 맘먹긴 했지만 카바키는 기본적으로 몇 사고 싶고, 니가미도 조금이나마 사고프다. 니가미가 그간 꽤 생략돼 아쉬웠는데 요즘 그래도 챙겨주시려는 게 느껴져서 맘이 좀 포근해지는 느낌이라ㅎ 암튼 누이를 비롯해 얼른 온라인으로 구매할 수 있게 되면 좋겠다!",
 "handle": "ellipticorbit.bsky.social",
@@ -4027,27 +4037,19 @@
 "url": "https://www.youtube.com/watch?v=b3awx2wl6D4"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 9,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-16T12:58:17.482695+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.6,
+"화재": 0.64,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.84,
-"붕괴": 0.71,
+"폭발": 0.86,
+"붕괴": 0.74,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 1.42,
-"사고": 3.91,
+"지하철": 1.58,
+"사고": 4.02,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4273,14 +4275,14 @@
 "time": "2026-12-16T11:30:00+00:00",
 "news": [
 {
+"title": "이화영 측, 수원고법에 '재심 청구 대상 확대·형집행정지' 신청",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261216108900061"
+},
+{
 "title": "이화영, 성탄절 가석방 제외... \"법무부에 깊은 유감 느껴\"",
 "source": "조선일보",
 "link": "https://www.chosun.com/national/court_law/2026/12/16/LJOAE5SGJVD4VFVKDRL2PGOSBM/"
-},
-{
-"title": "‘쌍방울 대북송금’ 이화영, 뇌물·정치자금법 위반 등 혐의도 재심 청구",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Society/article/all/20261216/135211289/1"
 }
 ],
 "new": true
@@ -4332,9 +4334,9 @@
 "link": "https://www.chosun.com/international/international_general/2026/12/16/ICMVMUFP5FBRBD43DEWS37J2D4/"
 },
 {
-"title": "\"러트닉, 지난해 한미회담 직전 한국에 삼성 지분 15% 요구\" 보도...FT \"이재명 대통령 격노\"",
-"source": "JTBC",
-"link": "https://news.jtbc.co.kr/article/NB12333369"
+"title": "FT \"러트닉, 작년 한미회담 전 이 대통령에 삼성 지분 15% 요구\"(종합)",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261216163751009"
 }
 ],
 "new": false
@@ -4368,9 +4370,9 @@
 "link": "https://www.mt.co.kr/entertainment/2026/12/16/2026121619021571067"
 },
 {
-"title": "MC몽, 비연예인 연인과 내년 1월 결혼… \"소중한 사람과 예쁘게 살겠다\"",
-"source": "Chosunbiz",
-"link": "https://biz.chosun.com/topics/topics_social/2026/12/16/JPN6UU4IYRENBNNV5ITJWRRD7Q/"
+"title": "MC몽, 내년 초 결혼…비연예인 연인과 비공개 예식",
+"source": "미주중앙일보",
+"link": "https://www.koreadaily.com/article/20261216015309568"
 }
 ],
 "new": true
@@ -4404,9 +4406,9 @@
 "link": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-odi-1529236/live-match-blog"
 },
 {
-"title": "India vs Sri Lanka, 2nd ODI Live Score: Sri Lanka need 398 to win. Indian middle-order fails to go big again",
-"source": "India Today",
-"link": "https://www.indiatoday.in/sports/cricket/story/india-vs-sri-lanka-2nd-odi-live-score-ind-sl-match-bengaluru-3062310-2026-12-16"
+"title": "India vs Sri Lanka 2nd ODI Cricket LIVE, Latest Score, Wickets and Updates (IND 396/7, 49.2 ov)",
+"source": "VAVEL.com",
+"link": "https://www.vavel.com/en/cricket/2026/12/16/1283936-india-vs-sri-lanka-2nd-odi-cricket-live-latest-score-wickets-and-updates.html"
 }
 ],
 "new": true
