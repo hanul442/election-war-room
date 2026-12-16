@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T00:28:52.406539+00:00",
+"updated": "2026-12-16T00:31:07.494978+00:00",
 "errors": [],
 "events": [
 {
@@ -159,6 +159,36 @@
 "평의",
 "헌법재판소",
 "헌재"
+]
+},
+{
+"id": "5KNFBLTGMzQVF6dzcxRzAoc50021",
+"first": "2026-12-16T00:21:00+00:00",
+"last": "2026-12-16T00:21:00+00:00",
+"updated": "2026-12-16T00:31:07.494978+00:00",
+"headline": "李 지지율 취임 후 첫 20%대… 진보층 부정평가 60% 육박",
+"cat": "기타",
+"regions": [],
+"sources": [
+"대전일보"
+],
+"updates": [
+{
+"title": "[속보] 李 지지율 취임 후 첫 20%대… 진보층 부정평가 60% 육박",
+"source": "대전일보",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kUV9XeC1SWmRQcDFrRXdyTVgzWGhwMTFXZFRFS2pXTjN3cHRRY21yQ2hTYl84dGhlU3RIMEhXYVVyWDVRaGI1Y094QUlvck12ZHlGTGNRNmRmX2NrVHN1SUFxek9KcVBHeWNMN3dQY9IBc0FVX3lxTFBOUUs0VnVQMTVGZnJuN3o1LTBqZFc2TUVXak1GZm8yZkhyTm1sNkwxbjhldGNfOHowLWpxVGRUODF4dWV1cmpNVlR3UTl2SU9oNld6OHE5UVVPUEJFSnUxSkppdG5KNFBLTGMzQVF6dzcxRzA?oc=5",
+"time": "2026-12-16T00:21:00+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "李 지지율 취임 후 첫 20%대… 진보층 부정평가 60% 육박",
+"tok": [
+"부정평",
+"육박",
+"지지율",
+"진보층",
+"취임"
 ]
 },
 {
@@ -3882,52 +3912,17 @@
 "청소년",
 "폭력적"
 ]
-},
-{
-"id": "viewAKR202612151765000042100",
-"first": "2026-12-15T21:00:03+00:00",
-"last": "2026-12-15T21:00:03+00:00",
-"updated": "2026-12-15T21:07:17.566484+00:00",
-"headline": "서울시·동작구, 붕괴 위험 '신노량진시장' 공공 주도 철거",
-"cat": "재난",
-"regions": [
-"서울"
-],
-"sources": [
-"연합뉴스"
-],
-"updates": [
-{
-"title": "서울시·동작구, 붕괴 위험 '신노량진시장' 공공 주도 철거",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261215176500004",
-"time": "2026-12-15T21:00:03+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "서울시·동작구, 붕괴 위험 '신노량진시장' 공공 주도 철거",
-"tok": [
-"공공",
-"동작구",
-"붕괴",
-"서울시",
-"신노량진시장",
-"위험",
-"주도",
-"철거"
-]
 }
 ],
 "sns": {
 "terms": {
 "지진": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "화재": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -3937,7 +3932,7 @@
 "spike": false
 },
 "정전": {
-"n30": 2,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -3947,8 +3942,8 @@
 "spike": false
 },
 "붕괴": {
-"n30": 3,
-"base": 0.6,
+"n30": 2,
+"base": 0.5,
 "spike": false
 },
 "대피": {
@@ -3962,13 +3957,13 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 4,
-"base": 1.2,
+"base": 1.3,
 "spike": false
 },
 "사고": {
@@ -4215,27 +4210,19 @@
 "url": "https://www.youtube.com/watch?v=4EC69btR6c8"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-16T00:28:52.406539+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.5,
+"붕괴": 0.45,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.09,
-"지하철": 1.29,
-"사고": 1.34,
+"속보": 0.08,
+"지하철": 1.36,
+"사고": 1.41,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4475,14 +4462,14 @@
 "time": "2026-12-15T22:50:00+00:00",
 "news": [
 {
+"title": "김준호, 子 출산 앞두고 큰일 날 뻔..“조카들 놀아주다 머리로 넘어져” (기유TV)",
+"source": "Chosunbiz",
+"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/15/ME4GCNJRGAYDGNTBMQZGMNDDGU/"
+},
+{
 "title": "김준호♥김지민, 출산 두 달 앞두고 친정 KBS 나들이…김종국에 ‘임신 꿀팁’ 전수",
 "source": "서울경제",
 "link": "https://www.sedaily.com/article/20126920"
-},
-{
-"title": "김준호, 내기 골프 논란→‘1박 2일’ 하차 7년 만에 ‘깜짝’ (옥문아)",
-"source": "스포츠동아",
-"link": "https://sports.donga.com/ent/article/all/20261215/135204032/1"
 }
 ],
 "new": true
