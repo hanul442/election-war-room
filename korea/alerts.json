@@ -1,20 +1,28 @@
 {
-"updated": "2026-12-16T00:20:01.537421+00:00",
+"updated": "2026-12-16T00:22:13.877043+00:00",
 "errors": [],
 "events": [
 {
 "id": "nkRSSLINKcooperRSSREADER0012",
 "first": "2026-12-16T00:12:31+00:00",
 "last": "2026-12-16T00:12:31+00:00",
-"updated": "2026-12-16T00:17:44.486851+00:00",
+"updated": "2026-12-16T00:22:13.877043+00:00",
 "headline": "코스피 장초반 2%대 하락 4천800대로 밀려…코스닥 1%대↓",
 "cat": "경제",
 "regions": [],
 "sources": [
 "SBS",
+"SBS Biz",
 "연합뉴스"
 ],
 "updates": [
+{
+"title": "[속보] 코스피, 2.5% 하락에 '5천피' 붕괴…코스닥 1%대 하락",
+"source": "SBS Biz",
+"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43bkRySGxENjcyclhaa0tZYU1rTjhXTG9MSnUzNDF6YUl0QnBfdTBDRGRDUFp3bnEwQWItR0x0ZmhXOEEyRHc1Vi1xRHJjRV9IM3hN0gFYQVVfeXFMTXZlZEJBaTdNdEtUdURmSkFEa0pnUl9IRzhGeVNyemU3NlNzdTgtRGNxbTVTa2NjZjRYQ0czOUl3V3JwYkZjN2JCdG82bDZkeDFlZFpBdm9HNQ?oc=5",
+"time": "2026-12-16T00:01:00+00:00",
+"stage": "속보"
+},
 {
 "title": "코스피, 장초반 2%대 하락 4,800대로 밀려…코스닥 1%대↓",
 "source": "연합뉴스",
@@ -30,12 +38,14 @@
 "stage": "얼럿"
 }
 ],
-"level": "URGENT",
+"level": "BULLETIN",
 "latest": "코스피 장초반 2%대 하락 4천800대로 밀려…코스닥 1%대↓",
 "tok": [
 "4천800대",
+"5천피",
 "800대",
 "밀려",
+"붕괴",
 "장초반",
 "코스닥",
 "코스피",
@@ -3914,8 +3924,8 @@
 "spike": false
 },
 "붕괴": {
-"n30": 4,
-"base": 0.7,
+"n30": 3,
+"base": 0.8,
 "spike": false
 },
 "대피": {
@@ -3935,12 +3945,12 @@
 },
 "지하철": {
 "n30": 4,
-"base": 0.8,
+"base": 0.9,
 "spike": false
 },
 "사고": {
 "n30": 2,
-"base": 0.9,
+"base": 1.0,
 "spike": false
 },
 "실종": {
@@ -3985,7 +3995,7 @@
 "handle": "butcherjin.bsky.social",
 "name": "butcher",
 "time": "2026-12-16T00:16:51.642Z",
-"likes": 0,
+"likes": 1,
 "reposts": 0,
 "url": "https://bsky.app/profile/butcherjin.bsky.social/post/3n4qosjuwss2t",
 "term": "지하철"
@@ -4180,16 +4190,6 @@
 "time": "2026-12-16T00:00:04Z",
 "term": "속보",
 "url": "https://www.youtube.com/watch?v=4EC69btR6c8"
-},
-{
-"text": "마블 아야기 나올때마다 캡마이후 밸런스 붕괴로 슬퍼하다가 로키...아 로키이이이이이 하다가 여튼 행복했다...\n\n이제 그만해 너네...",
-"handle": "rosemelda.co.kr",
-"name": "𝔐𝔢𝔩𝔇𝔞✨",
-"time": "2026-12-15T23:51:25.242Z",
-"likes": 3,
-"reposts": 0,
-"url": "https://bsky.app/profile/rosemelda.co.kr/post/3n4qnf2bmq22g",
-"term": "붕괴"
 }
 ],
 "spikes": [
@@ -4198,21 +4198,21 @@
 "n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-16T00:20:01.537421+00:00"
+"since": "2026-12-16T00:22:13.877043+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 0.08,
+"화재": 0.07,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.77,
+"붕괴": 0.69,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.13,
-"지하철": 0.91,
-"사고": 1.0,
+"속보": 0.12,
+"지하철": 1.02,
+"사고": 1.1,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
