@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T16:54:07.129059+00:00",
+"updated": "2026-12-16T16:56:22.552673+00:00",
 "errors": [],
 "events": [
 {
@@ -2297,7 +2297,7 @@
 "terms": {
 "지진": {
 "n30": 0,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "화재": {
@@ -2311,7 +2311,7 @@
 "spike": false
 },
 "정전": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -2327,7 +2327,7 @@
 },
 "대피": {
 "n30": 0,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "미사일": {
@@ -2336,13 +2336,13 @@
 "spike": false
 },
 "속보": {
-"n30": 10,
+"n30": 11,
 "base": 0.1,
 "spike": true
 },
 "지하철": {
 "n30": 1,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "사고": {
@@ -2377,6 +2377,16 @@
 }
 },
 "posts": [
+{
+"text": "속보: 이스라엘 포병이 헤르몬산의 유엔 진지를 오인 타격하여 네팔 출신 유엔 평화유지군 2명이 사망했습니다",
+"handle": "spectatorindexko.bsky.social",
+"name": "The Spectator Index 한국어",
+"time": "2026-12-16T16:55:22.651Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n4sgm22mve2u",
+"term": "속보"
+},
 {
 "platform": "YouTube",
 "text": "왜 이제 샀을까! 후기 폭발 요가링 종아리링 꿀조합: 1+1 구성·위시어스·파스텔 총정리",
@@ -2580,24 +2590,24 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 10,
+"n30": 11,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-16T16:54:07.129059+00:00"
+"since": "2026-12-16T16:56:22.552673+00:00"
 }
 ],
 "baseline": {
-"지진": 0.42,
+"지진": 0.38,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.16,
-"붕괴": 0.14,
-"대피": 0.23,
+"폭발": 0.14,
+"붕괴": 0.13,
+"대피": 0.21,
 "미사일": 0.05,
-"속보": 0.05,
-"지하철": 0.51,
-"사고": 0.72,
+"속보": 0.15,
+"지하철": 0.46,
+"사고": 0.75,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2800,6 +2810,24 @@
 },
 "trends": [
 {
+"term": "psg vs mamelodi sundowns",
+"traffic": "200+",
+"time": "2026-12-16T15:50:00+00:00",
+"news": [
+{
+"title": "Watch FIFA Intercontinental Cup final 2026: FREE live streams for PSG vs Mamelodi Sundowns",
+"source": "TechRadar",
+"link": "https://www.techradar.com/entertainment/football/watch-fifa-intercontinental-cup-final-2026-psg-vs-mamelodi-sundowns-free"
+},
+{
+"title": "Licensable picture: FIFA Intercontinental Cup Final Qatar 2026 - Paris St Germain v Mamelodi Sundowns",
+"source": "Reuters Connect",
+"link": "https://www.reutersconnect.com/item/fifa-intercontinental-cup-final-qatar-2026-paris-st-germain-v-mamelodi-sundowns/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0cxOEtZNlo"
+}
+],
+"new": true
+},
+{
 "term": "fifa 인터컨티넨털컵",
 "traffic": "200+",
 "time": "2026-12-16T15:50:00+00:00",
@@ -2818,24 +2846,6 @@
 "new": true
 },
 {
-"term": "psg vs mamelodi sundowns",
-"traffic": "200+",
-"time": "2026-12-16T15:50:00+00:00",
-"news": [
-{
-"title": "Watch FIFA Intercontinental Cup final 2026: FREE live streams for PSG vs Mamelodi Sundowns",
-"source": "TechRadar",
-"link": "https://www.techradar.com/entertainment/football/watch-fifa-intercontinental-cup-final-2026-psg-vs-mamelodi-sundowns-free"
-},
-{
-"title": "Today's match schedule and broadcast channels: Paris Saint-Germain faces Mamelodi Sundowns, and Liverpool clashes with Bournemouth",
-"source": "صوت الإمارات",
-"link": "https://www.voiceofemirates.com/en/sport/2026/12/16/todays-match-schedule-and-broadcast-channels-paris-saint-germain-faces-mamelodi-sundowns-and-liverpool-clashes-with-bournemouth/"
-}
-],
-"new": true
-},
-{
 "term": "알파이하 대 알나스르",
 "traffic": "500+",
 "time": "2026-12-16T15:30:00+00:00",
@@ -2846,9 +2856,9 @@
 "link": "https://www.bbc.com/sport/football/live/cre3dqlegepwt"
 },
 {
-"title": "Licensable picture: Saudi Pro League - Al Fayha v Al Nassr",
-"source": "Reuters Connect",
-"link": "https://www.reutersconnect.com/item/saudi-pro-league-al-fayha-v-al-nassr/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0cxOFFHNzU"
+"title": "\"The kid gets his chance on a night like this\" - Fans react as Cristiano Ronaldo's Al-Nassr name XI for Al-Fayha clash",
+"source": "Sportskeeda",
+"link": "https://www.sportskeeda.com/football/news-the-kid-gets-chance-night-like-this-fans-react-cristiano-ronaldo-s-al-nassr-name-xi-al-fayha-clash"
 }
 ],
 "new": true
@@ -2864,9 +2874,9 @@
 "link": "https://www.kyeonggi.com/article/20261216580538"
 },
 {
-"title": "에어부산·진에어·에어서울 임직원, ‘사랑의 연탄 나눔 봉사’",
-"source": "서울경제",
-"link": "https://www.sedaily.com/article/20127442"
+"title": "에어프레미아 승무원들, 연탄 1500장 나르며 이웃에 온기 전달",
+"source": "마켓인",
+"link": "https://marketin.edaily.co.kr/News/ReadE?newsId=02115606645679176"
 }
 ],
 "new": true
