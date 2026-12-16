@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-16T04:22:38.472517+00:00",
+"updated": "2026-12-16T04:24:51.614190+00:00",
 "errors": [],
 "events": [
 {
 "id": "viewAKR202612161021000830416",
 "first": "2026-12-16T04:16:26+00:00",
-"last": "2026-12-16T04:19:50+00:00",
-"updated": "2026-12-16T04:22:38.472517+00:00",
+"last": "2026-12-16T04:23:41+00:00",
+"updated": "2026-12-16T04:24:51.614190+00:00",
 "headline": "트럼프 \"대만정책 불변…대만 지도자 생각·행동 지지 안해\"",
 "cat": "국제",
 "regions": [],
@@ -28,17 +28,27 @@
 "link": "https://www.newsis.com/view/NISX20261216_0003911371",
 "time": "2026-12-16T04:19:50+00:00",
 "stage": "속보"
+},
+{
+"title": "[속보] 중국 매체 “트럼프, 중국에 더 많은 칩 수출할 의향”",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261216_0003911380",
+"time": "2026-12-16T04:23:41+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
-"latest": "중국 매체 “트럼프, 대만 지도자들 생각과 행동 지지 안해”",
+"latest": "중국 매체 “트럼프, 중국에 더 많은 칩 수출할 의향”",
 "tok": [
 "대만",
 "대만정책",
+"많은",
 "매체",
 "불변",
 "생각",
+"수출할",
 "안해",
+"의향",
 "중국",
 "지도자",
 "지도자들",
@@ -3770,7 +3780,7 @@
 },
 "붕괴": {
 "n30": 1,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "대피": {
@@ -3795,12 +3805,12 @@
 },
 "사고": {
 "n30": 2,
-"base": 1.8,
+"base": 1.9,
 "spike": false
 },
 "실종": {
 "n30": 1,
-"base": 0.6,
+"base": 0.7,
 "spike": false
 },
 "단수": {
@@ -4034,29 +4044,29 @@
 "n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-16T04:22:38.472517+00:00"
+"since": "2026-12-16T04:24:51.614190+00:00"
 },
 {
 "term": "속보",
 "n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-16T04:22:38.472517+00:00"
+"since": "2026-12-16T04:24:51.614190+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 0.43,
+"화재": 0.49,
 "불났": 0.05,
-"정전": 0.18,
+"정전": 0.16,
 "폭발": 0.05,
-"붕괴": 0.41,
+"붕괴": 0.37,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 1.85,
-"실종": 0.68,
+"사고": 1.86,
+"실종": 0.71,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -4231,8 +4241,62 @@
 },
 "trends": [
 {
+"term": "삼전닉스",
+"traffic": "500+",
+"time": "2026-12-16T03:20:00+00:00",
+"news": [
+{
+"title": "대기업 법인세 3분기까지 71조원…삼전닉스가 58% 차지",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612160734001"
+},
+{
+"title": "반도체 호황에 법인세도 ’껑충’…삼성·SK하이닉스가 절반↑",
+"source": "연합뉴스TV",
+"link": "https://www.yonhapnewstv.co.kr/news/AKR20261216080054Fvw"
+}
+],
+"new": true
+},
+{
+"term": "투수",
+"traffic": "500+",
+"time": "2026-12-16T03:20:00+00:00",
+"news": [
+{
+"title": "'100억 홍창기' KIA 보호선수 명단 나왔다...LG, 또 투수를 지명 할까, 깜짝 선택 나올까",
+"source": "조선일보",
+"link": "https://www.chosun.com/sports/baseball/2026/12/16/MEZTENDDHA4WGOJRGFRWIMZZHE/"
+},
+{
+"title": "KIA, 우승 도전의 열쇠는 좌투 전력 회복",
+"source": "오마이스타",
+"link": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003294714"
+}
+],
+"new": true
+},
+{
+"term": "종합운동장",
+"traffic": "100+",
+"time": "2026-12-16T03:20:00+00:00",
+"news": [
+{
+"title": "따뜻한동행·YG엔터, 고양종합운동장·구름아래소극장 장애인 관람 시설 개선",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Society/article/all/20261215/135205738/1"
+},
+{
+"title": "따뜻한동행·YG엔터테인먼트, 장애인 공연 관람 위한 배리어프리 환경 구축",
+"source": "서울신문",
+"link": "https://www.seoul.co.kr/news/society/2026/12/16/20261216500028"
+}
+],
+"new": true
+},
+{
 "term": "윤상도",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-16T03:10:00+00:00",
 "news": [
 {
@@ -4338,54 +4402,11 @@
 "link": "https://www.bbc.com/sport/football/live/cq808n51jpeet"
 },
 {
-"title": "The match that could cost Allegri his job",
-"source": "Mundo Deportivo",
-"link": "https://www.mundodeportivo.com/en/20261214/1004263004/the-match-that-could-cost-allegri-his-job.html"
+"title": "Napoli vs Fiorentina: Preview",
+"source": "Viola Nation",
+"link": "https://www.violanation.com/fiorentina-match-coverage/23421/napoli-fiorentina-preview-coppa-italia-lineup-score-prediction"
 }
 ],
-"new": true
-},
-{
-"term": "서울 지하철 2호선",
-"traffic": "2000+",
-"time": "2026-12-16T02:30:00+00:00",
-"news": [
-{
-"title": "'철도지도 바뀐다' 원주시, GTX-D 원주 연결 최종계획 반영 총력",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261215042800062"
-},
-{
-"title": "[원주소식]GTX-D 원주 연결, 수도권 광역철도망 편입 첫발 등",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261215_0003909460"
-}
-],
-"new": true
-},
-{
-"term": "김건모",
-"traffic": "100+",
-"time": "2026-12-16T02:30:00+00:00",
-"news": [
-{
-"title": "[문화연예 플러스] 김건모의 귀환‥10년 만에 직접 만든 신곡 발표",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/replay/2026/nwtoday/article/10000894_37012.html"
-},
-{
-"title": "“국민가수가 돌아왔다” 김건모, 오늘 자작곡 발매…10년 만",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/musics/12234318"
-}
-],
-"new": true
-},
-{
-"term": "sk하이닉스 자사주 매입 종료와 최근 코스피 하락 원인 및 전망에 대해 알려줘",
-"traffic": "500+",
-"time": "2026-12-16T02:20:00+00:00",
-"news": [],
 "new": true
 }
 ],
