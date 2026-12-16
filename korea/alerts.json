@@ -1,7 +1,38 @@
 {
-"updated": "2026-12-16T09:49:16.887973+00:00",
+"updated": "2026-12-16T09:51:33.306966+00:00",
 "errors": [],
 "events": [
+{
+"id": "viewAKR202612161746005270947",
+"first": "2026-12-16T09:47:23+00:00",
+"last": "2026-12-16T09:47:23+00:00",
+"updated": "2026-12-16T09:51:33.306966+00:00",
+"headline": "인제산지 등 강원 6곳 대설주의보",
+"cat": "재난",
+"regions": [
+"강원"
+],
+"sources": [
+"연합뉴스"
+],
+"updates": [
+{
+"title": "인제산지 등 강원 6곳 대설주의보",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261216174600527",
+"time": "2026-12-16T09:47:23+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "인제산지 등 강원 6곳 대설주의보",
+"tok": [
+"6곳",
+"강원",
+"대설주의보",
+"인제산지"
+]
+},
 {
 "id": "Yc3NvTUwxTEw1bklhSlEzoc50906",
 "first": "2026-12-16T09:06:04+00:00",
@@ -3415,49 +3446,18 @@
 "했다더니",
 "확인"
 ]
-},
-{
-"id": "6V3lkX0RvR0Y4eG1sSVJnoc50701",
-"first": "2026-12-16T07:01:26+00:00",
-"last": "2026-12-16T07:01:26+00:00",
-"updated": "2026-12-16T07:09:10.082095+00:00",
-"headline": "李 지지율 결국 앞자리 `2` 찍었다…긍정 29.8%·부정 68.5%",
-"cat": "기타",
-"regions": [],
-"sources": [
-"매일신문"
-],
-"updates": [
-{
-"title": "[속보]李 지지율 결국 앞자리 `2` 찍었다…긍정 29.8%·부정 68.5%",
-"source": "매일신문",
-"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9MZlZlYXpRWms0bl9MMzdULXliSGp4OW4zY1pGM0d3b1F1dlFHckhKZXhxUV92S19lRFJCRUpsajN1SmlzU09La2wtRkIyOHZPSGt6V3lkX0RvR0Y4eG1sSVJn?oc=5",
-"time": "2026-12-16T07:01:26+00:00",
-"stage": "얼럿"
-}
-],
-"level": "URGENT",
-"latest": "李 지지율 결국 앞자리 `2` 찍었다…긍정 29.8%·부정 68.5%",
-"tok": [
-"결국",
-"긍정",
-"부정",
-"앞자리",
-"지지율",
-"찍었다"
-]
 }
 ],
 "sns": {
 "terms": {
 "지진": {
-"n30": 4,
-"base": 0.7,
+"n30": 3,
+"base": 0.9,
 "spike": false
 },
 "화재": {
 "n30": 4,
-"base": 0.3,
+"base": 0.4,
 "spike": false
 },
 "불났": {
@@ -3472,7 +3472,7 @@
 },
 "폭발": {
 "n30": 0,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "붕괴": {
@@ -3486,13 +3486,13 @@
 "spike": false
 },
 "미사일": {
-"n30": 3,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
 "속보": {
 "n30": 3,
-"base": 0.7,
+"base": 0.8,
 "spike": false
 },
 "지하철": {
@@ -3502,7 +3502,7 @@
 },
 "사고": {
 "n30": 0,
-"base": 1.2,
+"base": 1.1,
 "spike": false
 },
 "실종": {
@@ -3663,16 +3663,6 @@
 "url": "https://www.youtube.com/watch?v=03GSVzpH0fg"
 },
 {
-"text": "【지진 정보】일본 시간 12월 16일 18:15경\n진원: Off the east Coast of Chiba Prefecture (M2.8, 깊이 약 10km)\n최대 진도: 1\n진도 1: 이바라키현\n이 지진으로 인한 쓰나미 걱정은 없습니다.\n(일본 기상청 발표)\n#일본 #지진 #방재",
-"handle": "ko.soramoyou.yk-planning.jp",
-"name": "Soramoyou 한국어",
-"time": "2026-12-16T09:19:33.941Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/ko.soramoyou.yk-planning.jp/post/3n4rn4y54vy2e",
-"term": "지진"
-},
-{
 "platform": "YouTube",
 "text": "북한 또 탄도미사일, 정부 대응은 어떻게 봐야 할까? 같은 사건 다른 시선 #shorts #실검",
 "handle": "UCm-Mmqq9GdKRv6tbMG5OMvA",
@@ -3765,21 +3755,21 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.87,
-"화재": 0.4,
+"지진": 0.88,
+"화재": 0.46,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.64,
+"폭발": 0.58,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.75,
-"지하철": 1.11,
-"사고": 1.07,
+"속보": 0.78,
+"지하철": 1.1,
+"사고": 0.96,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.45,
+"먹통": 0.41,
 "산불": 0.05
 },
 "errors": [],
