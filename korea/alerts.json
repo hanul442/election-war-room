@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T22:52:03.335144+00:00",
+"updated": "2026-12-16T22:54:20.411015+00:00",
 "errors": [],
 "events": [
 {
@@ -2356,7 +2356,7 @@
 },
 "폭발": {
 "n30": 5,
-"base": 1.1,
+"base": 1.2,
 "spike": true
 },
 "붕괴": {
@@ -2381,11 +2381,11 @@
 },
 "지하철": {
 "n30": 3,
-"base": 0.3,
+"base": 0.4,
 "spike": false
 },
 "사고": {
-"n30": 1,
+"n30": 2,
 "base": 0.5,
 "spike": false
 },
@@ -2416,6 +2416,16 @@
 }
 },
 "posts": [
+{
+"text": "자기는 객관적이니 뭐니하지만 하마스가 테러저지른 딱 그부분까지만 가고 그 이전에 왜 하마스가 팔레스타인 사람들 사이에서 지지를 얻게 되었는지, 정확히 그 부분에서 사고가 멈추거나 갑자기 인류의 본성 운운하면서 논점 흐리는 거 보면 의도가 노골적으로 뻔히 보여서 우습긴 함.",
+"handle": "caelumcorvus.bsky.social",
+"name": "까막까막",
+"time": "2026-12-16T22:53:17.756Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/caelumcorvus.bsky.social/post/3n4t2lz3w7k2a",
+"term": "사고"
+},
 {
 "text": "아.. 요 몇년간 지하철 입구에서 ㅇㅇ 믿으세요 하시던 할아버지가 최근 안 보이시는구나",
 "handle": "athlon16.bsky.social",
@@ -2623,30 +2633,30 @@
 {
 "term": "폭발",
 "n30": 5,
-"base": 1.1,
+"base": 1.2,
 "spike": true,
-"since": "2026-12-16T22:52:03.335144+00:00"
+"since": "2026-12-16T22:54:20.411015+00:00"
 },
 {
 "term": "속보",
 "n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-16T22:52:03.335144+00:00"
+"since": "2026-12-16T22:54:20.411015+00:00"
 }
 ],
 "baseline": {
-"지진": 0.18,
+"지진": 0.16,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.17,
+"폭발": 1.25,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.39,
-"사고": 0.51,
+"지하철": 0.45,
+"사고": 0.66,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2822,6 +2832,42 @@
 },
 "trends": [
 {
+"term": "weather",
+"traffic": "2000+",
+"time": "2026-12-16T21:50:00+00:00",
+"news": [
+{
+"title": "AccuWeather Alert for more snow moving into Chicago area overnight",
+"source": "ABC7 Chicago",
+"link": "https://abc7chicago.com/videoClip/20169700/"
+},
+{
+"title": "Chicagoans to shiver through the coldest morning in 9 months",
+"source": "Yahoo",
+"link": "https://www.yahoo.com/news/weather-news/articles/tonight-chilliest-temps-nine-months-015306352.html"
+}
+],
+"new": true
+},
+{
+"term": "변호사",
+"traffic": "200+",
+"time": "2026-12-16T21:50:00+00:00",
+"news": [
+{
+"title": "변호사 없이 AI로 소송 준비…대형 보험사 상대 1심 승소",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261215171600065"
+},
+{
+"title": "[이슈 톡톡] 변호사 없이 챗GPT로 소송‥보험사 상대 1심 승소",
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001197_37012.html"
+}
+],
+"new": true
+},
+{
 "term": "arosa vs atlético",
 "traffic": "200+",
 "time": "2026-12-16T21:40:00+00:00",
@@ -2835,6 +2881,24 @@
 "title": "¡EN VIVO! Liverpool y Bournemouth se cruzan en 4tos. de la Copa de la Liga de Inglaterra",
 "source": "ESPN Deportes",
 "link": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17645814/liverpool-vs-bournemouth-en-vivo-cuartos-copa-de-la-liga-de-inglaterra"
+}
+],
+"new": true
+},
+{
+"term": "al-fayha vs al-nassr standings",
+"traffic": "500+",
+"time": "2026-12-16T21:40:00+00:00",
+"news": [
+{
+"title": "Cristiano Ronaldo scores twice to reach 991 career goals but has a record ‘stolen’",
+"source": "Mundo Deportivo",
+"link": "https://www.mundodeportivo.com/en/20261216/1004263935/cristiano-ronaldo-scores-twice-to-reach-991-career-goals-but-has-record-stolen.html"
+},
+{
+"title": "🚨 991 goals: CR7 needs fewer than 10 more to reach 1,000",
+"source": "OneFootball",
+"link": "https://onefootball.com/en/news/991-goals-cr7-needs-fewer-than-10-more-to-reach-1000-43973271"
 }
 ],
 "new": true
@@ -2924,68 +2988,14 @@
 "time": "2026-12-16T20:50:00+00:00",
 "news": [
 {
-"title": "Youthful Liverpool deliver as Reds ease past Bournemouth",
+"title": "EFL Cup: Liverpool hit four past Bournemouth to reach semi-finals, while Palace win",
 "source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/ckj0532ndnrpt"
+"link": "https://www.bbc.com/sport/football/live/cmj4r5ex5r2yt"
 },
 {
-"title": "How Liverpool’s unlikely lads shone to continue great Carabao Cup tradition",
-"source": "The Independent",
-"link": "https://www.independent.co.uk/sport/football/liverpool-bournemouth-carabao-cup-result-report-b3104189.html"
-}
-],
-"new": true
-},
-{
-"term": "황희찬",
-"traffic": "500+",
-"time": "2026-12-16T20:50:00+00:00",
-"news": [
-{
-"title": "韓 축구 호재! 이대로면 '국가대표' 황희찬, 1시즌 만에 PL로 복귀한다...울버햄튼, 2위로 떨어졌지만 여전히 승격 가능성 58%",
-"source": "인터풋볼",
-"link": "https://www.interfootball.co.kr/news/articleView.html?idxno=700867"
-},
-{
-"title": "대한민국 국가대표가 어쩌다…황희찬, 샬케 데뷔골 기쁨도 잠시 “당연히 공격진 보강할 것, 그렇게 해야만 한다”",
-"source": "인터풋볼",
-"link": "https://www.interfootball.co.kr/news/articleView.html?idxno=700829"
-}
-],
-"new": false
-},
-{
-"term": "나폴리 대 피오렌티나",
-"traffic": "500+",
-"time": "2026-12-16T20:40:00+00:00",
-"news": [
-{
-"title": "Brescianini, \"Parma는 나쁜 장면\"…나폴리전 앞두고 Fiorentina 승리 의지",
-"source": "懂球帝",
-"link": "https://m.dongqiudi.com/ko/news/444408"
-},
-{
-"title": "나폴리 vs 피오렌티나 – 경기 하이라이트 | All Football",
-"source": "懂球帝",
-"link": "https://m.dongqiudi.com/ko/live/4646641"
-}
-],
-"new": true
-},
-{
-"term": "두산에너빌리티",
-"traffic": "200+",
-"time": "2026-12-16T20:40:00+00:00",
-"news": [
-{
-"title": "실트론 인수 나선 두산, 에너빌리티 지분 절반 묶인다…주가 급락 탓 물량 불어",
-"source": "인베스트조선",
-"link": "https://www.investchosun.com/site/data/html_dir/2026/12/16/2026121680062.html"
-},
-{
-"title": "'1조 담보' 두산 박정원, 반도체 승부수…‘장남 박상수’ 전면 배치",
-"source": "아시아타임즈",
-"link": "https://www.asiatime.co.kr/article/20261216500373"
+"title": "Liverpool vs Bournemouth: Lineups, Prediction & Odds",
+"source": "WhoScored.com",
+"link": "https://www.whoscored.com/articles/44uGZiS2RE2G8ZTXkd9Diw/show/cng111-20261216-liverpool-vs-bournemouth-prediction-1797422753"
 }
 ],
 "new": true
