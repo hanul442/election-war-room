@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T20:43:07.265275+00:00",
+"updated": "2026-12-16T20:45:27.816014+00:00",
 "errors": [],
 "events": [
 {
@@ -1237,7 +1237,7 @@
 },
 "지하철": {
 "n30": 4,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "사고": {
@@ -1506,21 +1506,21 @@
 "n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-16T20:43:07.265275+00:00"
+"since": "2026-12-16T20:45:27.816014+00:00"
 },
 {
 "term": "폭발",
 "n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-16T20:43:07.265275+00:00"
+"since": "2026-12-16T20:45:27.816014+00:00"
 },
 {
 "term": "속보",
 "n30": 7,
 "base": 0.6,
 "spike": true,
-"since": "2026-12-16T20:43:07.265275+00:00"
+"since": "2026-12-16T20:45:27.816014+00:00"
 }
 ],
 "baseline": {
@@ -1532,8 +1532,8 @@
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.6,
-"지하철": 0.24,
+"속보": 0.64,
+"지하철": 0.32,
 "사고": 0.05,
 "실종": 0.05,
 "단수": 0.05,
@@ -1756,7 +1756,7 @@
 "trends": [
 {
 "term": "lg 트윈스",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-16T19:40:00+00:00",
 "news": [
 {
@@ -1768,6 +1768,24 @@
 "title": "4년 동안 2차례 우승 주역 포수였는데…FA 박동원, 4년 계약 제안도 못 받고 홀대 받나, 타 구단 제안 받으면 떠날 시나리오",
 "source": "조선일보",
 "link": "https://www.chosun.com/sports/baseball/2026/12/17/GFSTEMBYMU2WGZTFMU2TKMLEMQ/"
+}
+],
+"new": true
+},
+{
+"term": "reus fcr 대 레알 소시에다드",
+"traffic": "100+",
+"time": "2026-12-16T19:40:00+00:00",
+"news": [
+{
+"title": "Reddis vs. Real Sociedad - Game Highlights",
+"source": "ESPN",
+"link": "https://www.espn.com/video/clip/_/id/50801500/reddis-vs-real-sociedad-game-highlights"
+},
+{
+"title": "🚨 Reus v Real Sociedad: the line-ups for the Copa del Rey last 32",
+"source": "Yahoo",
+"link": "https://ca.sports.yahoo.com/news/reus-v-real-sociedad-line-165000940.html"
 }
 ],
 "new": true
@@ -1810,7 +1828,7 @@
 },
 {
 "term": "조국",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-16T18:40:00+00:00",
 "news": [
 {
@@ -1850,32 +1868,14 @@
 "time": "2026-12-16T16:40:00+00:00",
 "news": [
 {
-"title": "Video: Ronaldo scolds Al-Nassr players before Al-Shabab clash!",
-"source": "Goal.com",
-"link": "https://www.goal.com/en/news/video-ronaldo-scolds-al-nassr-players-before-al-shabab-clash/bltaf59c7c56a06610f"
+"title": "Cristiano Ronaldo backed to reach 1,000-goal milestone as his ex-agent Jorge Mendes makes huge Lamine Yamal...",
+"source": "World Soccer Talk",
+"link": "https://worldsoccertalk.com/news/cristiano-ronaldo-backed-to-reach-1000-goal-milestone-as-his-ex-agent-jorge-mendes-makes-huge-lamine-yamal-comparison/"
 },
 {
-"title": "🚨 991 goals: CR7 needs fewer than 10 more to reach 1,000",
-"source": "OneFootball",
-"link": "https://onefootball.com/en/news/991-goals-cr7-needs-fewer-than-10-more-to-reach-1000-43973271"
-}
-],
-"new": true
-},
-{
-"term": "sk스퀘어",
-"traffic": "100+",
-"time": "2026-12-16T15:50:00+00:00",
-"news": [
-{
-"title": "SK하이닉스가 잘나가니 '돈방석'…다시 '황제주' 노리는 종목 [분석+]",
-"source": "한국경제",
-"link": "https://www.hankyung.com/article/2026121643106"
-},
-{
-"title": "BNK證 “SK스퀘어, SK하이닉스 배당 확대 수혜…내년 주주환원 대폭 늘 것”",
-"source": "Chosunbiz",
-"link": "https://biz.chosun.com/stock/stock_general/2026/12/16/GY4NQAUWENE2DMV463QJUUXJNY/"
+"title": "Cristiano Ronaldo’s remaining 2026 schedule as he chases 1,000 goals",
+"source": "Bolavip US",
+"link": "https://bolavip.com/en/soccer/cristiano-ronaldos-remaining-2026-schedule-as-he-chases-1000-goals"
 }
 ],
 "new": true
@@ -1899,6 +1899,24 @@
 "new": true
 },
 {
+"term": "sk스퀘어",
+"traffic": "100+",
+"time": "2026-12-16T15:50:00+00:00",
+"news": [
+{
+"title": "SK하이닉스가 잘나가니 '돈방석'…다시 '황제주' 노리는 종목 [분석+]",
+"source": "한국경제",
+"link": "https://www.hankyung.com/article/2026121643106"
+},
+{
+"title": "BNK證 “SK스퀘어, SK하이닉스 배당 확대 수혜…내년 주주환원 대폭 늘 것”",
+"source": "Chosunbiz",
+"link": "https://biz.chosun.com/stock/stock_general/2026/12/16/GY4NQAUWENE2DMV463QJUUXJNY/"
+}
+],
+"new": true
+},
+{
 "term": "알파이하 대 알나스르",
 "traffic": "1000+",
 "time": "2026-12-16T15:30:00+00:00",
@@ -1912,24 +1930,6 @@
 "title": "Licensable picture: U.S. President Trump visits his golf club in Palm Beach, Florida",
 "source": "Reuters Connect",
 "link": "https://www.reutersconnect.com/item/us-president-trump-visits-his-golf-club-in-palm-beach-florida/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjc5UEFCOFNZOA"
-}
-],
-"new": true
-},
-{
-"term": "에어부산",
-"traffic": "100+",
-"time": "2026-12-16T15:30:00+00:00",
-"news": [
-{
-"title": "겨울비도 막지 못한 이웃사랑… 연탄 나눔 나선 에스와이행복나눔재단",
-"source": "경기일보",
-"link": "https://www.kyeonggi.com/article/20261216580538"
-},
-{
-"title": "에어프레미아 승무원들, 연탄 1500장 나르며 이웃에 온기 전달",
-"source": "마켓인",
-"link": "https://marketin.edaily.co.kr/News/ReadE?newsId=02115606645679176"
 }
 ],
 "new": true
