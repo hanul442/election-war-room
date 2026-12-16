@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T04:09:16.158246+00:00",
+"updated": "2026-12-16T04:11:30.357245+00:00",
 "errors": [],
 "events": [
 {
@@ -490,7 +490,7 @@
 "id": "nkRSSLINKcooperRSSREADER0111",
 "first": "2026-12-16T01:11:08+00:00",
 "last": "2026-12-16T03:47:08+00:00",
-"updated": "2026-12-16T03:58:06.641564+00:00",
+"updated": "2026-12-16T04:11:30.357245+00:00",
 "headline": "경찰, 서대문 화재 빌라 거주 20대 여성 '중실화 혐의' 조사 중",
 "cat": "재난",
 "regions": [],
@@ -522,6 +522,13 @@
 "source": "KBS 뉴스",
 "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uaUd5dm02RkVhSWhPd0RuamhQdFhMMlBhZHlnU3pfVUhQMDNtR0VQQXNFMldfVGtzaEhCUXdLUFBUUGVhRUZndU5VbEpJb2ctUTQ0UmRKRS1wM1FvYXZIWGxzUG1PQQ?oc=5",
 "time": "2026-12-16T02:04:00+00:00",
+"stage": "후속"
+},
+{
+"title": "빌라 화재로 2명 심정지 이송…‘담배 피우다 불?’ 입주민 입건",
+"source": "KBS 뉴스",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIVU5Gd1JXTXE0SjJyeG5NdEQ4NVd0VGhEd0FrT1BjQTN5cXU4enEwM2hRc0g5OWNRRnoyc2J4Vk81bGtlX1ptbVc1WV9yRENZQ0M2VUZHQjI2ODE0SUMxSDh2TzZ6QQ?oc=5",
+"time": "2026-12-16T03:17:00+00:00",
 "stage": "후속"
 },
 {
@@ -557,6 +564,7 @@
 "latest": "집에서 담배 피우다 불…서대문구 빌라 `중실화` 20대 주민 입건",
 "tok": [
 "20대",
+"2명",
 "7명",
 "가능성",
 "거주",
@@ -568,9 +576,12 @@
 "서대문",
 "서대문구",
 "실화",
+"심정지",
 "여성",
 "원인",
+"이송",
 "입건",
+"입주민",
 "조사",
 "조사중",
 "주민",
@@ -4095,7 +4106,7 @@
 },
 "정전": {
 "n30": 0,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "폭발": {
@@ -4104,8 +4115,8 @@
 "spike": false
 },
 "붕괴": {
-"n30": 1,
-"base": 0.7,
+"n30": 0,
+"base": 0.8,
 "spike": false
 },
 "대피": {
@@ -4119,7 +4130,7 @@
 "spike": false
 },
 "속보": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -4130,12 +4141,12 @@
 },
 "사고": {
 "n30": 2,
-"base": 1.3,
+"base": 1.4,
 "spike": false
 },
 "실종": {
 "n30": 1,
-"base": 0.3,
+"base": 0.4,
 "spike": false
 },
 "단수": {
@@ -4216,16 +4227,6 @@
 "time": "2026-12-16T03:40:20Z",
 "term": "속보",
 "url": "https://www.youtube.com/watch?v=FmA96uqOouM"
-},
-{
-"text": "저야말로 좋은거 봐도 뭔가 저렴한 어휘로밖에 너무 좋아요.. 정도만 말할수 있어가지고 ㅋㅋㅋㅋ큐ㅠㅠ 그치만.. 너무 좋다고 말하고싶어서 참을수 없었어요(???\n한겨울에 산타고 다니면서도 얼굴 하얗고 숨도 안차던 친구가 너무 추워서.. 라는 변명을 하는게 진짜 최종귀여움붕괴 입니다 아 ㅋㅋㅋ ㅠㅠ",
-"handle": "irsforfollow.bsky.social",
-"name": "구독철",
-"time": "2026-12-16T03:39:51.249Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/irsforfollow.bsky.social/post/3n4r25htyuk2e",
-"term": "붕괴"
 },
 {
 "platform": "YouTube",
@@ -4411,17 +4412,17 @@
 "spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.3,
+"화재": 0.27,
 "불났": 0.05,
-"정전": 0.33,
+"정전": 0.3,
 "폭발": 0.05,
-"붕괴": 0.77,
+"붕괴": 0.69,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.09,
+"속보": 0.08,
 "지하철": 0.05,
-"사고": 1.38,
-"실종": 0.39,
+"사고": 1.44,
+"실종": 0.45,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
