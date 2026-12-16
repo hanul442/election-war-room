@@ -1,7 +1,58 @@
 {
-"updated": "2026-12-16T04:18:08.953312+00:00",
+"updated": "2026-12-16T04:20:23.986242+00:00",
 "errors": [],
 "events": [
+{
+"id": "viewAKR202612161013000830410",
+"first": "2026-12-16T04:10:43+00:00",
+"last": "2026-12-16T04:16:17+00:00",
+"updated": "2026-12-16T04:20:23.986242+00:00",
+"headline": "\"미중 정상, 일본·한반도 문제 등 의견 교환\"",
+"cat": "국제",
+"regions": [],
+"sources": [
+"뉴시스",
+"연합뉴스",
+"중앙일보"
+],
+"updates": [
+{
+"title": "[속보] \"미중 정상, 일본·한반도 문제 등 의견 교환\"",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261216101300083",
+"time": "2026-12-16T04:10:43+00:00",
+"stage": "얼럿"
+},
+{
+"title": "[속보] 신화통신 “미중 정상, 일본·한반도 문제 등 의견 교환”",
+"source": "중앙일보",
+"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FNGJSTEFqNXFkbWtQZzlUek9ROGdjbEMzVEJNaVBPT0NMcklhRXlkUGIzUHZwYWxFWXIyaXZLYVFMdUQzUXh4bmMzRzBqZFlUQjE3aFZR?oc=5",
+"time": "2026-12-16T04:12:46+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보] 시진핑 만찬사 \"미중 정상, 일본과 한반도 문제 의견 교환\" 신화통신",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261216_0003911368",
+"time": "2026-12-16T04:16:17+00:00",
+"stage": "속보"
+}
+],
+"level": "URGENT",
+"latest": "시진핑 만찬사 \"미중 정상, 일본과 한반도 문제 의견 교환\" 신화통신",
+"tok": [
+"교환",
+"만찬사",
+"문제",
+"미중",
+"시진핑",
+"신화통신",
+"의견",
+"일본",
+"정상",
+"한반"
+]
+},
 {
 "id": "wNISX20261216_00039113580415",
 "first": "2026-12-16T04:15:36+00:00",
@@ -99,47 +150,6 @@
 "윈윈",
 "협력",
 "호혜"
-]
-},
-{
-"id": "viewAKR202612161013000830410",
-"first": "2026-12-16T04:10:43+00:00",
-"last": "2026-12-16T04:12:46+00:00",
-"updated": "2026-12-16T04:15:57.585994+00:00",
-"headline": "\"미중 정상, 일본·한반도 문제 등 의견 교환\"",
-"cat": "국제",
-"regions": [],
-"sources": [
-"연합뉴스",
-"중앙일보"
-],
-"updates": [
-{
-"title": "[속보] \"미중 정상, 일본·한반도 문제 등 의견 교환\"",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261216101300083",
-"time": "2026-12-16T04:10:43+00:00",
-"stage": "얼럿"
-},
-{
-"title": "[속보] 신화통신 “미중 정상, 일본·한반도 문제 등 의견 교환”",
-"source": "중앙일보",
-"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FNGJSTEFqNXFkbWtQZzlUek9ROGdjbEMzVEJNaVBPT0NMcklhRXlkUGIzUHZwYWxFWXIyaXZLYVFMdUQzUXh4bmMzRzBqZFlUQjE3aFZR?oc=5",
-"time": "2026-12-16T04:12:46+00:00",
-"stage": "속보"
-}
-],
-"level": "URGENT",
-"latest": "신화통신 “미중 정상, 일본·한반도 문제 등 의견 교환”",
-"tok": [
-"교환",
-"문제",
-"미중",
-"신화통신",
-"의견",
-"일본",
-"정상",
-"한반"
 ]
 },
 {
@@ -3718,7 +3728,7 @@
 },
 "화재": {
 "n30": 1,
-"base": 0.2,
+"base": 0.3,
 "spike": false
 },
 "불났": {
@@ -3738,7 +3748,7 @@
 },
 "붕괴": {
 "n30": 0,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "대피": {
@@ -3763,7 +3773,7 @@
 },
 "사고": {
 "n30": 3,
-"base": 1.6,
+"base": 1.7,
 "spike": false
 },
 "실종": {
@@ -4054,17 +4064,17 @@
 "spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.3,
+"화재": 0.37,
 "불났": 0.05,
-"정전": 0.22,
+"정전": 0.2,
 "폭발": 0.05,
-"붕괴": 0.5,
+"붕괴": 0.45,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 1.7,
-"실종": 0.6,
+"사고": 1.83,
+"실종": 0.64,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -4391,9 +4401,9 @@
 "link": "https://www.bbc.com/sport/football/live/cq808n51jpeet"
 },
 {
-"title": "The match that could cost Allegri his job",
-"source": "Mundo Deportivo",
-"link": "https://www.mundodeportivo.com/en/20261214/1004263004/the-match-that-could-cost-allegri-his-job.html"
+"title": "Napoli vs Fiorentina: Preview",
+"source": "Viola Nation",
+"link": "https://www.violanation.com/fiorentina-match-coverage/23421/napoli-fiorentina-preview-coppa-italia-lineup-score-prediction"
 }
 ],
 "new": true
