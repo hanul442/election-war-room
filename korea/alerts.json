@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T13:48:47.786732+00:00",
+"updated": "2026-12-16T13:51:02.503090+00:00",
 "errors": [],
 "events": [
 {
@@ -3735,7 +3735,7 @@
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "화재": {
@@ -3754,9 +3754,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
-"base": 1.5,
-"spike": true
+"n30": 4,
+"base": 1.4,
+"spike": false
 },
 "붕괴": {
 "n30": 1,
@@ -3779,13 +3779,13 @@
 "spike": true
 },
 "지하철": {
-"n30": 1,
-"base": 0.8,
+"n30": 0,
+"base": 0.7,
 "spike": false
 },
 "사고": {
 "n30": 2,
-"base": 3.0,
+"base": 2.9,
 "spike": false
 },
 "실종": {
@@ -3815,6 +3815,16 @@
 }
 },
 "posts": [
+{
+"text": "모든걸(자아고유사고포함) 버리고 모든걸 쳐패고 싶어",
+"handle": "rrrr12.bsky.social",
+"name": "🥤",
+"time": "2026-12-16T13:48:44.654Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/rrrr12.bsky.social/post/3n4s46ckfoc2x",
+"term": "사고"
+},
 {
 "text": "갑자기 생각나서\n녹화해둔 거 한번 더 보려고 갔는데\n\n뭐라고요? 에서 화면 지진 남\n마치 제 동공처럼요",
 "handle": "edilen.bsky.social",
@@ -3998,16 +4008,6 @@
 "url": "https://www.youtube.com/watch?v=Mu3XSobj7Lo"
 },
 {
-"text": "영화가 사고력을 마비시킨달까 생각하기를 그만두게 만듬 헤일리 앳웰이 연기차력쇼로 깜짝 정신돌아오게 하기 전까지(이때 누가 빰때리면서 정신차리라고 한줄) 들리고 보이는게 뇌로 안가고 밖으로 튕겨버리는 느낌이었음 아마 내일모레 되면 무슨 내용이었는지 기억 못할지도\n아마 스트레스 자기방어기제 아니었을까",
-"handle": "ozac.bsky.social",
-"name": "오작",
-"time": "2026-12-16T13:20:45.943Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/ozac.bsky.social/post/3n4s2mbhtss26",
-"term": "사고"
-},
-{
 "platform": "YouTube",
 "text": "지하철 급정거에 옆 사람 어깨에 기대 잠들었다가 새 팀장님이었다는 썰 😅 | 밤열시 사연극장 #shorts",
 "handle": "UC2Oes5z5sFWqlP1TfnIVFaQ",
@@ -4015,16 +4015,6 @@
 "time": "2026-12-16T13:19:06Z",
 "term": "지하철",
 "url": "https://www.youtube.com/watch?v=mBIhtrIHVIg"
-},
-{
-"text": "폭발하지 않게 용기를 줘 블친들아!!!!",
-"handle": "nopulseguy.bsky.social",
-"name": "이맥안",
-"time": "2026-12-16T13:19:02.741Z",
-"likes": 5,
-"reposts": 0,
-"url": "https://bsky.app/profile/nopulseguy.bsky.social/post/3n4s2j6jmi22z",
-"term": "폭발"
 },
 {
 "platform": "YouTube",
@@ -4038,32 +4028,25 @@
 ],
 "spikes": [
 {
-"term": "폭발",
-"n30": 5,
-"base": 1.5,
-"spike": true,
-"since": "2026-12-16T13:48:47.786732+00:00"
-},
-{
 "term": "속보",
 "n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-16T13:48:47.786732+00:00"
+"since": "2026-12-16T13:51:02.503090+00:00"
 }
 ],
 "baseline": {
-"지진": 0.24,
-"화재": 0.13,
+"지진": 0.32,
+"화재": 0.12,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.45,
-"붕괴": 0.1,
+"폭발": 1.3,
+"붕괴": 0.09,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.68,
-"사고": 2.86,
+"지하철": 0.61,
+"사고": 2.77,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
