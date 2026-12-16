@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-16T01:41:44.308481+00:00",
+"updated": "2026-12-16T01:43:58.719659+00:00",
 "errors": [],
 "events": [
 {
 "id": "pcUFIVW14NlNnT2g5T2xRoc52300",
 "first": "2026-12-15T23:00:00+00:00",
-"last": "2026-12-16T01:38:53+00:00",
-"updated": "2026-12-16T01:41:44.308481+00:00",
+"last": "2026-12-16T01:42:04+00:00",
+"updated": "2026-12-16T01:43:58.719659+00:00",
 "headline": "11월 취업자 9만4000명 증가…5개월 만에 10만명 아래로",
 "cat": "기타",
 "regions": [
@@ -17,6 +17,7 @@
 "sources": [
 "Chosunbiz",
 "KBC광주방송",
+"SBS",
 "YTN",
 "뉴스1",
 "뉴스핌",
@@ -250,10 +251,17 @@
 "link": "https://www.newsis.com/view/NISX20261216_0003911057",
 "time": "2026-12-16T01:38:53+00:00",
 "stage": "후속"
+},
+{
+"title": "취업자 증가 폭 5개월 만에 최소…청년 고용률 2020년 이후 최저",
+"source": "SBS",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008895412&plink=RSSLINK&cooper=RSSREADER",
+"time": "2026-12-16T01:42:04+00:00",
+"stage": "후속"
 }
 ],
 "level": "URGENT",
-"latest": "11월 취업자 증가폭 10만명 하회…청년·내수 고용한파 심화(종합2보)",
+"latest": "취업자 증가 폭 5개월 만에 최소…청년 고용률 2020년 이후 최저",
 "tok": [
 "10만명",
 "11월",
@@ -386,7 +394,7 @@
 "id": "5keVA3bE1IcG11ZTc2ZWMoc50123",
 "first": "2026-12-16T01:23:58+00:00",
 "last": "2026-12-16T01:33:45+00:00",
-"updated": "2026-12-16T01:39:30.302328+00:00",
+"updated": "2026-12-16T01:43:58.719659+00:00",
 "headline": "현직 20대 소방관 2명, 미성년자 성폭행 혐의 입건…직위해제",
 "cat": "기타",
 "regions": [
@@ -395,6 +403,7 @@
 "sources": [
 "SBS",
 "경기일보",
+"서울신문",
 "조선일보"
 ],
 "updates": [
@@ -427,6 +436,13 @@
 "stage": "얼럿"
 },
 {
+"title": "[속보] “미성년자와 차례로 성관계한 혐의” 20대 소방관 2명 경찰 입건",
+"source": "서울신문",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKUndjYXViWDNQVURjMEIzS210LUlWOEh0cjJ4TURoXy1uRFhjR2tMcEpnWkdZd3BLdThMYmY1eng5Ni16NHJVZVVTR3RCOHQwNkFwOEFsNWhHRXpvenRwMVNQYTMwejNieWNzbjlCWQ?oc=5",
+"time": "2026-12-16T01:31:36+00:00",
+"stage": "속보"
+},
+{
 "title": "[자막뉴스] \"거부 없었다\"는 현직 소방관들…미성년자 성폭행 혐의로 직위 해제",
 "source": "SBS",
 "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008895222&plink=RSSLINK&cooper=RSSREADER",
@@ -440,8 +456,10 @@
 "20대",
 "2명",
 "거부",
+"경찰",
 "미성년자",
 "서초소방서",
+"성관계한",
 "성폭행",
 "소방관",
 "소방관들",
@@ -450,6 +468,7 @@
 "자막뉴스",
 "직위",
 "직위해제",
+"차례",
 "해제",
 "현직",
 "혐의"
@@ -4181,7 +4200,7 @@
 "terms": {
 "지진": {
 "n30": 0,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "화재": {
@@ -4201,7 +4220,7 @@
 },
 "폭발": {
 "n30": 3,
-"base": 1.5,
+"base": 1.6,
 "spike": false
 },
 "붕괴": {
@@ -4221,7 +4240,7 @@
 },
 "속보": {
 "n30": 0,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "지하철": {
@@ -4231,7 +4250,7 @@
 },
 "사고": {
 "n30": 6,
-"base": 3.1,
+"base": 3.4,
 "spike": false
 },
 "실종": {
@@ -4486,17 +4505,17 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.69,
+"지진": 0.62,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.58,
+"폭발": 1.62,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.33,
-"지하철": 0.27,
-"사고": 3.38,
+"속보": 0.3,
+"지하철": 0.24,
+"사고": 3.64,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4672,8 +4691,62 @@
 },
 "trends": [
 {
+"term": "이상민 이혜영",
+"traffic": "200+",
+"time": "2026-12-16T00:40:00+00:00",
+"news": [
+{
+"title": "이혜영 '40억 대납' 반전?…\"이상민, 13억 빚 떠안고 지분 양도\"",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/society/2026/12/16/2026121609050926281"
+},
+{
+"title": "이상민·이혜영 채무 공방 속 고영욱 등판…\"누나 고생 많았네\"",
+"source": "뉴스1",
+"link": "https://www.news1.kr/entertain/celebrity-topic/6388140"
+}
+],
+"new": true
+},
+{
+"term": "김혜경",
+"traffic": "200+",
+"time": "2026-12-16T00:40:00+00:00",
+"news": [
+{
+"title": "“김혜경 구두는 5만원, 멜라니아 정장은 850만원”…G20 패션에 쏠린 눈 [이윤정 기자의 소소월드]",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612160941001"
+},
+{
+"title": "李, ‘金여사 1억원 팔찌’ 논란에 “남대문시장에서 산 것”",
+"source": "조선일보",
+"link": "https://www.chosun.com/politics/politics_general/2026/12/16/YWPGJ6VDXNEZHIEB3E3WU42UPQ/"
+}
+],
+"new": true
+},
+{
+"term": "저축은행",
+"traffic": "200+",
+"time": "2026-12-16T00:40:00+00:00",
+"news": [
+{
+"title": "레버리지 ETF에 수백억 '베팅' 저축은행, 투자한도 규제 강화된다",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/finance/2026/12/16/2026121516443489390"
+},
+{
+"title": "저축은행 레버리지 투자 규제 강화…대형사 주식 보유 한도 2배 확대",
+"source": "브릿지경제",
+"link": "https://www.viva100.com/article/20261216500370"
+}
+],
+"new": true
+},
+{
 "term": "아파트",
-"traffic": "5000+",
+"traffic": "10000+",
 "time": "2026-12-16T00:30:00+00:00",
 "news": [
 {
@@ -4691,7 +4764,7 @@
 },
 {
 "term": "김영희",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-16T00:30:00+00:00",
 "news": [
 {
@@ -4762,6 +4835,24 @@
 "new": false
 },
 {
+"term": "유언",
+"traffic": "1000+",
+"time": "2026-12-16T00:00:00+00:00",
+"news": [
+{
+"title": "버핏은 기자의 아픈 딸까지 챙겼다…20년 인연에도 유산 거절한 앵커",
+"source": "조선일보",
+"link": "https://www.chosun.com/international/international_general/2026/12/16/PXATAXQWCBB4BJ5T4R4L3COSCM/"
+},
+{
+"title": "아내에게 1,300억, 직원·이웃에게도 억대 유산…버핏 유언장 공개 [잇슈 SNS]",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739927"
+}
+],
+"new": true
+},
+{
 "term": "김하성",
 "traffic": "1000+",
 "time": "2026-12-16T00:00:00+00:00",
@@ -4775,78 +4866,6 @@
 "title": "\"돈 못 벌어도 멕시코가 좋아\" KBO행 포기! 류현진한테 또 연락할 일 없다…42세에도 '터너 타임' 계속된다",
 "source": "머니투데이",
 "link": "https://www.mt.co.kr/sports/2026/12/16/202612151103771590O"
-}
-],
-"new": true
-},
-{
-"term": "저축",
-"traffic": "200+",
-"time": "2026-12-16T00:00:00+00:00",
-"news": [
-{
-"title": "레버리지 ETF에 수백억 '베팅' 저축은행, 투자한도 규제 강화된다",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/finance/2026/12/16/2026121516443489390"
-},
-{
-"title": "저축은행 레버리지 투자 규제 강화…대형사 주식 보유 한도 2배 확대",
-"source": "브릿지경제",
-"link": "https://www.viva100.com/article/20261216500370"
-}
-],
-"new": true
-},
-{
-"term": "정형식",
-"traffic": "200+",
-"time": "2026-12-15T23:50:00+00:00",
-"news": [
-{
-"title": "“선 넘었다” 이종석 전 헌재소장…“법적 측면에서 과도하다는 의미”",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/view.do?ncd=8740125"
-},
-{
-"title": "헌재, 17일 전원부 평의…조희대 탄핵심판 진행 상황 논의",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202612160954001"
-}
-],
-"new": true
-},
-{
-"term": "로스앤젤레스 다저스",
-"traffic": "100+",
-"time": "2026-12-15T23:40:00+00:00",
-"news": [
-{
-"title": "'슈퍼 유틸리티' 미겔 로하스, 다저스 '슈퍼 특별보좌'로 제2의 야구 인생 시작",
-"source": "데일리스포츠한국",
-"link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436716"
-},
-{
-"title": "\"어디서 뛰든 계속 도울 것\" 다저스 차기 사령탑 후보, 김혜성 사랑 이정도라니 \"KIM 굳게 믿고 있다\"",
-"source": "SPOTV NEWS",
-"link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025338"
-}
-],
-"new": true
-},
-{
-"term": "규제",
-"traffic": "1000+",
-"time": "2026-12-15T23:30:00+00:00",
-"news": [
-{
-"title": "G20 막판까지 '분열' 얼룩‥잠시 뒤 미중 정상회담",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/replay/2026/nwtoday/article/10000863_37012.html"
-},
-{
-"title": "트럼프 “AI 국제규제 단호히 거부”…G20 선언서도 구체적 규제 빠졌다",
-"source": "마켓인",
-"link": "https://marketin.edaily.co.kr/News/ReadE?newsId=02502646645679176"
 }
 ],
 "new": true
