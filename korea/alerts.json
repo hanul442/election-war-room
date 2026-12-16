@@ -1,7 +1,84 @@
 {
-"updated": "2026-12-16T21:52:07.077972+00:00",
+"updated": "2026-12-16T21:54:25.862847+00:00",
 "errors": [],
 "events": [
+{
+"id": "viewAKR202612170107000642116",
+"first": "2026-12-16T21:16:31+00:00",
+"last": "2026-12-16T21:52:06+00:00",
+"updated": "2026-12-16T21:54:25.862847+00:00",
+"headline": "충북 흐리고 오전까지 비 또는 눈…강풍 주의",
+"cat": "재난",
+"regions": [
+"충북"
+],
+"sources": [
+"뉴시스",
+"연합뉴스"
+],
+"updates": [
+{
+"title": "충북 흐리고 오전까지 비 또는 눈…강풍 주의",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261217010700064",
+"time": "2026-12-16T21:16:31+00:00",
+"stage": "1보"
+},
+{
+"title": "충북 흐리고 오전까지 비…낮 최고 7도",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261217_0003912314",
+"time": "2026-12-16T21:52:06+00:00",
+"stage": "후속"
+}
+],
+"level": "ALERT",
+"latest": "충북 흐리고 오전까지 비…낮 최고 7도",
+"tok": [
+"7도",
+"강풍",
+"또는",
+"오전까지",
+"주의",
+"최고",
+"충북",
+"흐리고"
+]
+},
+{
+"id": "wNISX20261217_00039123132152",
+"first": "2026-12-16T21:52:01+00:00",
+"last": "2026-12-16T21:52:01+00:00",
+"updated": "2026-12-16T21:54:25.862847+00:00",
+"headline": "시리아 유엔 시설 공격한 이군, 사상자에 구조대 접근도 막아",
+"cat": "국제",
+"regions": [],
+"sources": [
+"뉴시스"
+],
+"updates": [
+{
+"title": "[속보]시리아 유엔 시설 공격한 이군, 사상자에 구조대 접근도 막아",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261217_0003912313",
+"time": "2026-12-16T21:52:01+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "시리아 유엔 시설 공격한 이군, 사상자에 구조대 접근도 막아",
+"tok": [
+"공격한",
+"구조대",
+"막아",
+"사상자",
+"시리아",
+"시설",
+"유엔",
+"이군",
+"접근"
+]
+},
 {
 "id": "wNISX20261217_00039122992101",
 "first": "2026-12-16T21:01:54+00:00",
@@ -732,39 +809,6 @@
 "매우",
 "잘못",
 "잘못했다"
-]
-},
-{
-"id": "viewAKR202612170107000642116",
-"first": "2026-12-16T21:16:31+00:00",
-"last": "2026-12-16T21:16:31+00:00",
-"updated": "2026-12-16T21:22:03.601021+00:00",
-"headline": "충북 흐리고 오전까지 비 또는 눈…강풍 주의",
-"cat": "재난",
-"regions": [
-"충북"
-],
-"sources": [
-"연합뉴스"
-],
-"updates": [
-{
-"title": "충북 흐리고 오전까지 비 또는 눈…강풍 주의",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261217010700064",
-"time": "2026-12-16T21:16:31+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "충북 흐리고 오전까지 비 또는 눈…강풍 주의",
-"tok": [
-"강풍",
-"또는",
-"오전까지",
-"주의",
-"충북",
-"흐리고"
 ]
 },
 {
@@ -1576,11 +1620,11 @@
 "terms": {
 "지진": {
 "n30": 2,
-"base": 1.0,
+"base": 1.1,
 "spike": false
 },
 "화재": {
-"n30": 3,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
@@ -1595,7 +1639,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 7,
+"n30": 6,
 "base": 0.1,
 "spike": true
 },
@@ -1610,12 +1654,12 @@
 "spike": false
 },
 "미사일": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 6,
+"n30": 5,
 "base": 0.1,
 "spike": true
 },
@@ -1878,21 +1922,21 @@
 "spikes": [
 {
 "term": "폭발",
-"n30": 7,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-16T21:52:07.077972+00:00"
-},
-{
-"term": "속보",
 "n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-16T21:52:07.077972+00:00"
+"since": "2026-12-16T21:54:25.862847+00:00"
+},
+{
+"term": "속보",
+"n30": 5,
+"base": 0.1,
+"spike": true,
+"since": "2026-12-16T21:54:25.862847+00:00"
 }
 ],
 "baseline": {
-"지진": 1.08,
+"지진": 1.17,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
@@ -1901,7 +1945,7 @@
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.11,
+"지하철": 0.1,
 "사고": 0.05,
 "실종": 0.05,
 "단수": 0.05,
@@ -2114,6 +2158,42 @@
 },
 "trends": [
 {
+"term": "liverpool vs bournemouth",
+"traffic": "200+",
+"time": "2026-12-16T20:50:00+00:00",
+"news": [
+{
+"title": "Liverpool vs Bournemouth: League Cup stats & head-to-head",
+"source": "BBC",
+"link": "https://www.bbc.com/sport/football/live/ckj0532ndnrpt"
+},
+{
+"title": "'We need to work hard, stick together and use your amazing support to drive us on'",
+"source": "Liverpool FC",
+"link": "https://www.liverpoolfc.com/news/van-dijk-bournemouth-carabao-cup-programme-notes"
+}
+],
+"new": true
+},
+{
+"term": "황희찬",
+"traffic": "200+",
+"time": "2026-12-16T20:50:00+00:00",
+"news": [
+{
+"title": "韓 축구 호재! 이대로면 '국가대표' 황희찬, 1시즌 만에 PL로 복귀한다...울버햄튼, 2위로 떨어졌지만 여전히 승격 가능성 58%",
+"source": "인터풋볼",
+"link": "https://www.interfootball.co.kr/news/articleView.html?idxno=700867"
+},
+{
+"title": "대한민국 국가대표가 어쩌다…황희찬, 샬케 데뷔골 기쁨도 잠시 “당연히 공격진 보강할 것, 그렇게 해야만 한다”",
+"source": "인터풋볼",
+"link": "https://www.interfootball.co.kr/news/articleView.html?idxno=700829"
+}
+],
+"new": false
+},
+{
 "term": "두산에너빌리티",
 "traffic": "200+",
 "time": "2026-12-16T20:40:00+00:00",
@@ -2205,7 +2285,7 @@
 },
 {
 "term": "lg 트윈스",
-"traffic": "2000+",
+"traffic": "5000+",
 "time": "2026-12-16T19:40:00+00:00",
 "news": [
 {
@@ -2241,7 +2321,7 @@
 },
 {
 "term": "리버풀 대 본머스",
-"traffic": "2000+",
+"traffic": "5000+",
 "time": "2026-12-16T19:20:00+00:00",
 "news": [
 {
@@ -2253,42 +2333,6 @@
 "title": "이라올라: EFL컵 목표는 항상 다음 라운드 진출, 판 다이크와 흐라번베르흐 결장",
 "source": "懂球帝",
 "link": "https://m.dongqiudi.com/ko/article/100091887"
-}
-],
-"new": true
-},
-{
-"term": "코파 델 레이",
-"traffic": "200+",
-"time": "2026-12-16T19:20:00+00:00",
-"news": [
-{
-"title": "'4경기 무승' 이강인의 아틀레티코, 컵대회서 분위기 반전 노린다",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261215_0003910026"
-},
-{
-"title": "\"4부 팀에 잡히면 진짜 대참사\"… '4경기 무승' AT마드리드 구할 선봉장, 이강인 3주 만의 득점포 정조준",
-"source": "파이낸셜뉴스",
-"link": "https://www.fnnews.com/news/202612160842582471"
-}
-],
-"new": true
-},
-{
-"term": "이승기",
-"traffic": "200+",
-"time": "2026-12-16T19:10:00+00:00",
-"news": [
-{
-"title": "이승기, 이다인과 결혼 택한 이유 “이미지만 지킬 순 없었다”",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/broadcasting-service/12236067"
-},
-{
-"title": "\"돈·이미지보다 사랑\"…이승기, 이다인 위해 소속사와 결별",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/entertainment/2026/12/16/2026121621032037598"
 }
 ],
 "new": true
