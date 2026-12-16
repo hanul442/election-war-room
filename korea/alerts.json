@@ -1,7 +1,41 @@
 {
-"updated": "2026-12-16T06:06:59.870391+00:00",
+"updated": "2026-12-16T06:09:14.471104+00:00",
 "errors": [],
 "events": [
+{
+"id": "19rd0lSdGtmaDZGN2pHawoc50604",
+"first": "2026-12-16T06:04:44+00:00",
+"last": "2026-12-16T06:04:44+00:00",
+"updated": "2026-12-16T06:09:14.471104+00:00",
+"headline": "'한준호 임명 강행' 후폭풍…李대통령 지지율 20%대 추락, 與 내부서도 자성론",
+"cat": "정치",
+"regions": [],
+"sources": [
+"KBC광주방송"
+],
+"updates": [
+{
+"title": "[속보]'한준호 임명 강행' 후폭풍…李대통령 지지율 20%대 추락, 與 내부서도 자성론",
+"source": "KBC광주방송",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10c2F1bXFFbng4ZjQ4bG8wQnFYVFh3ek9VaEIwcU9WekZFUGRZdlEwY2VXUlNUSmRQX1dhZU9hRndrd19lSk1PbUZVMGRsMjZYX19rd0lSdGtmaDZGN2pHaw?oc=5",
+"time": "2026-12-16T06:04:44+00:00",
+"stage": "얼럿"
+}
+],
+"level": "BULLETIN",
+"latest": "'한준호 임명 강행' 후폭풍…李대통령 지지율 20%대 추락, 與 내부서도 자성론",
+"tok": [
+"李대통령",
+"강행",
+"내부서",
+"임명",
+"자성론",
+"지지율",
+"추락",
+"한준호",
+"후폭풍"
+]
+},
 {
 "id": "wNISX20261216_00039112270223",
 "first": "2026-12-16T02:23:10+00:00",
@@ -4035,41 +4069,6 @@
 "필수품",
 "화재"
 ]
-},
-{
-"id": "wNISX20261216_00039108020300",
-"first": "2026-12-16T03:00:00+00:00",
-"last": "2026-12-16T03:00:00+00:00",
-"updated": "2026-12-16T03:02:25.619109+00:00",
-"headline": "기후부, 기후재난 대비 댐 안전성 강화…내년 예산 81% 늘려 737억 투입",
-"cat": "재난",
-"regions": [],
-"sources": [
-"뉴시스"
-],
-"updates": [
-{
-"title": "기후부, 기후재난 대비 댐 안전성 강화…내년 예산 81% 늘려 737억 투입",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261216_0003910802",
-"time": "2026-12-16T03:00:00+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "기후부, 기후재난 대비 댐 안전성 강화…내년 예산 81% 늘려 737억 투입",
-"tok": [
-"737억",
-"강화",
-"기후부",
-"기후재난",
-"내년",
-"늘려",
-"대비",
-"안전성",
-"예산",
-"투입"
-]
 }
 ],
 "sns": {
@@ -4091,16 +4090,16 @@
 },
 "정전": {
 "n30": 1,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "폭발": {
 "n30": 1,
-"base": 1.5,
+"base": 1.4,
 "spike": false
 },
 "붕괴": {
-"n30": 2,
+"n30": 1,
 "base": 1.0,
 "spike": false
 },
@@ -4115,23 +4114,23 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 0,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "사고": {
 "n30": 3,
-"base": 2.2,
+"base": 2.3,
 "spike": false
 },
 "실종": {
 "n30": 0,
-"base": 1.1,
+"base": 0.9,
 "spike": false
 },
 "단수": {
@@ -4397,28 +4396,20 @@
 "url": "https://www.youtube.com/watch?v=MEklKNFQLvM"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-16T06:06:59.870391+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.24,
-"폭발": 1.44,
+"정전": 0.32,
+"폭발": 1.4,
 "붕괴": 1.03,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.34,
-"사고": 2.32,
-"실종": 0.95,
+"지하철": 0.31,
+"사고": 2.39,
+"실종": 0.85,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -4707,13 +4698,13 @@
 "news": [
 {
 "title": "송혜교·공유 오작교, 알고보니 최민식 오른팔..이해우, '카지노'→'천천히 강렬하게' 활약",
-"source": "Chosunbiz",
-"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/16/G42TSYTEGZSTAZLGGJTGIZJTMI/"
+"source": "조선일보",
+"link": "https://www.chosun.com/entertainments/broadcast/2026/12/16/ME3GIYJUGM2GKNTEMMYDKOBRGY/"
 },
 {
-"title": "흥행은 ‘천천히’, 논란은 ‘강렬하게’…노희경의 아쉬운 귀환 [한현정의 직구리뷰]",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/hot-issues/12235493"
+"title": "가진 게 없어 꿈을 꾸던 그시절… 격동 속에서 움튼 ‘K팝’",
+"source": "문화일보",
+"link": "https://www.munhwa.com/article/11639047"
 }
 ],
 "new": true
@@ -4747,9 +4738,9 @@
 "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740305"
 },
 {
-"title": "통합 대한항공, 국토부 운항증명 승인 받아…17일 출범준비 완료",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261216103900003"
+"title": "[포토] 38년 색동 날개 역사 속으로…통합 대한항공 출범",
+"source": "전자신문",
+"link": "https://www.etnews.com/20261216000242"
 }
 ],
 "new": true
