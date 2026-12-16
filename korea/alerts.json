@@ -1,19 +1,21 @@
 {
-"updated": "2026-12-16T14:00:07.259254+00:00",
+"updated": "2026-12-16T14:02:22.079284+00:00",
 "errors": [],
 "events": [
 {
 "id": "Nub1oxcHNjUnJ4SkJoNUEoc51346",
 "first": "2026-12-16T13:46:59+00:00",
-"last": "2026-12-16T13:46:59+00:00",
-"updated": "2026-12-16T13:53:18.177126+00:00",
+"last": "2026-12-16T13:58:58+00:00",
+"updated": "2026-12-16T14:02:22.079284+00:00",
 "headline": "서울시 내년 예산 55조 8492억원 확정…1047억원 증액",
 "cat": "기타",
 "regions": [
 "서울"
 ],
 "sources": [
-"뉴스1"
+"뉴스1",
+"이데일리",
+"한국경제"
 ],
 "updates": [
 {
@@ -22,17 +24,34 @@
 "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qalUxTXM2SVU4WEZyYkwyb05UZGJmMmdBNnFmNUdhVzJHaVJnZFhIQzE3cEhNSG51Z0tJM3REZDJTbXNub1oxcHNjUnJ4SkJoNUE?oc=5",
 "time": "2026-12-16T13:46:59+00:00",
 "stage": "얼럿"
+},
+{
+"title": "[속보] 서울시 내년 예산 55조 8492억원 확정…1047억원 증액",
+"source": "한국경제",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wekVoMU5jVWJDZjY5UHR2eEY2MTJJV2NSYUNReFBlaDV4R2RidWZMV0dHMzVmOC1xUVgyRjBVcFJpMVo1MkNkTjllZUJ6azNxMGIzVmlidDZxQQ?oc=5",
+"time": "2026-12-16T13:57:42+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보]서울시 내년 예산 55조8492억원…시 제출안보다 1047억원 늘어",
+"source": "이데일리",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbEt6Y3A4bUlySXRDUURNZmJEa3hfOGNMTTlZYjNzdWFTQkVzLXI5b3gtVlRibER3cU84QnRWa2VvQmJOYW4xRFZJWDU4TFRWN3ZUVnoyUlhvTFFnWl9oYjhIbTFzU2V2cVQ2ZHEyVEpYSWNqVGo1dnJNLU1qQnJXaQ?oc=5",
+"time": "2026-12-16T13:58:58+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
-"latest": "서울시 내년 예산 55조 8492억원 확정…1047억원 증액",
+"latest": "서울시 내년 예산 55조8492억원…시 제출안보다 1047억원 늘어",
 "tok": [
 "1047억원",
 "55조",
+"55조8492억원",
 "8492억원",
 "내년",
+"늘어",
 "서울시",
 "예산",
+"제출안보다",
 "증액",
 "확정"
 ]
@@ -3706,11 +3725,11 @@
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "화재": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -3726,7 +3745,7 @@
 },
 "폭발": {
 "n30": 4,
-"base": 0.9,
+"base": 0.8,
 "spike": false
 },
 "붕괴": {
@@ -3740,23 +3759,23 @@
 "spike": false
 },
 "미사일": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 4,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
 "지하철": {
 "n30": 0,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "사고": {
 "n30": 2,
-"base": 2.6,
+"base": 2.5,
 "spike": false
 },
 "실종": {
@@ -3999,17 +4018,17 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.56,
-"화재": 0.08,
+"지진": 0.6,
+"화재": 0.07,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.85,
+"폭발": 0.77,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.41,
-"사고": 2.5,
+"지하철": 0.37,
+"사고": 2.45,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
