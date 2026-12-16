@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T23:28:48.026332+00:00",
+"updated": "2026-12-16T23:31:06.494342+00:00",
 "errors": [],
 "events": [
 {
@@ -62,11 +62,12 @@
 "id": "HVXeHUwMjdfenU2Y2lsZwoc52243",
 "first": "2026-12-16T22:43:32+00:00",
 "last": "2026-12-16T23:20:45+00:00",
-"updated": "2026-12-16T23:24:14.362001+00:00",
+"updated": "2026-12-16T23:31:06.494342+00:00",
 "headline": "트럼프 \"중국과 첨단 아닌 반도체 협력 확대 의향\"",
 "cat": "경제",
 "regions": [],
 "sources": [
+"SBS Biz",
 "문화일보",
 "연합뉴스",
 "한국경제"
@@ -77,6 +78,13 @@
 "source": "연합뉴스",
 "link": "https://www.yna.co.kr/view/AKR20261217022700071",
 "time": "2026-12-16T22:42:06+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보] 트럼프 中과 첨단 아닌 반도체 협력 확대 의향",
+"source": "SBS Biz",
+"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xalQyVkNLMGMwMVhwelJOZENOOHhYY0tKckd2cGFXd3I0YW9MM0dXLTdQQVRjclJVZG9Bb3luN0FTTWVLamRzM1dLaVViTDhkTmx30gFYQVVfeXFMTl9nWjMyT0ZkdVdJR0I2V2t6NF9Ybnd2cklfS01DNm5zSWxkWFFVNzBZbzF2RS1TcnVTbnBaSmNyQk1SOXNNSDlvWTU1SU5IWVJWMF8xd2p4Qg?oc=5",
+"time": "2026-12-16T22:43:00+00:00",
 "stage": "속보"
 },
 {
@@ -97,6 +105,7 @@
 "level": "URGENT",
 "latest": "트럼프 “시진핑과 북 문제 논의…중국과 첨단 아닌 반도체 협력 확대 의향”",
 "tok": [
+"中과",
 "논의",
 "문제",
 "반도체",
@@ -2678,14 +2687,14 @@
 "spike": false
 },
 "정전": {
-"n30": 3,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "폭발": {
-"n30": 7,
+"n30": 2,
 "base": 0.5,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 1,
@@ -2698,17 +2707,17 @@
 "spike": false
 },
 "미사일": {
-"n30": 4,
+"n30": 3,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 2,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
-"n30": 4,
+"n30": 1,
 "base": 0.4,
 "spike": false
 },
@@ -2991,38 +3000,23 @@
 "url": "https://www.youtube.com/watch?v=V_7ZvGj-PoE"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 7,
-"base": 0.5,
-"spike": true,
-"since": "2026-12-16T23:28:48.026332+00:00"
-},
-{
-"term": "속보",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-16T23:28:48.026332+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.45,
+"폭발": 0.41,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.37,
-"사고": 1.71,
+"지하철": 0.33,
+"사고": 1.74,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.6,
+"먹통": 0.64,
 "산불": 0.05
 },
 "errors": [],
@@ -3343,14 +3337,14 @@
 "time": "2026-12-16T21:50:00+00:00",
 "news": [
 {
-"title": "변호사 없이 AI로 소송 준비…대형 보험사 상대 1심 승소",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261215171600065"
+"title": "변호사 없이 챗GPT로 소송…대형 보험사 이겼다",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Society/article/all/20261216/135213606/2"
 },
 {
-"title": "[이슈 톡톡] 변호사 없이 챗GPT로 소송‥보험사 상대 1심 승소",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001197_37012.html"
+"title": "대형보험사 소송이긴 30대여성…‘무료 변론’ 천재변호사의 정체",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/society/12236188"
 }
 ],
 "new": true
@@ -3361,9 +3355,9 @@
 "time": "2026-12-16T21:50:00+00:00",
 "news": [
 {
-"title": "AccuWeather Alert for more snow moving into Chicago area overnight",
-"source": "ABC7 Chicago",
-"link": "https://abc7chicago.com/videoClip/20169700/"
+"title": "Zebras, lions at Lincoln Park Zoo enjoy snow",
+"source": "CBS News",
+"link": "https://www.cbsnews.com/chicago/news/zebras-lions-at-lincoln-park-zoo-enjoy-snow/"
 },
 {
 "title": "Chicagoans to shiver through the coldest morning in 9 months",
@@ -3379,14 +3373,14 @@
 "time": "2026-12-16T21:40:00+00:00",
 "news": [
 {
-"title": "Directo: Arosa 0-4 Atlético de Madrid",
-"source": "Página oficial del Atlético de Madrid",
-"link": "https://www.atleticodemadrid.com/directos/arosa-atletico-de-madrid-15-12-2026-21-00"
+"title": "0-5. Arnau Ortiz liquida al Arosa con cuatro goles",
+"source": "Yahoo",
+"link": "https://es-us.noticias.yahoo.com/deportes/0-5-arnau-ortiz-liquida-220047024.html"
 },
 {
-"title": "Simeone alinea un once con rotaciones condicionado por las bajas",
-"source": "Infobae",
-"link": "https://www.infobae.com/espana/agencias/2026/12/16/simeone-alinea-un-once-con-rotaciones-condicionado-por-las-bajas/"
+"title": "Copa del Rey | El Atlético de Madrid se apunta a otra ronda con una goleada",
+"source": "Fichajes.com",
+"link": "https://www.fichajes.com/a3755100730984385858-copa-del-rey-el-atletico-de-madrid-se-apunta-a-otra-ronda-con-una-goleada"
 }
 ],
 "new": true
