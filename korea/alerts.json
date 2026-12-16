@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T18:22:53.017870+00:00",
+"updated": "2026-12-16T18:25:06.753451+00:00",
 "errors": [],
 "events": [
 {
@@ -1520,12 +1520,12 @@
 "spike": false
 },
 "폭발": {
-"n30": 1,
+"n30": 0,
 "base": 0.2,
 "spike": false
 },
 "붕괴": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -1801,18 +1801,18 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.15,
+"지진": 0.24,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.2,
-"붕괴": 0.07,
+"폭발": 0.18,
+"붕괴": 0.06,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.11,
+"속보": 0.1,
 "지하철": 0.05,
-"사고": 0.09,
-"실종": 0.08,
+"사고": 0.08,
+"실종": 0.07,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -2032,6 +2032,24 @@
 },
 "trends": [
 {
+"term": "psg",
+"traffic": "100+",
+"time": "2026-12-16T17:10:00+00:00",
+"news": [
+{
+"title": "PSG : l’ouverture du score de Ferran Torres face au Mamelodi",
+"source": "Foot Mercato",
+"link": "https://www.footmercato.net/a6852300164759388098-psg-louverture-du-score-de-ferran-torres-face-au-mamelodi"
+},
+{
+"title": "DIRECT - Finale de la Coupe Intercontinentale : PSG - Mamelodi Sundowns",
+"source": "ici.fr",
+"link": "https://www.ici.fr/ile-de-france/paris-75/paris/direct-finale-de-la-coupe-intercontinentale-psg-mamelodi-sundowns-8618736"
+}
+],
+"new": true
+},
+{
 "term": "al-fayha vs al-nassr",
 "traffic": "200+",
 "time": "2026-12-16T16:40:00+00:00",
@@ -2045,24 +2063,6 @@
 "title": "Licensable picture: Saudi Pro League - Al Fayha v Al Nassr",
 "source": "Reuters Connect",
 "link": "https://www.reutersconnect.com/item/saudi-pro-league-al-fayha-v-al-nassr/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0cxOFFHNzU"
-}
-],
-"new": true
-},
-{
-"term": "fifa 인터컨티넨털컵",
-"traffic": "200+",
-"time": "2026-12-16T15:50:00+00:00",
-"news": [
-{
-"title": "Qatar Intercontinental Cup Soccer",
-"source": "Corsicana Daily Sun",
-"link": "https://www.corsicanadailysun.com/sports/national_sports/qatar-intercontinental-cup-soccer/image_4f2d4ccd-8117-5f7c-b77c-9436c46e05b5.html"
-},
-{
-"title": "Qatar Intercontinental Cup Soccer",
-"source": "Idaho Press",
-"link": "http://www.idahopress.com/sports/national/qatar-intercontinental-cup-soccer/image_465c5b82-f66a-5ffb-b13e-788b37e21b03.html"
 }
 ],
 "new": true
@@ -2176,24 +2176,6 @@
 "new": true
 },
 {
-"term": "대학",
-"traffic": "1000+",
-"time": "2026-12-16T14:30:00+00:00",
-"news": [
-{
-"title": "교육부, 문과·예체능 AI 교육에 132억원 투입…지원 대학 40곳으로 확대",
-"source": "제민일보",
-"link": "https://www.jemin.com/news/articleView.html?idxno=852231"
-},
-{
-"title": "대학생 구독료 부담 없이 생성형 AI 이용··· ‘대학생 AI 공동구독 지원사업’ 추진 : 네이버 블로그",
-"source": "Naver Blog",
-"link": "https://blog.naver.com/PostView.naver?blogId=mcst_pr&logNo=224517255192&redirect=Dlog"
-}
-],
-"new": true
-},
-{
 "term": "진중권",
 "traffic": "100+",
 "time": "2026-12-16T14:30:00+00:00",
@@ -2207,6 +2189,24 @@
 "title": "같은 날 탄핵과 면직… 조희대·박상용 살아 돌아올 수 있을까",
 "source": "조선일보",
 "link": "https://www.chosun.com/politics/2026/12/17/7TYRN37ZXFBVTOA6YK5P4B7ORY/"
+}
+],
+"new": true
+},
+{
+"term": "대학",
+"traffic": "1000+",
+"time": "2026-12-16T14:30:00+00:00",
+"news": [
+{
+"title": "교육부, 내년 'AI 기본교육과정 개발' 참여대학 20곳 추가 선정",
+"source": "매일경제 마켓",
+"link": "https://stock.mk.co.kr/news/view/1218315"
+},
+{
+"title": "대학생 구독료 부담 없이 생성형 AI 이용··· ‘대학생 AI 공동구독 지원사업’ 추진 : 네이버 블로그",
+"source": "Naver Blog",
+"link": "https://blog.naver.com/PostView.naver?blogId=mcst_pr&logNo=224517255192&redirect=Dlog"
 }
 ],
 "new": true
