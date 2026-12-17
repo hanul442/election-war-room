@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T08:29:24.281034+00:00",
+"updated": "2026-12-17T08:31:38.859790+00:00",
 "errors": [],
 "events": [
 {
@@ -537,6 +537,59 @@
 ]
 },
 {
+"id": "iT3dxNGxWZ1pwdFVQb3Uxoc50758",
+"first": "2026-12-17T07:58:33+00:00",
+"last": "2026-12-17T08:08:54+00:00",
+"updated": "2026-12-17T08:31:38.859790+00:00",
+"headline": "목포서 실종된 여고생, 하루 만에 숨진 채 발견",
+"cat": "기타",
+"regions": [
+"전남"
+],
+"sources": [
+"강원일보",
+"문화일보",
+"연합뉴스"
+],
+"updates": [
+{
+"title": "목포서 실종된 10대 여고생, 하루 만에 숨진 채 발견",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261217158000054",
+"time": "2026-12-17T07:42:48+00:00",
+"stage": "후속"
+},
+{
+"title": "[속보]목포서 실종된 여고생, 하루 만에 숨진 채 발견",
+"source": "문화일보",
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NM3VfTUk2SXVrdmlkaE9qNkNvNlJNaTZydUZPTzhsQU1uVWplVGp4cDVfRFI2dy1yYV9SVkwzMjBiT3dxNGxWZ1pwdFVQb3Ux?oc=5",
+"time": "2026-12-17T07:58:33+00:00",
+"stage": "얼럿"
+},
+{
+"title": "[속보] 목포서 실종된 10대 여고생, 실종 신고 하루 만에 숨진 채 발견",
+"source": "강원일보",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0VGd2alkzd1FPS3VvLVlLcDYxNXF0Z0pOZDk5SXVybVNSWVl3WUtiZG5HRG5jU2Z4NFJZMUtCeXJoZ3lCZ2xJTGJoQVpONFpBOGhFb3k1ZVlrekU?oc=5",
+"time": "2026-12-17T08:08:54+00:00",
+"stage": "속보"
+}
+],
+"level": "URGENT",
+"latest": "목포서 실종된 10대 여고생, 실종 신고 하루 만에 숨진 채 발견",
+"tok": [
+"10대",
+"만에",
+"목포서",
+"발견",
+"숨진",
+"신고",
+"실종",
+"실종된",
+"여고생",
+"하루"
+]
+},
+{
 "id": "jVGQ3B6MzB4MjZKMTdWNAoc50616",
 "first": "2026-12-17T06:16:25+00:00",
 "last": "2026-12-17T08:07:57+00:00",
@@ -1026,49 +1079,6 @@
 "특검팀",
 "혐의",
 "확보"
-]
-},
-{
-"id": "iT3dxNGxWZ1pwdFVQb3Uxoc50758",
-"first": "2026-12-17T07:58:33+00:00",
-"last": "2026-12-17T07:58:33+00:00",
-"updated": "2026-12-17T08:04:26.937295+00:00",
-"headline": "목포서 실종된 여고생, 하루 만에 숨진 채 발견",
-"cat": "기타",
-"regions": [
-"전남"
-],
-"sources": [
-"문화일보",
-"연합뉴스"
-],
-"updates": [
-{
-"title": "목포서 실종된 10대 여고생, 하루 만에 숨진 채 발견",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261217158000054",
-"time": "2026-12-17T07:42:48+00:00",
-"stage": "후속"
-},
-{
-"title": "[속보]목포서 실종된 여고생, 하루 만에 숨진 채 발견",
-"source": "문화일보",
-"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NM3VfTUk2SXVrdmlkaE9qNkNvNlJNaTZydUZPTzhsQU1uVWplVGp4cDVfRFI2dy1yYV9SVkwzMjBiT3dxNGxWZ1pwdFVQb3Ux?oc=5",
-"time": "2026-12-17T07:58:33+00:00",
-"stage": "얼럿"
-}
-],
-"level": "URGENT",
-"latest": "목포서 실종된 여고생, 하루 만에 숨진 채 발견",
-"tok": [
-"10대",
-"만에",
-"목포서",
-"발견",
-"숨진",
-"실종된",
-"여고생",
-"하루"
 ]
 },
 {
@@ -3388,12 +3398,12 @@
 "terms": {
 "지진": {
 "n30": 0,
-"base": 0.9,
+"base": 0.8,
 "spike": false
 },
 "화재": {
-"n30": 3,
-"base": 0.8,
+"n30": 2,
+"base": 0.7,
 "spike": false
 },
 "불났": {
@@ -3418,11 +3428,11 @@
 },
 "대피": {
 "n30": 0,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "미사일": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -3432,13 +3442,13 @@
 "spike": true
 },
 "지하철": {
-"n30": 6,
+"n30": 3,
 "base": 1.4,
-"spike": true
+"spike": false
 },
 "사고": {
-"n30": 3,
-"base": 2.1,
+"n30": 4,
+"base": 2.2,
 "spike": false
 },
 "실종": {
@@ -3469,11 +3479,21 @@
 },
 "posts": [
 {
+"text": "몇년전만해도 외가만 제정신이 아닌 줄 알았는데(범죄의온상), 친가는 멀쩡한 척 하는 또라이집단이라는걸 올해 아버지 사고 덕에 알았습니다",
+"handle": "passawayplz.rip",
+"name": "퇴마단원 장마 [메인글봐주세요]",
+"time": "2026-12-17T08:30:04.642Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/passawayplz.rip/post/3n4u2uentcc2j",
+"term": "사고"
+},
+{
 "text": "아...\n시오사고싶은데\n돈없어\n시오하게 돈주실분 지금할인하니까8만원만주시면됩니다",
 "handle": "kimnemo.bsky.social",
 "name": "공원젓가락파괴자네모",
 "time": "2026-12-17T08:27:45.146Z",
-"likes": 0,
+"likes": 1,
 "reposts": 0,
 "url": "https://bsky.app/profile/kimnemo.bsky.social/post/3n4u2ovwbmc2t",
 "term": "사고"
@@ -3698,29 +3718,22 @@
 "n30": 6,
 "base": 0.3,
 "spike": true,
-"since": "2026-12-17T08:29:24.281034+00:00"
-},
-{
-"term": "지하철",
-"n30": 6,
-"base": 1.4,
-"spike": true,
-"since": "2026-12-17T08:29:24.281034+00:00"
+"since": "2026-12-17T08:31:38.859790+00:00"
 }
 ],
 "baseline": {
-"지진": 0.84,
-"화재": 0.69,
+"지진": 0.76,
+"화재": 0.62,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.3,
-"붕괴": 0.51,
-"대피": 0.69,
+"폭발": 0.27,
+"붕괴": 0.56,
+"대피": 0.62,
 "미사일": 0.05,
-"속보": 0.3,
-"지하철": 1.44,
-"사고": 2.17,
-"실종": 0.74,
+"속보": 0.27,
+"지하철": 1.5,
+"사고": 2.35,
+"실종": 0.77,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -3891,9 +3904,9 @@
 "time": "2026-12-17T07:20:00+00:00",
 "news": [
 {
-"title": "'독박투어' 김준호, 은근한 아내 자랑…유민상 발끈",
-"source": "데일리스포츠한국",
-"link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436821"
+"title": "‘독박투어’ 유민상, 압도적 먹성에 한우 식사비 65만원",
+"source": "천지일보",
+"link": "https://www.newscj.com/news/articleView.html?idxno=3458328"
 },
 {
 "title": "김준호 “♥김지민, 내 뱃살 보고 바람 못 피우겠다고”",
@@ -4006,14 +4019,14 @@
 "time": "2026-12-17T06:10:00+00:00",
 "news": [
 {
-"title": "규정타석 채우면 MVP…'연봉 8억' 김도영의 다음 과제는 연속성",
-"source": "파이낸셜뉴스",
-"link": "https://www.fnnews.com/news/202612150807431632"
-},
-{
 "title": "시상식 시즌 OFF…도영이는 이제 잠수 탔어요",
 "source": "스포츠경향",
 "link": "https://sports.khan.co.kr/article/202612160905006"
+},
+{
+"title": "[영상] 김도영 연봉 8억 원이 싸다는 여론…따져보니 팩트?",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8737990"
 }
 ],
 "new": true
@@ -4029,9 +4042,9 @@
 "link": "https://www.vegannews.co.kr/news/article.html?no=424121"
 },
 {
-"title": "삼성전자, CES 2027서 북미 특화 주방가전 공개",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261217029900003"
+"title": "삼성전자, CES 2027서 북미 맞춤형 주방가전 공개…AI 냉장고·인덕션 선봬",
+"source": "경기일보",
+"link": "https://www.kyeonggi.com/article/20261217580348"
 }
 ],
 "new": true
