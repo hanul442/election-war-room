@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T04:13:12.356732+00:00",
+"updated": "2026-12-17T04:15:29.597975+00:00",
 "errors": [],
 "events": [
 {
@@ -142,11 +142,12 @@
 "id": "viewAKR202612171001000020401",
 "first": "2026-12-17T04:01:17+00:00",
 "last": "2026-12-17T04:09:04+00:00",
-"updated": "2026-12-17T04:13:12.356732+00:00",
+"updated": "2026-12-17T04:15:29.597975+00:00",
 "headline": "우리은행, 제휴서비스 시스템 해킹…개인정보 1만4천건 유출",
 "cat": "경제",
 "regions": [],
 "sources": [
+"뉴스1",
 "뉴스핌",
 "매일경제",
 "스페셜타임스",
@@ -199,6 +200,13 @@
 "stage": "속보"
 },
 {
+"title": "[속보] 우리은행도 뚫렸다…개인정보 1.4만 건 유출",
+"source": "뉴스1",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4tVElEREN2aEdPQ0dMNlNCN1Jtb0lmRm1mdzZlWURDWjdZMTM4RTNqd3JtcnNRa1JGS01fYWlGdS1WV1R6VW13STBhRVNLcXBHMlF3OHZwMW9ETnNQREg4Z2lR?oc=5",
+"time": "2026-12-17T04:08:53+00:00",
+"stage": "속보"
+},
+{
 "title": "[속보] 우리은행, 제휴서비스 시스템 해킹…개인정보 1만4000건 유출",
 "source": "중앙일보",
 "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwT2FFeGJzTGF6UVVjcV9XMG9oT29OUS1wa1lXT054YzM2Nnp2SWMzSXhlek10T3FNU2VSbHZwbnVBaEdOcFM1RmdrX2FmV0VqTmg1R2xR?oc=5",
@@ -218,8 +226,10 @@
 "tok": [
 "1만4000건",
 "1만4천건",
+"4만",
 "AI",
 "개인정보",
+"뚫렸다",
 "시스템",
 "우리은행",
 "유출",
@@ -3457,7 +3467,7 @@
 },
 "폭발": {
 "n30": 1,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "붕괴": {
@@ -3476,13 +3486,13 @@
 "spike": false
 },
 "속보": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "지하철": {
 "n30": 0,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "사고": {
@@ -3717,13 +3727,13 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.41,
-"붕괴": 0.71,
+"폭발": 0.37,
+"붕괴": 0.74,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.14,
-"사고": 2.43,
+"지하철": 0.13,
+"사고": 2.49,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3913,14 +3923,14 @@
 "time": "2026-12-17T03:10:00+00:00",
 "news": [
 {
-"title": "[단독]LG 4개 계열사 임직원 포털 ID 유출… 개인정보위 신고",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Economy/article/all/20261217/135216214/1"
+"title": "NVIDIA, 한국 대표 3개 컨소시엄과 협력해 전 국민 AI 서비스 ‘모두의 AI’ 혁신 가속",
+"source": "NVIDIA",
+"link": "https://blogs.nvidia.co.kr/blog/modu-ai-korea-sovereign-ai-inference/"
 },
 {
-"title": "LG, 4개 계열사 임직원 포털 ID 유출 정황…관계기관 신고",
-"source": "연합뉴스TV",
-"link": "https://www.yonhapnewstv.co.kr/news/AKR20261217105946N3K"
+"title": "2500억 투입하는 ‘모두의 AI’… 출시 첫날부터 피클과 연동 모색",
+"source": "조선일보",
+"link": "https://www.chosun.com/economy/tech_it/2026/12/17/B4XUGSHFHFBGTKLO2RPZEBSXLA/"
 }
 ],
 "new": true
@@ -3962,6 +3972,24 @@
 "new": true
 },
 {
+"term": "듄: 파트 3",
+"traffic": "5000+",
+"time": "2026-12-17T02:50:00+00:00",
+"news": [
+{
+"title": "“멀티버스는 역병”···길 잃은 마블, ‘로다주’에게 다시 운명을 걸다",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612170600091"
+},
+{
+"title": "'듄스데이' 개막…연말 겨냥 수작들도 개봉",
+"source": "SBS 뉴스",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008897578"
+}
+],
+"new": true
+},
+{
 "term": "실종자",
 "traffic": "200+",
 "time": "2026-12-17T02:50:00+00:00",
@@ -3975,24 +4003,6 @@
 "title": "제주 우도서 실종된 50대, 수색 사흘째 숨진 채 발견",
 "source": "제주의소리",
 "link": "https://www.jejusori.net/news/articleView.html?idxno=509356"
-}
-],
-"new": true
-},
-{
-"term": "듄: 파트 3",
-"traffic": "2000+",
-"time": "2026-12-17T02:50:00+00:00",
-"news": [
-{
-"title": "“멀티버스는 역병”···길 잃은 마블, ‘로다주’에게 다시 운명을 걸다",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202612170600091"
-},
-{
-"title": "'듄스데이' 개막…연말 겨냥 수작들도 개봉",
-"source": "SBS 뉴스",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008897578"
 }
 ],
 "new": true
@@ -4028,14 +4038,14 @@
 "time": "2026-12-17T02:20:00+00:00",
 "news": [
 {
-"title": "94세 의사 남편·38세 아내, 둘째 계획에…“잔인하다” 발칵 왜",
-"source": "미주중앙일보",
-"link": "https://www.koreadaily.com/article/20261216143536726"
-},
-{
 "title": "94세 의사와 아들 낳은 38세 여성…\"돈 때문에 결혼? 남편 파산 상태였다\"",
 "source": "뉴스1",
 "link": "https://www.news1.kr/world/general-world/6388913"
+},
+{
+"title": "94세 의사 남편·38세 아내, 둘째 계획에…“잔인하다” 발칵 왜",
+"source": "미주중앙일보",
+"link": "https://www.koreadaily.com/article/20261216143536726"
 }
 ],
 "new": true
