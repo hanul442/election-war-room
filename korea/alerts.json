@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-17T21:21:57.346551+00:00",
+"updated": "2026-12-17T21:24:11.520436+00:00",
 "errors": [],
 "events": [
 {
 "id": "wNISX20261217_00039141091432",
 "first": "2026-12-17T14:32:58+00:00",
-"last": "2026-12-17T21:20:13+00:00",
-"updated": "2026-12-17T21:21:57.346551+00:00",
+"last": "2026-12-17T21:22:01+00:00",
+"updated": "2026-12-17T21:24:11.520436+00:00",
 "headline": "뉴욕증시, 기술주 반등에 상승 출발…나스닥 1.9%↑",
 "cat": "경제",
 "regions": [],
@@ -101,16 +101,31 @@
 "stage": "속보"
 },
 {
+"title": "[속보]뉴욕증시 3대 지수 일제히 급등…필라델피아 반도체지수 8.65% 상승",
+"source": "CBC뉴스",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWeTYwa09UVU5tYVQtVzAxYng0UmUyWG5xM3JJRlc4Y0dvdjh2cmlKcm1HRnNtZWVETXMtVG1HdkhyajhkZ2NTU0UyQzFTNEZYMUFNaGVLM0dfVjRVNUFEclV6aGJReFRs?oc=5",
+"time": "2026-12-17T21:16:00+00:00",
+"stage": "속보"
+},
+{
 "title": "대중국 반도체 수출 기대감에 뉴욕증시 '급등'",
 "source": "SBS",
 "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898753&plink=RSSLINK&cooper=RSSREADER",
 "time": "2026-12-17T21:20:13+00:00",
 "stage": "후속"
+},
+{
+"title": "뉴욕증시, 이틀째 상승…엔비디아 12% 급등에 나스닥 4.1%↑",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261218_0003914160",
+"time": "2026-12-17T21:22:01+00:00",
+"stage": "후속"
 }
 ],
 "level": "URGENT",
-"latest": "대중국 반도체 수출 기대감에 뉴욕증시 '급등'",
+"latest": "뉴욕증시, 이틀째 상승…엔비디아 12% 급등에 나스닥 4.1%↑",
 "tok": [
+"3대",
 "AI",
 "VIX",
 "강세",
@@ -125,6 +140,7 @@
 "마이크론",
 "반도체",
 "반도체주",
+"반도체지수",
 "반등",
 "상승",
 "수출",
@@ -134,6 +150,7 @@
 "엔비디아",
 "이상",
 "이틀째",
+"일제히",
 "주도",
 "지수",
 "출발",
@@ -2609,7 +2626,7 @@
 "spike": false
 },
 "붕괴": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -2624,8 +2641,8 @@
 "spike": false
 },
 "속보": {
-"n30": 6,
-"base": 0.6,
+"n30": 5,
+"base": 0.7,
 "spike": true
 },
 "지하철": {
@@ -2915,10 +2932,10 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 6,
-"base": 0.6,
+"n30": 5,
+"base": 0.7,
 "spike": true,
-"since": "2026-12-17T21:21:57.346551+00:00"
+"since": "2026-12-17T21:24:11.520436+00:00"
 }
 ],
 "baseline": {
@@ -2930,9 +2947,9 @@
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.74,
+"속보": 0.87,
 "지하철": 0.05,
-"사고": 0.71,
+"사고": 0.74,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3162,8 +3179,44 @@
 },
 "trends": [
 {
+"term": "이준영",
+"traffic": "100+",
+"time": "2026-12-17T20:20:00+00:00",
+"news": [
+{
+"title": "군대 간 이준영, 대상 받았다…“초라한 제가 대신” 시상대 오른 아버지",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/hot-issues/12236947"
+},
+{
+"title": "이준호는 쉴 틈이 없다…또 트로피 들고 차기작까지 접수 [투데이픽]",
+"source": "MBC",
+"link": "https://m.imbc.com/enews/view/528391"
+}
+],
+"new": true
+},
+{
+"term": "real ávila vs real madrid",
+"traffic": "500+",
+"time": "2026-12-17T20:10:00+00:00",
+"news": [
+{
+"title": "Real Ávila - Real Madrid, en directo, el partido de la Copa del Rey en vivo",
+"source": "EL PAÍS",
+"link": "https://elpais.com/deportes/futbol/2026-12-17/real-avila-real-madrid-en-directo-el-partido-de-la-copa-del-rey-en-vivo.html"
+},
+{
+"title": "Los no convocados para Ávila se entrenan en Valdebebas junto a un grupo de canteranos",
+"source": "HolaNews",
+"link": "https://holanews.com/los-no-convocados-para-avila-se-entrenan-en-valdebebas-junto-a-un-grupo-de-canteranos/"
+}
+],
+"new": true
+},
+{
 "term": "이다현",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-17T20:10:00+00:00",
 "news": [
 {
@@ -3180,19 +3233,14 @@
 "new": true
 },
 {
-"term": "real ávila vs real madrid",
-"traffic": "200+",
+"term": "울산광역시",
+"traffic": "100+",
 "time": "2026-12-17T20:10:00+00:00",
 "news": [
 {
-"title": "Mourinho alinea a Endrick y Thiago Pitarch en la Copa en Ávila",
-"source": "Tu Futbolero",
-"link": "https://www.tufutbolero.com/novedades/mourinho-alinea-a-endrick-y-thiago-pitarch-en-la-copa-en-avi-ed7a12"
-},
-{
-"title": "Los no convocados para Ávila se entrenan en Valdebebas junto a un grupo de canteranos",
-"source": "HolaNews",
-"link": "https://holanews.com/los-no-convocados-para-avila-se-entrenan-en-valdebebas-junto-a-un-grupo-de-canteranos/"
+"title": "\"작은 온정이 모여 이웃들에 큰 희망으로\"",
+"source": "울산제일일보",
+"link": "http://www.ujeil.com/news/articleView.html?idxno=396887"
 }
 ],
 "new": true
@@ -3303,31 +3351,6 @@
 "link": "https://www.jemin.com/news/articleView.html?idxno=852505"
 }
 ],
-"new": true
-},
-{
-"term": "혼인",
-"traffic": "200+",
-"time": "2026-12-17T14:40:00+00:00",
-"news": [
-{
-"title": "혼인신고하면 현금 100만원…초혼·재혼 상관없이 정부가 쏜다",
-"source": "경기일보",
-"link": "https://www.kyeonggi.com/article/20261217580518"
-},
-{
-"title": "“결혼하면 100만원 쏜다”…전남광주, 혼인지원금 도입",
-"source": "서울경제",
-"link": "https://www.sedaily.com/article/20127847"
-}
-],
-"new": false
-},
-{
-"term": "연합뉴스",
-"traffic": "100+",
-"time": "2026-12-17T14:30:00+00:00",
-"news": [],
 "new": true
 }
 ],
