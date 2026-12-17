@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T20:09:52.684326+00:00",
+"updated": "2026-12-17T20:12:05.528051+00:00",
 "errors": [],
 "events": [
 {
@@ -2999,34 +2999,6 @@
 "이틀전",
 "지진까지"
 ]
-},
-{
-"id": "uQjVBYzNhZzRWanNuVXBNoc51409",
-"first": "2026-12-17T14:09:56+00:00",
-"last": "2026-12-17T14:09:56+00:00",
-"updated": "2026-12-17T15:07:54.987001+00:00",
-"headline": "李대통령, 13~19일 美 G20 정",
-"cat": "정치",
-"regions": [],
-"sources": [
-"이투데이"
-],
-"updates": [
-{
-"title": "[속보] 李대통령, 13~19일 美 G20 정",
-"source": "이투데이",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94dTFSV293VURCajdlVVlKbFVuN0dNNnVUdkhTY1lfWS0xb2dKQ05mNFVwUmxQbjRjTXVfeUoxNDJkZFM5aGZkQ05jOHdibXM3UHhZd3ZBSGVuQjVBYzNhZzRWanNuVXBN?oc=5",
-"time": "2026-12-17T14:09:56+00:00",
-"stage": "얼럿"
-}
-],
-"level": "URGENT",
-"latest": "李대통령, 13~19일 美 G20 정",
-"tok": [
-"19일",
-"G20",
-"李대통령"
-]
 }
 ],
 "sns": {
@@ -3057,8 +3029,8 @@
 "spike": false
 },
 "붕괴": {
-"n30": 1,
-"base": 0.2,
+"n30": 0,
+"base": 0.1,
 "spike": false
 },
 "대피": {
@@ -3072,9 +3044,9 @@
 "spike": false
 },
 "속보": {
-"n30": 4,
-"base": 1.3,
-"spike": false
+"n30": 5,
+"base": 1.4,
+"spike": true
 },
 "지하철": {
 "n30": 0,
@@ -3113,6 +3085,16 @@
 }
 },
 "posts": [
+{
+"text": "속보: 트럼프 대통령, 엡스타인은 '내 친구가 아니었으며 그 반대였다'고 말해",
+"handle": "spectatorindexko.bsky.social",
+"name": "The Spectator Index 한국어",
+"time": "2026-12-17T20:10:42.552Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n4vbyalz5d2g",
+"term": "속보"
+},
 {
 "platform": "YouTube",
 "text": "[속보] 4대 은행 전부 해킹?! 지금 당장 앱에서 '이것'부터 막으세요! #은행해킹 #대포통장 #안심차단 #금융보안 #쇼츠",
@@ -3305,18 +3287,26 @@
 "url": "https://www.youtube.com/watch?v=rrewJC9hZaM"
 }
 ],
-"spikes": [],
+"spikes": [
+{
+"term": "속보",
+"n30": 5,
+"base": 1.4,
+"spike": true,
+"since": "2026-12-17T20:12:05.528051+00:00"
+}
+],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.14,
+"붕괴": 0.13,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 1.36,
-"지하철": 0.38,
+"속보": 1.52,
+"지하철": 0.34,
 "사고": 0.05,
 "실종": 0.05,
 "단수": 0.05,
