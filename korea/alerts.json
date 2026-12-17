@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-17T16:12:01.834586+00:00",
+"updated": "2026-12-17T16:14:19.829543+00:00",
 "errors": [],
 "events": [
 {
 "id": "ssutm_campaigntotal_news1134",
 "first": "2026-12-17T11:34:00+00:00",
 "last": "2026-12-17T16:06:55+00:00",
-"updated": "2026-12-17T16:09:44.542871+00:00",
+"updated": "2026-12-17T16:14:19.829543+00:00",
 "headline": "‘조희대 탄핵소추 규탄’ 고려대 학생총회 무산 수순···정족수 2000명 못채워",
 "cat": "정치",
 "regions": [],
@@ -165,6 +165,13 @@
 "stage": "후속"
 },
 {
+"title": "[속보] 고려대 학생총회, 2년 만에 개의…2천명 정족수 달성",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261218002000004",
+"time": "2026-12-17T16:05:21+00:00",
+"stage": "속보"
+},
+{
 "title": "[속보]고려대 '대법원장 탄핵 규탄' 학생총회 6시간30여분 만에 개의",
 "source": "뉴시스",
 "link": "https://www.newsis.com/view/NISX20261218_0003914126",
@@ -194,6 +201,7 @@
 "나오나",
 "넘어",
 "넘어야",
+"달성",
 "대기",
 "대법원장",
 "만에",
@@ -213,8 +221,7 @@
 "재연장",
 "절반",
 "정족수",
-"조희대",
-"종합2보"
+"조희대"
 ]
 },
 {
@@ -3402,7 +3409,7 @@
 },
 "정전": {
 "n30": 1,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "폭발": {
@@ -3432,7 +3439,7 @@
 },
 "지하철": {
 "n30": 3,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "사고": {
@@ -3457,7 +3464,7 @@
 },
 "먹통": {
 "n30": 0,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "산불": {
@@ -3682,32 +3689,32 @@
 "n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-17T16:12:01.834586+00:00"
+"since": "2026-12-17T16:14:19.829543+00:00"
 },
 {
 "term": "속보",
 "n30": 12,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-17T16:12:01.834586+00:00"
+"since": "2026-12-17T16:14:19.829543+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.14,
+"정전": 0.13,
 "폭발": 0.05,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.56,
-"사고": 0.27,
-"실종": 0.16,
+"지하철": 0.6,
+"사고": 0.24,
+"실종": 0.14,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.33,
+"먹통": 0.3,
 "산불": 0.05
 },
 "errors": [],
@@ -3933,6 +3940,24 @@
 "new": true
 },
 {
+"term": "모더나 주가",
+"traffic": "500+",
+"time": "2026-12-17T15:00:00+00:00",
+"news": [
+{
+"title": "모더나, 또 개장전 급등…맞춤형 mRNA 암 백신 방광암 임상 2상 성과",
+"source": "마켓인",
+"link": "https://marketin.edaily.co.kr/News/ReadE?newsId=04818326645679504"
+},
+{
+"title": "UBS 데스크 “모더나 급등세, 중간 결과 불확실성에 꺾일 수도”",
+"source": "Investing.com 한국어",
+"link": "https://kr.investing.com/news/stock-market-news/article-2213273"
+}
+],
+"new": true
+},
+{
 "term": "혼인",
 "traffic": "100+",
 "time": "2026-12-17T14:40:00+00:00",
@@ -3943,9 +3968,9 @@
 "link": "https://www.kyeonggi.com/article/20261217580518"
 },
 {
-"title": "혼인신고 했더니 부부 통장에 50만원씩…대체 무슨 돈",
-"source": "이데일리",
-"link": "https://www.edaily.co.kr/News/Read?newsId=03266886645679504&mediaCodeNo=257"
+"title": "전남광주통합특별시, 내년부터 혼인지원금 부부당 최대 100만 원",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/RPR20261216001400353"
 }
 ],
 "new": false
@@ -4024,7 +4049,7 @@
 },
 {
 "term": "편의점",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-17T14:00:00+00:00",
 "news": [
 {
@@ -4069,27 +4094,9 @@
 "link": "https://www.soompi.com/article/1896190wpp/stray-kids-unveils-tracklist-for-digital-album-skz-replay-2026-pt-2"
 },
 {
-"title": "Stray Kids Irreplaceable — Winter Music Video Teaser Released for Upcoming Digital Album",
+"title": "Stray Kids — New Digital Album ‘SKZ-REPLAY 2026 Pt.2’ Released Today",
 "source": "The Korea Daily",
-"link": "https://en.koreadaily.com/stray-kids-irreplaceable/"
-}
-],
-"new": true
-},
-{
-"term": "스타필드 빌리지 청주",
-"traffic": "100+",
-"time": "2026-12-17T13:00:00+00:00",
-"news": [
-{
-"title": "충청권 첫 스타필드, 18일 청주 엔포드호텔서 개장",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261217_0003913500"
-},
-{
-"title": "충청권 첫 스타필드 청주 상륙…5성급 호텔 결합 '차별화'",
-"source": "청주노컷",
-"link": "https://cj.nocutnews.co.kr/news/6623737"
+"link": "https://en.koreadaily.com/stray-kids-skz-replay-2026-pt2-album/"
 }
 ],
 "new": true
