@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T08:27:09.259889+00:00",
+"updated": "2026-12-17T08:29:24.281034+00:00",
 "errors": [],
 "events": [
 {
@@ -3388,12 +3388,12 @@
 "terms": {
 "지진": {
 "n30": 0,
-"base": 1.0,
+"base": 0.9,
 "spike": false
 },
 "화재": {
-"n30": 4,
-"base": 0.7,
+"n30": 3,
+"base": 0.8,
 "spike": false
 },
 "불났": {
@@ -3408,17 +3408,17 @@
 },
 "폭발": {
 "n30": 1,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "붕괴": {
 "n30": 2,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "대피": {
-"n30": 1,
-"base": 0.7,
+"n30": 0,
+"base": 0.8,
 "spike": false
 },
 "미사일": {
@@ -3428,16 +3428,16 @@
 },
 "속보": {
 "n30": 6,
-"base": 0.4,
+"base": 0.3,
 "spike": true
 },
 "지하철": {
 "n30": 6,
-"base": 1.3,
+"base": 1.4,
 "spike": true
 },
 "사고": {
-"n30": 2,
+"n30": 3,
 "base": 2.1,
 "spike": false
 },
@@ -3468,6 +3468,16 @@
 }
 },
 "posts": [
+{
+"text": "아...\n시오사고싶은데\n돈없어\n시오하게 돈주실분 지금할인하니까8만원만주시면됩니다",
+"handle": "kimnemo.bsky.social",
+"name": "공원젓가락파괴자네모",
+"time": "2026-12-17T08:27:45.146Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/kimnemo.bsky.social/post/3n4u2ovwbmc2t",
+"term": "사고"
+},
 {
 "text": "디지아오서 디지ㅁ이랑 영화보려면 영화 티켓도 2인용으로 끊어야할까..? 지하철은 그래보이는데",
 "handle": "akrud885.bsky.social",
@@ -3530,7 +3540,7 @@
 "handle": "imagines-narae.bsky.social",
 "name": "나래",
 "time": "2026-12-17T08:07:21.446Z",
-"likes": 3,
+"likes": 4,
 "reposts": 0,
 "url": "https://bsky.app/profile/imagines-narae.bsky.social/post/3n4tzkdjdhs2y",
 "term": "사고"
@@ -3680,47 +3690,37 @@
 "time": "2026-12-17T08:00:01Z",
 "term": "화재",
 "url": "https://www.youtube.com/watch?v=N1ER09dB2F4"
-},
-{
-"text": "머야머야 화재낫대 대피하래",
-"handle": "pincettesoul.bsky.social",
-"name": "핀셋",
-"time": "2026-12-17T07:58:24.450Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/pincettesoul.bsky.social/post/3n4tz2rf5js2w",
-"term": "화재"
 }
 ],
 "spikes": [
 {
 "term": "속보",
 "n30": 6,
-"base": 0.4,
+"base": 0.3,
 "spike": true,
-"since": "2026-12-17T08:27:09.259889+00:00"
+"since": "2026-12-17T08:29:24.281034+00:00"
 },
 {
 "term": "지하철",
 "n30": 6,
-"base": 1.3,
+"base": 1.4,
 "spike": true,
-"since": "2026-12-17T08:27:09.259889+00:00"
+"since": "2026-12-17T08:29:24.281034+00:00"
 }
 ],
 "baseline": {
-"지진": 0.93,
-"화재": 0.77,
+"지진": 0.84,
+"화재": 0.69,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.33,
-"붕괴": 0.45,
-"대피": 0.77,
+"폭발": 0.3,
+"붕괴": 0.51,
+"대피": 0.69,
 "미사일": 0.05,
-"속보": 0.33,
-"지하철": 1.38,
-"사고": 2.08,
-"실종": 0.71,
+"속보": 0.3,
+"지하철": 1.44,
+"사고": 2.17,
+"실종": 0.74,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
