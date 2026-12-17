@@ -1,16 +1,17 @@
 {
-"updated": "2026-12-17T07:59:56.284608+00:00",
+"updated": "2026-12-17T08:02:11.754648+00:00",
 "errors": [],
 "events": [
 {
 "id": "wNISX20261217_00039135860700",
 "first": "2026-12-17T07:00:00+00:00",
-"last": "2026-12-17T07:56:57+00:00",
-"updated": "2026-12-17T07:59:56.284608+00:00",
+"last": "2026-12-17T07:59:22+00:00",
+"updated": "2026-12-17T08:02:11.754648+00:00",
 "headline": "특검, '투표록 사후 수정' 선관위 직원 3명 구속영장 청구",
 "cat": "기타",
 "regions": [],
 "sources": [
+"SBS",
 "YTN",
 "경향신문",
 "뉴스1",
@@ -97,10 +98,17 @@
 "link": "https://www.newsis.com/view/NISX20261217_0003913775",
 "time": "2026-12-17T07:56:57+00:00",
 "stage": "종합"
+},
+{
+"title": "지방선거 '투표록 변조' 중앙·지방선관위 공무원 3명 구속영장",
+"source": "SBS",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898298&plink=RSSLINK&cooper=RSSREADER",
+"time": "2026-12-17T07:59:22+00:00",
+"stage": "후속"
 }
 ],
 "level": "BULLETIN",
-"latest": "특검, '투표록 사후 수정' 선관위 직원들 구속영장…\"100여명 연루\"",
+"latest": "지방선거 '투표록 변조' 중앙·지방선관위 공무원 3명 구속영장",
 "tok": [
 "100여명",
 "1명",
@@ -116,6 +124,7 @@
 "정황",
 "중앙",
 "증거인멸",
+"지방선거",
 "지방선관위",
 "직원",
 "직원들",
@@ -125,6 +134,40 @@
 "특검팀",
 "혐의",
 "확보"
+]
+},
+{
+"id": "iT3dxNGxWZ1pwdFVQb3Uxoc50758",
+"first": "2026-12-17T07:58:33+00:00",
+"last": "2026-12-17T07:58:33+00:00",
+"updated": "2026-12-17T08:02:11.754648+00:00",
+"headline": "목포서 실종된 여고생, 하루 만에 숨진 채 발견",
+"cat": "기타",
+"regions": [
+"전남"
+],
+"sources": [
+"문화일보"
+],
+"updates": [
+{
+"title": "[속보]목포서 실종된 여고생, 하루 만에 숨진 채 발견",
+"source": "문화일보",
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NM3VfTUk2SXVrdmlkaE9qNkNvNlJNaTZydUZPTzhsQU1uVWplVGp4cDVfRFI2dy1yYV9SVkwzMjBiT3dxNGxWZ1pwdFVQb3Ux?oc=5",
+"time": "2026-12-17T07:58:33+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "목포서 실종된 여고생, 하루 만에 숨진 채 발견",
+"tok": [
+"만에",
+"목포서",
+"발견",
+"숨진",
+"실종된",
+"여고생",
+"하루"
 ]
 },
 {
@@ -3534,46 +3577,13 @@
 "해킹",
 "해킹으"
 ]
-},
-{
-"id": "YFMMNZEFBENAN4UVKYVOFDJU0554",
-"first": "2026-12-17T05:54:48+00:00",
-"last": "2026-12-17T05:54:48+00:00",
-"updated": "2026-12-17T06:05:28.379146+00:00",
-"headline": "아시아나 마지막 비행기 타보니...팬들의 눈물과 박수가 가득",
-"cat": "기타",
-"regions": [],
-"sources": [
-"조선일보"
-],
-"updates": [
-{
-"title": "[단독]아시아나 마지막 비행기 타보니...팬들의 눈물과 박수가 가득",
-"source": "조선일보",
-"link": "https://www.chosun.com/economy/industry-company/2026/12/17/EQYFMMNZEFBENAN4UVKYVOFDJU/",
-"time": "2026-12-17T05:54:48+00:00",
-"stage": "단독"
-}
-],
-"level": "URGENT",
-"latest": "아시아나 마지막 비행기 타보니...팬들의 눈물과 박수가 가득",
-"tok": [
-"가득",
-"눈물",
-"마지막",
-"박수",
-"비행기",
-"아시아나",
-"타보니",
-"팬들"
-]
 }
 ],
 "sns": {
 "terms": {
 "지진": {
 "n30": 2,
-"base": 0.8,
+"base": 0.9,
 "spike": false
 },
 "화재": {
@@ -3592,8 +3602,8 @@
 "spike": false
 },
 "폭발": {
-"n30": 4,
-"base": 1.3,
+"n30": 1,
+"base": 1.2,
 "spike": false
 },
 "붕괴": {
@@ -3607,23 +3617,23 @@
 "spike": false
 },
 "미사일": {
-"n30": 2,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 2,
 "base": 0.6,
-"spike": true
+"spike": false
 },
 "지하철": {
-"n30": 4,
+"n30": 0,
 "base": 1.7,
 "spike": false
 },
 "사고": {
 "n30": 1,
-"base": 2.7,
+"base": 2.5,
 "spike": false
 },
 "실종": {
@@ -3776,16 +3786,6 @@
 "url": "https://www.youtube.com/watch?v=luhvW8sX-5A"
 },
 {
-"text": "내가 정말 좋아하는 일본 지하철 루트 견적맞춰주는 사람",
-"handle": "9tikkle.bsky.social",
-"name": "미9마눌🔒️",
-"time": "2026-12-17T07:30:26.745Z",
-"likes": 1,
-"reposts": 0,
-"url": "https://bsky.app/profile/9tikkle.bsky.social/post/3n4txingjf22c",
-"term": "지하철"
-},
-{
 "platform": "YouTube",
 "text": "1,100도 쇳물 위에 물 한 방울 떨어뜨리면 폭탄처럼 대폭발이 일어나는 소름 이유 #Shorts",
 "handle": "UCrMsXMkclL0W5jjQmPIpn_g",
@@ -3876,27 +3876,19 @@
 "url": "https://www.youtube.com/watch?v=KCg12mjEk_k"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 0.6,
-"spike": true,
-"since": "2026-12-17T07:59:56.284608+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.91,
-"화재": 0.15,
+"지진": 1.02,
+"화재": 0.24,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.17,
+"폭발": 1.05,
 "붕괴": 0.05,
-"대피": 0.15,
-"미사일": 0.09,
-"속보": 0.64,
-"지하철": 1.66,
-"사고": 2.51,
+"대피": 0.24,
+"미사일": 0.08,
+"속보": 0.68,
+"지하철": 1.49,
+"사고": 2.36,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4095,9 +4087,9 @@
 "time": "2026-12-17T06:40:00+00:00",
 "news": [
 {
-"title": "조계종 최고지도자 종정에 대원스님…종단 대표 선승(종합)",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261217097751005"
+"title": "조계종 최고지도자 종정으로 해인사 대원스님‥대표적 선승",
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/news/2026/society/article/10001291_36918.html"
 },
 {
 "title": "조계종 16대 종정에 대원 대종사 추대",
@@ -4179,9 +4171,9 @@
 "link": "https://www.chosun.com/sports/baseball/2026/12/17/MU4WIZJSGIZTCZRUMQZDMYRSMM/"
 },
 {
-"title": "시상식 시즌 OFF…도영이는 이제 잠수 탔어요",
-"source": "스포츠경향",
-"link": "https://sports.khan.co.kr/article/202612160905006"
+"title": "규정타석 채우면 MVP…'연봉 8억' 김도영의 다음 과제는 연속성",
+"source": "파이낸셜뉴스",
+"link": "https://www.fnnews.com/news/202612150807431632"
 }
 ],
 "new": true
