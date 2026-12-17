@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T01:51:29.147473+00:00",
+"updated": "2026-12-17T01:53:45.778811+00:00",
 "errors": [],
 "events": [
 {
@@ -331,7 +331,7 @@
 "id": "t6RGZPV1hOQ2VObHdVVlkoc50141",
 "first": "2026-12-17T01:41:17+00:00",
 "last": "2026-12-17T01:41:17+00:00",
-"updated": "2026-12-17T01:51:29.147473+00:00",
+"updated": "2026-12-17T01:53:45.778811+00:00",
 "headline": "한세예스24홀딩스 종속회사 330억원 규모 유상증자 결정…시설·운영자금 확보",
 "cat": "기타",
 "regions": [],
@@ -345,6 +345,13 @@
 "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MTFU4YWF1eFV1Y2JiYzhKdTJ2U3hfWkczaDk1RWt2N1BoQ2VlX0s2UFVWelk3R05zaXNfR3MzSjZ5bEFGcnIwVkpNQ0FLSmRnMEFUN2VCZ2t6RGZPV1hOQ2VObHdVVlk?oc=5",
 "time": "2026-12-17T01:41:17+00:00",
 "stage": "얼럿"
+},
+{
+"title": "[속보] 한세예스24홀딩스 종속회사 330억원 규모 유상증자 결정…시설·운영자금 확보",
+"source": "CBC뉴스",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCazlTZTJIcFRHVUdyQi0yc09tNEdpUmJlYVJlUVVGUGNiR1cyQ0hya2gzZTl5WjA3NFU2M1NNYjRLaVVFc3IyekN0eHhUS1k0aXR5RDl1QlNhVno3aXZEMV9OMmRqNXhu?oc=5",
+"time": "2026-12-17T01:41:17+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
@@ -3334,7 +3341,7 @@
 },
 "속보": {
 "n30": 11,
-"base": 0.4,
+"base": 0.5,
 "spike": true
 },
 "지하철": {
@@ -3343,8 +3350,8 @@
 "spike": false
 },
 "사고": {
-"n30": 5,
-"base": 3.9,
+"n30": 4,
+"base": 4.0,
 "spike": false
 },
 "실종": {
@@ -3610,22 +3617,22 @@
 {
 "term": "속보",
 "n30": 11,
-"base": 0.4,
+"base": 0.5,
 "spike": true,
-"since": "2026-12-17T01:51:29.147473+00:00"
+"since": "2026-12-17T01:53:45.778811+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 0.07,
+"화재": 0.06,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.45,
-"지하철": 1.12,
+"속보": 0.51,
+"지하철": 1.11,
 "사고": 4.02,
 "실종": 0.05,
 "단수": 0.05,
@@ -3811,6 +3818,42 @@
 },
 "trends": [
 {
+"term": "순찰",
+"traffic": "200+",
+"time": "2026-12-17T00:50:00+00:00",
+"news": [
+{
+"title": "동대문구, 청량리 전통시장 상인·경찰·대학생 야간 합동순찰",
+"source": "국제뉴스",
+"link": "https://www.gukjenews.com/news/articleView.html?idxno=3783418"
+},
+{
+"title": "최동민 동대문구청장, 상인·경찰·대학생과 청량리 전통시장 야간 순찰",
+"source": "문화일보",
+"link": "https://www.munhwa.com/article/11638985"
+}
+],
+"new": true
+},
+{
+"term": "교직원공제회",
+"traffic": "100+",
+"time": "2026-12-17T00:50:00+00:00",
+"news": [
+{
+"title": "aT, 내부감사 최우수상…자체감사 A등급·종합청렴도 2등급 달성",
+"source": "뉴스핌",
+"link": "https://www.newspim.com/news/view/20261216001144"
+},
+{
+"title": "한전KDN, 사회적가치·ESG경영 성과 잇따라 인정받아",
+"source": "에너지경제신문",
+"link": "https://m.ekn.kr/view.php?key=20261215025573323"
+}
+],
+"new": true
+},
+{
 "term": "한웨",
 "traffic": "200+",
 "time": "2026-12-17T00:40:00+00:00",
@@ -3852,9 +3895,9 @@
 "time": "2026-12-17T00:10:00+00:00",
 "news": [
 {
-"title": "이상민, '40억 대납' 설명 요구했는데…\"행복하길\" 이혜영, 사과 수용",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/entertainment/2026/12/16/2026121621384097552"
+"title": "40억 채무 공방 마침표…이혜영, 이상민 사과 받아들였다 “더 이상 상처 없길”",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/hot-issues/12236040"
 },
 {
 "title": "이혜영·이상민 채무 공방에 제3자 등장…\"이혜영 우는 모습 아직 선해\"",
@@ -3939,42 +3982,6 @@
 "title": "단타로 250억 사고판 윤성한, 남은 건 '마이너스 1억700만원'",
 "source": "뉴시스",
 "link": "https://mobile.newsis.com/view.html?ar_id=NISX20261217_0003912310"
-}
-],
-"new": true
-},
-{
-"term": "스페이스 엑스 스타링크",
-"traffic": "500+",
-"time": "2026-12-16T23:00:00+00:00",
-"news": [
-{
-"title": "스페이스X, 스타링크 위성 1000기 궤도서 내린다…이유는?",
-"source": "동아일보",
-"link": "https://www.donga.com/news/It/article/all/20261216/135211082/2"
-},
-{
-"title": "스페이스X, 스타링크 위성 1000기 궤도서 내린다…왜? [우주로 간다]",
-"source": "지디넷코리아",
-"link": "https://zdnet.co.kr/view/?no=20261215153758"
-}
-],
-"new": true
-},
-{
-"term": "제32보병사단",
-"traffic": "200+",
-"time": "2026-12-16T23:00:00+00:00",
-"news": [
-{
-"title": "참군인 대상 陸32사 김유빈 군무원…훈련중 부상전우 돕다 큰 부상",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261216_0003911762"
-},
-{
-"title": "32사단 김유빈 주무관 참군인 대상 포상금 전액 기탁 '잔잔한 감동'",
-"source": "프레시안",
-"link": "https://www.pressian.com/pages/articles/2026121614432103490"
 }
 ],
 "new": true
