@@ -1,7 +1,40 @@
 {
-"updated": "2026-12-17T06:46:30.969995+00:00",
+"updated": "2026-12-17T06:48:46.913582+00:00",
 "errors": [],
 "events": [
+{
+"id": "wNISX20261217_00039135850647",
+"first": "2026-12-17T06:47:25+00:00",
+"last": "2026-12-17T06:47:25+00:00",
+"updated": "2026-12-17T06:48:46.913582+00:00",
+"headline": "韓 산불대응기술 印尼 전수…수마트라에 재난관리센터 구축",
+"cat": "재난",
+"regions": [
+"대전"
+],
+"sources": [
+"뉴시스"
+],
+"updates": [
+{
+"title": "韓 산불대응기술 印尼 전수…수마트라에 재난관리센터 구축",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261217_0003913585",
+"time": "2026-12-17T06:47:25+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "韓 산불대응기술 印尼 전수…수마트라에 재난관리센터 구축",
+"tok": [
+"印尼",
+"구축",
+"산불대응기술",
+"수마트라",
+"재난관리센터",
+"전수"
+]
+},
 {
 "id": "ROXltT3NJNjh2RVN4ajg0oc50121",
 "first": "2026-12-17T01:21:00+00:00",
@@ -3520,39 +3553,6 @@
 "전환",
 "활약"
 ]
-},
-{
-"id": "Q3akVhWnEyVnRFOTJtUGEoc50500",
-"first": "2026-12-17T05:00:00+00:00",
-"last": "2026-12-17T05:00:00+00:00",
-"updated": "2026-12-17T05:08:02.610476+00:00",
-"headline": "강남4구 올 집값 상승분 반납…노도강도 상승폭 ‘뚝’",
-"cat": "기타",
-"regions": [
-"서울"
-],
-"sources": [
-"매일경제"
-],
-"updates": [
-{
-"title": "[속보] 강남4구 올 집값 상승분 반납…노도강도 상승폭 ‘뚝’",
-"source": "매일경제",
-"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83Y3hGc1V3bkFNOUF6a2ZocVVNS25XemxSRXVlSS1TZXlBUENCR0FvaXlwclVibVFRSmVWc2tSWEs5N2lPVFYweHQ3akVhWnEyVnRFOTJtUGE?oc=5",
-"time": "2026-12-17T05:00:00+00:00",
-"stage": "얼럿"
-}
-],
-"level": "URGENT",
-"latest": "강남4구 올 집값 상승분 반납…노도강도 상승폭 ‘뚝’",
-"tok": [
-"강남4구",
-"노도강",
-"반납",
-"상승분",
-"상승폭",
-"집값"
-]
 }
 ],
 "sns": {
@@ -3578,13 +3578,13 @@
 "spike": false
 },
 "폭발": {
-"n30": 6,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 0,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "대피": {
@@ -3604,12 +3604,12 @@
 },
 "지하철": {
 "n30": 3,
-"base": 0.3,
+"base": 0.4,
 "spike": false
 },
 "사고": {
 "n30": 4,
-"base": 2.7,
+"base": 2.9,
 "spike": false
 },
 "실종": {
@@ -3644,7 +3644,7 @@
 "handle": "slutlsut8181.bsky.social",
 "name": "유부녀연랑",
 "time": "2026-12-17T06:45:48.842Z",
-"likes": 0,
+"likes": 2,
 "reposts": 0,
 "url": "https://bsky.app/profile/slutlsut8181.bsky.social/post/3n4tuyz5e322m",
 "term": "사고"
@@ -3821,7 +3821,7 @@
 "handle": "passawayplz.rip",
 "name": "퇴마단원 장마 [메인글봐주세요]",
 "time": "2026-12-17T06:20:56.340Z",
-"likes": 0,
+"likes": 1,
 "reposts": 0,
 "url": "https://bsky.app/profile/passawayplz.rip/post/3n4ttnhdefk2k",
 "term": "사고"
@@ -3874,32 +3874,25 @@
 ],
 "spikes": [
 {
-"term": "폭발",
-"n30": 6,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-17T06:46:30.969995+00:00"
-},
-{
 "term": "속보",
 "n30": 9,
 "base": 0.6,
 "spike": true,
-"since": "2026-12-17T06:46:30.969995+00:00"
+"since": "2026-12-17T06:48:46.913582+00:00"
 }
 ],
 "baseline": {
-"지진": 0.39,
+"지진": 0.35,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.69,
+"붕괴": 0.62,
 "대피": 0.05,
-"미사일": 1.24,
-"속보": 0.55,
-"지하철": 0.39,
-"사고": 2.87,
+"미사일": 1.32,
+"속보": 0.5,
+"지하철": 0.45,
+"사고": 2.98,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4121,9 +4114,9 @@
 "link": "https://www.khan.co.kr/article/202612171200011"
 },
 {
-"title": "검사장 출신 등 전·현직 검사 5명, '조작기소 특검법' 헌법소원...\"대통령 위한 수사\"",
-"source": "파이낸셜뉴스",
-"link": "https://www.fnnews.com/news/202612171509271486"
+"title": "검사들, 조작기소 특검법에 \"유례없는 위헌법\" 잇단 헌법소원(종합)",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261217095251004"
 }
 ],
 "new": false
@@ -4188,14 +4181,14 @@
 "time": "2026-12-17T05:00:00+00:00",
 "news": [
 {
-"title": "우리은행, 개인정보 1만4000건 유출... 제휴서비스 신청 시스템 해킹",
-"source": "보안뉴스",
-"link": "https://www.boannews.com/news/articleView.html?idxno=148067"
-},
-{
 "title": "우리은행마저…4대은행, 단 3개월만에 AI 해킹에 뚫렸다",
 "source": "매일경제",
 "link": "https://www.mk.co.kr/news/economy/12236638"
+},
+{
+"title": "[연합뉴스 이 시각 헤드라인] - 14:30",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261217117600011"
 }
 ],
 "new": true
@@ -4211,9 +4204,9 @@
 "link": "https://www.newsis.com/view/NISX20261217_0003913502"
 },
 {
-"title": "외국인 근로자 순환 배치…화순군의회, 농촌 인력난 해법 모색",
-"source": "아시아경제",
-"link": "https://view.asiae.co.kr/article/2026121614595230137"
+"title": "경남대, AI 활용 ‘경남형 통합돌봄’ 연구 발표",
+"source": "메트로신문",
+"link": "https://www.metroseoul.co.kr/article/20261215501209"
 }
 ],
 "new": true
