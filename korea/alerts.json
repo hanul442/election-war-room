@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T11:37:54.448279+00:00",
+"updated": "2026-12-17T11:40:11.745300+00:00",
 "errors": [],
 "events": [
 {
@@ -3580,7 +3580,7 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -3590,23 +3590,23 @@
 "spike": false
 },
 "불났": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "정전": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "폭발": {
-"n30": 2,
-"base": 0.2,
+"n30": 1,
+"base": 0.1,
 "spike": false
 },
 "붕괴": {
 "n30": 1,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "대피": {
@@ -3620,18 +3620,18 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 4,
 "base": 0.6,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 1,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "사고": {
 "n30": 4,
-"base": 3.0,
+"base": 3.1,
 "spike": false
 },
 "실종": {
@@ -3661,6 +3661,26 @@
 }
 },
 "posts": [
+{
+"text": "(지식채널e 구럼비를 보고 싶은, 자칭 EBS봇입니다.) 오늘밤 9시 35분 EBS에서 한국기행 [겨울이 기다려지는 이유 4부. 호떡집에 불났네] worldtrip.ebs.co.kr/worldtrip/bo... 합니다. 내레이션 이금희. 세상의 모든 기행 worldtrip.ebs.co.kr/worldtrip/main worldtrip.ebs.co.kr/worldtrip/pr... www.fa",
+"handle": "aeravera.bsky.social",
+"name": "aeravera.bsky.social",
+"time": "2026-12-17T11:39:48.248Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/aeravera.bsky.social/post/3n4ufgmly3s2q",
+"term": "불났"
+},
+{
+"text": "하도 영상이 알티타서, 시장이 여태 고양이 입양을 홍보하기 위해 같이 찍은 영상들(고양이들 다 넋 나가서 좋다고 골골거림.), 5연임 시장 일을 하며 대지진 때나 폭우 피해 때 성금 후원에 감사 엽서를 보내거나, 시민들과 친밀하게 살며 노력한 것도 함께 퍼지는 중.",
+"handle": "tsuta.bsky.social",
+"name": "츠타蔦_漸龑",
+"time": "2026-12-17T11:38:52.744Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/tsuta.bsky.social/post/3n4ufeyxqys2r",
+"term": "지진"
+},
 {
 "text": "지하철에서 내내 졸았네...",
 "handle": "mediumwelldonelife.bsky.social",
@@ -3857,27 +3877,19 @@
 "url": "https://www.youtube.com/watch?v=hTp1Wy_ZiBA"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 0.6,
-"spike": true,
-"since": "2026-12-17T11:37:54.448279+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.05,
-"화재": 0.22,
-"불났": 0.05,
+"지진": 0.15,
+"화재": 0.2,
+"불났": 0.15,
 "정전": 0.05,
-"폭발": 0.15,
-"붕괴": 0.69,
+"폭발": 0.14,
+"붕괴": 0.62,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.64,
-"지하철": 0.45,
-"사고": 3.06,
+"속보": 0.68,
+"지하철": 0.51,
+"사고": 3.15,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4090,9 +4102,9 @@
 "link": "https://www.yna.co.kr/view/AKR20261216186200007"
 },
 {
-"title": "[사진] 김승우, 이어지는 3점슛",
-"source": "Chosunbiz",
-"link": "https://biz.chosun.com/sports/sports_photo/2026/12/17/GZSGKYZZGVSDOZLEGMYDSOJWMI/"
+"title": "[사진] 작전 지시하는 양동근 감독",
+"source": "조선일보",
+"link": "https://www.chosun.com/sports/sports_photo/2026/12/17/GM4DOMZTMUZDQMJQGE3TSN3CGU/"
 }
 ],
 "new": true
@@ -4126,9 +4138,9 @@
 "link": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-odi-1529236/live-match-blog"
 },
 {
-"title": "1st Time In History: Rohit Sharma Achieves Sensational Feat, Breaks World Record Against Sri Lanka",
-"source": "NDTV Sports",
-"link": "https://sports.ndtv.com/india-vs-sri-lanka-2026-27/1st-time-in-history-rohit-sharma-achieves-sensational-feat-breaks-world-record-against-sri-lanka-12475937"
+"title": "Freed of captaincy, India's Rohit stakes his claim for last shot at World Cup glory",
+"source": "Reuters",
+"link": "https://www.reuters.com/sports/cricket/freed-captaincy-indias-rohit-stakes-his-claim-last-shot-world-cup-glory-2026-12-17/"
 }
 ],
 "new": true
