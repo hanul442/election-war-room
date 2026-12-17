@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T02:02:52.516932+00:00",
+"updated": "2026-12-17T02:05:12.357277+00:00",
 "errors": [],
 "events": [
 {
@@ -3295,7 +3295,7 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -3335,18 +3335,18 @@
 "spike": false
 },
 "속보": {
-"n30": 7,
-"base": 0.6,
+"n30": 6,
+"base": 0.7,
 "spike": true
 },
 "지하철": {
 "n30": 1,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "사고": {
 "n30": 3,
-"base": 3.8,
+"base": 3.7,
 "spike": false
 },
 "실종": {
@@ -3591,10 +3591,10 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 7,
-"base": 0.6,
+"n30": 6,
+"base": 0.7,
 "spike": true,
-"since": "2026-12-17T02:02:52.516932+00:00"
+"since": "2026-12-17T02:05:12.357277+00:00"
 }
 ],
 "baseline": {
@@ -3606,9 +3606,9 @@
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.68,
-"지하철": 0.73,
-"사고": 3.67,
+"속보": 0.71,
+"지하철": 0.66,
+"사고": 3.6,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3793,19 +3793,37 @@
 },
 "trends": [
 {
-"term": "순찰",
+"term": "한국은행",
 "traffic": "200+",
+"time": "2026-12-17T01:00:00+00:00",
+"news": [
+{
+"title": "한국은행 노조 \"지방 이전 규탄, 파업 찬반 총투표 추진\"",
+"source": "한국경제",
+"link": "https://www.hankyung.com/article/2026121753967"
+},
+{
+"title": "한은 지방 이전 막아라…'경제학자' 신현송 정치력 시험대",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261217059400002"
+}
+],
+"new": false
+},
+{
+"term": "순찰",
+"traffic": "500+",
 "time": "2026-12-17T00:50:00+00:00",
 "news": [
 {
-"title": "동대문구, 청량리 전통시장 상인·경찰·대학생 야간 합동순찰",
-"source": "국제뉴스",
-"link": "https://www.gukjenews.com/news/articleView.html?idxno=3783418"
+"title": "474억 투입해 민간순찰대 운영…현장선 \"경찰 인력부터 늘려라\"",
+"source": "이데일리",
+"link": "https://www.edaily.co.kr/News/Read?newsId=01200486645679504&mediaCodeNo=257"
 },
 {
-"title": "최동민 동대문구청장, 상인·경찰·대학생과 청량리 전통시장 야간 순찰",
-"source": "문화일보",
-"link": "https://www.munhwa.com/article/11638985"
+"title": "정부 '초안전사회 대책' 후속 첫 TF 회의…안심순찰대 등 과제 중점 관리",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261216_0003912004"
 }
 ],
 "new": true
@@ -3919,46 +3937,28 @@
 "new": true
 },
 {
+"term": "골드만삭스",
+"traffic": "100+",
+"time": "2026-12-16T23:50:00+00:00",
+"news": [
+{
+"title": "골드만, 연준 마지막 금리 인상 전망 내년 3월→1월로 앞당겨",
+"source": "연합인포맥스",
+"link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449937"
+},
+{
+"title": "\"AI 데이터센터 투자 광풍, 금융시스템 흔들 뇌관\"",
+"source": "지디넷코리아",
+"link": "https://zdnet.co.kr/view/?no=20261217080906"
+}
+],
+"new": true
+},
+{
 "term": "인벤",
 "traffic": "100+",
 "time": "2026-12-16T23:50:00+00:00",
 "news": [],
-"new": true
-},
-{
-"term": "카트라이더 cbt",
-"traffic": "200+",
-"time": "2026-12-16T23:40:00+00:00",
-"news": [
-{
-"title": "'카트라이더' 서비스 종료 3년만에 부활 기지개…CBT 모집",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261215056700017"
-},
-{
-"title": "넥슨 ‘카트라이더’, 17일부터 CBT 모집…스피드 엔진 5종 재편",
-"source": "지디넷코리아",
-"link": "https://zdnet.co.kr/view/?no=20261215160433"
-}
-],
-"new": true
-},
-{
-"term": "보험 소송",
-"traffic": "200+",
-"time": "2026-12-16T23:40:00+00:00",
-"news": [
-{
-"title": "변호사 없이 챗GPT로 소송 준비...보험사 상대 승소",
-"source": "YTN 사이언스",
-"link": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612161100542678"
-},
-{
-"title": "변호사 대신 챗GPT로…대형 보험사에 '승소'",
-"source": "SBS 뉴스",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896709"
-}
-],
 "new": true
 }
 ],
