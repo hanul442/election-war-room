@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T05:26:14.582333+00:00",
+"updated": "2026-12-17T05:28:35.187830+00:00",
 "errors": [],
 "events": [
 {
@@ -434,7 +434,7 @@
 "id": "viewAKR202612171001000020401",
 "first": "2026-12-17T04:01:17+00:00",
 "last": "2026-12-17T05:16:00+00:00",
-"updated": "2026-12-17T05:23:57.406632+00:00",
+"updated": "2026-12-17T05:28:35.187830+00:00",
 "headline": "우리은행, 제휴서비스 시스템 해킹…개인정보 1만4천건 유출",
 "cat": "경제",
 "regions": [],
@@ -457,6 +457,7 @@
 "이뉴스투데이",
 "조선일보",
 "중앙일보",
+"채널A",
 "파이낸셜뉴스",
 "한국경제",
 "헤럴드경제"
@@ -652,6 +653,13 @@
 "stage": "후속"
 },
 {
+"title": "[속보]우리은행 개인정보 1만4000건 유출…SC제일은행도 236명 정보 유출",
+"source": "채널A",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6RWlOek1DLS0tNW9MR19aWG5VSml3YVZQYzNrQWpaaHoxZ09qS0Q2Q0w3QlhqRzZKX1ptaEwtOXNwVEZnOTU4UWhTdlZFZlZMY2R1M1h0bGJJUXQ1R2fSAWNBVV95cUxOTUV6SXZBeURWTWVDWkF4TFBvQ2hDaF96MktENkwwZjJ4RkJ5MVl3VjV1VU9fcDhLRy1HSzBUVGc4RGJ4ejdNSk1LaGtpY2pVSS0zRVg0SzBfTHlod0xQRlBMU0U?oc=5",
+"time": "2026-12-17T05:14:00+00:00",
+"stage": "속보"
+},
+{
 "title": "우리은행 사실상 전 직원 정보 유출…SC제일은행도 해킹",
 "source": "경향신문",
 "link": "https://www.khan.co.kr/article/202612171416001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
@@ -669,6 +677,7 @@
 "1만4000여건",
 "1만4175건",
 "1만4천건",
+"236명",
 "4만",
 "4만건",
 "4천",
@@ -3718,8 +3727,8 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 2,
-"base": 0.6,
+"n30": 1,
+"base": 0.7,
 "spike": false
 },
 "화재": {
@@ -3758,9 +3767,9 @@
 "spike": false
 },
 "속보": {
-"n30": 6,
+"n30": 5,
 "base": 1.9,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 3,
@@ -4056,28 +4065,21 @@
 "n30": 8,
 "base": 0.7,
 "spike": true,
-"since": "2026-12-17T05:26:14.582333+00:00"
-},
-{
-"term": "속보",
-"n30": 6,
-"base": 1.9,
-"spike": true,
-"since": "2026-12-17T05:26:14.582333+00:00"
+"since": "2026-12-17T05:28:35.187830+00:00"
 }
 ],
 "baseline": {
-"지진": 0.68,
-"화재": 0.64,
+"지진": 0.71,
+"화재": 0.68,
 "불났": 0.05,
-"정전": 0.51,
-"폭발": 0.74,
+"정전": 0.56,
+"폭발": 0.77,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 1.85,
+"속보": 1.77,
 "지하철": 0.05,
-"사고": 2.36,
+"사고": 2.32,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
