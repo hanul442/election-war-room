@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-17T07:41:46.014943+00:00",
+"updated": "2026-12-17T07:44:03.951235+00:00",
 "errors": [],
 "events": [
 {
 "id": "jVGQ3B6MzB4MjZKMTdWNAoc50616",
 "first": "2026-12-17T06:16:25+00:00",
-"last": "2026-12-17T07:38:25+00:00",
-"updated": "2026-12-17T07:41:46.014943+00:00",
+"last": "2026-12-17T07:40:39+00:00",
+"updated": "2026-12-17T07:44:03.951235+00:00",
 "headline": "경기 평택 위험물 보관 창고 20m 선반 무너져…2명 갇힌 듯",
 "cat": "기타",
 "regions": [
@@ -16,6 +16,7 @@
 "SBS",
 "경향신문",
 "서울신문",
+"아이뉴스24",
 "연합뉴스",
 "연합뉴스TV",
 "조선일보"
@@ -69,10 +70,17 @@
 "link": "https://www.yna.co.kr/view/AKR20261217133751061",
 "time": "2026-12-17T07:38:25+00:00",
 "stage": "종합"
+},
+{
+"title": "[속보] 평택 위험물 창고 선반 붕괴 사고⋯작업자 2명 매몰 추정",
+"source": "아이뉴스24",
+"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1TQXdsRWxpdW1RbkRxemZSeGJJWHE5MWdoV2VFVENzSk9IZWZWbGU2UUJrdy0ydXRvTm5BX1dwQ1VaU0JSb1BEQWpwYw?oc=5",
+"time": "2026-12-17T07:40:39+00:00",
+"stage": "속보"
 }
 ],
 "level": "BULLETIN",
-"latest": "평택 위험물 창고서 선반 붕괴, 2명 고립 추정…대응 1단계",
+"latest": "평택 위험물 창고 선반 붕괴 사고⋯작업자 2명 매몰 추정",
 "tok": [
 "1단계",
 "20m",
@@ -83,12 +91,15 @@
 "구조",
 "높이",
 "대응",
+"매몰",
 "무너져",
 "무너지며",
 "보관",
 "붕괴",
+"사고",
 "선반",
 "위험물",
+"작업자",
 "창고",
 "창고건물서",
 "창고서",
@@ -3670,7 +3681,7 @@
 },
 "폭발": {
 "n30": 7,
-"base": 1.7,
+"base": 1.6,
 "spike": true
 },
 "붕괴": {
@@ -3700,7 +3711,7 @@
 },
 "사고": {
 "n30": 2,
-"base": 3.6,
+"base": 3.4,
 "spike": false
 },
 "실종": {
@@ -3967,37 +3978,37 @@
 {
 "term": "폭발",
 "n30": 7,
-"base": 1.7,
+"base": 1.6,
 "spike": true,
-"since": "2026-12-17T07:41:46.014943+00:00"
+"since": "2026-12-17T07:44:03.951235+00:00"
 },
 {
 "term": "속보",
 "n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-17T07:41:46.014943+00:00"
+"since": "2026-12-17T07:44:03.951235+00:00"
 },
 {
 "term": "지하철",
 "n30": 5,
 "base": 1.4,
 "spike": true,
-"since": "2026-12-17T07:41:46.014943+00:00"
+"since": "2026-12-17T07:44:03.951235+00:00"
 }
 ],
 "baseline": {
-"지진": 0.15,
+"지진": 0.24,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.61,
+"폭발": 1.55,
 "붕괴": 0.05,
 "대피": 0.05,
-"미사일": 0.2,
-"속보": 0.15,
-"지하철": 1.44,
-"사고": 3.41,
+"미사일": 0.18,
+"속보": 0.24,
+"지하철": 1.5,
+"사고": 3.27,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4173,26 +4184,44 @@
 },
 "trends": [
 {
+"term": "종정",
+"traffic": "500+",
+"time": "2026-12-17T06:40:00+00:00",
+"news": [
+{
+"title": "조계종 최고지도자 종정에 대원스님…종단 대표 선승(종합)",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261217097751005"
+},
+{
+"title": "조계종 16대 종정에 대원 대종사 추대",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Culture/article/all/20261217/135217770/1"
+}
+],
+"new": true
+},
+{
 "term": "우리 은행 해킹",
 "traffic": "2000+",
 "time": "2026-12-17T06:20:00+00:00",
 "news": [
 {
+"title": "우리은행도 AI 해킹피해…개인정보 1만4천건 유출(종합)",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261217100151002"
+},
+{
 "title": "우리은행 사실상 전 직원 정보 털려, 1만4000건 정보 유출…SC제일은행도 해킹",
 "source": "경향신문",
 "link": "https://www.khan.co.kr/article/202612171416001"
-},
-{
-"title": "[연합뉴스 이 시각 헤드라인] - 14:30",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261217117600011"
 }
 ],
 "new": true
 },
 {
 "term": "쿠키 영상",
-"traffic": "2000+",
+"traffic": "1000+",
 "time": "2026-12-17T06:20:00+00:00",
 "news": [
 {
@@ -4204,6 +4233,24 @@
 "title": "[단독]‘어벤져스’ 관객 차별 논란…“쿠키 영상 보려면 웃돈내라?”",
 "source": "문화일보",
 "link": "https://www.munhwa.com/article/11639346"
+}
+],
+"new": true
+},
+{
+"term": "비행기",
+"traffic": "200+",
+"time": "2026-12-17T06:20:00+00:00",
+"news": [
+{
+"title": "통합 진에어도 출범 임박…LCC들, 몸집 키우고 서비스 차별 경쟁",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261216146900003"
+},
+{
+"title": "부산시, 거점 항공사 육성 ‘양 날개’ 펼친다",
+"source": "부산일보",
+"link": "https://www.busan.com/view/busan/view.php?code=2026121618261181928"
 }
 ],
 "new": true
@@ -4253,7 +4300,7 @@
 },
 {
 "term": "ai 버블",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-17T06:00:00+00:00",
 "news": [
 {
@@ -4289,7 +4336,7 @@
 },
 {
 "term": "퇴직금",
-"traffic": "500+",
+"traffic": "1000+",
 "time": "2026-12-17T05:40:00+00:00",
 "news": [
 {
@@ -4304,42 +4351,6 @@
 }
 ],
 "new": true
-},
-{
-"term": "jersey vs canada",
-"traffic": "100+",
-"time": "2026-12-17T05:40:00+00:00",
-"news": [
-{
-"title": "Jersey vs Namibia Preview & Prediction | ICC Men's Cricket World Cup Qualifier Play-Off | Round Robin",
-"source": "The Stats Zone",
-"link": "https://www.thestatszone.com/jersey-vs-namibia-preview-prediction-icc-men-s-cricket-world-cup-qualifier-play-off-round-robin-248720"
-},
-{
-"title": "Eagles back to winning ways",
-"source": "The Namibian",
-"link": "https://www.namibian.com.na/eagles-back-to-winning-ways-2/"
-}
-],
-"new": true
-},
-{
-"term": "헌법소원심판",
-"traffic": "2000+",
-"time": "2026-12-17T05:20:00+00:00",
-"news": [
-{
-"title": "[속보]박상용 등 조작기소 특검 대상 검사들 헌법소원…“살아있는 권력이 죽은 권력 수사”",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202612171200011"
-},
-{
-"title": "조작기소 특검법에 \"유례없는 위헌법\" 전직 검사장 등 헌법소원 제기",
-"source": "SBS 뉴스",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898046"
-}
-],
-"new": false
 }
 ],
 "trendSeen": [
