@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T09:46:12.162790+00:00",
+"updated": "2026-12-18T09:48:25.867390+00:00",
 "errors": [],
 "events": [
 {
@@ -111,7 +111,7 @@
 "id": "viewAKR202612181477000730757",
 "first": "2026-12-18T07:57:58+00:00",
 "last": "2026-12-18T09:36:58+00:00",
-"updated": "2026-12-18T09:46:12.162790+00:00",
+"updated": "2026-12-18T09:48:25.867390+00:00",
 "headline": "日, 개정 안보 3문서에서도 독도 영유권 주장",
 "cat": "기타",
 "regions": [
@@ -264,6 +264,13 @@
 "title": "[속보] 국방부, 일본 독도 영유권 주장에 주한 일본방위주재관 초치",
 "source": "스페셜타임스",
 "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBwVmYyNm1qMDNLU0JyTXlRNWVYV3VUVlJaQWhSSDY4S3dMOWxiS2F1R1ZOZHdqeUFpVEdMUDRxajE1aElLbDFKY3A1MkRuUVJMYjkydFFvYWNXRml2blVNUF9oYlhGaXRIRGNQdVI3RkhZQQ?oc=5",
+"time": "2026-12-18T09:22:11+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보] 국방부, 일본 독도 영유권 주장에 주한 일본방위주재관 초치",
+"source": "스페셜타임스",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6T1VLT2p6MXNrY2ZVbmlzdlFLcUZhTkRPNXFtc25pWkVYTFh3bU1lTkRSZURFWGktamdtNnFuU194dno5SE1GV1VFR2FJLWdENGxOMEJxMmQwbHE4YnJtTmZFWGE5RnVYWlJxWFd5c1lkSDg?oc=5",
 "time": "2026-12-18T09:22:11+00:00",
 "stage": "속보"
 },
@@ -3956,16 +3963,16 @@
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "화재": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "불났": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -3980,7 +3987,7 @@
 "spike": false
 },
 "붕괴": {
-"n30": 2,
+"n30": 1,
 "base": 0.6,
 "spike": false
 },
@@ -4000,13 +4007,13 @@
 "spike": true
 },
 "지하철": {
-"n30": 6,
-"base": 1.5,
+"n30": 5,
+"base": 1.6,
 "spike": true
 },
 "사고": {
 "n30": 3,
-"base": 3.9,
+"base": 3.8,
 "spike": false
 },
 "실종": {
@@ -4026,7 +4033,7 @@
 },
 "먹통": {
 "n30": 1,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "산불": {
@@ -4036,6 +4043,16 @@
 }
 },
 "posts": [
+{
+"text": "리제로판 불났네",
+"handle": "35i7c.bsky.social",
+"name": "연",
+"time": "2026-12-18T09:46:46.644Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/35i7c.bsky.social/post/3n4wpli7its23",
+"term": "불났"
+},
 {
 "text": "지하철인데도 토할 거 같아..히이이이",
 "handle": "jork.bsky.social",
@@ -4284,32 +4301,32 @@
 "n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-18T09:46:12.162790+00:00"
+"since": "2026-12-18T09:48:25.867390+00:00"
 },
 {
 "term": "지하철",
-"n30": 6,
-"base": 1.5,
+"n30": 5,
+"base": 1.6,
 "spike": true,
-"since": "2026-12-18T09:46:12.162790+00:00"
+"since": "2026-12-18T09:48:25.867390+00:00"
 }
 ],
 "baseline": {
-"지진": 0.33,
+"지진": 0.3,
 "화재": 0.05,
-"불났": 0.05,
+"불났": 0.15,
 "정전": 0.05,
-"폭발": 0.11,
-"붕괴": 0.56,
+"폭발": 0.1,
+"붕괴": 0.5,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 1.65,
-"사고": 3.77,
+"지하철": 1.78,
+"사고": 3.69,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.45,
+"먹통": 0.51,
 "산불": 0.05
 },
 "errors": [],
