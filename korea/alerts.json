@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T20:29:36.395763+00:00",
+"updated": "2026-12-18T20:31:52.441482+00:00",
 "errors": [],
 "events": [
 {
@@ -1181,40 +1181,6 @@
 "특검",
 "포착"
 ]
-},
-{
-"id": "HVDFqeWRqbU5TMnViOWlRoc51430",
-"first": "2026-12-18T14:30:58+00:00",
-"last": "2026-12-18T14:30:58+00:00",
-"updated": "2026-12-18T14:35:32.731818+00:00",
-"headline": "산후조리원 들어가 병실 돌며 잠든 산모들 성추행한 30대男 검거",
-"cat": "기타",
-"regions": [],
-"sources": [
-"매일신문"
-],
-"updates": [
-{
-"title": "[속보] 산후조리원 들어가 병실 돌며 잠든 산모들 성추행한 30대男 검거",
-"source": "매일신문",
-"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBnZUhRUGpMbHg4NnBUcXZQVHI1UTdHSmtrVlR5d1c1aFdZbFBETlcwelJiTGNHUU52TkRYWl9aWFN4N0NYV0pHS0FSSkdCbUtaOEFHVDFqeWRqbU5TMnViOWlR?oc=5",
-"time": "2026-12-18T14:30:58+00:00",
-"stage": "얼럿"
-}
-],
-"level": "URGENT",
-"latest": "산후조리원 들어가 병실 돌며 잠든 산모들 성추행한 30대男 검거",
-"tok": [
-"30대男",
-"검거",
-"돌며",
-"들어",
-"병실",
-"산모들",
-"산후조리원",
-"성추행한",
-"잠든"
-]
 }
 ],
 "sns": {
@@ -1245,7 +1211,7 @@
 "spike": false
 },
 "붕괴": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -1255,23 +1221,23 @@
 "spike": false
 },
 "미사일": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 8,
+"n30": 4,
 "base": 0.6,
-"spike": true
+"spike": false
 },
 "지하철": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "사고": {
 "n30": 4,
-"base": 1.8,
+"base": 2.0,
 "spike": false
 },
 "실종": {
@@ -1514,17 +1480,9 @@
 "url": "https://www.youtube.com/watch?v=XvDVgc7S7K4"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 8,
-"base": 0.6,
-"spike": true,
-"since": "2026-12-18T20:29:36.395763+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.38,
+"지진": 0.34,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
@@ -1532,9 +1490,9 @@
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.64,
+"속보": 0.68,
 "지하철": 0.05,
-"사고": 2.05,
+"사고": 2.25,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -1805,14 +1763,14 @@
 "time": "2026-12-18T15:40:00+00:00",
 "news": [
 {
+"title": "앤트로픽 주가 사상 최고치…나스닥100 편입 앞두고 시총 1조9천억 달러",
+"source": "제민일보",
+"link": "https://www.jemin.com/news/articleView.html?idxno=853075"
+},
+{
 "title": "앤트로픽, 상장 한달만에 나스닥100 입성…JP모건 \"25조원 매수 수요\"",
 "source": "마켓인",
 "link": "https://marketin.edaily.co.kr/News/ReadE?newsId=04523126645679832"
-},
-{
-"title": "앤트로픽, '페이블 넥스트' 루머로 1.7% 상승",
-"source": "연합인포맥스",
-"link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450064"
 }
 ],
 "new": true
