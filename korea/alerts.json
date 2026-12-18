@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T12:37:46.796081+00:00",
+"updated": "2026-12-18T12:40:03.750008+00:00",
 "errors": [],
 "events": [
 {
@@ -4014,7 +4014,7 @@
 "spike": false
 },
 "화재": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -4034,7 +4034,7 @@
 "spike": false
 },
 "붕괴": {
-"n30": 2,
+"n30": 1,
 "base": 0.8,
 "spike": false
 },
@@ -4049,13 +4049,13 @@
 "spike": false
 },
 "속보": {
-"n30": 6,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 2,
-"base": 1.4,
+"base": 1.3,
 "spike": false
 },
 "사고": {
@@ -4065,7 +4065,7 @@
 },
 "실종": {
 "n30": 1,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "단수": {
@@ -4201,16 +4201,6 @@
 "url": "https://www.youtube.com/watch?v=P9yNpKE5sho"
 },
 {
-"text": "붕괴3rd 10주년 설문조사 진심 웃김.",
-"handle": "tsuta.bsky.social",
-"name": "츠타蔦_漸龑",
-"time": "2026-12-18T12:08:10.053Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/tsuta.bsky.social/post/3n4wxi6fcts2c",
-"term": "붕괴"
-},
-{
 "platform": "YouTube",
 "text": "[KB금융 주가전망] *마감 속보* 와..오늘 윗꼬리 보고 그냥 넘기면 큰일 납니다, 14만원 재돌파 이렇게 갈립니다.",
 "handle": "UC2nCdx_osQqV62wyIs9CbpQ",
@@ -4301,28 +4291,20 @@
 "url": "https://www.youtube.com/watch?v=6Ke53esXyw4"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 6,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-18T12:37:46.796081+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.11,
+"지진": 0.1,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.82,
+"붕괴": 0.74,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 1.27,
-"사고": 0.74,
-"실종": 0.49,
+"지하철": 1.14,
+"사고": 0.77,
+"실종": 0.54,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
