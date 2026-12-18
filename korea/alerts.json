@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T10:47:18.147991+00:00",
+"updated": "2026-12-18T10:49:32.288525+00:00",
 "errors": [],
 "events": [
 {
@@ -4202,7 +4202,7 @@
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "화재": {
@@ -4226,7 +4226,7 @@
 "spike": false
 },
 "붕괴": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -4237,22 +4237,22 @@
 },
 "미사일": {
 "n30": 0,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "속보": {
-"n30": 6,
+"n30": 3,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
-"n30": 3,
-"base": 2.3,
+"n30": 2,
+"base": 2.1,
 "spike": false
 },
 "사고": {
 "n30": 2,
-"base": 1.6,
+"base": 1.7,
 "spike": false
 },
 "실종": {
@@ -4282,6 +4282,16 @@
 }
 },
 "posts": [
+{
+"text": "‘An unheard of exodus’: AI labs are gutting the universities that built Silicon Valley | The San Francisco Standard\n\nsfstandard.com/2026/12/17/a... \n\n- 최첨단 AI 기업들이 막대한 연봉과 독점적 컴퓨팅 자원, 비공개 모델 접근성을 앞세워 학계의 저명 교수와 박사 인력들을 대",
+"handle": "lunamoth.bsky.social",
+"name": "lunamoth",
+"time": "2026-12-18T10:47:34.549Z",
+"likes": 0,
+"reposts": 1,
+"url": "https://bsky.app/profile/lunamoth.bsky.social/post/3n4wsy4njve2e",
+"term": "붕괴"
+},
 {
 "text": "화재날 것 같아서 좀 튼튼한? 멀티탭 산 겸 선정리하려고..\n일단 내가 '진짜' 꽂아야 하는 거\n\n1. 컴퓨터 전원\n2. 모니터 전원\n3. 랜선 전원\n4. 와이파이 공유기\n5. 폰 충전기\n6. 스위치 충전기\n7. 프린터기\n\n유동적: 모기향",
 "handle": "jarlade.bsky.social",
@@ -4485,31 +4495,23 @@
 "url": "https://www.youtube.com/watch?v=v2jHBYqehBc"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 6,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-18T10:47:18.147991+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.45,
-"화재": 0.15,
-"불났": 0.18,
+"지진": 0.51,
+"화재": 0.24,
+"불났": 0.16,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.05,
+"붕괴": 0.15,
 "대피": 0.05,
-"미사일": 0.33,
+"미사일": 0.3,
 "속보": 0.05,
-"지하철": 2.06,
-"사고": 1.68,
+"지하철": 1.85,
+"사고": 1.71,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.13,
+"먹통": 0.12,
 "산불": 0.05
 },
 "errors": [],
