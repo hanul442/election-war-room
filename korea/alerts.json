@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T18:40:30.560475+00:00",
+"updated": "2026-12-18T18:42:44.978511+00:00",
 "errors": [],
 "events": [
 {
@@ -1787,13 +1787,13 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "화재": {
 "n30": 0,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "불났": {
@@ -1828,7 +1828,7 @@
 },
 "속보": {
 "n30": 6,
-"base": 0.3,
+"base": 0.5,
 "spike": true
 },
 "지하철": {
@@ -1838,7 +1838,7 @@
 },
 "사고": {
 "n30": 1,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "실종": {
@@ -1858,7 +1858,7 @@
 },
 "먹통": {
 "n30": 0,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "산불": {
@@ -1868,6 +1868,16 @@
 }
 },
 "posts": [
+{
+"text": "【지진 정보】일본 시간 12월 19일 03:34경\n진원: Northern Tochigi Prefecture (M3.1, 깊이 약 10km)\n최대 진도: 1\n진도 1: 도치기현\n이 지진으로 인한 쓰나미 걱정은 없습니다.\n(일본 기상청 발표)\n#일본 #지진 #방재",
+"handle": "ko.soramoyou.yk-planning.jp",
+"name": "Soramoyou 한국어",
+"time": "2026-12-18T18:40:32.643Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/ko.soramoyou.yk-planning.jp/post/3n4xnfwndll26",
+"term": "지진"
+},
 {
 "text": "속보: 크림반도 정전 보고",
 "handle": "spectatorindexko.bsky.social",
@@ -2094,32 +2104,32 @@
 "n30": 7,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-18T18:40:30.560475+00:00"
+"since": "2026-12-18T18:42:44.978511+00:00"
 },
 {
 "term": "속보",
 "n30": 6,
-"base": 0.3,
+"base": 0.5,
 "spike": true,
-"since": "2026-12-18T18:40:30.560475+00:00"
+"since": "2026-12-18T18:42:44.978511+00:00"
 }
 ],
 "baseline": {
-"지진": 0.05,
-"화재": 0.41,
+"지진": 0.15,
+"화재": 0.37,
 "불났": 0.05,
-"정전": 0.15,
+"정전": 0.24,
 "폭발": 0.05,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.49,
-"지하철": 0.13,
-"사고": 0.45,
+"속보": 0.64,
+"지하철": 0.12,
+"사고": 0.51,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.24,
+"먹통": 0.22,
 "산불": 0.05
 },
 "errors": [],
@@ -2384,14 +2394,14 @@
 "time": "2026-12-18T14:30:00+00:00",
 "news": [
 {
+"title": "GTA 6 beginner’s guide: Essential tips and hidden mechanics",
+"source": "Red Bull",
+"link": "https://www.redbull.com/qa-en/gta-6-beginners-guide"
+},
+{
 "title": "Your Spoiler-Free Guide to Uncovering All of GTA 6's Weirdest Mysteries",
 "source": "Lifehacker",
 "link": "https://lifehacker.com/entertainment/how-to-uncover-gta-6s-weirdest-paranormal-mysteries"
-},
-{
-"title": "50 Things You Didn’t Know In Grand Theft Auto 6",
-"source": "GameSpot",
-"link": "https://www.gamespot.com/videos/50-things-you-didnt-know-in-grand-theft-auto-6/"
 }
 ],
 "new": true
