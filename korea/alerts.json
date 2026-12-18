@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T15:48:26.924316+00:00",
+"updated": "2026-12-18T15:50:42.319717+00:00",
 "errors": [],
 "events": [
 {
@@ -2990,7 +2990,7 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 3,
+"n30": 1,
 "base": 0.8,
 "spike": false
 },
@@ -3006,7 +3006,7 @@
 },
 "정전": {
 "n30": 0,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "폭발": {
@@ -3030,7 +3030,7 @@
 "spike": false
 },
 "속보": {
-"n30": 3,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -3041,7 +3041,7 @@
 },
 "사고": {
 "n30": 2,
-"base": 2.9,
+"base": 2.8,
 "spike": false
 },
 "실종": {
@@ -3060,7 +3060,7 @@
 "spike": false
 },
 "먹통": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -3071,6 +3071,16 @@
 }
 },
 "posts": [
+{
+"text": "오늘 너무 어이없는 일이 생겨서 그냥 여기다 적어봄.\n\nAI봇을 맥미니에 돌리는데 갑자기 모든 기능이 다 먹통이 되는 사태가 벌어졌는데 네트워크는 멀쩡한데 왜 이러지 심층 분석 결과,\n\n맥OS 26.3 시리즈 커널에서 시간관련 변수가 32비트라 계속 켜두면 49일 17시간 2분 ??초가 지나는 순간 오버플로우가 나서 밖으로 나가는 포트가 점점 점유당하다가 만땅 차서 외부로 나가는 트래픽이 먹",
+"handle": "nicehide.bsky.social",
+"name": "백충덕",
+"time": "2026-12-18T15:49:53.353Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/nicehide.bsky.social/post/3n4xduurrjs2w",
+"term": "먹통"
+},
 {
 "text": "후후.. 제일 먼저 공개할 정규 캐릭터가 과연 다른 사람들에게도 인기 폭발일지 기대되는군요!",
 "handle": "psudots.bsky.social",
@@ -3096,7 +3106,7 @@
 "handle": "mitchskywalker.bsky.social",
 "name": "MITCH.SKYWALKER",
 "time": "2026-12-18T15:40:37.647Z",
-"likes": 3,
+"likes": 4,
 "reposts": 1,
 "url": "https://bsky.app/profile/mitchskywalker.bsky.social/post/3n4xde6ya5s2f",
 "term": "사고"
@@ -3163,16 +3173,6 @@
 "time": "2026-12-18T15:19:23Z",
 "term": "지진",
 "url": "https://www.youtube.com/watch?v=hAw29RYJRMs"
-},
-{
-"text": "【지진 정보】일본 시간 12월 19일 00:12경\n진원: Off the east Coast of Aomori Prefecture (M3.6, 깊이 약 80km)\n최대 진도: 2\n진도 2: 아오모리현\n진도 1: 이와테현\n이 지진으로 인한 쓰나미 걱정은 없습니다.\n(일본 기상청 발표)\n#일본 #지진 #방재",
-"handle": "ko.soramoyou.yk-planning.jp",
-"name": "Soramoyou 한국어",
-"time": "2026-12-18T15:18:31.643Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/ko.soramoyou.yk-planning.jp/post/3n4xc4paztk2h",
-"term": "지진"
 },
 {
 "platform": "YouTube",
@@ -3321,21 +3321,21 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.83,
+"지진": 0.75,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.33,
-"폭발": 0.15,
-"붕괴": 0.76,
+"정전": 0.3,
+"폭발": 0.24,
+"붕괴": 0.68,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.55,
-"사고": 2.77,
+"지하철": 0.5,
+"사고": 2.69,
 "실종": 0.05,
-"단수": 0.06,
+"단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.05,
+"먹통": 0.15,
 "산불": 0.05
 },
 "errors": [],
@@ -3616,9 +3616,9 @@
 "link": "https://www.hankyung.com/article/2026121897947"
 },
 {
-"title": "일본 홋카이도 아사히카와시 동쪽 바다서 규모 7.2 지진 발생",
-"source": "YTN",
-"link": "https://www.ytn.co.kr/_ln/0104_202612182224263394"
+"title": "일본 홋카이도서 규모 7.2 지진…베쓰카이초 진도 5강·쓰나미 우려 없어",
+"source": "제민일보",
+"link": "https://www.jemin.com/news/articleView.html?idxno=852991"
 }
 ],
 "new": true
