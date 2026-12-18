@@ -1,12 +1,78 @@
 {
-"updated": "2026-12-18T00:02:05.845121+00:00",
+"updated": "2026-12-18T00:04:20.744240+00:00",
 "errors": [],
 "events": [
+{
+"id": "5ZDBKTm91MThoRlVMQkhRoc50001",
+"first": "2026-12-18T00:01:00+00:00",
+"last": "2026-12-18T00:01:25+00:00",
+"updated": "2026-12-18T00:04:20.744240+00:00",
+"headline": "코스피 8.09p(0.16%) 내린 5145.57(개장)",
+"cat": "경제",
+"regions": [],
+"sources": [
+"뉴시스",
+"이투데이"
+],
+"updates": [
+{
+"title": "[속보] 코스피 8.09p(0.16%) 내린 5145.57(개장)",
+"source": "이투데이",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUV2R1WW5Sd2FiMGlEWE1NbTNhdXJJYlNZSDZnM1o4SGxiZW5jRzFteTJYN1Z1ZmJpdDJYVE04eG5HQzVPTFNqSWdTT0RNbUhHRVBiWVNMWWRNY1JLU185ZDBKTm91MThoRlVMQkhR?oc=5",
+"time": "2026-12-18T00:01:00+00:00",
+"stage": "얼럿"
+},
+{
+"title": "[속보]코스피, 0.16% 내린 5145.57에 개장",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261218_0003914377",
+"time": "2026-12-18T00:01:25+00:00",
+"stage": "속보"
+}
+],
+"level": "URGENT",
+"latest": "코스피, 0.16% 내린 5145.57에 개장",
+"tok": [
+"09p",
+"개장",
+"내린",
+"코스피"
+]
+},
+{
+"id": "GU0QxZDFaSnc3c052MlQwoc50001",
+"first": "2026-12-18T00:01:00+00:00",
+"last": "2026-12-18T00:01:00+00:00",
+"updated": "2026-12-18T00:04:20.744240+00:00",
+"headline": "코스닥 4.10p(0.55%) 오른 747.56(개장)",
+"cat": "경제",
+"regions": [],
+"sources": [
+"이투데이"
+],
+"updates": [
+{
+"title": "[속보] 코스닥 4.10p(0.55%) 오른 747.56(개장)",
+"source": "이투데이",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tRTMyM2tXRUhITERSQUpkVnBBWnJGSkFTR2VvTEVIbFY1RnFUTnV1SXZzSzdMOUdma0NUVGk4ajhWZmhOUjdiVkFWM2ctOURoanVVT2h6SmpjRzBiVHlEcHVFLTNGU0QxZDFaSnc3c052MlQw?oc=5",
+"time": "2026-12-18T00:01:00+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "코스닥 4.10p(0.55%) 오른 747.56(개장)",
+"tok": [
+"10p",
+"개장",
+"오른",
+"코스닥"
+]
+},
 {
 "id": "VOZU82TXBScjUxS29XZEooc51824",
 "first": "2026-12-17T18:24:47+00:00",
 "last": "2026-12-17T23:56:56+00:00",
-"updated": "2026-12-18T00:02:05.845121+00:00",
+"updated": "2026-12-18T00:04:20.744240+00:00",
 "headline": "李대통령 잠수함 공동건조 실질적 성과 위해 후지모리 대통령 지원 당부",
 "cat": "정치",
 "regions": [],
@@ -14,7 +80,8 @@
 "SBS",
 "경향신문",
 "뉴시스",
-"아주경제"
+"아주경제",
+"연합뉴스"
 ],
 "updates": [
 {
@@ -46,6 +113,13 @@
 "stage": "종합"
 },
 {
+"title": "페루 해군기지 찾은 李대통령 \"잠수함 공동건조 지원할 것\"",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261218022800001",
+"time": "2026-12-17T23:01:20+00:00",
+"stage": "후속"
+},
+{
 "title": "이 대통령, 페루 해군기지 찾아 \"잠수함 공동건조 지원\"",
 "source": "SBS",
 "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898905&plink=RSSLINK&cooper=RSSREADER",
@@ -68,13 +142,16 @@
 "잠수함",
 "조선으",
 "지원",
+"지원할",
 "찾아",
+"찾은",
 "첫발",
 "페루",
 "해군기지",
 "현대화",
 "확대",
-"후지모리"
+"후지모리",
+"李대통령"
 ]
 },
 {
@@ -2920,12 +2997,12 @@
 "spike": false
 },
 "폭발": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "붕괴": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -2940,7 +3017,7 @@
 "spike": false
 },
 "속보": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -2950,8 +3027,8 @@
 "spike": false
 },
 "사고": {
-"n30": 3,
-"base": 2.1,
+"n30": 5,
+"base": 2.2,
 "spike": false
 },
 "실종": {
@@ -2982,6 +3059,26 @@
 },
 "posts": [
 {
+"text": "두개 사고 끝",
+"handle": "ssmyt.bsky.social",
+"name": "심신미약🔒",
+"time": "2026-12-18T00:03:28.346Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/ssmyt.bsky.social/post/3n4voyfojmc24",
+"term": "사고"
+},
+{
+"text": "집안사고 버티다가 내년쯤 샀으면 어땠을까 시뮬레이션 돌려보는데 자꾸 주식으로 말아먹고 종료됨",
+"handle": "amuluckena.bsky.social",
+"name": "amuluckena.bsky.social",
+"time": "2026-12-18T00:02:46.846Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/amuluckena.bsky.social/post/3n4vox7m4e22e",
+"term": "사고"
+},
+{
 "text": " 사고구간 벗어났어요 휘유 ㅎㅎㅎ 제가 발표할게 있는 건 아니라 다행이지만, 늦는 건 싫네요 ㅠ",
 "handle": "meou.bsky.social",
 "name": "진화",
@@ -2999,16 +3096,6 @@
 "likes": 0,
 "reposts": 0,
 "url": "https://bsky.app/profile/spotlightuniv.bsky.social/post/3n4vo75tk622a",
-"term": "사고"
-},
-{
-"text": " 앗 썅 사고처리 중으로 막힌다. 회의 위기;",
-"handle": "meou.bsky.social",
-"name": "진화",
-"time": "2026-12-17T23:41:08.051Z",
-"likes": 2,
-"reposts": 0,
-"url": "https://bsky.app/profile/meou.bsky.social/post/3n4vnqiwkyc2r",
 "term": "사고"
 },
 {
@@ -3204,7 +3291,7 @@
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 2.22,
+"사고": 2.5,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3398,26 +3485,80 @@
 },
 "trends": [
 {
+"term": "마이크론 테크놀로지",
+"traffic": "2000+",
+"time": "2026-12-17T23:00:00+00:00",
+"news": [
+{
+"title": "美 마이크론, AI 특수에 분기 영업이익 70조 ‘사상 최대’",
+"source": "조선일보",
+"link": "https://www.chosun.com/economy/tech_it/2026/12/18/I5XIUSIQBZH4HPO4QIXNEMYPOE/"
+},
+{
+"title": "마이크론 매출 366%↑ 역대 최대…\"내년 HBM 완판\"",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261218016700009"
+}
+],
+"new": true
+},
+{
+"term": "규탄",
+"traffic": "500+",
+"time": "2026-12-17T23:00:00+00:00",
+"news": [
+{
+"title": "새벽 3시, 2166명 뜻 모았다…고대 학생총회 ‘규탄’ 결의",
+"source": "JTBC",
+"link": "https://news.jtbc.co.kr/article/NB12333586"
+},
+{
+"title": "고대 학생총회 새벽 종료…‘曺탄핵 규탄’ 98.4% 찬성으로 의결",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Politics/article/all/20261218/135223135/2"
+}
+],
+"new": true
+},
+{
+"term": "김병주",
+"traffic": "1000+",
+"time": "2026-12-17T23:00:00+00:00",
+"news": [
+{
+"title": "공소청 사건심의위, '홈플러스 사태' MBK 김병주 회장 기소 권고",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261217188400004"
+},
+{
+"title": "해 넘기는 MBK 제재…홈플러스 사태 악화가 영향 줄까",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261217_0003913795"
+}
+],
+"new": true
+},
+{
 "term": "가상자산",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-17T22:50:00+00:00",
 "news": [
 {
-"title": "북한 먹잇감…올해 가상화폐 도둑질 사상 최대 13조원",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261218025400009"
+"title": "한국첨단소재, 양자내성 보안 넘어 가상자산 지갑 권한 감시까지",
+"source": "파이낸셜뉴스",
+"link": "https://www.fnnews.com/news/202612180819405336"
 },
 {
-"title": "올해 가상화폐 13조원어치 도둑맞아…86%는 北 연계 의심",
-"source": "연합뉴스TV",
-"link": "https://www.yonhapnewstv.co.kr/news/AKR20261218082800QcI"
+"title": "가상자산 지갑 승인만으로 자산 탈취...악성 토큰 사용 권한 관리 시급",
+"source": "지티티코리아",
+"link": "https://www.gttkorea.com/news/articleView.html?idxno=28029"
 }
 ],
 "new": true
 },
 {
 "term": "환희",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-17T22:50:00+00:00",
 "news": [
 {
@@ -3434,8 +3575,26 @@
 "new": false
 },
 {
+"term": "한화그룹",
+"traffic": "100+",
+"time": "2026-12-17T22:50:00+00:00",
+"news": [
+{
+"title": "한화그룹, 10억원 지역화폐로 경남 '골목상권 살리기'",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261217_0003913038"
+},
+{
+"title": "한화, 경남에 지역 화폐 10억 지원",
+"source": "경남매일",
+"link": "https://www.gnmaeil.com/news/articleView.html?idxno=601179"
+}
+],
+"new": false
+},
+{
 "term": "임금",
-"traffic": "1000+",
+"traffic": "2000+",
 "time": "2026-12-17T22:40:00+00:00",
 "news": [
 {
@@ -3501,78 +3660,6 @@
 "title": "US stocks rise as chip and tech shares rebound",
 "source": "Chosunbiz",
 "link": "https://biz.chosun.com/en/en-international/2026/12/18/4LETBBZZDRDUBE24RTGHDT6NR4/"
-}
-],
-"new": true
-},
-{
-"term": "고소영",
-"traffic": "500+",
-"time": "2026-12-17T22:30:00+00:00",
-"news": [
-{
-"title": "고소영 \"직접 운전해 스케줄 다녀…매니저 기다리게 하는 게 미안해\"",
-"source": "뉴스1",
-"link": "https://www.news1.kr/entertain/celebrity-topic/6389326"
-},
-{
-"title": "'억대 광고퀸' 고소영, 알고보니 '뺑소니' 피해자였다..아찔한 사고 고백 [핫피플]",
-"source": "Chosunbiz",
-"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/16/GFSTOZDFHA3DMMLDMU3DGMLEMM/"
-}
-],
-"new": true
-},
-{
-"term": "벼",
-"traffic": "100+",
-"time": "2026-12-17T22:30:00+00:00",
-"news": [
-{
-"title": "산물벼 건조설비 확충…명품쌀 생산 박차",
-"source": "농민신문",
-"link": "https://www.nongmin.com/article/20261216500543"
-},
-{
-"title": "김강헌 통합특별시의원, “찰벼 가격 하락·재고 급증",
-"source": "일간투데이",
-"link": "https://www.dtoday.co.kr/news/articleView.html?idxno=811224"
-}
-],
-"new": true
-},
-{
-"term": "vix",
-"traffic": "200+",
-"time": "2026-12-17T22:30:00+00:00",
-"news": [
-{
-"title": "VIX: Below the spike, above the old low for TVC:VIX by Investrade",
-"source": "TradingView",
-"link": "https://www.tradingview.com/chart/VIX/2cC3gZb2-VIX-Below-the-spike-above-the-old-low/"
-},
-{
-"title": "Thursday’s Charts – Semis Surge to Their 50-DMA as the VIX Posts Its Biggest Drop in Nearly Three Weeks",
-"source": "RealMoney Pro",
-"link": "https://realmoney.thestreet.com/market-commentary/thursdays-charts-semis-surge-to-their-50-dma-as-the-vix-posts-its-biggest-drop-in-nearly-three-weeks"
-}
-],
-"new": true
-},
-{
-"term": "real ávila พบ เรอัลมาดริด",
-"traffic": "100+",
-"time": "2026-12-17T22:30:00+00:00",
-"news": [
-{
-"title": "Real Ávila 1-3 Real Madrid (Dec 17, 2026) Game Analysis",
-"source": "ESPN",
-"link": "https://www.espn.com/soccer/report/_/gameId/401938083"
-},
-{
-"title": "Immediate Reaction: Real Avilés 1-3 Real Madrid",
-"source": "Managing Madrid",
-"link": "https://www.managingmadrid.com/real-madrid-cf-domestic-cups/116836/immediate-reaction-real-aviles-1-3-real-madrid"
 }
 ],
 "new": true
