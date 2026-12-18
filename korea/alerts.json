@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T06:10:43.368475+00:00",
+"updated": "2026-12-18T06:12:59.817399+00:00",
 "errors": [],
 "events": [
 {
@@ -94,16 +94,24 @@
 "id": "viewAKR202612181129005300604",
 "first": "2026-12-18T06:04:38+00:00",
 "last": "2026-12-18T06:04:38+00:00",
-"updated": "2026-12-18T06:10:43.368475+00:00",
+"updated": "2026-12-18T06:12:59.817399+00:00",
 "headline": "노동부, 2명 숨진 평택 물류창고 선반붕괴사고 사업장 특별감독",
 "cat": "재난",
 "regions": [
 "경기"
 ],
 "sources": [
+"뉴시스",
 "연합뉴스"
 ],
 "updates": [
+{
+"title": "노동부, '2명 사망' 평택 물류창고 특별감독 착수",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261218_0003915138",
+"time": "2026-12-18T05:43:16+00:00",
+"stage": "후속"
+},
 {
 "title": "노동부, 2명 숨진 평택 물류창고 선반붕괴사고 사업장 특별감독",
 "source": "연합뉴스",
@@ -112,15 +120,17 @@
 "stage": "1보"
 }
 ],
-"level": "ALERT",
+"level": "BULLETIN",
 "latest": "노동부, 2명 숨진 평택 물류창고 선반붕괴사고 사업장 특별감독",
 "tok": [
 "2명",
 "노동부",
 "물류창고",
+"사망",
 "사업장",
 "선반붕괴사고",
 "숨진",
+"착수",
 "특별감독",
 "평택"
 ]
@@ -168,6 +178,41 @@
 "평균",
 "하루",
 "활성"
+]
+},
+{
+"id": "VdXcyU0pIdDI1akxjSnhnoc50600",
+"first": "2026-12-18T06:00:00+00:00",
+"last": "2026-12-18T06:00:00+00:00",
+"updated": "2026-12-18T06:12:59.817399+00:00",
+"headline": "울진군의회 난입·부상 사태 파장...공무원노조 “단호히 대응할 것”",
+"cat": "사회",
+"regions": [
+"경북"
+],
+"sources": [
+"위키트리"
+],
+"updates": [
+{
+"title": "[속보]울진군의회 난입·부상 사태 파장...공무원노조 “단호히 대응할 것”",
+"source": "위키트리",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNl83RFd0SnMyR3lJNk9RcFFNVEVPRHdVVlhUSU5idEdBRGpMNmM0SENaMC1lU3l6WVMzUnBpNTg0VVp3bkFmaWU4RDJkQWlJQ0drSVBBWEtkLUZSYWFpYXAwbFlZV3ZOWjhvdXdxaEJNMklYQzM4eXc0ZEQ5eUVPWVlqdElYdnZFOEE0dDliZUZpeG52U05VdXcyU0pIdDI1akxjSnhn?oc=5",
+"time": "2026-12-18T06:00:00+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "울진군의회 난입·부상 사태 파장...공무원노조 “단호히 대응할 것”",
+"tok": [
+"공무원노조",
+"난입",
+"단호히",
+"대응할",
+"부상",
+"사태",
+"울진군의회",
+"파장"
 ]
 },
 {
@@ -3944,41 +3989,6 @@
 "추가송금",
 "프로젝트"
 ]
-},
-{
-"id": "2DIYRXMI4DQZJVMY2TIMBQHE0305",
-"first": "2026-12-18T03:05:50+00:00",
-"last": "2026-12-18T03:05:50+00:00",
-"updated": "2026-12-18T03:17:26.240545+00:00",
-"headline": "채용 한파에도 AI 개발자 몸값 상승… 美선 연봉 2억6000만원 돌파",
-"cat": "재난",
-"regions": [],
-"sources": [
-"조선일보"
-],
-"updates": [
-{
-"title": "채용 한파에도 AI 개발자 몸값 상승… 美선 연봉 2억6000만원 돌파",
-"source": "조선일보",
-"link": "https://www.chosun.com/economy/tech_it/2026/12/18/MU2DIYRXMI4DQZJVMY2TIMBQHE/",
-"time": "2026-12-18T03:05:50+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "채용 한파에도 AI 개발자 몸값 상승… 美선 연봉 2억6000만원 돌파",
-"tok": [
-"2억6000만원",
-"AI",
-"美선",
-"개발자",
-"돌파",
-"몸값",
-"상승",
-"연봉",
-"채용",
-"한파에"
-]
 }
 ],
 "sns": {
@@ -4005,11 +4015,11 @@
 },
 "폭발": {
 "n30": 1,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "붕괴": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -4024,7 +4034,7 @@
 "spike": false
 },
 "속보": {
-"n30": 4,
+"n30": 3,
 "base": 0.1,
 "spike": false
 },
@@ -4034,8 +4044,8 @@
 "spike": false
 },
 "사고": {
-"n30": 2,
-"base": 3.0,
+"n30": 3,
+"base": 2.9,
 "spike": false
 },
 "실종": {
@@ -4065,6 +4075,16 @@
 }
 },
 "posts": [
+{
+"text": "사부 큰친구들이랑 악어놀이하고 노는 거 유치원 선생님이 영상 보시고 엄청 걱정하시더라.. 유치원에서도 그럴까봐..; 유치원에선 자기가 혼내는 사람이니까 behavior 하는 거고 내가 안 혼내서 악어놀이 한다는 뉘앙스로\n큰 개들끼리 절친끼리 아무 사고도 안 나고 노는데 진짜 뭐가 어때서ㅠㅠ.. 유치원에서 소형견들 입질하고 공격성 보이는 건 그렇게 심각하게 안 보시면서 입질 경험도 없는 사부는",
+"handle": "2onnoznad.bsky.social",
+"name": "ㅊ",
+"time": "2026-12-18T06:10:48.047Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/2onnoznad.bsky.social/post/3n4wdjbylek2l",
+"term": "사고"
+},
 {
 "text": "말랭이 사고쳤어",
 "handle": "hmrgame.bsky.social",
@@ -4260,20 +4280,20 @@
 "spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.12,
+"화재": 0.11,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.41,
+"폭발": 0.37,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.09,
-"사고": 2.92,
+"지하철": 0.08,
+"사고": 2.93,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.07,
+"먹통": 0.06,
 "산불": 0.05
 },
 "errors": [],
@@ -4454,6 +4474,42 @@
 },
 "trends": [
 {
+"term": "디에고 로페스",
+"traffic": "200+",
+"time": "2026-12-18T05:10:00+00:00",
+"news": [
+{
+"title": "챔피언 벨트 전달에 10억 쓴 격투기 광팬",
+"source": "조선일보",
+"link": "https://www.chosun.com/international/international_general/2026/12/18/KFUGTBDYMRHYTB6TJL3UFPUGTQ/"
+},
+{
+"title": "UFC 벨트 따고 ‘금의환향’, 수백 명 뛰어들었다…인파에 둘러싸인 로페스",
+"source": "일간스포츠",
+"link": "https://isplus.com/article/view/isp202612170100"
+}
+],
+"new": true
+},
+{
+"term": "치이 카와",
+"traffic": "100+",
+"time": "2026-12-18T05:10:00+00:00",
+"news": [
+{
+"title": "韓 치이카와 해피밀 대란에…\"일본 보고 못 배웠나\"",
+"source": "지디넷코리아",
+"link": "https://zdnet.co.kr/view/?no=20261217105646"
+},
+{
+"title": "[에디터픽] '최애 캐릭터 하나쯤은 있겠지'..전국적으로 난리 난 현 상황",
+"source": "SBS 뉴스",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899571"
+}
+],
+"new": true
+},
+{
 "term": "금",
 "traffic": "2000+",
 "time": "2026-12-18T05:00:00+00:00",
@@ -4585,50 +4641,14 @@
 "time": "2026-12-18T04:10:00+00:00",
 "news": [
 {
-"title": "李 지지율 취임 후 최저 31%…국힘 33% 민주 32% ‘첫 역전’ [한국갤럽]",
-"source": "조선일보",
-"link": "https://www.chosun.com/politics/assembly/2026/12/18/UJJ2BM7IEJCFXDNNSSIHWB4TBQ/"
-},
-{
 "title": "박지원 “이 대통령 지지율, 잘못하다가는 10%대···반전 기회 포착해나갈 것”",
 "source": "경향신문",
 "link": "https://www.khan.co.kr/article/202612180834001"
-}
-],
-"new": true
 },
 {
-"term": "kbo",
-"traffic": "200+",
-"time": "2026-12-18T04:00:00+00:00",
-"news": [
-{
-"title": "KBO League’s KT Wiz Re-Sign Sam Hilliard, Davis Daniel",
-"source": "MLB Trade Rumors",
-"link": "https://www.mlbtraderumors.com/2026/12/kbo-leagues-kt-wiz-re-sign-sam-hilliard-davis-daniel.html"
-},
-{
-"title": "MLB Trade Rumors Praises KT Wiz's Re-signing of Hilliard and Daniel",
-"source": "조선일보",
-"link": "https://www.chosun.com/english/sports-en/2026/12/18/WJWJZOGZRRGJJKBDOFY5DAXMW4/"
-}
-],
-"new": true
-},
-{
-"term": "차정원",
-"traffic": "2000+",
-"time": "2026-12-18T04:00:00+00:00",
-"news": [
-{
-"title": "차정원, ♥하정우와 결혼 나흘 만에 소감…“많이 속상하고 아쉬워”",
-"source": "스포츠동아",
-"link": "https://sports.donga.com/ent/article/all/20261218/135223653/1"
-},
-{
-"title": "[센터엔터] 하정우, 결혼식 사진 직접 공개…차정원도 손편지外",
-"source": "연합뉴스TV",
-"link": "https://www.yonhapnewstv.co.kr/news/MYH20261218132225Kc1"
+"title": "[속보]李 부정평가 61%…긍정은 31% 그쳐 ‘더블스코어’ 벌어져",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Politics/article/all/20261218/135224026/1"
 }
 ],
 "new": true
