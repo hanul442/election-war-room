@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T00:52:44.829050+00:00",
+"updated": "2026-12-18T00:54:59.138223+00:00",
 "errors": [],
 "events": [
 {
@@ -3379,7 +3379,7 @@
 },
 "화재": {
 "n30": 4,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "불났": {
@@ -3414,12 +3414,12 @@
 },
 "속보": {
 "n30": 8,
-"base": 0.2,
+"base": 0.3,
 "spike": true
 },
 "지하철": {
-"n30": 3,
-"base": 0.1,
+"n30": 2,
+"base": 0.2,
 "spike": false
 },
 "사고": {
@@ -3719,23 +3719,23 @@
 {
 "term": "속보",
 "n30": 8,
-"base": 0.2,
+"base": 0.3,
 "spike": true,
-"since": "2026-12-18T00:52:44.829050+00:00"
+"since": "2026-12-18T00:54:59.138223+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 0.24,
+"화재": 0.32,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.71,
+"폭발": 0.74,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.32,
-"지하철": 0.24,
-"사고": 5.89,
+"속보": 0.39,
+"지하철": 0.32,
+"사고": 5.9,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3929,6 +3929,78 @@
 },
 "trends": [
 {
+"term": "김연경",
+"traffic": "500+",
+"time": "2026-12-17T23:50:00+00:00",
+"news": [
+{
+"title": "김연경, 여자배구 샐러리캡 축소에 쓴소리…\"연봉 어디까지 낮추려는 건가\"",
+"source": "이데일리",
+"link": "https://www.edaily.co.kr/News/Read?newsId=04382086645679504&mediaCodeNo=257"
+},
+{
+"title": "여자배구 보수 총액 30억 원에서 27억 원으로 감액‥정원 21명으로 확대",
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/news/2026/sports/article/10001324_36946.html"
+}
+],
+"new": true
+},
+{
+"term": "고용노동부",
+"traffic": "200+",
+"time": "2026-12-17T23:50:00+00:00",
+"news": [
+{
+"title": "이트너스, 2026 고용노동부 장관상 수상",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/industry/2026/12/17/2026121711072761045"
+},
+{
+"title": "이지수능교육, 2026 고용노동부 장관상 수상",
+"source": "스포탈코리아",
+"link": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553794879"
+}
+],
+"new": true
+},
+{
+"term": "한국마사회",
+"traffic": "200+",
+"time": "2026-12-17T23:50:00+00:00",
+"news": [
+{
+"title": "‘말복지 증진’ 자동 냉각 부스 개발…마사회 테마과제 결실",
+"source": "에너지경제신문",
+"link": "https://m.ekn.kr/view.php?key=20261217029464955"
+},
+{
+"title": "말마프렌즈 럭키백 300개 한정 판매",
+"source": "스포츠경향",
+"link": "https://sports.khan.co.kr/article/202612172041003"
+}
+],
+"new": false
+},
+{
+"term": "독서로",
+"traffic": "200+",
+"time": "2026-12-17T23:50:00+00:00",
+"news": [
+{
+"title": "AI 답 기다리는 30초, 책상 위 ‘한 쪽 독서’로 채운다...장성두 제이펍 대표의 신간 눈길",
+"source": "교수신문",
+"link": "https://www.kyosu.net/news/articleView.html?idxno=213957"
+},
+{
+"title": "AI 시대, 동네 책방에서 찾은 질문의 첫걸음",
+"source": "OhmyNews",
+"link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295147"
+}
+],
+"new": true
+},
+{
 "term": "노소영",
 "traffic": "1000+",
 "time": "2026-12-17T23:30:00+00:00",
@@ -3983,24 +4055,6 @@
 "new": true
 },
 {
-"term": "마이크론 테크놀로지",
-"traffic": "2000+",
-"time": "2026-12-17T23:00:00+00:00",
-"news": [
-{
-"title": "마이크론 매출 366%↑ 역대 최대‥\"내년 HBM 완판\"",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/news/2026/world/article/10001497_36925.html"
-},
-{
-"title": "마이크론, 최대 실적·HBM 완판…가이던스는 일부 기대 이하(종합)",
-"source": "연합인포맥스",
-"link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450264"
-}
-],
-"new": true
-},
-{
 "term": "규탄",
 "traffic": "500+",
 "time": "2026-12-17T23:00:00+00:00",
@@ -4050,60 +4104,6 @@
 "title": "올해 가상화폐 해킹 피해 13조 ‘사상 최대’…“86% 북한 소행”",
 "source": "경기일보",
 "link": "https://www.kyeonggi.com/article/20261218580030"
-}
-],
-"new": true
-},
-{
-"term": "환희",
-"traffic": "200+",
-"time": "2026-12-17T22:50:00+00:00",
-"news": [
-{
-"title": "결혼 못 한 이유?...\"환희-브라이언, 부부 궁합 이혼도 못해\"",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/entertainment/2026/12/17/2026121708512226850"
-},
-{
-"title": "환희母, 아들과 궁합 보다가 눈물 “같이 살면 안 돼” (살림남)",
-"source": "스포츠동아",
-"link": "https://sports.donga.com/ent/article/all/20261217/135218838/1"
-}
-],
-"new": false
-},
-{
-"term": "한화그룹",
-"traffic": "200+",
-"time": "2026-12-17T22:50:00+00:00",
-"news": [
-{
-"title": "한화그룹, 10억원 지역화폐로 경남 '골목상권 살리기'",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261217_0003913038"
-},
-{
-"title": "한화, 경남에 지역 화폐 10억 지원",
-"source": "경남매일",
-"link": "https://www.gnmaeil.com/news/articleView.html?idxno=601179"
-}
-],
-"new": false
-},
-{
-"term": "임금",
-"traffic": "2000+",
-"time": "2026-12-17T22:40:00+00:00",
-"news": [
-{
-"title": "숙련도·성과 따라 차등 보상…노동부 임금체계 개선 우수기업 6곳",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261217114800530"
-},
-{
-"title": "조선 숙련공엔 수당, IT 직원은 직접 승급 신청…임금체계 바꾸는 기업들",
-"source": "아시아투데이",
-"link": "https://www.asiatoday.co.kr/kn/view.php?key=20261217010007486"
 }
 ],
 "new": true
