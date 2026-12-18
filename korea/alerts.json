@@ -1,43 +1,12 @@
 {
-"updated": "2026-12-18T05:48:04.932433+00:00",
+"updated": "2026-12-18T05:50:21.473623+00:00",
 "errors": [],
 "events": [
 {
-"id": "jNPYjhzbXpISVE4RmxnZwoc50544",
-"first": "2026-12-18T05:44:57+00:00",
-"last": "2026-12-18T05:44:57+00:00",
-"updated": "2026-12-18T05:48:04.932433+00:00",
-"headline": "130m 굴러떨어지고도 무사⋯쌓인 눈이 살렸다",
-"cat": "기타",
-"regions": [],
-"sources": [
-"아이뉴스24"
-],
-"updates": [
-{
-"title": "[속보] 130m 굴러떨어지고도 무사⋯쌓인 눈이 살렸다",
-"source": "아이뉴스24",
-"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBfNlhaTjFlUHpRRDNTMWloU1FycWZUYVQwNTA0bVFXSnR3ckkzR25fTENPaV9oYVNLc2FCdjNPYjhzbXpISVE4RmxnZw?oc=5",
-"time": "2026-12-18T05:44:57+00:00",
-"stage": "얼럿"
-}
-],
-"level": "URGENT",
-"latest": "130m 굴러떨어지고도 무사⋯쌓인 눈이 살렸다",
-"tok": [
-"130m",
-"굴러떨어지고",
-"눈이",
-"무사",
-"살렸다",
-"쌓인"
-]
-},
-{
 "id": "wNISX20261218_00039150570502",
 "first": "2026-12-18T05:02:22+00:00",
-"last": "2026-12-18T05:41:46+00:00",
-"updated": "2026-12-18T05:45:52.135599+00:00",
+"last": "2026-12-18T05:49:41+00:00",
+"updated": "2026-12-18T05:50:21.473623+00:00",
 "headline": "서울 전역·경기 12곳 토허제 6개월 연장…현행 유지",
 "cat": "기타",
 "regions": [
@@ -225,6 +194,13 @@
 "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899574&plink=RSSLINK&cooper=RSSREADER",
 "time": "2026-12-18T05:41:46+00:00",
 "stage": "속보"
+},
+{
+"title": "서울 전역·경기 12개 지역 토허구역 재지정…6개월 연장",
+"source": "SBS",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899683&plink=RSSLINK&cooper=RSSREADER",
+"time": "2026-12-18T05:49:41+00:00",
+"stage": "후속"
 }
 ],
 "level": "URGENT",
@@ -256,6 +232,37 @@
 "토허구역",
 "토허제",
 "현행"
+]
+},
+{
+"id": "jNPYjhzbXpISVE4RmxnZwoc50544",
+"first": "2026-12-18T05:44:57+00:00",
+"last": "2026-12-18T05:44:57+00:00",
+"updated": "2026-12-18T05:48:04.932433+00:00",
+"headline": "130m 굴러떨어지고도 무사⋯쌓인 눈이 살렸다",
+"cat": "기타",
+"regions": [],
+"sources": [
+"아이뉴스24"
+],
+"updates": [
+{
+"title": "[속보] 130m 굴러떨어지고도 무사⋯쌓인 눈이 살렸다",
+"source": "아이뉴스24",
+"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBfNlhaTjFlUHpRRDNTMWloU1FycWZUYVQwNTA0bVFXSnR3ckkzR25fTENPaV9oYVNLc2FCdjNPYjhzbXpISVE4RmxnZw?oc=5",
+"time": "2026-12-18T05:44:57+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "130m 굴러떨어지고도 무사⋯쌓인 눈이 살렸다",
+"tok": [
+"130m",
+"굴러떨어지고",
+"눈이",
+"무사",
+"살렸다",
+"쌓인"
 ]
 },
 {
@@ -3890,7 +3897,7 @@
 },
 "화재": {
 "n30": 0,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "불났": {
@@ -3904,8 +3911,8 @@
 "spike": false
 },
 "폭발": {
-"n30": 3,
-"base": 0.7,
+"n30": 2,
+"base": 0.8,
 "spike": false
 },
 "붕괴": {
@@ -3924,17 +3931,17 @@
 "spike": false
 },
 "속보": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "지하철": {
 "n30": 0,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "사고": {
-"n30": 5,
+"n30": 4,
 "base": 4.5,
 "spike": false
 },
@@ -4198,21 +4205,21 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.06,
-"화재": 0.33,
+"지진": 0.05,
+"화재": 0.3,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.77,
+"폭발": 0.79,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.23,
-"사고": 4.55,
+"지하철": 0.21,
+"사고": 4.5,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.2,
+"먹통": 0.18,
 "산불": 0.05
 },
 "errors": [],
