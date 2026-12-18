@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T16:31:27.865731+00:00",
+"updated": "2026-12-18T16:34:12.480363+00:00",
 "errors": [],
 "events": [
 {
@@ -2784,7 +2784,7 @@
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.9,
+"base": 0.8,
 "spike": false
 },
 "화재": {
@@ -2829,12 +2829,12 @@
 },
 "지하철": {
 "n30": 2,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "사고": {
 "n30": 0,
-"base": 0.9,
+"base": 0.8,
 "spike": false
 },
 "실종": {
@@ -3052,25 +3052,25 @@
 "n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-18T16:31:27.865731+00:00"
+"since": "2026-12-18T16:34:12.480363+00:00"
 }
 ],
 "baseline": {
-"지진": 0.78,
+"지진": 0.7,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.37,
-"붕괴": 0.11,
+"폭발": 0.33,
+"붕괴": 0.1,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.51,
-"사고": 0.84,
+"지하철": 0.46,
+"사고": 0.76,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 1.13,
+"먹통": 1.12,
 "산불": 0.05
 },
 "errors": [],
@@ -3251,6 +3251,24 @@
 },
 "trends": [
 {
+"term": "소방서",
+"traffic": "200+",
+"time": "2026-12-18T15:30:00+00:00",
+"news": [
+{
+"title": "[인천소식]소방본부, 의용소방대 성과·비전 발표회 등",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261217_0003913733"
+},
+{
+"title": "논산소방서, 신규 의용소방대원 13명 임명",
+"source": "중도일보",
+"link": "http://m.joongdo.co.kr/view.php?key=20261217010006097"
+}
+],
+"new": true
+},
+{
 "term": "아들",
 "traffic": "200+",
 "time": "2026-12-18T15:20:00+00:00",
@@ -3281,14 +3299,14 @@
 "time": "2026-12-18T14:30:00+00:00",
 "news": [
 {
-"title": "How To Use A Cheat Code To Turn GTA 6 Into A Chaos Simulator",
-"source": "Kotaku",
-"link": "https://kotaku.com/how-to-use-a-cheat-code-to-turn-gta-6-into-a-chaos-simulator-2001008554"
+"title": "New GTA 6 Money Glitch Is the Easiest One Yet",
+"source": "VICE",
+"link": "https://www.vice.com/en/article/gta-6-new-money-glitch-ladder/"
 },
 {
-"title": "GTA 6 Complete Cheat Code List (And the Catch You Need to Know)",
-"source": "Vocal",
-"link": "https://vocal.media/gamers/gta-6-complete-cheat-code-list-and-the-catch-you-need-to-know"
+"title": "GTA 6 Has a New Infinite Money Glitch That’s the Easiest Yet – Here’s How You Do It",
+"source": "ComicBook.com",
+"link": "https://comicbook.com/gaming/news/gta-6-grand-theft-auto-vi-money-glitch-ladder-explained/"
 }
 ],
 "new": true
@@ -3330,6 +3348,24 @@
 "new": false
 },
 {
+"term": "일본 지진",
+"traffic": "200+",
+"time": "2026-12-18T13:50:00+00:00",
+"news": [
+{
+"title": "[속보] 日 홋카이도 인근 해역서 규모 7.2 지진 발생",
+"source": "한국경제",
+"link": "https://www.hankyung.com/article/2026121897947"
+},
+{
+"title": "일본 홋카이도 동쪽 바다서 규모 7.2 강진 발생",
+"source": "YTN",
+"link": "https://www.ytn.co.kr/_ln/0104_202612182224263394"
+}
+],
+"new": true
+},
+{
 "term": "이하늬",
 "traffic": "200+",
 "time": "2026-12-18T13:50:00+00:00",
@@ -3343,24 +3379,6 @@
 "title": "패티 김·조용필 거친 미8군 무대… K팝 사관학교 였다",
 "source": "조선일보",
 "link": "https://www.chosun.com/culture-life/2026/12/15/UYNHA2LTCFHM3IASPI2WDETNUM/"
-}
-],
-"new": true
-},
-{
-"term": "지진",
-"traffic": "200+",
-"time": "2026-12-18T13:50:00+00:00",
-"news": [
-{
-"title": "[속보] 日 홋카이도 인근 해역서 규모 7.2 지진 발생",
-"source": "한국경제",
-"link": "https://www.hankyung.com/article/2026121897947"
-},
-{
-"title": "일본 홋카이도 동쪽 바다서 규모 7.2 강진 발생",
-"source": "YTN",
-"link": "https://www.ytn.co.kr/_ln/0104_202612182224263394"
 }
 ],
 "new": true
@@ -3397,24 +3415,6 @@
 "title": "롱 코트 입는 날엔 ‘이 청바지’가 예쁩니다",
 "source": "Vogue korea",
 "link": "https://www.vogue.co.kr/2026/12/18/%EB%A1%B1-%EC%BD%94%ED%8A%B8-%EC%9E%85%EB%8A%94-%EB%82%A0%EC%97%94-%EC%9D%B4-%EC%B2%AD%EB%B0%94%EC%A7%80%EA%B0%80-%EC%98%88%EC%81%A9%EB%8B%88%EB%8B%A4/"
-}
-],
-"new": true
-},
-{
-"term": "나영희",
-"traffic": "100+",
-"time": "2026-12-18T13:10:00+00:00",
-"news": [
-{
-"title": "배우 나영희 모친상…향년 90세",
-"source": "뉴스핌",
-"link": "https://www.newspim.com/news/view/20261216000081"
-},
-{
-"title": "한지일, 나영희 모친 빈소 공개 결국 사과…“물의 일으켜 죄송”",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Culture/article/all/20261217/135217413/1"
 }
 ],
 "new": true
