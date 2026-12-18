@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T03:03:37.618720+00:00",
+"updated": "2026-12-18T03:05:54.582053+00:00",
 "errors": [],
 "events": [
 {
@@ -162,12 +162,13 @@
 "id": "wNISX20261218_00039148660255",
 "first": "2026-12-18T02:55:50+00:00",
 "last": "2026-12-18T02:59:00+00:00",
-"updated": "2026-12-18T03:03:37.618720+00:00",
+"updated": "2026-12-18T03:05:54.582053+00:00",
 "headline": "일본은행, 기준금리 1.5%로 인상…31년 만 최고 수준",
 "cat": "경제",
 "regions": [],
 "sources": [
 "뉴스1",
+"뉴스핌",
 "뉴시스",
 "머니투데이",
 "아주경제",
@@ -175,6 +176,13 @@
 "이투데이"
 ],
 "updates": [
+{
+"title": "[속보] BOJ, 예상대로 금리 1.5%로 인상",
+"source": "뉴스핌",
+"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YUFdFcWJOVmZsOUhSS3ZUYllkbUtSZ3dKRzREbHFoUEJlR1BnVDdPY1FSa2FzSTRncDloQzg0OWRDaWRhR0w1RXd0NV95MGV1Q3M5V2VMQ0R0TDdJ?oc=5",
+"time": "2026-12-18T02:54:00+00:00",
+"stage": "속보"
+},
 {
 "title": "[속보]일본은행, 기준금리 1.5%로 인상…31년 만 최고 수준",
 "source": "뉴시스",
@@ -222,11 +230,13 @@
 "latest": "일본은행, 기준금리 연 1.50%로 0.25%p 인상",
 "tok": [
 "31년",
+"BOJ",
 "금리",
 "기준금리",
 "만에",
 "번째",
 "수준",
+"예상대",
 "인상",
 "일본",
 "일본은행",
@@ -943,6 +953,42 @@
 "청북읍",
 "평택",
 "확인"
+]
+},
+{
+"id": "sb0dmc3ByWkV5NHJyRXZNoc50247",
+"first": "2026-12-18T02:47:35+00:00",
+"last": "2026-12-18T02:47:35+00:00",
+"updated": "2026-12-18T03:05:54.582053+00:00",
+"headline": "태안 누동2구 태양광 ‘현금 로비’…경찰 고소인 조사 통보",
+"cat": "사회",
+"regions": [
+"충남"
+],
+"sources": [
+"서울뉴스통신"
+],
+"updates": [
+{
+"title": "[속보] 태안 누동2구 태양광 ‘현금 로비’…경찰 고소인 조사 통보",
+"source": "서울뉴스통신",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LcV9mREEtOC1PSHVFQTFvSExaZDB5aWIwN1lyQWdMODlMdW5IVDNidFJLZ2pxY1hvS0g2TjloQkVoclFjTmV3UVlJeS1Ma3lsZ05sV0VPVFZ1OUlsb0dmc3ByWkV5NHJyRXZN?oc=5",
+"time": "2026-12-18T02:47:35+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "태안 누동2구 태양광 ‘현금 로비’…경찰 고소인 조사 통보",
+"tok": [
+"경찰",
+"고소인",
+"누동2구",
+"로비",
+"조사",
+"태안",
+"태양광",
+"통보",
+"현금"
 ]
 },
 {
@@ -3870,39 +3916,6 @@
 "직무수행",
 "한준호"
 ]
-},
-{
-"id": "wNISX20261218_00039144040037",
-"first": "2026-12-18T00:37:26+00:00",
-"last": "2026-12-18T00:37:26+00:00",
-"updated": "2026-12-18T00:40:37.719314+00:00",
-"headline": "한파 속 이웃에 온기를…롯데장학재단, 2억5000만원 규모 난방설비 지원",
-"cat": "재난",
-"regions": [],
-"sources": [
-"뉴시스"
-],
-"updates": [
-{
-"title": "한파 속 이웃에 온기를…롯데장학재단, 2억5000만원 규모 난방설비 지원",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261218_0003914404",
-"time": "2026-12-18T00:37:26+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "한파 속 이웃에 온기를…롯데장학재단, 2억5000만원 규모 난방설비 지원",
-"tok": [
-"2억5000만원",
-"규모",
-"난방설비",
-"롯데장학재단",
-"온기",
-"이웃",
-"지원",
-"한파"
-]
 }
 ],
 "sns": {
@@ -3934,22 +3947,22 @@
 },
 "붕괴": {
 "n30": 2,
-"base": 1.4,
+"base": 1.2,
 "spike": false
 },
 "대피": {
 "n30": 0,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "미사일": {
-"n30": 2,
+"n30": 1,
 "base": 0.5,
 "spike": false
 },
 "속보": {
 "n30": 6,
-"base": 1.4,
+"base": 1.2,
 "spike": true
 },
 "지하철": {
@@ -3958,8 +3971,8 @@
 "spike": false
 },
 "사고": {
-"n30": 3,
-"base": 2.8,
+"n30": 4,
+"base": 2.9,
 "spike": false
 },
 "실종": {
@@ -3989,6 +4002,16 @@
 }
 },
 "posts": [
+{
+"text": "엘리트 의사캐였는데\n첫 수술집도때 오진으로 사람 사망사고 일어나서\n미쳐버린 매드닥터캐 만들고싶다",
+"handle": "goldada777.bsky.social",
+"name": "이제 살수있어",
+"time": "2026-12-18T03:05:14.741Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/goldada777.bsky.social/post/3n4vz5hnpok2p",
+"term": "사고"
+},
 {
 "text": "세상 사람들은 모두 이익을 따라 움직일 뿐 <이거 여자가 남자 사지로 몰아넣으면서 시녀한테 했던 말인데 남자한테 그대로 듣네 남자는 그거 듣지도 못했을텐데 사고방식이 딱 통하는구만",
 "handle": "icknis.bsky.social",
@@ -4097,7 +4120,7 @@
 "handle": "alaiedjeidl.bsky.social",
 "name": "alaiedjeidl.bsky.social",
 "time": "2026-12-18T02:39:00.941Z",
-"likes": 22,
+"likes": 24,
 "reposts": 0,
 "url": "https://bsky.app/profile/alaiedjeidl.bsky.social/post/3n4vxolb6cs2x",
 "term": "지하철"
@@ -4170,23 +4193,23 @@
 {
 "term": "속보",
 "n30": 6,
-"base": 1.4,
+"base": 1.2,
 "spike": true,
-"since": "2026-12-18T03:03:37.618720+00:00"
+"since": "2026-12-18T03:05:54.582053+00:00"
 }
 ],
 "baseline": {
-"지진": 0.16,
+"지진": 0.14,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 1.23,
-"대피": 0.5,
-"미사일": 0.51,
-"속보": 1.23,
-"지하철": 0.71,
-"사고": 2.85,
+"붕괴": 1.11,
+"대피": 0.45,
+"미사일": 0.56,
+"속보": 1.11,
+"지하철": 0.74,
+"사고": 2.96,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4326,6 +4349,24 @@
 },
 "trends": [
 {
+"term": "화순군",
+"traffic": "100+",
+"time": "2026-12-18T01:50:00+00:00",
+"news": [
+{
+"title": "국가간선도로망 7736km→8426km…지방권 중심으로 확대",
+"source": "대한민국 정책브리핑",
+"link": "https://www.korea.kr/news/policyNewsView.do?newsId=148978129"
+},
+{
+"title": "연천군, 1.3조 양주~연천고속도로 조기 착공 총력…미래성장동력 확보",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261218_0003914762"
+}
+],
+"new": true
+},
+{
 "term": "이동진",
 "traffic": "100+",
 "time": "2026-12-18T01:30:00+00:00",
@@ -4399,7 +4440,7 @@
 },
 {
 "term": "쵸비",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-18T00:50:00+00:00",
 "news": [
 {
@@ -4439,14 +4480,14 @@
 "time": "2026-12-18T00:30:00+00:00",
 "news": [
 {
-"title": "파주, 이종춘 경기도의원, 행정사무감사 우수의원 선정",
-"source": "국제뉴스",
-"link": "https://www.gukjenews.com/news/articleView.html?idxno=3786084"
+"title": "전현희, 3년 연속 국감 우수의원…청년 금융 사다리 강화 등 집중점검",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/politics/2026/12/17/2026121716171088546"
 },
 {
-"title": "장한별 경기도의원, 도청 3개 노조 선정 우수 도의원 영예…‘무리한 자료 요구 관행 타파’",
-"source": "경기일보",
-"link": "https://www.kyeonggi.com/article/20261215580561"
+"title": "차지호 국회의원, 3년 연속 국정감사 우수의원 선정",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261218_0003914442"
 }
 ],
 "new": true
@@ -4486,28 +4527,9 @@
 }
 ],
 "new": true
-},
-{
-"term": "항공대",
-"traffic": "200+",
-"time": "2026-12-18T00:20:00+00:00",
-"news": [
-{
-"title": "하이라이트> [연말 기획①] 숫자로 입증한 ‘항공우주 메이저 대학’의 위상…다섯 개 키워드로 돌아본 2026년",
-"source": "한국항공대학교",
-"link": "https://kaunews.kau.ac.kr/pages/news.php?mode=read&seq=4180"
-},
-{
-"title": "언론에서 본 항대> 한국항공대 대학일자리플러스센터, ‘쎄트렉아이 런치 채용설명회’ 개최",
-"source": "한국항공대학교",
-"link": "https://kaunews.kau.ac.kr/pages/press.php?mode=read&seq=4184"
-}
-],
-"new": false
 }
 ],
 "trendSeen": [
-"피클ai",
 "피트 헤그세스",
 "필라데피아 대 댈러스",
 "필라데피아 대 덴버",
@@ -4756,6 +4778,7 @@
 "화석연료",
 "화성 fc",
 "화성시",
+"화순군",
 "화순전남대학교병원",
 "화웨이",
 "화이트캡스 대 세인트루이스 시티 sc",
