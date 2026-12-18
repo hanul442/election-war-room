@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T10:42:41.070284+00:00",
+"updated": "2026-12-18T10:44:56.036219+00:00",
 "errors": [],
 "events": [
 {
@@ -4193,7 +4193,7 @@
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.2,
+"base": 0.3,
 "spike": false
 },
 "화재": {
@@ -4228,7 +4228,7 @@
 },
 "미사일": {
 "n30": 0,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "속보": {
@@ -4237,8 +4237,8 @@
 "spike": true
 },
 "지하철": {
-"n30": 4,
-"base": 2.8,
+"n30": 3,
+"base": 2.5,
 "spike": false
 },
 "사고": {
@@ -4263,7 +4263,7 @@
 },
 "먹통": {
 "n30": 0,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "산불": {
@@ -4472,25 +4472,25 @@
 "n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-18T10:42:41.070284+00:00"
+"since": "2026-12-18T10:44:56.036219+00:00"
 }
 ],
 "baseline": {
-"지진": 0.32,
+"지진": 0.39,
 "화재": 0.05,
-"불났": 0.22,
+"불났": 0.2,
 "정전": 0.05,
 "폭발": 0.05,
 "붕괴": 0.05,
 "대피": 0.05,
-"미사일": 0.41,
+"미사일": 0.37,
 "속보": 0.05,
-"지하철": 2.55,
-"사고": 1.6,
+"지하철": 2.29,
+"사고": 1.64,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.15,
+"먹통": 0.14,
 "산불": 0.05
 },
 "errors": [],
@@ -4662,19 +4662,37 @@
 },
 "trends": [
 {
-"term": "2호선",
-"traffic": "500+",
-"time": "2026-12-18T09:20:00+00:00",
+"term": "천천히 강렬하게",
+"traffic": "1000+",
+"time": "2026-12-18T09:40:00+00:00",
 "news": [
 {
-"title": "서울 지하철 2호선 신호장애로 퇴근길 혼란 극심…복구는 완료",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261218166600004"
+"title": "흥행은 ‘천천히’, 논란은 ‘강렬하게’…노희경의 아쉬운 귀환 [한현정의 직구리뷰]",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/hot-issues/12235493"
 },
 {
-"title": "[속보] 서울 지하철 2호선 지연 운행...신대방~합정역 신호 오류",
-"source": "YTN",
-"link": "https://www.ytn.co.kr/_cs/_ln_0103_202612181846263535_005.html"
+"title": "버려진 자매, 노래로 꿈 찾다…딴따라 길 연 '천천히 강렬하게'",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261218101300005"
+}
+],
+"new": true
+},
+{
+"term": "남희석",
+"traffic": "100+",
+"time": "2026-12-18T09:30:00+00:00",
+"news": [
+{
+"title": "남희석 둘째 딸, 서울대·이대 동시 합격…자식 농사 '대박'",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/entertainment/2026/12/17/2026121722313095507"
+},
+{
+"title": "서울대부터 카이스트·NYU까지…올해 연예계 ‘자식 농사’ 풍년이요",
+"source": "스포츠경향",
+"link": "https://sports.khan.co.kr/article/202612181134003"
 }
 ],
 "new": true
@@ -4698,6 +4716,24 @@
 "new": true
 },
 {
+"term": "2호선",
+"traffic": "500+",
+"time": "2026-12-18T09:20:00+00:00",
+"news": [
+{
+"title": "“옆자리 승객과 팔 닿아”…퇴근길 2호선 열차서 흉기 꺼낸 20대",
+"source": "경기일보",
+"link": "https://www.kyeonggi.com/article/20261218580105"
+},
+{
+"title": "지하철 옆 승객과 팔 닿았다고…가방서 손도끼 꺼낸 20대 체포",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Society/article/all/20261218/135225295/2"
+}
+],
+"new": true
+},
+{
 "term": "가요대축제",
 "traffic": "200+",
 "time": "2026-12-18T09:20:00+00:00",
@@ -4711,6 +4747,24 @@
 "title": "‘가요대축제’ 이수만이 포문 열었다..”K팝, 세계적 문화 언어 됐다”",
 "source": "Chosunbiz",
 "link": "https://biz.chosun.com/entertainment/enter_general/2026/12/18/G42WENJVG4ZGGNDEGQZWEN3EGM/"
+}
+],
+"new": true
+},
+{
+"term": "토지거래허가제",
+"traffic": "2000+",
+"time": "2026-12-18T09:00:00+00:00",
+"news": [
+{
+"title": "[속보]서울 전역·경기 12곳 토허제 6개월 연장...현행 유지",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/estate/2026/12/18/2026121814064653443"
+},
+{
+"title": "[뉴스7 헤드라인]",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8742801"
 }
 ],
 "new": true
@@ -4783,60 +4837,6 @@
 "title": "공소청, ‘하이브 부정 거래’ 방시혁 하이브 의장 이달 말 소환",
 "source": "조선일보",
 "link": "https://www.chosun.com/national/national_general/2026/12/18/KIOXUR4E4VG5LJQNBZFT72I3XI/"
-}
-],
-"new": true
-},
-{
-"term": "여론",
-"traffic": "200+",
-"time": "2026-12-18T08:00:00+00:00",
-"news": [
-{
-"title": "이 대통령 지지율 31%로 최저치‥3주 사이 10%p 하락 [한국갤럽]",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/news/2026/politics/article/10001531_36911.html"
-},
-{
-"title": "[속보]李 부정평가 61%…긍정은 31% 그쳐 ‘더블스코어’ 벌어져",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Politics/article/all/20261218/135224026/1"
-}
-],
-"new": true
-},
-{
-"term": "세리나 윌리엄스",
-"traffic": "200+",
-"time": "2026-12-18T07:50:00+00:00",
-"news": [
-{
-"title": "‘코트 복귀’ 윌리엄스, 7년 만에 女선수 수입 1위 탈환…유해란 25위",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Sports/article/all/20261218/135224942/1"
-},
-{
-"title": "'테니스 전설' 윌리엄스, 올해 수입 540억 원…7년 만에 여자 선수 1위",
-"source": "SBS 뉴스",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899174"
-}
-],
-"new": true
-},
-{
-"term": "국가장학금",
-"traffic": "200+",
-"time": "2026-12-18T07:40:00+00:00",
-"news": [
-{
-"title": "주요 분야의 장학금 지급을 신속하게 처리하십시오.",
-"source": "Vietnam.vn",
-"link": "https://www.vietnam.vn/ko/day-nhanh-viec-cap-hoc-bong-nganh-mui-nhon"
-},
-{
-"title": "교육훈련부, 정보 기술 과목을 장학금 심사 기준에 추가하자는 제안에 답변",
-"source": "Laodong.vn",
-"link": "https://ko.laodong.vn/video-xa-hoi/bo-gddt-phan-hoi-kien-nghi-bo-sung-mon-tin-hoc-vao-tieu-chi-xet-hoc-bong-1818973.ldo"
 }
 ],
 "new": true
