@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T02:08:18.425480+00:00",
+"updated": "2026-12-19T02:10:31.890448+00:00",
 "errors": [],
 "events": [
 {
@@ -4093,12 +4093,12 @@
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "화재": {
 "n30": 3,
-"base": 0.2,
+"base": 0.3,
 "spike": false
 },
 "불났": {
@@ -4107,8 +4107,8 @@
 "spike": false
 },
 "정전": {
-"n30": 1,
-"base": 0.7,
+"n30": 0,
+"base": 0.8,
 "spike": false
 },
 "폭발": {
@@ -4118,7 +4118,7 @@
 },
 "붕괴": {
 "n30": 1,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "대피": {
@@ -4132,9 +4132,9 @@
 "spike": false
 },
 "속보": {
-"n30": 6,
+"n30": 2,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 2,
@@ -4143,7 +4143,7 @@
 },
 "사고": {
 "n30": 5,
-"base": 3.6,
+"base": 3.8,
 "spike": false
 },
 "실종": {
@@ -4174,6 +4174,16 @@
 },
 "posts": [
 {
+"text": "출퇴근용으로 자전거를 사고 싶은데... 로드는 불편하고 MTB는 무거우니 둘 사이에서 고민... 아싸리 걍 미니벨로로 가볼까...는 1년에 한번도 할지 말지 모르는 여행을 고려에 넣는건 좀 그런가",
+"handle": "chipang.bsky.social",
+"name": "치팡",
+"time": "2026-12-19T02:08:51.543Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/chipang.bsky.social/post/3n4yghlfkuk25",
+"term": "사고"
+},
+{
 "text": "아 가연이를 잊었다\n크리스마스 이브에 사귀던 사람(결혼얘기도 오감)이 눈앞에서 교통사고로 사망함",
 "handle": "passawayplz.rip",
 "name": "장마 [계정비활D7|메인글참고]",
@@ -4198,7 +4208,7 @@
 "handle": "gongnyongee.bsky.social",
 "name": "공뇽",
 "time": "2026-12-19T02:02:41.757Z",
-"likes": 1,
+"likes": 2,
 "reposts": 0,
 "url": "https://bsky.app/profile/gongnyongee.bsky.social/post/3n4yg4kkyzc2l",
 "term": "사고"
@@ -4262,16 +4272,6 @@
 "url": "https://www.youtube.com/watch?v=bmrS3ZcqXhI"
 },
 {
-"text": "요즘 원붕젠엔 + 망전 + 술겜하는데 술겜 하나 땜에 스팀덱 사고 싶어짐. 팜쨩으로 백합드림 파고 잇음",
-"handle": "eshu8745.bsky.social",
-"name": "햄버거의 악마 마짱",
-"time": "2026-12-19T01:50:10.341Z",
-"likes": 4,
-"reposts": 0,
-"url": "https://bsky.app/profile/eshu8745.bsky.social/post/3n4yfg5sfdk2o",
-"term": "사고"
-},
-{
 "platform": "YouTube",
 "text": "대전 숙박시설 화재 1명 심정지·5명 병원 이송…투숙객 35명 구조",
 "handle": "UC3IWgp_hraoPEndcbVuHx2A",
@@ -4324,16 +4324,6 @@
 "time": "2026-12-19T01:40:19Z",
 "term": "속보",
 "url": "https://www.youtube.com/watch?v=H4xiv2imMqQ"
-},
-{
-"text": "와!! 안그래도 볼말하던 영화였는데 나중에 함 봐야겟네요..!!! 저도 그런 분위기 정말 좋아해요 . . . 제가 본건 중경삼림이랑 아비정전뿐이지만.... 이쪽도 정말 좋은 느낌을 주는....",
-"handle": "dusrhdrpwjd.bsky.social",
-"name": "태수",
-"time": "2026-12-19T01:39:50.141Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/dusrhdrpwjd.bsky.social/post/3n4yetnffcs2l",
-"term": "정전"
 },
 {
 "platform": "YouTube",
@@ -4435,27 +4425,19 @@
 "url": "https://www.youtube.com/watch?v=y9CtZ3eu_DU"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 6,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-19T02:08:18.425480+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.58,
-"화재": 0.32,
+"지진": 0.62,
+"화재": 0.39,
 "불났": 0.05,
-"정전": 0.77,
+"정전": 0.69,
 "폭발": 0.05,
-"붕괴": 0.24,
+"붕괴": 0.32,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.72,
-"사고": 3.78,
+"지하철": 0.75,
+"사고": 3.9,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
