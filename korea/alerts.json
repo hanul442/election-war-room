@@ -1,7 +1,40 @@
 {
-"updated": "2026-12-19T14:43:25.717486+00:00",
+"updated": "2026-12-19T14:45:43.039456+00:00",
 "errors": [],
 "events": [
+{
+"id": "viewAKR202612190611000091436",
+"first": "2026-12-19T14:36:46+00:00",
+"last": "2026-12-19T14:36:46+00:00",
+"updated": "2026-12-19T14:45:43.039456+00:00",
+"headline": "아르헨 실업률 8.3%…밀레이 긴축정책에 산업·기업 붕괴 가속",
+"cat": "재난",
+"regions": [],
+"sources": [
+"연합뉴스"
+],
+"updates": [
+{
+"title": "아르헨 실업률 8.3%…밀레이 긴축정책에 산업·기업 붕괴 가속",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261219061100009",
+"time": "2026-12-19T14:36:46+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "아르헨 실업률 8.3%…밀레이 긴축정책에 산업·기업 붕괴 가속",
+"tok": [
+"가속",
+"기업",
+"긴축정책",
+"밀레",
+"붕괴",
+"산업",
+"실업률",
+"아르헨"
+]
+},
 {
 "id": "XRtMk5MclNrWUNvQ2xIZQoc51143",
 "first": "2026-12-19T11:43:38+00:00",
@@ -2368,12 +2401,12 @@
 "terms": {
 "지진": {
 "n30": 3,
-"base": 0.9,
+"base": 1.1,
 "spike": false
 },
 "화재": {
 "n30": 3,
-"base": 0.3,
+"base": 0.4,
 "spike": false
 },
 "불났": {
@@ -2388,17 +2421,17 @@
 },
 "폭발": {
 "n30": 4,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "붕괴": {
-"n30": 1,
-"base": 1.4,
+"n30": 0,
+"base": 1.2,
 "spike": false
 },
 "대피": {
 "n30": 1,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "미사일": {
@@ -2407,13 +2440,13 @@
 "spike": false
 },
 "속보": {
-"n30": 3,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
 "지하철": {
-"n30": 9,
-"base": 0.6,
+"n30": 8,
+"base": 0.7,
 "spike": true
 },
 "사고": {
@@ -2449,11 +2482,21 @@
 },
 "posts": [
 {
+"text": "지하철에서 에스컬레이터 타고 올라오는데 에스컬레이터 끝자락에서 핸드폰을 쳐보면서 길막하는 인간들이 둘이나 있어서 3번짤 4번짤 대사 속으로 외치고 바디슬램함",
+"handle": "ericht.kawaii.social",
+"name": "에리링",
+"time": "2026-12-19T14:43:23.849Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/ericht.kawaii.social/post/3n4zqmrrgjs2e",
+"term": "지하철"
+},
+{
 "text": "아이고눕자 지하철 서서 왔더니 허리부서질것같음",
 "handle": "kelulululu.bsky.social",
 "name": "크루루루(연말까지 바쁨)",
 "time": "2026-12-19T14:40:48.653Z",
-"likes": 3,
+"likes": 4,
 "reposts": 0,
 "url": "https://bsky.app/profile/kelulululu.bsky.social/post/3n4zqi72ias2t",
 "term": "지하철"
@@ -2463,7 +2506,7 @@
 "handle": "donookie.bsky.social",
 "name": "도누",
 "time": "2026-12-19T14:39:36.643Z",
-"likes": 0,
+"likes": 1,
 "reposts": 0,
 "url": "https://bsky.app/profile/donookie.bsky.social/post/3n4zqfyye7c2w",
 "term": "사고"
@@ -2722,23 +2765,23 @@
 "spikes": [
 {
 "term": "지하철",
-"n30": 9,
-"base": 0.6,
+"n30": 8,
+"base": 0.7,
 "spike": true,
-"since": "2026-12-19T14:43:25.717486+00:00"
+"since": "2026-12-19T14:45:43.039456+00:00"
 }
 ],
 "baseline": {
-"지진": 1.05,
-"화재": 0.39,
+"지진": 1.15,
+"화재": 0.45,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.56,
-"붕괴": 1.23,
-"대피": 0.45,
+"폭발": 0.6,
+"붕괴": 1.11,
+"대피": 0.51,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.67,
+"지하철": 0.8,
 "사고": 2.96,
 "실종": 0.05,
 "단수": 0.05,
@@ -2934,7 +2977,7 @@
 "trends": [
 {
 "term": "국가교육위원회",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-19T13:30:00+00:00",
 "news": [
 {
@@ -3036,24 +3079,6 @@
 "new": true
 },
 {
-"term": "테니스",
-"traffic": "500+",
-"time": "2026-12-19T12:40:00+00:00",
-"news": [
-{
-"title": "'승부조작' 테니스 선수에 18년 자격 정지…2043년까지 대회 관람도 불",
-"source": "이데일리",
-"link": "https://www.edaily.co.kr/News/Read?newsId=02033606645680160&mediaCodeNo=257"
-},
-{
-"title": "테니스 승부 조작으로 중징계",
-"source": "Laodong.vn",
-"link": "https://ko.laodong.vn/tennis/an-phat-nang-vi-dan-xep-ti-so-trong-quan-vot-1819469.ldo"
-}
-],
-"new": true
-},
-{
 "term": "리사",
 "traffic": "500+",
 "time": "2026-12-19T12:40:00+00:00",
@@ -3067,6 +3092,24 @@
 "title": "블랙핑크 리사, 페라리만 3대 \"韓 2대·美 1대 보유\"",
 "source": "조선일보",
 "link": "https://www.chosun.com/entertainments/celebrity/2026/12/19/U6FIBEAGTZBLJMMR7FJDKI22CU/"
+}
+],
+"new": true
+},
+{
+"term": "테니스",
+"traffic": "500+",
+"time": "2026-12-19T12:40:00+00:00",
+"news": [
+{
+"title": "'승부조작' 테니스 선수에 18년 자격 정지…2043년까지 대회 관람도 불",
+"source": "이데일리",
+"link": "https://www.edaily.co.kr/News/Read?newsId=02033606645680160&mediaCodeNo=257"
+},
+{
+"title": "테니스 승부 조작으로 중징계",
+"source": "Laodong.vn",
+"link": "https://ko.laodong.vn/tennis/an-phat-nang-vi-dan-xep-ti-so-trong-quan-vot-1819469.ldo"
 }
 ],
 "new": true
@@ -3090,19 +3133,19 @@
 "new": false
 },
 {
-"term": "스완지 시티 대 프레스턴 노스 엔드",
+"term": "brentford vs newcastle",
 "traffic": "500+",
 "time": "2026-12-19T12:20:00+00:00",
 "news": [
 {
-"title": "Swansea City v Preston North End: Championship stats & head-to-head",
+"title": "Premier League: Man City host Hull plus two more matches - after Newcastle thrash Brentford",
 "source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/c6y80z0zlnmzt"
+"link": "https://www.bbc.com/sport/football/live/cqz0k1zdl9v7t"
 },
 {
-"title": "Preview: Swansea City vs Preston North End - prediction, team news, lineups",
-"source": "Sports Mole",
-"link": "https://www.sportsmole.co.uk/football/swansea-city/preview/swansea-vs-preston-prediction-team-news-lineups_611377.html"
+"title": "Brentford 1-4 Newcastle United: Premier League – live",
+"source": "The Guardian",
+"link": "https://www.theguardian.com/football/live/2026/dec/19/brentford-v-newcastle-united-premier-league-live"
 }
 ],
 "new": true
