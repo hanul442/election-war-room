@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T06:41:19.357588+00:00",
+"updated": "2026-12-19T06:43:34.999613+00:00",
 "errors": [],
 "events": [
 {
@@ -4184,7 +4184,7 @@
 },
 "폭발": {
 "n30": 5,
-"base": 1.2,
+"base": 1.3,
 "spike": true
 },
 "붕괴": {
@@ -4209,11 +4209,11 @@
 },
 "지하철": {
 "n30": 4,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "사고": {
-"n30": 2,
+"n30": 3,
 "base": 1.1,
 "spike": false
 },
@@ -4244,6 +4244,16 @@
 }
 },
 "posts": [
+{
+"text": "사고 나서 가격비교 사이트 다시 보지 않기.",
+"handle": "nicehide.bsky.social",
+"name": "백충덕",
+"time": "2026-12-19T06:41:24.945Z",
+"likes": 1,
+"reposts": 0,
+"url": "https://bsky.app/profile/nicehide.bsky.social/post/3n4yvowzrms2a",
+"term": "사고"
+},
 {
 "platform": "YouTube",
 "text": "뉴욕 지하철에선 손잡이를 못 잡는 이유",
@@ -4459,16 +4469,16 @@
 {
 "term": "폭발",
 "n30": 5,
-"base": 1.2,
+"base": 1.3,
 "spike": true,
-"since": "2026-12-19T06:41:19.357588+00:00"
+"since": "2026-12-19T06:43:34.999613+00:00"
 },
 {
 "term": "속보",
 "n30": 8,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-19T06:41:19.357588+00:00"
+"since": "2026-12-19T06:43:34.999613+00:00"
 }
 ],
 "baseline": {
@@ -4476,13 +4486,13 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.26,
+"폭발": 1.33,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.41,
-"사고": 1.11,
+"지하철": 0.37,
+"사고": 1.2,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4676,6 +4686,42 @@
 },
 "trends": [
 {
+"term": "헌법재판소",
+"traffic": "100+",
+"time": "2026-12-19T05:40:00+00:00",
+"news": [
+{
+"title": "김상환 헌재소장, ‘무분별한 탄핵소추 방지책’ 묻는 고교생에 “답변할 수 없는 상황”",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612191410001"
+},
+{
+"title": "김상환 헌재소장 “헌법은 민주공화국 받치는 주춧돌”",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8743252"
+}
+],
+"new": false
+},
+{
+"term": "양산 도시철도",
+"traffic": "100+",
+"time": "2026-12-19T05:40:00+00:00",
+"news": [
+{
+"title": "양산시, 도시철도 개통 맞춰 사송신도시 시내버스 노선 개편",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261218100700052"
+},
+{
+"title": "양산선 개통 맞춰 사송 버스 5개 노선 개편…순환버스 운행 중단",
+"source": "국제신문",
+"link": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261218.99099006192"
+}
+],
+"new": true
+},
+{
 "term": "두산 베어스",
 "traffic": "200+",
 "time": "2026-12-19T05:30:00+00:00",
@@ -4717,9 +4763,9 @@
 "time": "2026-12-19T04:50:00+00:00",
 "news": [
 {
-"title": "[사진] 김승우, 허훈 머리 감싸게 한 3점슛",
+"title": "[사진] 베즐리, 김승우 3점슛 축하",
 "source": "Chosunbiz",
-"link": "https://biz.chosun.com/sports/sports_photo/2026/12/19/GUZGKMZQGY2TIMRXMU3DCOJUMI/"
+"link": "https://biz.chosun.com/sports/sports_photo/2026/12/19/GM4GIYJXGVQTQNJXGNSDOODEG4/"
 },
 {
 "title": "[사진] 선수들에게 격려 박수 보내는 양동근 감독",
@@ -4815,42 +4861,6 @@
 "title": "다큐로 돌아온 '피 몇 방울' 사기극...왜 속았을까?",
 "source": "YTN",
 "link": "https://www.ytn.co.kr/_ln/0105_202612191312118611"
-}
-],
-"new": true
-},
-{
-"term": "이언주",
-"traffic": "100+",
-"time": "2026-12-19T04:40:00+00:00",
-"news": [
-{
-"title": "김민석 \"대표는 모든 일에 책임‥문제점 바로잡으란 요구 높아져\"",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/news/2026/politics/article/10001617_36911.html"
-},
-{
-"title": "정성호, '曺탄핵 기각시 김민석 거취' 질문에 \"정치적 책임 당연\"",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261218057000001"
-}
-],
-"new": true
-},
-{
-"term": "포로",
-"traffic": "200+",
-"time": "2026-12-19T04:30:00+00:00",
-"news": [
-{
-"title": "젤렌스키, 트럼프 '우크라 종전 안 원해' 주장에 \"터무니없다\"",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261218033600009"
-},
-{
-"title": "러 \"임시 휴전, 흑해에도 적용…위반시 즉각 대응\"",
-"source": "연합뉴스TV",
-"link": "https://www.yonhapnewstv.co.kr/news/AKR20261218060538Yxm"
 }
 ],
 "new": true
