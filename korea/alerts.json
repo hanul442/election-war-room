@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T04:20:19.397782+00:00",
+"updated": "2026-12-19T04:22:34.245258+00:00",
 "errors": [],
 "events": [
 {
@@ -65,7 +65,7 @@
 "id": "wNISX20261219_00039159310316",
 "first": "2026-12-19T03:16:57+00:00",
 "last": "2026-12-19T04:06:53+00:00",
-"updated": "2026-12-19T04:20:19.397782+00:00",
+"updated": "2026-12-19T04:22:34.245258+00:00",
 "headline": "靑 \"이 대통령, 트럼프에 핵잠·원자력 안보 사항 협의 가속화 요청\"",
 "cat": "정치",
 "regions": [],
@@ -196,6 +196,13 @@
 "source": "연합뉴스TV",
 "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNV0c5SXRkdGdMM0RPSmkzbU9uWGVjdGJndDI3Y0Zkb1UwM0p4ZllLQVlqUmdzeV92ckUzb1hmOWx4dkJiQzk0b2huaDFVVWZxeTllYWpneURhaWtVaUV6a3pma1pMN28?oc=5",
 "time": "2026-12-19T03:28:00+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보]李대통령, 트럼프에 '핵잠·원자력 협의' 가속 당부",
+"source": "KBC광주방송",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tVDhwSjBONm9BeWVMdFE1d0RtczVDbHBNUWViLUtmR25Ma3FHblBWUDIyQTlZaEVEdFA4aGFYU0xLN0lKay11S2ZhSkJIUXpGYW1oZHFpV1Nfa1R5UVhSZw?oc=5",
+"time": "2026-12-19T03:38:34+00:00",
 "stage": "속보"
 },
 {
@@ -1191,7 +1198,7 @@
 "id": "wNISX20261219_00039159330319",
 "first": "2026-12-19T03:19:25+00:00",
 "last": "2026-12-19T03:32:01+00:00",
-"updated": "2026-12-19T03:46:52.713915+00:00",
+"updated": "2026-12-19T04:22:34.245258+00:00",
 "headline": "靑 \"이 대통령, 북미대화 지속적 관심·역할 당부…트럼프, 북한 대화의지 재확인\"",
 "cat": "정치",
 "regions": [],
@@ -1208,7 +1215,8 @@
 "연합뉴스TV",
 "조선일보",
 "파이낸셜뉴스",
-"한국경제"
+"한국경제",
+"헤럴드경제"
 ],
 "updates": [
 {
@@ -1286,6 +1294,13 @@
 "source": "아주경제",
 "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4ZkpHb2xjTlFNcUx0dXhwdlFVNWNyZG0xNFVEaGFXdUhPbFgzc2FpbGJ1YlBUaDl1Ym5HV0M5V0F5V0lWWFdwaWVXRzZDT3c0VjJ4c2ZyaDBHZ9IBWEFVX3lxTE5ZaWVRa1JjSy1nZnVneXVaR2tCa0Z2SUZfaXh5TGdDM2cycl9Remg2Vi0xOWxBOXZVcF9ndG85SVRnSHNjd2drbWZtMWJraDc1YkhrVlFwYmE?oc=5",
 "time": "2026-12-19T03:26:53+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보] 李대통령, 트럼프에 북미대화 당부…트럼프, 北과 대화의지 확인",
+"source": "헤럴드경제",
+"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yaEtoYlV4a3d4TllCYlM0bEgzNDdsbktZZjdUVWc0S05fOTZtLUR5RUZ1UHlVdEhRakVvcEhLS3FnWHRaNVBpUGNfRnZqTEl5UnYtZmtR?oc=5",
+"time": "2026-12-19T03:27:09+00:00",
 "stage": "속보"
 },
 {
@@ -4202,7 +4217,7 @@
 "terms": {
 "지진": {
 "n30": 3,
-"base": 1.2,
+"base": 1.1,
 "spike": false
 },
 "화재": {
@@ -4221,13 +4236,13 @@
 "spike": false
 },
 "폭발": {
-"n30": 2,
+"n30": 1,
 "base": 0.6,
 "spike": false
 },
 "붕괴": {
 "n30": 1,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "대피": {
@@ -4241,18 +4256,18 @@
 "spike": false
 },
 "속보": {
-"n30": 4,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
 "지하철": {
 "n30": 2,
-"base": 0.2,
+"base": 0.4,
 "spike": false
 },
 "사고": {
 "n30": 2,
-"base": 4.0,
+"base": 3.8,
 "spike": false
 },
 "실종": {
@@ -4469,17 +4484,17 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 1.1,
+"지진": 0.99,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.55,
-"붕괴": 0.34,
+"폭발": 0.5,
+"붕괴": 0.31,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.4,
-"사고": 3.81,
+"지하철": 0.56,
+"사고": 3.63,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4755,9 +4770,9 @@
 "link": "https://www.etoday.co.kr/news/view/2662662"
 },
 {
-"title": "[패트롤]경주시-경산시-청도군-영남이공대-대구남구-대구보건대",
-"source": "에너지경제신문",
-"link": "https://m.ekn.kr/view.php?key=20261218022245413"
+"title": "경주시, 관광객 6000만 시대 정조준…미래차·원자력 산업 육성 박차",
+"source": "헤럴드경제",
+"link": "https://biz.heraldcorp.com/article/10974615"
 }
 ],
 "new": true
