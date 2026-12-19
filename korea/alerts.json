@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-19T10:43:35.238149+00:00",
+"updated": "2026-12-19T10:45:51.955719+00:00",
 "errors": [],
 "events": [
 {
 "id": "wNISX20261219_00039160731037",
 "first": "2026-12-19T10:37:35+00:00",
 "last": "2026-12-19T10:43:13+00:00",
-"updated": "2026-12-19T10:43:35.238149+00:00",
+"updated": "2026-12-19T10:45:51.955719+00:00",
 "headline": "구로구 신도림동 오피스텔 1층서 화재…50명 대피",
 "cat": "재난",
 "regions": [
@@ -40,6 +40,13 @@
 "stage": "1보"
 },
 {
+"title": "서울 신도림동 오피스텔 1층 상가서 불…50분만에 꺼져(종합)",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261219057651004",
+"time": "2026-12-19T10:38:52+00:00",
+"stage": "종합"
+},
+{
 "title": "서울 신도림동 오피스텔 상가서 불나 50여 명 대피…50분 만에 꺼져",
 "source": "SBS",
 "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900951&plink=RSSLINK&cooper=RSSREADER",
@@ -54,6 +61,7 @@
 "1층서",
 "50명",
 "50분",
+"50분만",
 "50여",
 "50여명",
 "구로구",
@@ -3631,48 +3639,13 @@
 "사망",
 "확진자"
 ]
-},
-{
-"id": "jlVaHZBeEUydDNMZ01PQQoc50444",
-"first": "2026-12-19T04:44:27+00:00",
-"last": "2026-12-19T04:44:27+00:00",
-"updated": "2026-12-19T04:49:42.786715+00:00",
-"headline": "靑, 한미회담 후\"안보 현안 본격 논의해 나가자는 데 정상 차원 의견 일치\"",
-"cat": "국제",
-"regions": [],
-"sources": [
-"머니투데이"
-],
-"updates": [
-{
-"title": "[속보]靑, 한미회담 후\"안보 현안 본격 논의해 나가자는 데 정상 차원 의견 일치\"",
-"source": "머니투데이",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uQzRfY3pzV1VSNFpENnc3ZnRsTzdGVDhGSXpBNjBVeWd6QlVYcG1TRUFCazl5c0NIT1ZYa01VQWV1ZzZEcUwyTTg4OC1PTFpwVjJDRjl4UlVxTkhqbmc4bjJOUkpuTUZtYUZkSdIBckFVX3lxTFBWSVZuOHNvUU5CdDFYaFpQUnJWZFUwdVJ4U0lLTlRWM0g0eGdoUDlGQ0RlYVhsWTJUc0g3OTVfZWZ0VUV3dDh4RTF6N2h1bU9LVWtOQXJhdjJTaUhfNGJib3QyQjlVaHZBeEUydDNMZ01PQQ?oc=5",
-"time": "2026-12-19T04:44:27+00:00",
-"stage": "얼럿"
-}
-],
-"level": "URGENT",
-"latest": "靑, 한미회담 후\"안보 현안 본격 논의해 나가자는 데 정상 차원 의견 일치\"",
-"tok": [
-"나가자",
-"논의해",
-"본격",
-"안보",
-"의견",
-"일치",
-"정상",
-"차원",
-"한미회담",
-"현안"
-]
 }
 ],
 "sns": {
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.7,
+"base": 0.8,
 "spike": false
 },
 "화재": {
@@ -3692,7 +3665,7 @@
 },
 "폭발": {
 "n30": 2,
-"base": 0.8,
+"base": 0.9,
 "spike": false
 },
 "붕괴": {
@@ -3711,18 +3684,18 @@
 "spike": false
 },
 "속보": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "지하철": {
-"n30": 2,
+"n30": 1,
 "base": 1.3,
 "spike": false
 },
 "사고": {
-"n30": 10,
-"base": 6.8,
+"n30": 8,
+"base": 7.2,
 "spike": false
 },
 "실종": {
@@ -3807,7 +3780,7 @@
 "handle": "sananggria.bsky.social",
 "name": "상그리아",
 "time": "2026-12-19T10:30:03.546Z",
-"likes": 5,
+"likes": 6,
 "reposts": 0,
 "url": "https://bsky.app/profile/sananggria.bsky.social/post/3n4zchq5mz22f",
 "term": "사고"
@@ -4015,18 +3988,18 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.77,
+"지진": 0.79,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.93,
+"폭발": 1.04,
 "붕괴": 0.05,
-"대피": 0.09,
+"대피": 0.08,
 "미사일": 0.05,
-"속보": 0.07,
-"지하철": 1.27,
-"사고": 7.16,
-"실종": 0.19,
+"속보": 0.06,
+"지하철": 1.24,
+"사고": 7.24,
+"실종": 0.17,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -4278,14 +4251,14 @@
 "time": "2026-12-19T08:00:00+00:00",
 "news": [
 {
-"title": "Cricbuzz Live: India opt to bowl in series decider | IND v SL, 3rd ODI",
-"source": "Cricbuzz",
-"link": "https://www.cricbuzz.com/cricket-videos/225036/cricbuzz-live-india-opt-to-bowl-in-series-decider-ind-v-sl-3rd-odi"
-},
-{
 "title": "IND vs SL 2026/27, IND vs SL 3rd ODI Match Preview - Sri Lanka seek a slice of history in Ahmedabad decider",
 "source": "Cricinfo",
 "link": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-odi-1529237/match-preview"
+},
+{
+"title": "Bumrah Claims Two Wickets as Sri Lanka Slips to 95 for 3",
+"source": "cwibc.co.id",
+"link": "https://cwibc.co.id/en/bumrah-two-wickets-sri-lanka"
 }
 ],
 "new": true
