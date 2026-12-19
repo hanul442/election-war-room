@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-19T02:01:37.729740+00:00",
+"updated": "2026-12-19T02:03:50.678410+00:00",
 "errors": [],
 "events": [
 {
 "id": "wNISX20261219_00039158800103",
 "first": "2026-12-19T01:03:31+00:00",
 "last": "2026-12-19T01:59:11+00:00",
-"updated": "2026-12-19T02:01:37.729740+00:00",
+"updated": "2026-12-19T02:03:50.678410+00:00",
 "headline": "한 총리, 대전 대덕구 숙박시설 화재에 \"인명구조 최선\" 지시",
 "cat": "재난",
 "regions": [
@@ -19,7 +19,8 @@
 "뉴시스",
 "문화일보",
 "연합뉴스",
-"연합뉴스TV"
+"연합뉴스TV",
+"조선일보"
 ],
 "updates": [
 {
@@ -121,6 +122,13 @@
 "stage": "속보"
 },
 {
+"title": "대전 6층 숙박시설서 불, 30대 여성 심정지·5명 중상",
+"source": "조선일보",
+"link": "https://www.chosun.com/national/incident/2026/12/19/G6OVJQLXMFAJRHES3JO7N4ASW4/",
+"time": "2026-12-19T01:58:17+00:00",
+"stage": "후속"
+},
+{
 "title": "대전 대덕구 6층 호텔 2층서 불…심정지 1명 등 31명 부상",
 "source": "뉴시스",
 "link": "https://www.newsis.com/view/NISX20261219_0003915905",
@@ -133,6 +141,7 @@
 "tok": [
 "1명",
 "2층서",
+"30대",
 "31명",
 "5명",
 "6층",
@@ -145,8 +154,10 @@
 "소방",
 "수색",
 "숙박시설",
+"숙박시설서",
 "심정지",
 "아침",
+"여성",
 "인명",
 "인명구조",
 "임명구조",
@@ -306,7 +317,7 @@
 "id": "1LcTdfSENiOUFmbVlfREkoc50101",
 "first": "2026-12-19T01:01:11+00:00",
 "last": "2026-12-19T01:47:25+00:00",
-"updated": "2026-12-19T01:54:57.031271+00:00",
+"updated": "2026-12-19T02:03:50.678410+00:00",
 "headline": "李대통령, 강금실 국정원장·홍익표 통일장관 임명안 재가",
 "cat": "정치",
 "regions": [],
@@ -329,6 +340,8 @@
 "아주경제",
 "연합뉴스",
 "연합뉴스TV",
+"인벤",
+"전남일보|진일보",
 "조선일보",
 "중앙일보",
 "파이낸셜뉴스"
@@ -426,6 +439,13 @@
 "stage": "속보"
 },
 {
+"title": "속보-李대통령, 강금실 국정원장·홍익표 통일장관 임명 재가",
+"source": "전남일보|진일보",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrbEZDM09USTJ4UjZwcFQxNi0xNVRCZGY4M1FBX01SX05JUk5iTDd6QmYxWDJDVzUtRHI1MHVZZ2l5TDk1Z2RTSF9mdTZicWJZZnk3UWx1THcyVnlDa3FUc3FRc29IM3hMYkE1TXp0MA?oc=5",
+"time": "2026-12-19T01:07:10+00:00",
+"stage": "후속"
+},
+{
 "title": "[속보] 李대통령, 강금실 국정원장·홍익표 통일부 장관 임명",
 "source": "파이낸셜뉴스",
 "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51bnpmR2xDMW9TNk5ZbWpKQzllOGRDREYzal8waUpvaTU4ZDZfczBMc0lmZTFFYUZBZVdhQURkVVgtbnRRS29vckd1Rml5OVp0Y2xELVM2V1RTQQ?oc=5",
@@ -517,6 +537,13 @@
 "stage": "속보"
 },
 {
+"title": "[이슈] [속보] 이대통령, 강금실 국정원장·홍익표 통일장관 임명안 재가",
+"source": "인벤",
+"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LMmRjZjlqV3JEY3A2eXEwZS1uRWo2c3BTeVU5N182U2d0QUtTczMtRmlDRjdqTmpLYkhFeTBUb011NjNtLXpSQTY1UDVOTG9CcVN3Q1UwXzlkb2dVQkdv?oc=5",
+"time": "2026-12-19T01:24:55+00:00",
+"stage": "속보"
+},
+{
 "title": "이 대통령, 강금실 국정원장·홍익표 통일장관 임명…美 순방 중 재가",
 "source": "뉴시스",
 "link": "https://www.newsis.com/view/NISX20261219_0003915887",
@@ -549,6 +576,8 @@
 "대통령",
 "순방",
 "요청",
+"이대통령",
+"이슈",
 "임명",
 "임명안",
 "장관",
@@ -4014,12 +4043,12 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 2,
-"base": 0.3,
+"n30": 1,
+"base": 0.4,
 "spike": false
 },
 "화재": {
-"n30": 3,
+"n30": 4,
 "base": 0.1,
 "spike": false
 },
@@ -4030,7 +4059,7 @@
 },
 "정전": {
 "n30": 1,
-"base": 0.6,
+"base": 0.7,
 "spike": false
 },
 "폭발": {
@@ -4039,7 +4068,7 @@
 "spike": false
 },
 "붕괴": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -4064,8 +4093,8 @@
 "spike": false
 },
 "사고": {
-"n30": 5,
-"base": 3.1,
+"n30": 6,
+"base": 3.3,
 "spike": false
 },
 "실종": {
@@ -4095,6 +4124,26 @@
 }
 },
 "posts": [
+{
+"text": "햄부기 사고 겸사겸사 통밀빵을 쌔비쥐 해오고",
+"handle": "gongnyongee.bsky.social",
+"name": "공뇽",
+"time": "2026-12-19T02:02:41.757Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/gongnyongee.bsky.social/post/3n4yg4kkyzc2l",
+"term": "사고"
+},
+{
+"text": "서대문구 빌라 '담뱃불' 화재 피해자 20대 여성 사망\n\n주님, 세상을 떠난 이들에게 영원한 안식을 주소서.\n위령기도 전문은 아래 글에서 함께 기도하실 수 있습니다.",
+"handle": "jspenzer14.bsky.social",
+"name": "jspenzer14.bsky.social",
+"time": "2026-12-19T02:02:20.352Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/jspenzer14.bsky.social/post/3n4yg3ubx7ofx",
+"term": "화재"
+},
 {
 "text": "그라믄 사고예요",
 "handle": "sexx20.bsky.social",
@@ -4148,7 +4197,7 @@
 "handle": "eshu8745.bsky.social",
 "name": "햄버거의 악마 마짱",
 "time": "2026-12-19T01:50:10.341Z",
-"likes": 3,
+"likes": 4,
 "reposts": 0,
 "url": "https://bsky.app/profile/eshu8745.bsky.social/post/3n4yfg5sfdk2o",
 "term": "사고"
@@ -4255,16 +4304,6 @@
 "url": "https://www.youtube.com/watch?v=dXeJ5daOEXk"
 },
 {
-"text": "그... 탈모가 올 정도의 피폭량이면 원자력사고 조사가 올걸요...",
-"handle": "inspektor.bsky.social",
-"name": "국철진",
-"time": "2026-12-19T01:35:32.948Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/inspektor.bsky.social/post/3n4yelz2m5c2g",
-"term": "사고"
-},
-{
 "platform": "YouTube",
 "text": "[테슬라 주가전망] 주말속보) 텍사스 주지사, 테슬라 공식 투자 발표의 \"진짜\" 의미. 80억달러 유치!! #테슬라주가#테슬라뉴스",
 "handle": "UCN9qJ2AtaU9WIy7wXqNg5lg",
@@ -4343,21 +4382,21 @@
 "n30": 7,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-19T02:01:37.729740+00:00"
+"since": "2026-12-19T02:03:50.678410+00:00"
 }
 ],
 "baseline": {
-"지진": 0.42,
-"화재": 0.05,
+"지진": 0.48,
+"화재": 0.15,
 "불났": 0.05,
-"정전": 0.68,
+"정전": 0.71,
 "폭발": 0.05,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.62,
-"사고": 3.33,
+"지하철": 0.66,
+"사고": 3.6,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4542,6 +4581,24 @@
 },
 "trends": [
 {
+"term": "도널드 j. 트럼프",
+"traffic": "200+",
+"time": "2026-12-19T01:00:00+00:00",
+"news": [
+{
+"title": "백악관에 '마가 여전사' 영입…트럼프 충성파 보강",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261218039300009"
+},
+{
+"title": "\"트럼프 위해 깨진유리도 걸을 사람\"…백악관, 충성파 참모 보강",
+"source": "뉴스1",
+"link": "https://www.news1.kr/world/usa-canada/6391420"
+}
+],
+"new": true
+},
+{
 "term": "굿파트너",
 "traffic": "1000+",
 "time": "2026-12-19T00:50:00+00:00",
@@ -4679,24 +4736,6 @@
 "traffic": "200+",
 "time": "2026-12-19T00:00:00+00:00",
 "news": [],
-"new": true
-},
-{
-"term": "박기량",
-"traffic": "200+",
-"time": "2026-12-18T23:50:00+00:00",
-"news": [
-{
-"title": "치어리더 서현숙,’아름다운 금발’ [O! SPORTS 숏폼]",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/sports/2026/12/17/202612171457776746O"
-},
-{
-"title": "박기량 치어리더, 팬심까지 '체포하겠어'[O! SPORTS 숏폼]",
-"source": "조선일보",
-"link": "https://www.chosun.com/sports/basketball/2026/12/17/G5SWCMLFGM2WINTCMRSGCODEGI/"
-}
-],
 "new": true
 }
 ],
