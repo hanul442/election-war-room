@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T17:28:45.955095+00:00",
+"updated": "2026-12-19T17:31:06.846895+00:00",
 "errors": [],
 "events": [
 {
@@ -1376,50 +1376,17 @@
 "호르무즈해협서",
 "화재"
 ]
-},
-{
-"id": "JDTlluT285dU1jdjNKbWMoc51130",
-"first": "2026-12-19T11:30:00+00:00",
-"last": "2026-12-19T11:30:00+00:00",
-"updated": "2026-12-19T11:35:57.062556+00:00",
-"headline": "12월 19일 축구 속보: 2027년 베트남 대표팀을 기다리는 큰 도전",
-"cat": "기타",
-"regions": [],
-"sources": [
-"Laodong.vn"
-],
-"updates": [
-{
-"title": "12월 19일 축구 속보: 2027년 베트남 대표팀을 기다리는 큰 도전",
-"source": "Laodong.vn",
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUDNudVpZY0IwSU9DVGhFX2hTMWpVbTAzM3ZwNUlQRFpzdzdGY214aFRFOGRqQk9tSDQ1TnFnNE5wNDluQVFaQ1VXZndBZ08xVjB3MDlYM2R6R0Uyek5rTmtlQ1l0SmREeFgwaWNQNjMzblhkRU1mSlgyREh0QkR0VmFsUHdzTzBaVmlTZ25ZU0VjVWtkY1VvR2Vyb2s3U2k4SFpkeVNjYXJDTlluT285dU1jdjNKbWM?oc=5",
-"time": "2026-12-19T11:30:00+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "12월 19일 축구 속보: 2027년 베트남 대표팀을 기다리는 큰 도전",
-"tok": [
-"12월",
-"19일",
-"2027년",
-"기다리",
-"대표팀",
-"도전",
-"베트남",
-"축구"
-]
 }
 ],
 "sns": {
 "terms": {
 "지진": {
-"n30": 1,
-"base": 1.3,
+"n30": 0,
+"base": 1.2,
 "spike": false
 },
 "화재": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -1434,9 +1401,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 6,
+"n30": 1,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 1,
@@ -1454,12 +1421,12 @@
 "spike": false
 },
 "속보": {
-"n30": 6,
+"n30": 0,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -1686,24 +1653,9 @@
 "url": "https://www.youtube.com/watch?v=JOHhaudbGUo"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 6,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-19T17:28:45.955095+00:00"
-},
-{
-"term": "속보",
-"n30": 6,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-19T17:28:45.955095+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 1.16,
+"지진": 1.04,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
@@ -1713,7 +1665,7 @@
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 1.08,
+"사고": 1.07,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
