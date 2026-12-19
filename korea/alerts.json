@@ -1,45 +1,12 @@
 {
-"updated": "2026-12-19T14:47:58.657802+00:00",
+"updated": "2026-12-19T14:50:13.642952+00:00",
 "errors": [],
 "events": [
 {
-"id": "viewAKR202612190611000091436",
-"first": "2026-12-19T14:36:46+00:00",
-"last": "2026-12-19T14:36:46+00:00",
-"updated": "2026-12-19T14:45:43.039456+00:00",
-"headline": "아르헨 실업률 8.3%…밀레이 긴축정책에 산업·기업 붕괴 가속",
-"cat": "재난",
-"regions": [],
-"sources": [
-"연합뉴스"
-],
-"updates": [
-{
-"title": "아르헨 실업률 8.3%…밀레이 긴축정책에 산업·기업 붕괴 가속",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261219061100009",
-"time": "2026-12-19T14:36:46+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "아르헨 실업률 8.3%…밀레이 긴축정책에 산업·기업 붕괴 가속",
-"tok": [
-"가속",
-"기업",
-"긴축정책",
-"밀레",
-"붕괴",
-"산업",
-"실업률",
-"아르헨"
-]
-},
-{
 "id": "XRtMk5MclNrWUNvQ2xIZQoc51143",
 "first": "2026-12-19T11:43:38+00:00",
-"last": "2026-12-19T14:24:23+00:00",
-"updated": "2026-12-19T14:32:03.104388+00:00",
+"last": "2026-12-19T14:48:36+00:00",
+"updated": "2026-12-19T14:50:13.642952+00:00",
 "headline": "종로 금은방서 1억원어치 훔친 50대 체포⋯도주중 흉기 위협",
 "cat": "기타",
 "regions": [
@@ -101,10 +68,17 @@
 "link": "https://www.yna.co.kr/view/AKR20261219059351004",
 "time": "2026-12-19T14:24:23+00:00",
 "stage": "종합"
+},
+{
+"title": "종로 금은방서 1억 원 어치 훔치고 시민 위협한 50대…경찰, 구속영장 신청",
+"source": "SBS",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901017&plink=RSSLINK&cooper=RSSREADER",
+"time": "2026-12-19T14:48:36+00:00",
+"stage": "후속"
 }
 ],
 "level": "BULLETIN",
-"latest": "경찰, 종로 금은방서 1억원어치 훔친 50대…구속영장 신청",
+"latest": "종로 금은방서 1억 원 어치 훔치고 시민 위협한 50대…경찰, 구속영장 신청",
 "tok": [
 "1억",
 "1억원어치",
@@ -121,13 +95,49 @@
 "서울",
 "시민",
 "신청",
+"어치",
 "원어치",
 "위협",
 "위협까지",
+"위협한",
 "종로",
 "체포",
+"훔치고",
 "훔친",
 "흉기"
+]
+},
+{
+"id": "viewAKR202612190611000091436",
+"first": "2026-12-19T14:36:46+00:00",
+"last": "2026-12-19T14:36:46+00:00",
+"updated": "2026-12-19T14:45:43.039456+00:00",
+"headline": "아르헨 실업률 8.3%…밀레이 긴축정책에 산업·기업 붕괴 가속",
+"cat": "재난",
+"regions": [],
+"sources": [
+"연합뉴스"
+],
+"updates": [
+{
+"title": "아르헨 실업률 8.3%…밀레이 긴축정책에 산업·기업 붕괴 가속",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261219061100009",
+"time": "2026-12-19T14:36:46+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "아르헨 실업률 8.3%…밀레이 긴축정책에 산업·기업 붕괴 가속",
+"tok": [
+"가속",
+"기업",
+"긴축정책",
+"밀레",
+"붕괴",
+"산업",
+"실업률",
+"아르헨"
 ]
 },
 {
@@ -2400,12 +2410,12 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 3,
-"base": 1.1,
+"n30": 1,
+"base": 1.2,
 "spike": false
 },
 "화재": {
-"n30": 3,
+"n30": 2,
 "base": 0.5,
 "spike": false
 },
@@ -2420,18 +2430,18 @@
 "spike": false
 },
 "폭발": {
-"n30": 3,
+"n30": 2,
 "base": 0.6,
 "spike": false
 },
 "붕괴": {
 "n30": 0,
-"base": 1.1,
+"base": 1.0,
 "spike": false
 },
 "대피": {
 "n30": 1,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "미사일": {
@@ -2440,17 +2450,17 @@
 "spike": false
 },
 "속보": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "지하철": {
-"n30": 8,
-"base": 0.8,
+"n30": 6,
+"base": 0.9,
 "spike": true
 },
 "사고": {
-"n30": 3,
+"n30": 4,
 "base": 3.0,
 "spike": false
 },
@@ -2482,6 +2492,16 @@
 },
 "posts": [
 {
+"text": "판사도 자기 판결에 책임 안 지고 풀어준 사람이 더큰 사고 쳐도 코파는 세상이라 거까지 가려면 얼마나 또 지난한 과정일지 짐작도 안 가요 😰",
+"handle": "galaga0330.bsky.social",
+"name": "galaga0330",
+"time": "2026-12-19T14:49:08.559Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/galaga0330.bsky.social/post/3n4zqwztsrk2a",
+"term": "사고"
+},
+{
 "text": "지하철에서 에스컬레이터 타고 올라오는데 에스컬레이터 끝자락에서 핸드폰을 쳐보면서 길막하는 인간들이 둘이나 있어서 3번짤 4번짤 대사 속으로 외치고 바디슬램함",
 "handle": "ericht.kawaii.social",
 "name": "에리링",
@@ -2496,7 +2516,7 @@
 "handle": "kelulululu.bsky.social",
 "name": "크루루루(연말까지 바쁨)",
 "time": "2026-12-19T14:40:48.653Z",
-"likes": 4,
+"likes": 5,
 "reposts": 0,
 "url": "https://bsky.app/profile/kelulululu.bsky.social/post/3n4zqi72ias2t",
 "term": "지하철"
@@ -2689,16 +2709,6 @@
 "url": "https://www.youtube.com/watch?v=qVO_4bHNtRU"
 },
 {
-"text": "【지진 정보】일본 시간 12월 19일 23:13경\n진원: Adjacent Sea of Okinawa Main Island (M3.3, 깊이 약 10km)\n최대 진도: 1\n진도 1: 오키나와현\n이 지진으로 인한 쓰나미 걱정은 없습니다.\n(일본 기상청 발표)\n#일본 #지진 #방재",
-"handle": "ko.soramoyou.yk-planning.jp",
-"name": "Soramoyou 한국어",
-"time": "2026-12-19T14:18:32.543Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/ko.soramoyou.yk-planning.jp/post/3n4zpaed3to26",
-"term": "지진"
-},
-{
 "platform": "YouTube",
 "text": "서울 해넘이·해돋이 명소 TOP5 🌅 지하철로 가는 2027 새해 첫 해 #shorts",
 "handle": "UCYjZGTJiiBEgajx83OqH31w",
@@ -2765,24 +2775,24 @@
 "spikes": [
 {
 "term": "지하철",
-"n30": 8,
-"base": 0.8,
+"n30": 6,
+"base": 0.9,
 "spike": true,
-"since": "2026-12-19T14:47:58.657802+00:00"
+"since": "2026-12-19T14:50:13.642952+00:00"
 }
 ],
 "baseline": {
-"지진": 1.23,
-"화재": 0.51,
+"지진": 1.21,
+"화재": 0.56,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.64,
-"붕괴": 1.0,
-"대피": 0.56,
+"폭발": 0.68,
+"붕괴": 0.9,
+"대피": 0.6,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.92,
-"사고": 2.96,
+"지하철": 1.03,
+"사고": 3.06,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3035,14 +3045,14 @@
 "time": "2026-12-19T13:10:00+00:00",
 "news": [
 {
-"title": "นิวคาสเซิล บุกถล่ม เบรนท์ฟอร์ด ที่เหลือ 10 คน คาบ้าน 4-1 รั้งอันดับ 6",
-"source": "มติชนออนไลน์",
-"link": "https://www.matichon.co.th/sport/footballinter/footballinterengland/news_6019953"
+"title": "ผลบอลสด เบรนท์ฟอร์ด 10 คน แพ้นิวคาสเซิล ยับคาบ้าน อดขึ้นที่ 2 พรีเมียร์ลีก",
+"source": "Thairath.co.th",
+"link": "https://www.thairath.co.th/sport/eurofootball/premierleague/2979199"
 },
 {
-"title": "ถ่ายทอดสด เบรนท์ฟอร์ด พบ นิวคาสเซิ่ล พรีเมียร์ลีก วันนี้ 19 ธ.ค.69",
-"source": "posttoday",
-"link": "https://www.posttoday.com/lifestyle/753540"
+"title": "LIVE : ดูบอลสด เบรนท์ฟอร์ด พบ นิวคาสเซิล ฟุตบอลพรีเมียร์ลีก เวลา 19.30 น.",
+"source": "Sporting News",
+"link": "https://www.sportingnews.com/th/football/news/live-watch-brentford-vs-newcastle-united-premier-league-2026-27/58973212ecfe89d87d7ac3df"
 }
 ],
 "new": true
