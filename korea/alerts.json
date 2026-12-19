@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T15:29:01.650846+00:00",
+"updated": "2026-12-19T15:31:18.787052+00:00",
 "errors": [],
 "events": [
 {
@@ -2077,8 +2077,8 @@
 "spike": false
 },
 "화재": {
-"n30": 4,
-"base": 0.3,
+"n30": 1,
+"base": 0.2,
 "spike": false
 },
 "불났": {
@@ -2092,9 +2092,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 7,
+"n30": 0,
 "base": 0.2,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 1,
@@ -2112,18 +2112,18 @@
 "spike": false
 },
 "속보": {
-"n30": 3,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "지하철": {
-"n30": 1,
-"base": 0.8,
+"n30": 0,
+"base": 0.7,
 "spike": false
 },
 "사고": {
 "n30": 7,
-"base": 6.1,
+"base": 6.2,
 "spike": false
 },
 "실종": {
@@ -2154,6 +2154,26 @@
 },
 "posts": [
 {
+"text": "특히 조희대 대법원이 이재명을 대선후보에서 탈락시키려고 전국민 앞에서 대놓고 수작질을 해버린 건은..... 거의 양승태 사법농단 급의 사고가 아닐까나. 판사들이 평소 자기들의 소행을 변명하려고 읊고 다니는 고상한 법률용어들이 얼마나 허황된지를 아주 알기 쉽게 보여주었다는 점에서.",
+"handle": "greens.bsky.social",
+"name": "그린의 블루스카이",
+"time": "2026-12-19T15:29:28.849Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/greens.bsky.social/post/3n4zt76srlk2l",
+"term": "사고"
+},
+{
+"text": "아니 샤발... 덚컪폻 호칭 마이보이 > 마이로드 된거 진짜존나붕괴",
+"handle": "gudokgame.bsky.social",
+"name": ".",
+"time": "2026-12-19T15:28:45.841Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/gudokgame.bsky.social/post/3n4zt5vrozs23",
+"term": "붕괴"
+},
+{
 "text": "지금 많은 사람들이 우려하는 부분을 요약하면 아직까지는 AI가 사고과정을 인간의 언어로 출력하기 때문에 알 수 있지만 AI가 더 발전함에 따라 AI가 사고과정을 자연어로 출력하지 않고 내부 신경망 안에서 처리한다면 인간은 AI에 대한 통제력을 일정 부분 잃게 될 수도 있다는 것입니다.",
 "handle": "oriole.bsky.social",
 "name": "oriole",
@@ -2168,7 +2188,7 @@
 "handle": "pomme-alien.bsky.social",
 "name": "뽐",
 "time": "2026-12-19T15:23:42.751Z",
-"likes": 0,
+"likes": 1,
 "reposts": 0,
 "url": "https://bsky.app/profile/pomme-alien.bsky.social/post/3n4zsut3ad22j",
 "term": "사고"
@@ -2181,16 +2201,6 @@
 "likes": 0,
 "reposts": 0,
 "url": "https://bsky.app/profile/ran-ce.bsky.social/post/3n4zshzf7ss22",
-"term": "사고"
-},
-{
-"text": "사고의흐름을 왓다갓다하게하는드라마입니다",
-"handle": "ururee.bsky.social",
-"name": "눈",
-"time": "2026-12-19T15:14:23.047Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/ururee.bsky.social/post/3n4zse7dzyk2t",
 "term": "사고"
 },
 {
@@ -2255,16 +2265,6 @@
 "time": "2026-12-19T15:00:22Z",
 "term": "폭발",
 "url": "https://www.youtube.com/watch?v=lLGuaeZ26ng"
-},
-{
-"text": "처참하게 붕괴된 불의 시대의 모습은 스스로 일어설 수조차 없을만큼 병들고 약한 로스릭 왕자의 모습과 비슷함. \n그리고 이 세계의 사람들은 그렇게 부서지고 시들어버린 존재에게 희망을 걸며 매달리고 있잖아.  \n\n서사적인 틀을 정말 잘 짜맞춘 게임임.",
-"handle": "spr1110.bsky.social",
-"name": " 겜덕 TB 🎲🎮🔞",
-"time": "2026-12-19T15:00:21.349Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/spr1110.bsky.social/post/3n4zrl4jq5k2t",
-"term": "붕괴"
 },
 {
 "platform": "YouTube",
@@ -2366,27 +2366,19 @@
 "url": "https://www.youtube.com/watch?v=jtlfFtKIomo"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 7,
-"base": 0.2,
-"spike": true,
-"since": "2026-12-19T15:29:01.650846+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.36,
-"화재": 0.24,
+"지진": 0.32,
+"화재": 0.22,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.18,
-"붕괴": 0.89,
-"대피": 0.22,
+"폭발": 0.16,
+"붕괴": 0.9,
+"대피": 0.2,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.7,
-"사고": 6.16,
+"지하철": 0.63,
+"사고": 6.24,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
