@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T05:44:26.332035+00:00",
+"updated": "2026-12-19T05:46:43.241279+00:00",
 "errors": [],
 "events": [
 {
@@ -4099,9 +4099,9 @@
 "spike": false
 },
 "화재": {
-"n30": 5,
+"n30": 3,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "불났": {
 "n30": 0,
@@ -4115,7 +4115,7 @@
 },
 "폭발": {
 "n30": 4,
-"base": 1.6,
+"base": 1.7,
 "spike": false
 },
 "붕괴": {
@@ -4129,7 +4129,7 @@
 "spike": false
 },
 "미사일": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -4140,12 +4140,12 @@
 },
 "지하철": {
 "n30": 3,
-"base": 2.2,
+"base": 2.1,
 "spike": false
 },
 "사고": {
 "n30": 4,
-"base": 2.5,
+"base": 2.6,
 "spike": false
 },
 "실종": {
@@ -4438,18 +4438,11 @@
 ],
 "spikes": [
 {
-"term": "화재",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-19T05:44:26.332035+00:00"
-},
-{
 "term": "속보",
 "n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-19T05:44:26.332035+00:00"
+"since": "2026-12-19T05:46:43.241279+00:00"
 }
 ],
 "baseline": {
@@ -4457,13 +4450,13 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.74,
+"폭발": 1.87,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 2.06,
-"사고": 2.65,
+"지하철": 1.95,
+"사고": 2.78,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4693,24 +4686,6 @@
 "new": true
 },
 {
-"term": "밴쿠버 화이트캡스 fc 대 뉴잉글랜드 레벌루션",
-"traffic": "200+",
-"time": "2026-12-19T04:40:00+00:00",
-"news": [
-{
-"title": "화이트캡스 첫 우승 도전... 오늘 밤 운명의 결승",
-"source": "미주중앙일보",
-"link": "https://www.koreadaily.com/article/20261218190030936"
-},
-{
-"title": "\"MLS는 프로수준 아냐\" 뮌헨 레전드 토마스 뮐러, 과거 망언 해명…\"모든 경기가 중요하다\"",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/sports/2026/12/17/202612171721772743O"
-}
-],
-"new": true
-},
-{
 "term": "임영웅",
 "traffic": "200+",
 "time": "2026-12-19T04:40:00+00:00",
@@ -4832,6 +4807,24 @@
 "title": "KIA, 왜 ‘유격수 수비이닝 1위’ 유망주 내보냈나…내년 주전 유격수는 김도영이니까",
 "source": "머니투데이",
 "link": "https://www.mt.co.kr/sports/2026/12/19/202612190339772947O"
+}
+],
+"new": true
+},
+{
+"term": "mls",
+"traffic": "100+",
+"time": "2026-12-19T04:10:00+00:00",
+"news": [
+{
+"title": "Licensable picture: MLS: MLS Cup-New England Revolution at Vancouver Whitecaps FC",
+"source": "Reuters Connect",
+"link": "https://www.reutersconnect.com/item/mls-mls-cup-new-england-revolution-at-vancouver-whitecaps-fc/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2MjQwMjk%3D?utm_medium=rcom-article-media&utm_campaign=rcom-rcp-lead"
+},
+{
+"title": "Thomas Muller delivers on his promise as Vancouver Whitecaps give a city fighting to save its club a title, while New England's curse continues - MLS Cup winners and losers",
+"source": "Goal.com",
+"link": "https://www.goal.com/en-qa/originals/vancouver-whitecaps-win-mls-cup-thomas-muller-new-england-revolution-revs/blt20fe207a8d972a25"
 }
 ],
 "new": true
