@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T14:18:15.427400+00:00",
+"updated": "2026-12-19T14:20:38.111418+00:00",
 "errors": [],
 "events": [
 {
@@ -2777,47 +2777,12 @@
 "학생총회",
 "후배들"
 ]
-},
-{
-"id": "jYlZGLVMtY1Vab0ZRNmJRoc50820",
-"first": "2026-12-19T08:20:32+00:00",
-"last": "2026-12-19T08:20:32+00:00",
-"updated": "2026-12-19T08:24:36.276234+00:00",
-"headline": "민주 김남희, 탄핵 '작심 사과' \"죄송합니다…'빨리 탄핵하라'던 정치인들 뭐하시나?\"",
-"cat": "정치",
-"regions": [],
-"sources": [
-"프레시안"
-],
-"updates": [
-{
-"title": "[속보] 민주 김남희, 탄핵 '작심 사과' \"죄송합니다…'빨리 탄핵하라'던 정치인들 뭐하시나?\"",
-"source": "프레시안",
-"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15cWpydEcwUHU5RTBDei1KRXBpZFZLZjBqd2p6ZmFNZXVUbGcwSG9uSEJNV2E1dlJzNnZNbm5hT3FwQXprdFMwQjJMRXZqbkI0aTBVQ2tjUXNlVmljYlZGLVMtY1Vab0ZRNmJR?oc=5",
-"time": "2026-12-19T08:20:32+00:00",
-"stage": "얼럿"
-}
-],
-"level": "BULLETIN",
-"latest": "민주 김남희, 탄핵 '작심 사과' \"죄송합니다…'빨리 탄핵하라'던 정치인들 뭐하시나?\"",
-"tok": [
-"김남희",
-"뭐하시나",
-"민주",
-"빨리",
-"사과",
-"작심",
-"정치인들",
-"죄송합니다",
-"탄핵",
-"탄핵하라"
-]
 }
 ],
 "sns": {
 "terms": {
 "지진": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -2837,13 +2802,13 @@
 "spike": false
 },
 "폭발": {
-"n30": 6,
+"n30": 5,
 "base": 0.1,
 "spike": true
 },
 "붕괴": {
 "n30": 2,
-"base": 0.6,
+"base": 0.7,
 "spike": false
 },
 "대피": {
@@ -2857,7 +2822,7 @@
 "spike": false
 },
 "속보": {
-"n30": 6,
+"n30": 5,
 "base": 0.1,
 "spike": true
 },
@@ -2898,6 +2863,16 @@
 }
 },
 "posts": [
+{
+"text": "【지진 정보】일본 시간 12월 19일 23:13경\n진원: Adjacent Sea of Okinawa Main Island (M3.3, 깊이 약 10km)\n최대 진도: 1\n진도 1: 오키나와현\n이 지진으로 인한 쓰나미 걱정은 없습니다.\n(일본 기상청 발표)\n#일본 #지진 #방재",
+"handle": "ko.soramoyou.yk-planning.jp",
+"name": "Soramoyou 한국어",
+"time": "2026-12-19T14:18:32.543Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/ko.soramoyou.yk-planning.jp/post/3n4zpaed3to26",
+"term": "지진"
+},
 {
 "text": "해준의 진심이 사랑한다 좋아한다는 표현 하나 없이 전해졌다는 것도 좋고\n서래가 그걸 사랑한다는 말로 받아들였고, 틈날때마다 듣다가 마음을 키워갔다는게 최종붕괴, 나는완전히붕괴했어요",
 "handle": "nu-in-cinema.bsky.social",
@@ -3134,31 +3109,31 @@
 "spikes": [
 {
 "term": "폭발",
-"n30": 6,
+"n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-19T14:18:15.427400+00:00"
+"since": "2026-12-19T14:20:38.111418+00:00"
 },
 {
 "term": "속보",
-"n30": 6,
+"n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-19T14:18:15.427400+00:00"
+"since": "2026-12-19T14:20:38.111418+00:00"
 }
 ],
 "baseline": {
-"지진": 0.05,
+"지진": 0.15,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.72,
+"붕괴": 0.85,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.64,
-"사고": 3.74,
+"지하철": 0.68,
+"사고": 3.77,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
