@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T01:30:21.296639+00:00",
+"updated": "2026-12-19T01:32:33.965555+00:00",
 "errors": [],
 "events": [
 {
@@ -42,11 +42,14 @@
 "id": "viewAKR202612190274000040056",
 "first": "2026-12-19T00:56:45+00:00",
 "last": "2026-12-19T01:26:59+00:00",
-"updated": "2026-12-19T01:30:21.296639+00:00",
+"updated": "2026-12-19T01:32:33.965555+00:00",
 "headline": "서대문구 '담뱃불 화재' 심정지 20대 여성 끝내 사망",
 "cat": "재난",
-"regions": [],
+"regions": [
+"서울"
+],
 "sources": [
+"강원일보",
 "뉴시스",
 "연합뉴스"
 ],
@@ -57,6 +60,13 @@
 "link": "https://www.yna.co.kr/view/AKR20261219027400004",
 "time": "2026-12-19T00:56:45+00:00",
 "stage": "1보"
+},
+{
+"title": "[속보] 서울 서대문구 ‘담뱃불 빌라화재’로 심정지 20대 여성 끝내 숨져",
+"source": "강원일보",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBQ3BqMi1fRFA3amdhQWEwLW1MSXlyZlhyaU9qWTVGSEZsTWVOOWFyZ0dUOUVlOTBBdzlpZ2ZqOVZxcG9yQ19YTnJ6TUtJZVNTNFJScERsRW9KZms?oc=5",
+"time": "2026-12-19T01:01:36+00:00",
+"stage": "속보"
 },
 {
 "title": "서대문구 빌라 '담뱃불' 화재 피해자 20대 여성 사망",
@@ -73,8 +83,11 @@
 "끝내",
 "담뱃불",
 "빌라",
+"빌라화재",
 "사망",
 "서대문구",
+"서울",
+"숨져",
 "심정지",
 "여성",
 "피해자",
@@ -3856,7 +3869,7 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 3,
+"n30": 2,
 "base": 0.3,
 "spike": false
 },
@@ -3876,9 +3889,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 6,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 0,
@@ -3896,7 +3909,7 @@
 "spike": false
 },
 "속보": {
-"n30": 4,
+"n30": 3,
 "base": 0.1,
 "spike": false
 },
@@ -3906,7 +3919,7 @@
 "spike": false
 },
 "사고": {
-"n30": 2,
+"n30": 1,
 "base": 2.2,
 "spike": false
 },
@@ -4102,16 +4115,6 @@
 "url": "https://www.youtube.com/watch?v=KkKkAk422nQ"
 },
 {
-"text": "와.... 과연 이게 현직 작가의 사고? 라는 이야기밖에 안 나와요ㅋㅋㅋㅋ 그러니까 라.덱님은 그런 요소들을 적절히 사용해 쓰지 않고도 보여줄 수 있는 거군요!? (뭔가 많이 생략됨)",
-"handle": "scalie-sea.bsky.social",
-"name": "←🧿S케일🦈🏳️‍🌈🏳️‍⚧️→",
-"time": "2026-12-19T01:00:48.747Z",
-"likes": 1,
-"reposts": 0,
-"url": "https://bsky.app/profile/scalie-sea.bsky.social/post/3n4ycnuqymc25",
-"term": "사고"
-},
-{
 "platform": "YouTube",
 "text": "연날리기 못 하던 아이찡, 선생님 한 번 오자 웃음 폭발",
 "handle": "UC_e2Ir5dhcxAnI6cKHqfuhw",
@@ -4139,17 +4142,9 @@
 "url": "https://www.youtube.com/watch?v=77_sNXQ11g4"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 6,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-19T01:30:21.296639+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.3,
+"지진": 0.27,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
@@ -4158,8 +4153,8 @@
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.84,
-"사고": 2.19,
+"지하철": 0.86,
+"사고": 2.07,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
