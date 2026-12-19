@@ -1,7 +1,42 @@
 {
-"updated": "2026-12-19T01:32:33.965555+00:00",
+"updated": "2026-12-19T01:34:47.621316+00:00",
 "errors": [],
 "events": [
+{
+"id": "wNISX20261219_00039158890132",
+"first": "2026-12-19T01:32:11+00:00",
+"last": "2026-12-19T01:32:11+00:00",
+"updated": "2026-12-19T01:34:47.621316+00:00",
+"headline": "한준호, 대전 숙박시설 화재에 \"추가 인명수색·피해자 지원\"",
+"cat": "재난",
+"regions": [
+"대전"
+],
+"sources": [
+"뉴시스"
+],
+"updates": [
+{
+"title": "한준호, 대전 숙박시설 화재에 \"추가 인명수색·피해자 지원\"",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261219_0003915889",
+"time": "2026-12-19T01:32:11+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "한준호, 대전 숙박시설 화재에 \"추가 인명수색·피해자 지원\"",
+"tok": [
+"대전",
+"숙박시설",
+"인명수색",
+"지원",
+"추가",
+"피해자",
+"한준호",
+"화재"
+]
+},
 {
 "id": "kaHdLU0lTVnNPWXFwajFUoc50128",
 "first": "2026-12-19T01:28:00+00:00",
@@ -98,7 +133,7 @@
 "id": "1LcTdfSENiOUFmbVlfREkoc50101",
 "first": "2026-12-19T01:01:11+00:00",
 "last": "2026-12-19T01:25:55+00:00",
-"updated": "2026-12-19T01:30:21.296639+00:00",
+"updated": "2026-12-19T01:34:47.621316+00:00",
 "headline": "李대통령, 강금실 국정원장·홍익표 통일장관 임명안 재가",
 "cat": "정치",
 "regions": [],
@@ -200,6 +235,13 @@
 "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93MkZPUktnRVAtTE9zdEpvUFljZTdNU2w2U0tnZWVERGZtbllUSEdGLTBxVUgweTU5WTU3T3JIRWNPdEtsTmo5c1dqbXl3cTczRHVNRjQza01FSVZrY0E?oc=5",
 "time": "2026-12-19T01:06:00+00:00",
 "stage": "후속"
+},
+{
+"title": "[속보] 이 대통령, 오늘 강금실 국정원장·홍익표 통일부장관 임명안 재가",
+"source": "YTN",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MQTdwV282d1VCalMxd2x2Qzl1eW1lM2xyQzB4cTJmNHlXcTFldWx6LXJacEVRTEpXWEtzM2hxM0l0YVlWaEk3ZkQxM0pkMW0xSWNHUVlaSUl2TTVBM1Y5dDdZNkRNR3RlTnZyRjNmOA?oc=5",
+"time": "2026-12-19T01:06:00+00:00",
+"stage": "속보"
 },
 {
 "title": "[속보] 李, 강금실 국정원장·홍익표 통일부장관 임명안 재가",
@@ -3832,44 +3874,12 @@
 "트럼프",
 "李대통령"
 ]
-},
-{
-"id": "viewAKR202612190128000712140",
-"first": "2026-12-18T21:40:23+00:00",
-"last": "2026-12-18T21:40:23+00:00",
-"updated": "2026-12-18T21:46:13.705396+00:00",
-"headline": "트럼프 \"미국, 한국서 무역적자…좋지만 불공정한 관계\"",
-"cat": "경제",
-"regions": [],
-"sources": [
-"연합뉴스"
-],
-"updates": [
-{
-"title": "[속보] 트럼프 \"미국, 한국서 무역적자…좋지만 불공정한 관계\"",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261219012800071",
-"time": "2026-12-18T21:40:23+00:00",
-"stage": "얼럿"
-}
-],
-"level": "URGENT",
-"latest": "트럼프 \"미국, 한국서 무역적자…좋지만 불공정한 관계\"",
-"tok": [
-"관계",
-"무역적자",
-"미국",
-"불공정한",
-"좋지",
-"트럼프",
-"한국서"
-]
 }
 ],
 "sns": {
 "terms": {
 "지진": {
-"n30": 2,
+"n30": 1,
 "base": 0.3,
 "spike": false
 },
@@ -3909,18 +3919,18 @@
 "spike": false
 },
 "속보": {
-"n30": 3,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
 "지하철": {
 "n30": 3,
-"base": 0.8,
+"base": 0.9,
 "spike": false
 },
 "사고": {
 "n30": 1,
-"base": 2.2,
+"base": 2.1,
 "spike": false
 },
 "실종": {
@@ -4144,7 +4154,7 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.27,
+"지진": 0.24,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
@@ -4153,8 +4163,8 @@
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.86,
-"사고": 2.07,
+"지하철": 0.87,
+"사고": 1.96,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4339,8 +4349,26 @@
 },
 "trends": [
 {
+"term": "오타니 쇼헤이",
+"traffic": "100+",
+"time": "2026-12-19T00:30:00+00:00",
+"news": [
+{
+"title": "“슈퍼스타에게 말 거는 사람 없었다”…116타석 침묵한 오타니에게 다가간 베츠",
+"source": "스포츠서울",
+"link": "https://www.sportsseoul.com/news/read/1657563"
+},
+{
+"title": "\"오타니에게 말 거는 사람 거의 없어\"…베츠가 전한 슈퍼스타의 외로움, \"나는 여기 있다\"",
+"source": "네이트",
+"link": "https://m.news.nate.com/view/20261218n24419"
+}
+],
+"new": true
+},
+{
 "term": "조갑제",
-"traffic": "500+",
+"traffic": "1000+",
 "time": "2026-12-19T00:20:00+00:00",
 "news": [
 {
@@ -4358,7 +4386,7 @@
 },
 {
 "term": "설인아",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-19T00:10:00+00:00",
 "news": [
 {
@@ -4472,26 +4500,19 @@
 "new": true
 },
 {
-"term": "kt",
-"traffic": "100+",
-"time": "2026-12-18T23:00:00+00:00",
-"news": [],
-"new": true
-},
-{
-"term": "2025 kbs 연예대상",
+"term": "매일경제",
 "traffic": "1000+",
-"time": "2026-12-18T22:50:00+00:00",
+"time": "2026-12-18T23:10:00+00:00",
 "news": [
 {
-"title": "김숙·김종민·신동엽·전현무 맞붙는다…‘KBS 연예대상’ 대상 후보 7인 확정",
+"title": "Korean cybersecurity firms make inroads into Middle East markets",
 "source": "매일경제",
-"link": "https://www.mk.co.kr/news/broadcasting-service/12237447"
+"link": "https://pulse.mk.co.kr/news/english/12237590"
 },
 {
-"title": "유재석 없는데 박서진 있다..영예의 'KBS 연예대상' 후보 7인",
-"source": "Chosunbiz",
-"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/18/MZQTINLBGBSDSZJVGU2DANTEMY/"
+"title": "South Korean Cybersecurity Firms Win Major Deals Across the Middle East",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/en/world/12236903"
 }
 ],
 "new": true
