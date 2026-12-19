@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T15:45:02.686739+00:00",
+"updated": "2026-12-19T15:47:18.291586+00:00",
 "errors": [],
 "events": [
 {
@@ -2092,9 +2092,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 1,
@@ -2112,18 +2112,18 @@
 "spike": false
 },
 "속보": {
-"n30": 6,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 2,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "사고": {
 "n30": 5,
-"base": 6.0,
+"base": 5.9,
 "spike": false
 },
 "실종": {
@@ -2153,6 +2153,16 @@
 }
 },
 "posts": [
+{
+"text": "교통사고라고 해도 되는 거냐고",
+"handle": "gudockbb.bsky.social",
+"name": "구독",
+"time": "2026-12-19T15:46:26.143Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/gudockbb.bsky.social/post/3n4zu5iqjls2k",
+"term": "사고"
+},
 {
 "text": "최근 논란이라는 이민진 작가의 '한류는 6-70년대 정부가 만들었다' 발언이 나온 NPR인터뷰 원문을 접했는데, 일부 맞는 말과 시대착각이 섞이고 \"한류는 정부가 만든 것\"이라는 오랜 헛소문을 긍정하는 쪽으로 단순화된 교통사고인듯. 대화 맥락인 소프트파워 개념으로 정책 지원 들어간건 길게 잡아 YS(“쥬라기공원 현대차 비유 당시), 실제로는 DJ 시절이니 한 30년 시차가 있고, 박정희 독재",
 "handle": "capcold.bsky.social",
@@ -2275,16 +2285,6 @@
 "url": "https://www.youtube.com/watch?v=aGOYN-bV2IQ"
 },
 {
-"text": "귀여운 도자기 단추와 사고 싶었던 냥커링!!",
-"handle": "pomme-alien.bsky.social",
-"name": "뽐",
-"time": "2026-12-19T15:23:42.751Z",
-"likes": 1,
-"reposts": 0,
-"url": "https://bsky.app/profile/pomme-alien.bsky.social/post/3n4zsut3ad22j",
-"term": "사고"
-},
-{
 "platform": "YouTube",
 "text": "#이재명 #김혜경 #트럼프 #순방 #정상 #여론 #골프 #국격 #속보 #이슈",
 "handle": "UCzBfPUsAJuc6robbZoCvO2A",
@@ -2330,34 +2330,19 @@
 "url": "https://www.youtube.com/watch?v=UbHDF-YjXIM"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-19T15:45:02.686739+00:00"
-},
-{
-"term": "속보",
-"n30": 6,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-19T15:45:02.686739+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.17,
-"화재": 0.12,
+"지진": 0.15,
+"화재": 0.11,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.09,
+"폭발": 0.08,
 "붕괴": 0.95,
-"대피": 0.11,
+"대피": 0.1,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.33,
-"사고": 5.94,
+"지하철": 0.3,
+"사고": 5.85,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2592,7 +2577,7 @@
 "time": "2026-12-19T14:10:00+00:00",
 "news": [
 {
-"title": "Premier League: Man City host Hull plus two more matches - after Newcastle thrash Brentford",
+"title": "Premier League: Fernandez bundles Man City ahead against Hull plus two more matches",
 "source": "BBC",
 "link": "https://www.bbc.com/sport/football/live/cqz0k1zdl9v7t"
 },
