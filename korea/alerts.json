@@ -1,7 +1,59 @@
 {
-"updated": "2026-12-19T23:01:56.307684+00:00",
+"updated": "2026-12-19T23:04:11.468165+00:00",
 "errors": [],
 "events": [
+{
+"id": "nkRSSLINKcooperRSSREADER1914",
+"first": "2026-12-19T19:14:19+00:00",
+"last": "2026-12-19T22:59:08+00:00",
+"updated": "2026-12-19T23:04:11.468165+00:00",
+"headline": "새벽 서울 신설동 옥탑방서 화재…1명 부상",
+"cat": "재난",
+"regions": [
+"서울"
+],
+"sources": [
+"SBS",
+"연합뉴스"
+],
+"updates": [
+{
+"title": "새벽 서울 신설동 옥탑방서 화재…1명 부상",
+"source": "SBS",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901042&plink=RSSLINK&cooper=RSSREADER",
+"time": "2026-12-19T19:14:19+00:00",
+"stage": "1보"
+},
+{
+"title": "서울 신설동 옥탑방서 화재…70대 부상",
+"source": "SBS",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901136&plink=RSSLINK&cooper=RSSREADER",
+"time": "2026-12-19T22:15:41+00:00",
+"stage": "후속"
+},
+{
+"title": "서울 동대문구 신설동 옥탑방서 불…70대 1명 화상",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261220008700004",
+"time": "2026-12-19T22:59:08+00:00",
+"stage": "후속"
+}
+],
+"level": "ALERT",
+"latest": "서울 동대문구 신설동 옥탑방서 불…70대 1명 화상",
+"tok": [
+"1명",
+"70대",
+"동대문구",
+"부상",
+"새벽",
+"서울",
+"신설동",
+"옥탑방서",
+"화상",
+"화재"
+]
+},
 {
 "id": "wNISX20261220_00039161542255",
 "first": "2026-12-19T22:55:25+00:00",
@@ -77,48 +129,6 @@
 "피격",
 "홍해",
 "후티군"
-]
-},
-{
-"id": "nkRSSLINKcooperRSSREADER1914",
-"first": "2026-12-19T19:14:19+00:00",
-"last": "2026-12-19T22:15:41+00:00",
-"updated": "2026-12-19T22:16:58.236438+00:00",
-"headline": "새벽 서울 신설동 옥탑방서 화재…1명 부상",
-"cat": "재난",
-"regions": [
-"서울"
-],
-"sources": [
-"SBS"
-],
-"updates": [
-{
-"title": "새벽 서울 신설동 옥탑방서 화재…1명 부상",
-"source": "SBS",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901042&plink=RSSLINK&cooper=RSSREADER",
-"time": "2026-12-19T19:14:19+00:00",
-"stage": "1보"
-},
-{
-"title": "서울 신설동 옥탑방서 화재…70대 부상",
-"source": "SBS",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901136&plink=RSSLINK&cooper=RSSREADER",
-"time": "2026-12-19T22:15:41+00:00",
-"stage": "후속"
-}
-],
-"level": "ALERT",
-"latest": "서울 신설동 옥탑방서 화재…70대 부상",
-"tok": [
-"1명",
-"70대",
-"부상",
-"새벽",
-"서울",
-"신설동",
-"옥탑방서",
-"화재"
 ]
 },
 {
@@ -448,7 +458,7 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -468,7 +478,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 3,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
@@ -479,7 +489,7 @@
 },
 "대피": {
 "n30": 1,
-"base": 0.2,
+"base": 0.3,
 "spike": false
 },
 "미사일": {
@@ -499,7 +509,7 @@
 },
 "사고": {
 "n30": 0,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "실종": {
@@ -683,11 +693,11 @@
 "정전": 0.05,
 "폭발": 0.05,
 "붕괴": 0.05,
-"대피": 0.32,
+"대피": 0.39,
 "미사일": 0.05,
-"속보": 0.13,
+"속보": 0.12,
 "지하철": 0.05,
-"사고": 0.6,
+"사고": 0.54,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -836,19 +846,73 @@
 },
 "trends": [
 {
+"term": "엔비디아",
+"traffic": "1000+",
+"time": "2026-12-19T22:00:00+00:00",
+"news": [
+{
+"title": "엔비디아 이사회, 의회 서한서 \"젠슨황 복귀 어쩔 수 없었다\"",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261220002000091"
+},
+{
+"title": "엔비디아 이사회 “젠슨 황 복귀 어쩔 수 없었어”…美 행정부와 접촉 첫 인정",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8743439"
+}
+],
+"new": true
+},
+{
+"term": "김혜윤",
+"traffic": "5000+",
+"time": "2026-12-19T22:00:00+00:00",
+"news": [
+{
+"title": "굿파트너2 : 박해진, 날 선 질문으로 ‘증인’ 이노아 압박하며 유리하게 끌고 가는 재판",
+"source": "programs.sbs.co.kr",
+"link": "https://programs.sbs.co.kr/drama/goodpartner2/clip/88592/OC485125769?div=live_end"
+},
+{
+"title": "볼보자동차코리아, ‘굿파트너2’에 XC90·EX30 크로스컨트리 지원",
+"source": "동아일보",
+"link": "https://www.donga.com/news//article/all/20261218/135228578/2"
+}
+],
+"new": true
+},
+{
+"term": "유럽 의회",
+"traffic": "100+",
+"time": "2026-12-19T22:00:00+00:00",
+"news": [
+{
+"title": "EU 회원국, 한국산 車부품 'EU산' 인정 여부 결정 미뤄…협상 교착",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261218180200098"
+},
+{
+"title": "자율주행 격차-中 저가에 EU 규제까지… K자동차 덮친 삼중고",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Economy/article/all/20261217/135221540/2"
+}
+],
+"new": true
+},
+{
 "term": "롯데 자이언츠",
-"traffic": "500+",
+"traffic": "1000+",
 "time": "2026-12-19T21:50:00+00:00",
 "news": [
 {
-"title": "'롯데 온지 1년 만에 방출' 국가대표 투수 끝내 은퇴, 지도자로 새 출발 \"나는 이렇게 선수 생활을 마무리하지만…\"",
-"source": "SPOTV NEWS",
-"link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025908"
+"title": "‘충격’ 한국서 10승 해내고도 방출 아픔→새 둥지 찾았다 “롯데서 선발투수 활약 경력, 마이애미와 마이너 계약”",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/sports/2026/12/19/202612191256773574O"
 },
 {
-"title": "롯데 자이언츠, 시즌 기념 포토카드 4종 출시...잠실서 판매",
-"source": "유스연합",
-"link": "https://www.youthassembly.kr/news/1076964"
+"title": "'충격' 한국서 10승 해내고도 방출 아픔→새 둥지 찾았다 \"롯데서 선발투수 활약 경력, 마이애미와 마이너 계약\"",
+"source": "조선일보",
+"link": "https://www.chosun.com/sports/world-baseball/2026/12/19/GMYWIMRZHEYTKMJQMFRWKYRXHA/"
 }
 ],
 "new": true
@@ -908,6 +972,24 @@
 "new": true
 },
 {
+"term": "1255회 로또 1등 당첨 번호와 자동·수동 당첨자 현황 및 1등 배출점 정보 알려줘",
+"traffic": "100+",
+"time": "2026-12-19T20:50:00+00:00",
+"news": [
+{
+"title": "제1255회 로또 1등 14명…당첨금 각 20.4억(종합)",
+"source": "이데일리",
+"link": "https://www.edaily.co.kr/News/Read?newsId=02266486645680160&mediaCodeNo=257"
+},
+{
+"title": "로또 1등 당첨번호 ‘4, 14, 16, 23, 31, 45’···보너스 ‘27’",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612192041001"
+}
+],
+"new": true
+},
+{
 "term": "부동산",
 "traffic": "2000+",
 "time": "2026-12-19T20:30:00+00:00",
@@ -927,7 +1009,7 @@
 },
 {
 "term": "라이언 와이스",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-19T20:30:00+00:00",
 "news": [
 {
@@ -939,78 +1021,6 @@
 "title": "'한화 복귀 NO, MLB 또 도전' 와이스, 신의 한 수 될까…美 매체 샌디에이고서 반등 가능성 주목→\"자신을 완전히 바꿀 기회\"",
 "source": "엑스포츠뉴스",
 "link": "https://www.xportsnews.com/article/2230426"
-}
-],
-"new": true
-},
-{
-"term": "와퍼",
-"traffic": "100+",
-"time": "2026-12-19T20:10:00+00:00",
-"news": [
-{
-"title": "[무엇이든 리뷰] '갈아타영' 할 만해? 닷츠에 물어보니…올리브영 vs 무신사",
-"source": "전자신문",
-"link": "https://www.etnews.com/20261219000004"
-},
-{
-"title": "\"맥도날드 가면 버거킹 와퍼가 13원\"…무신사도 작정했다 [권용훈의 트렌드워치]",
-"source": "한국경제",
-"link": "https://www.hankyung.com/article/202612164610i"
-}
-],
-"new": true
-},
-{
-"term": "saint-pierre milizac 대 psg",
-"traffic": "2000+",
-"time": "2026-12-19T19:50:00+00:00",
-"news": [
-{
-"title": "Saint-Pierre Milizac vs Paris Saint-Germain: Coupe de France stats & head-to-head",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/c933gkgkxmpnt"
-},
-{
-"title": "SP Milizac 0-6 PSG (Dec 19, 2026) Game Analysis",
-"source": "ESPN",
-"link": "https://www.espn.com/soccer/report/_/gameId/401937577"
-}
-],
-"new": true
-},
-{
-"term": "김연경",
-"traffic": "2000+",
-"time": "2026-12-19T19:50:00+00:00",
-"news": [
-{
-"title": "새로운 변화와 새로운 시작! 26-27시즌 여자 프로배구🏐 : 네이버 블로그",
-"source": "Naver Blog",
-"link": "https://blog.naver.com/mcstkorea/224509809877?fromRss=true&trackingCode=rss"
-},
-{
-"title": "김연경, KOVO 샐러리캡·FA 개편 연일 비판…\"연봉 어디까지 낮추나\"",
-"source": "제민일보",
-"link": "https://www.jemin.com/news/articleView.html?idxno=853404"
-}
-],
-"new": true
-},
-{
-"term": "barcelona vs real sociedad",
-"traffic": "1000+",
-"time": "2026-12-19T19:40:00+00:00",
-"news": [
-{
-"title": "3-0. El Barça gana a la Real y mantiene su paso firme como líder antes del parón navideño",
-"source": "HolaNews",
-"link": "https://holanews.com/3-0-el-barca-gana-a-la-real-y-mantiene-su-paso-firme-como-lider-antes-del-paron-navideno/"
-},
-{
-"title": "Raphinha a los 34': cuáles son los goles más rápidos de LaLiga",
-"source": "365Scores",
-"link": "https://www.365scores.com/es/news/34-segundos-raphinha-records-la-liga/"
 }
 ],
 "new": true
