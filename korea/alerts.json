@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T14:57:01.400807+00:00",
+"updated": "2026-12-19T14:59:20.188981+00:00",
 "errors": [],
 "events": [
 {
@@ -2302,49 +2302,18 @@
 "전국",
 "최대"
 ]
-},
-{
-"id": "viewAKR202612190553005270858",
-"first": "2026-12-19T08:58:05+00:00",
-"last": "2026-12-19T08:58:05+00:00",
-"updated": "2026-12-19T09:07:49.201914+00:00",
-"headline": "인천 서해 등 3곳 풍랑주의보",
-"cat": "재난",
-"regions": [
-"인천"
-],
-"sources": [
-"연합뉴스"
-],
-"updates": [
-{
-"title": "인천 서해 등 3곳 풍랑주의보",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261219055300527",
-"time": "2026-12-19T08:58:05+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "인천 서해 등 3곳 풍랑주의보",
-"tok": [
-"3곳",
-"서해",
-"인천",
-"풍랑주의보"
-]
 }
 ],
 "sns": {
 "terms": {
 "지진": {
 "n30": 1,
-"base": 1.2,
+"base": 1.1,
 "spike": false
 },
 "화재": {
 "n30": 1,
-"base": 0.6,
+"base": 0.7,
 "spike": false
 },
 "불났": {
@@ -2358,8 +2327,8 @@
 "spike": false
 },
 "폭발": {
-"n30": 1,
-"base": 0.7,
+"n30": 0,
+"base": 0.8,
 "spike": false
 },
 "붕괴": {
@@ -2383,13 +2352,13 @@
 "spike": false
 },
 "지하철": {
-"n30": 6,
-"base": 1.2,
+"n30": 5,
+"base": 1.3,
 "spike": true
 },
 "사고": {
-"n30": 5,
-"base": 3.2,
+"n30": 6,
+"base": 3.4,
 "spike": false
 },
 "실종": {
@@ -2419,6 +2388,16 @@
 }
 },
 "posts": [
+{
+"text": "동생 점 안믿고 유령도 안보이니까 안믿었었고 과학적근거없으면 안믿는 사고는 형의 영향일까",
+"handle": "mintlemoncandy.bsky.social",
+"name": "🍋🍭",
+"time": "2026-12-19T14:57:14.948Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/mintlemoncandy.bsky.social/post/3n4zrfl2sks2u",
+"term": "사고"
+},
 {
 "text": "사실 제네시스를 산다면 G70 1세대를 사고 싶어서...",
 "handle": "anby-ura-kr.bsky.social",
@@ -2499,16 +2478,6 @@
 "url": "https://www.youtube.com/watch?v=ygaZTHMo-lg"
 },
 {
-"text": "계산할 때마다 0 하나 잘못 붙여서 대형 사고칠까봐 늘 0이 몇 개인지 잘 세어봄ㅋㅋㅋ",
-"handle": "ariuaena.bsky.social",
-"name": "아리🩷",
-"time": "2026-12-19T14:33:17.239Z",
-"likes": 3,
-"reposts": 0,
-"url": "https://bsky.app/profile/ariuaena.bsky.social/post/3n4zq2pl2ec26",
-"term": "사고"
-},
-{
 "text": "계속 벅차오르는데 주절대기엔 계정에 팔로워들이 너무 많아서 대피소계정으로 넘어가자 했더니 여기도 너무 많아서 쓰러짐 여기밖에 없구나... 내가 신나게 헛소리를 할 공간은...",
 "handle": "16-sub.bsky.social",
 "name": "ㅤ",
@@ -2544,16 +2513,6 @@
 "time": "2026-12-19T14:29:12Z",
 "term": "지하철",
 "url": "https://www.youtube.com/watch?v=ZMhVygE0VSY"
-},
-{
-"text": "인기폭발할만하네",
-"handle": "skyblue7240.bsky.social",
-"name": "ㅅㅅ",
-"time": "2026-12-19T14:27:45.644Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/skyblue7240.bsky.social/post/3n4zpqtfsfs2v",
-"term": "폭발"
 },
 {
 "platform": "YouTube",
@@ -2703,24 +2662,24 @@
 "spikes": [
 {
 "term": "지하철",
-"n30": 6,
-"base": 1.2,
+"n30": 5,
+"base": 1.3,
 "spike": true,
-"since": "2026-12-19T14:57:01.400807+00:00"
+"since": "2026-12-19T14:59:20.188981+00:00"
 }
 ],
 "baseline": {
-"지진": 1.15,
-"화재": 0.68,
+"지진": 1.14,
+"화재": 0.71,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.77,
-"붕괴": 0.66,
-"대피": 0.71,
+"폭발": 0.69,
+"붕괴": 0.59,
+"대피": 0.74,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 1.3,
-"사고": 3.41,
+"지하철": 1.37,
+"사고": 3.67,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
