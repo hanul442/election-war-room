@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T04:51:58.066175+00:00",
+"updated": "2026-12-19T04:54:15.666855+00:00",
 "errors": [],
 "events": [
 {
@@ -4087,7 +4087,7 @@
 "spike": false
 },
 "화재": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -4102,9 +4102,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 2,
 "base": 0.9,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 1,
@@ -4127,13 +4127,13 @@
 "spike": false
 },
 "지하철": {
-"n30": 1,
-"base": 1.9,
+"n30": 2,
+"base": 1.8,
 "spike": false
 },
 "사고": {
-"n30": 1,
-"base": 1.9,
+"n30": 0,
+"base": 1.8,
 "spike": false
 },
 "실종": {
@@ -4163,6 +4163,16 @@
 }
 },
 "posts": [
+{
+"text": "춥다가 따뜻한 지하철 들어오니까 넘 따숩구 졸리구",
+"handle": "pyon345.bsky.social",
+"name": "[☀️따끈따끈☀️] 푠떡",
+"time": "2026-12-19T04:52:49.740Z",
+"likes": 1,
+"reposts": 0,
+"url": "https://bsky.app/profile/pyon345.bsky.social/post/3n4ypmrjvj22o",
+"term": "지하철"
+},
 {
 "text": "지하철 타자 마자 통화하는 사람 둘이나 있음🤦🏻‍♀️",
 "handle": "161cm0309.bsky.social",
@@ -4244,26 +4254,6 @@
 "time": "2026-12-19T04:23:06Z",
 "term": "폭발",
 "url": "https://www.youtube.com/watch?v=xO4-RT6A8rc"
-},
-{
-"text": "게으름 폭발상태 화장실가고싶은데 ㅋㅋㅋㅋㅋ커피마셔서 양치도다시하고싶은데데데데데 눕",
-"handle": "aaliceeeqw2udfg.bsky.social",
-"name": "앨리스라스트넴",
-"time": "2026-12-19T04:22:38.250Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/aaliceeeqw2udfg.bsky.social/post/3n4ynwrwk4s2n",
-"term": "폭발"
-},
-{
-"text": "사고 속에서 고통받고, 고통 속에서 미래를 꿈꾸는 게 지금의 네가 겪어야 하는 거야.\n안녕! 아마 우리가 다시 만날 기회는 없겠지만!",
-"handle": "double26nut.bsky.social",
-"name": "이중너트",
-"time": "2026-12-19T04:22:34.244Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/double26nut.bsky.social/post/3n4ynwo6uzk2i",
-"term": "사고"
 },
 {
 "platform": "YouTube",
@@ -4356,27 +4346,19 @@
 "url": "https://www.youtube.com/watch?v=vC5SG1OhdGI"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 5,
-"base": 0.9,
-"spike": true,
-"since": "2026-12-19T04:51:58.066175+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.26,
+"지진": 0.23,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.87,
-"붕괴": 0.09,
+"폭발": 0.78,
+"붕괴": 0.08,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 1.78,
-"사고": 1.84,
+"지하철": 1.8,
+"사고": 1.66,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4552,6 +4534,24 @@
 },
 "trends": [
 {
+"term": "수원발 ktx",
+"traffic": "200+",
+"time": "2026-12-19T03:50:00+00:00",
+"news": [
+{
+"title": "'14만 인구' 영종구 대중교통체계 전면 개선한다",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261218109300065"
+},
+{
+"title": "인천발 KTX 인천공항 연장 신규사업→초지역서 환승 없이 공항까지 (초지역 KTX 개통은 2027년 상반기로, 신길2 공공분양 84㎡ 0.36대 1 미달)",
+"source": "네이버 프리미엄콘텐츠",
+"link": "https://contents.premium.naver.com/plaform/bg/contents/261218235906661ps"
+}
+],
+"new": true
+},
+{
 "term": "멤피스 대 휴스턴",
 "traffic": "100+",
 "time": "2026-12-19T03:30:00+00:00",
@@ -4688,9 +4688,9 @@
 "link": "https://www.hankyung.com/article/2026121895141"
 },
 {
-"title": "AI 비서 춘추전국 일주일…'출시 효과' 빠지자 남은 건 피클",
-"source": "연합인포맥스",
-"link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450456"
+"title": "피클 \"AI 에이전트 활용 역량이 국가 경쟁력\"",
+"source": "지디넷코리아",
+"link": "https://zdnet.co.kr/view/?no=20261218145022"
 }
 ],
 "new": true
@@ -4709,24 +4709,6 @@
 "title": "[패트롤]경주시-경산시-청도군-영남이공대-대구남구-대구보건대",
 "source": "에너지경제신문",
 "link": "https://m.ekn.kr/view.php?key=20261218022245413"
-}
-],
-"new": true
-},
-{
-"term": "south korea",
-"traffic": "200+",
-"time": "2026-12-19T02:20:00+00:00",
-"news": [
-{
-"title": "Trump Warns U.S. Forces May Leave if Trade Deficit Continues",
-"source": "조선일보",
-"link": "https://www.chosun.com/english/national-en/2026/12/19/ZXHX3IPFTVE2PHDH2XASWWSSIE/"
-},
-{
-"title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-"source": "The Guardian",
-"link": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
 }
 ],
 "new": true
