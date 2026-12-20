@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T18:54:39.672568+00:00",
+"updated": "2026-12-20T18:56:53.642769+00:00",
 "errors": [],
 "events": [
 {
@@ -1274,7 +1274,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -1294,13 +1294,13 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 0,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "사고": {
@@ -1335,6 +1335,16 @@
 }
 },
 "posts": [
+{
+"text": "안 가리면 반응이 폭발 할 듯",
+"handle": "balaena02.bsky.social",
+"name": "balaena02.bsky.social",
+"time": "2026-12-20T18:54:54.651Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/balaena02.bsky.social/post/3n54p5g2xdc23",
+"term": "폭발"
+},
 {
 "platform": "YouTube",
 "text": "[삼성전자 주가전망] [긴급속보] 5분 전 단독입수 \"초대형 호재\" 떴다!! 새벽 3시 충격속보!!",
@@ -1534,26 +1544,18 @@
 "url": "https://www.youtube.com/watch?v=P-7eaBW_wNA"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-20T18:54:39.672568+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.2,
+"지진": 0.18,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.05,
-"붕괴": 0.56,
+"폭발": 0.15,
+"붕괴": 0.5,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.24,
+"지하철": 0.22,
 "사고": 0.05,
 "실종": 0.05,
 "단수": 0.05,
@@ -1784,6 +1786,24 @@
 "new": true
 },
 {
+"term": "맨유",
+"traffic": "1000+",
+"time": "2026-12-20T17:10:00+00:00",
+"news": [
+{
+"title": "[PL STAR] 맨유 땅 치고 후회한다…‘이적료 0원’으로 합류한 칼버트 르윈, 최근 6G 6골 폭발→리즈 25년 만의 최고 순위 견인",
+"source": "인터풋볼",
+"link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701087"
+},
+{
+"title": "리즈 vs 풀럼 예측: 상위권 경쟁의 뜨거운 승부",
+"source": "Vietnam.vn",
+"link": "https://www.vietnam.vn/ko/nhan-dinh-leeds-vs-fulham-diem-nong-cuoc-dua-top-dau"
+}
+],
+"new": true
+},
+{
 "term": "숲",
 "traffic": "500+",
 "time": "2026-12-20T16:50:00+00:00",
@@ -1812,9 +1832,9 @@
 "link": "https://www.thairath.co.th/sport/eurofootball/premierleague/2976999"
 },
 {
-"title": "\"ผีแดง\" บุกแพ้ \"ปืนใหญ่\" จมบ๊วยรับคริสต์มาส",
-"source": "เดลินิวส์",
-"link": "https://www.dailynews.co.th/news/6452478/"
+"title": "ปืนหืดจับ! ทุบผี3-2ส่งร่วงบ๊วยพรีเมียร์ลีก",
+"source": "แนวหน้า",
+"link": "https://www.naewna.com/n/sports/281014/"
 }
 ],
 "new": true
@@ -1830,9 +1850,9 @@
 "link": "https://yeuthethao.net.vn/pochettino-bay-to-ve-rashford-va-hang-thu-mu-truoc-tran-arsenal-d907055.html"
 },
 {
-"title": "Arsenal 1-0 Man United: Tzolis mở tỷ số cho Pháo thủ",
-"source": "bongda.com.vn",
-"link": "https://bongda.com.vn/arsenal-1-0-man-united-tzolis-mo-ty-so-cho-phao-thu-d859555.html"
+"title": "Arsenal 3-2 MU: Bruno lập cú đúp",
+"source": "Znews",
+"link": "https://znews.vn/arsenal-3-2-mu-bruno-lap-cu-dup-post1704611.html"
 }
 ],
 "new": true
@@ -1923,24 +1943,6 @@
 "title": "Team news: Konsa and Hincapie come into defence",
 "source": "Arsenal.com",
 "link": "https://www.arsenal.com/news/team-news-konsa-and-hincapie-come-into-defence-amjaq6t9ymZu"
-}
-],
-"new": true
-},
-{
-"term": "알나스르 대 알콜루드 클럽",
-"traffic": "1000+",
-"time": "2026-12-20T15:40:00+00:00",
-"news": [
-{
-"title": "Video: Two goals against Al-Kholood set up a Super Cup final rematch between Al-Nassr and Al-Ahli",
-"source": "NewsBreak: Local News & Alerts",
-"link": "https://www.newsbreak.com/news/5081734973974-video-two-goals-against-al-kholood-set-up-a-super-cup-final-rematch-between-al-nassr-and-al-ahli"
-},
-{
-"title": "Al-Ahli have become his nemesis: Al-Qadsiah's foreign star enters Saudi Super Cup history through the back door",
-"source": "NewsBreak: Local News & Alerts",
-"link": "https://www.newsbreak.com/news/5080338736592-al-ahli-have-become-his-nemesis-al-qadsiah-s-foreign-star-enters-saudi-super-cup-history-through-the-back-door"
 }
 ],
 "new": true
