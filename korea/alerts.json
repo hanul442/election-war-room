@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T05:42:30.571777+00:00",
+"updated": "2026-12-20T05:44:43.218017+00:00",
 "errors": [],
 "events": [
 {
@@ -3013,7 +3013,7 @@
 "spike": false
 },
 "화재": {
-"n30": 2,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -3028,9 +3028,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
-"base": 1.5,
-"spike": true
+"n30": 4,
+"base": 1.4,
+"spike": false
 },
 "붕괴": {
 "n30": 1,
@@ -3053,13 +3053,13 @@
 "spike": false
 },
 "지하철": {
-"n30": 4,
+"n30": 3,
 "base": 0.8,
 "spike": false
 },
 "사고": {
 "n30": 1,
-"base": 1.6,
+"base": 1.5,
 "spike": false
 },
 "실종": {
@@ -3105,7 +3105,7 @@
 "name": "yami",
 "time": "2026-12-20T05:27:23.048Z",
 "likes": 3,
-"reposts": 3,
+"reposts": 5,
 "url": "https://bsky.app/profile/koalkoal.bsky.social/post/3n53bzimemc2c",
 "term": "폭발"
 },
@@ -3310,27 +3310,19 @@
 "url": "https://www.youtube.com/watch?v=X4l9Vv1bg4M"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 5,
-"base": 1.5,
-"spike": true,
-"since": "2026-12-20T05:42:30.571777+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.6,
-"폭발": 1.42,
-"붕괴": 0.18,
+"정전": 0.64,
+"폭발": 1.38,
+"붕괴": 0.16,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.85,
-"사고": 1.51,
+"지하철": 0.86,
+"사고": 1.46,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3524,6 +3516,60 @@
 },
 "trends": [
 {
+"term": "nuggets vs lakers",
+"traffic": "100+",
+"time": "2026-12-20T04:40:00+00:00",
+"news": [
+{
+"title": "Lakers rally late for huge road win over Nuggets",
+"source": "Silver Screen and Roll",
+"link": "https://www.silverscreenandroll.com/lakers-scores-results/130423/lakers-vs-nuggets-recap-box-score-stats-final-austin-reaves-walker-kessler-quentin-grimes"
+},
+{
+"title": "Austin Reaves News: Scores 27 points with eight dimes",
+"source": "RotoWire",
+"link": "https://www.rotowire.com/basketball/headlines/austin-reaves-news-scores-27-points-with-eight-dimes-544591"
+}
+],
+"new": true
+},
+{
+"term": "심은경",
+"traffic": "200+",
+"time": "2026-12-20T04:30:00+00:00",
+"news": [
+{
+"title": "이광수, 핑계고 시상식의 숨은 주역…버블 이행시·풍향중 오디션까지 웃음 선사",
+"source": "제민일보",
+"link": "https://www.jemin.com/news/articleView.html?idxno=853497"
+},
+{
+"title": "윤경호, '핑계고' 대상에 눈물…대자보 같은 수상소감에 웃음바다",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/entertainment/2026/12/20/2026122013393613213"
+}
+],
+"new": true
+},
+{
+"term": "박정훈",
+"traffic": "100+",
+"time": "2026-12-20T04:30:00+00:00",
+"news": [
+{
+"title": "채상병 관련 '박정훈 전 수사단장 허위영장' 군검사들 무죄 확정",
+"source": "조세일보",
+"link": "https://m.joseilbo.com/news/view.htm?newsid=582164"
+},
+{
+"title": "특검, 군검사들 무죄 확정에 작심 비판‥\"영장 진실성 어떻게 담보\"",
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/news/2026/society/article/10001645_36918.html"
+}
+],
+"new": true
+},
+{
 "term": "경기장",
 "traffic": "200+",
 "time": "2026-12-20T04:20:00+00:00",
@@ -3601,14 +3647,14 @@
 "time": "2026-12-20T03:50:00+00:00",
 "news": [
 {
-"title": "“250만원 따고 500만원 잃었는데 세금 내라고요?”…서학개미, 稅 덜 내는법",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/stock/12238539"
+"title": "금감원, 증권사 '포모' 자극에 제동…추종매매 방지",
+"source": "매일경제 마켓",
+"link": "https://stock.mk.co.kr/news/view/1220693"
 },
 {
-"title": "\"12월 지나면 늦어요\"…이렇게 해야 앉아서 돈 번다 [고정삼의 절세GPT]",
-"source": "한국경제",
-"link": "https://www.hankyung.com/article/2026121892196"
+"title": "증권사 앱 ‘고수 따라 사기’ 제동… 다른 투자자 매매 내역 지연 공개",
+"source": "Chosunbiz",
+"link": "https://biz.chosun.com/stock/stock_general/2026/12/20/G4YGCYJUMZQTEM3FHAZTQMBXHE/"
 }
 ],
 "new": true
@@ -3645,60 +3691,6 @@
 "title": "제주도교육청 지방공무원 222명 정기인사 단행",
 "source": "제민일보",
 "link": "https://www.jemin.com/news/articleView.html?idxno=852845"
-}
-],
-"new": true
-},
-{
-"term": "송혜교",
-"traffic": "5000+",
-"time": "2026-12-20T03:40:00+00:00",
-"news": [
-{
-"title": "이광수, 핑계고 시상식의 숨은 주역…버블 이행시·풍향중 오디션까지 웃음 선사",
-"source": "제민일보",
-"link": "https://www.jemin.com/news/articleView.html?idxno=853497"
-},
-{
-"title": "윤경호, '핑계고' 대상에 눈물…대자보 같은 수상소감에 웃음바다",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/entertainment/2026/12/20/2026122013393613213"
-}
-],
-"new": true
-},
-{
-"term": "주진우",
-"traffic": "200+",
-"time": "2026-12-20T03:30:00+00:00",
-"news": [
-{
-"title": "오세훈 \"사법부 무너지면 일권국가\"…李 대통령에 3대 요구",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261220025200004"
-},
-{
-"title": "대법원장 탄핵 규탄 1인 시위하는 고동진 의원",
-"source": "뉴시스",
-"link": "https://mobile.newsis.com/photo/NISI20261220_0021574228"
-}
-],
-"new": true
-},
-{
-"term": "탄핵",
-"traffic": "2000+",
-"time": "2026-12-20T03:20:00+00:00",
-"news": [
-{
-"title": "김민석 \"대법원장 탄핵은 민주주의 성장통… 해당 행위 기강 잡겠다\"",
-"source": "조선일보",
-"link": "https://www.chosun.com/politics/assembly/2026/12/20/VLHSDXVA75AXVPKFJI2UPUQOSE/"
-},
-{
-"title": "한동훈, 김민석 ‘성장통’ 발언에 “가해자가 피해자에게 조용히 하란다”",
-"source": "문화일보",
-"link": "https://www.munhwa.com/article/11639992"
 }
 ],
 "new": true
