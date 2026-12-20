@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T09:01:35.294890+00:00",
+"updated": "2026-12-20T09:03:51.221166+00:00",
 "errors": [],
 "events": [
 {
@@ -3357,9 +3357,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 6,
+"n30": 3,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 1,
@@ -3388,7 +3388,7 @@
 },
 "사고": {
 "n30": 4,
-"base": 1.5,
+"base": 1.8,
 "spike": false
 },
 "실종": {
@@ -3640,27 +3640,19 @@
 "url": "https://www.youtube.com/watch?v=o-PCF_We5Zc"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 6,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-20T09:01:35.294890+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.11,
+"붕괴": 0.1,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.12,
-"지하철": 0.64,
-"사고": 1.75,
+"속보": 0.11,
+"지하철": 0.68,
+"사고": 1.98,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3845,6 +3837,24 @@
 },
 "trends": [
 {
+"term": "공공기관",
+"traffic": "200+",
+"time": "2026-12-20T08:00:00+00:00",
+"news": [
+{
+"title": "[속보]靑 임광현 “한은, 지방 이전 대의에 동참하길…흔들림 없이 추진”",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Politics/article/all/20261220/135233333/1"
+},
+{
+"title": "공공기관 2차 이전 초읽기…전남광주 기관 배치 갈등 조짐",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261218121600054"
+}
+],
+"new": true
+},
+{
 "term": "고양 소노 대 서울 sk",
 "traffic": "500+",
 "time": "2026-12-20T07:30:00+00:00",
@@ -3886,14 +3896,14 @@
 "time": "2026-12-20T07:00:00+00:00",
 "news": [
 {
-"title": "美, 영주권 미취득 소말리아 난민 추방 추진",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/news/2026/world/article/10001890_36925.html"
+"title": "美, 영주권 미취득 소말리아 난민 4천여명 추방 추진",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261220035800009"
 },
 {
-"title": "미, 영주권 미취득 소말리아 난민 4천여명 추방 추진",
-"source": "연합뉴스TV",
-"link": "https://www.yonhapnewstv.co.kr/news/AKR20261220161632APb"
+"title": "美, 소말리아 난민 4400여명 추방 길 열어…이민 단속 강화",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261220_0003916133"
 }
 ],
 "new": true
@@ -4002,24 +4012,6 @@
 "title": "美 SEC 실무진 \"조건 갖춘 디파이 대출풀은 증권 아니다\"",
 "source": "제민일보",
 "link": "https://www.jemin.com/news/articleView.html?idxno=852642"
-}
-],
-"new": true
-},
-{
-"term": "jersey vs italy",
-"traffic": "100+",
-"time": "2026-12-20T05:50:00+00:00",
-"news": [
-{
-"title": "JSY:0/0 (0.0) | Live Cricket Score | ITA vs JSY | icc cwc qualifiers playoff 2026 | Cricket Scoreboard",
-"source": "NDTV Sports",
-"link": "https://sports.ndtv.com/cricket/ita-vs-jsy-scorecard-live-cricket-score-icc-cricket-world-cup-qualifiers-playoff-2026-match-26-itje12202026276114"
-},
-{
-"title": "ICC Cricket World Cup Qualifier Play-off - 2026-27",
-"source": "Cricketnmore",
-"link": "https://www.cricketnmore.com/cricket-livescore/scorecard/13072011522/icc-cricket-world-cup-qualifier-play-off-1"
 }
 ],
 "new": true
