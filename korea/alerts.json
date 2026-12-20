@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T20:58:53.906923+00:00",
+"updated": "2026-12-20T21:01:15.738155+00:00",
 "errors": [],
 "events": [
 {
@@ -1169,7 +1169,7 @@
 "spike": false
 },
 "정전": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -1194,17 +1194,17 @@
 "spike": false
 },
 "속보": {
-"n30": 7,
-"base": 0.1,
-"spike": true
-},
-"지하철": {
 "n30": 3,
 "base": 0.1,
 "spike": false
 },
+"지하철": {
+"n30": 2,
+"base": 0.1,
+"spike": false
+},
 "사고": {
-"n30": 1,
+"n30": 2,
 "base": 0.7,
 "spike": false
 },
@@ -1235,6 +1235,16 @@
 }
 },
 "posts": [
+{
+"text": "7위 염소자리\n미래에 대해 생각하고 싶은 날. 긍정적인 사고가 GOOD. \n행운의 색: 하늘색",
+"handle": "mumuhandle.bsky.social",
+"name": "무쨩(ムちゃん)🌨️🎄",
+"time": "2026-12-20T21:00:10.858Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/mumuhandle.bsky.social/post/3n54w5hlp4t2c",
+"term": "사고"
+},
 {
 "platform": "YouTube",
 "text": "미 상원 NDAA 56대 42 부결…호르무즈 또 폭발·앤트로픽 나스닥100 | 글로벌 X 브리핑 #Shorts",
@@ -1462,15 +1472,7 @@
 "url": "https://www.youtube.com/watch?v=Y_cS6VVENmg"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 7,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-20T20:58:53.906923+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
@@ -1482,7 +1484,7 @@
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 0.74,
+"사고": 0.87,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
