@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T04:00:30.030052+00:00",
+"updated": "2026-12-20T04:02:42.158957+00:00",
 "errors": [],
 "events": [
 {
@@ -2653,7 +2653,7 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 2,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -2678,7 +2678,7 @@
 "spike": false
 },
 "붕괴": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -2693,19 +2693,19 @@
 "spike": false
 },
 "속보": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "지하철": {
-"n30": 1,
-"base": 1.2,
+"n30": 2,
+"base": 1.1,
 "spike": false
 },
 "사고": {
-"n30": 3,
-"base": 1.3,
-"spike": false
+"n30": 5,
+"base": 1.5,
+"spike": true
 },
 "실종": {
 "n30": 0,
@@ -2734,6 +2734,36 @@
 }
 },
 "posts": [
+{
+"text": "와아 도록 넘 궁금하다 작가전 굿즈 및 도록 통판되면 좋겠다! 컵도 사고 싶어!",
+"handle": "ellipticorbit.bsky.social",
+"name": "타원궤도",
+"time": "2026-12-20T04:02:12.643Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/ellipticorbit.bsky.social/post/3n535b6z2cc2u",
+"term": "사고"
+},
+{
+"text": "서울 살지만 지하철을 안 타고 다녀서\n광고 볼 일이 없는 1ㅅ\n.........",
+"handle": "edilen.bsky.social",
+"name": "에딜렌",
+"time": "2026-12-20T04:01:24.843Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/edilen.bsky.social/post/3n5357qth3s22",
+"term": "지하철"
+},
+{
+"text": "채널도 그렇고 모든 인터넷 커뮤니티가 그렇긴 하지만\n심연이나 사건 사고만 아니면 재미있고 훈훈한 이야기가 더 많은 곳이긴 하니까요",
+"handle": "asakataru.bsky.social",
+"name": "朝顔",
+"time": "2026-12-20T04:00:16.247Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/asakataru.bsky.social/post/3n5355pic4223",
+"term": "사고"
+},
 {
 "text": "타로카드 샀다가 버린 게 세 번째인데 또 사고 싶음 아흐아압",
 "handle": "damnbyeorak.bsky.social",
@@ -2772,16 +2802,6 @@
 "time": "2026-12-20T03:40:10Z",
 "term": "폭발",
 "url": "https://www.youtube.com/watch?v=2xh7EYRUbso"
-},
-{
-"text": "호도 마법약 수업은 학점 바닥 쳣을거 생각하면 좀 웃긴 노기는 평균은 치는데 다른 과목에 비하면 쳐지는 편이엿음 좋겟다..\n\n호도는 솥 젓다가 약에 기침해서 개판 나는 일도 잦고 그냥 천성이 안맞았던거고 노기는 애기노기시절에 약 잘못 만들어서 머리카락이 무지개색으로 자꾸 바뀌는 사고 겪은 이후로 고고한 프라이드에 상처가 나서 독이나 해독약 제조는 좀 꺼려할거 같음 그런데 마법주스는 기가 막히",
-"handle": "garomacguri.bsky.social",
-"name": "메가",
-"time": "2026-12-20T03:33:36.847Z",
-"likes": 2,
-"reposts": 0,
-"url": "https://bsky.app/profile/garomacguri.bsky.social/post/3n533o2rclc2a",
-"term": "사고"
 },
 {
 "platform": "YouTube",
@@ -2946,7 +2966,15 @@
 "url": "https://www.youtube.com/watch?v=gXI_z6c7smM"
 }
 ],
-"spikes": [],
+"spikes": [
+{
+"term": "사고",
+"n30": 5,
+"base": 1.5,
+"spike": true,
+"since": "2026-12-20T04:02:42.158957+00:00"
+}
+],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
@@ -2957,8 +2985,8 @@
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 1.14,
-"사고": 1.48,
+"지하철": 1.23,
+"사고": 1.83,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
