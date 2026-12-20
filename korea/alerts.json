@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-20T12:13:08.987432+00:00",
+"updated": "2026-12-20T12:15:28.214135+00:00",
 "errors": [],
 "events": [
 {
 "id": "viewAKR202612200491000011006",
 "first": "2026-12-20T10:06:01+00:00",
 "last": "2026-12-20T12:11:51+00:00",
-"updated": "2026-12-20T12:13:08.987432+00:00",
+"updated": "2026-12-20T12:15:28.214135+00:00",
 "headline": "당정 \"정년연장 종합점검…청년·고령층 상생 방안 마련\"",
 "cat": "기타",
 "regions": [],
@@ -137,6 +137,13 @@
 "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5DYl9MTEU2R0ZDOVJxajV2RnpGOXZqdmoyckYzMXlwUVJOYjkxd00xQjFnaF9Ra0NmTkFXRm45ME44a1Fuang0?oc=5",
 "time": "2026-12-20T12:11:51+00:00",
 "stage": "속보"
+},
+{
+"title": "[속보] 당정 \"정년연장 영향점검⋯청년·고령층 상생책 마련\"",
+"source": "아이뉴스24",
+"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5OU1V6S0g4d2tPcjR5RS1za3h4ajU5NHVkWnZ0TDAxZDVHVFhxRlZ6WHFzWVZVOTNUTGhXT0ZmSGJpSlU3bUl6c1FiVQ?oc=5",
+"time": "2026-12-20T12:11:51+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
@@ -182,6 +189,38 @@
 "지원책",
 "청년",
 "출범"
+]
+},
+{
+"id": "viewAKR202612200550000541209",
+"first": "2026-12-20T12:09:28+00:00",
+"last": "2026-12-20T12:09:28+00:00",
+"updated": "2026-12-20T12:15:28.214135+00:00",
+"headline": "보성 오봉산서 산불…당국 진화 중",
+"cat": "재난",
+"regions": [
+"전남"
+],
+"sources": [
+"연합뉴스"
+],
+"updates": [
+{
+"title": "보성 오봉산서 산불…당국 진화 중",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261220055000054",
+"time": "2026-12-20T12:09:28+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "보성 오봉산서 산불…당국 진화 중",
+"tok": [
+"당국",
+"보성",
+"산불",
+"오봉산서",
+"진화"
 ]
 },
 {
@@ -3584,37 +3623,6 @@
 "영하권",
 "추위"
 ]
-},
-{
-"id": "M6E3AICFDZHLRICAC6Z6TZ6Q0619",
-"first": "2026-12-20T06:19:33+00:00",
-"last": "2026-12-20T06:19:33+00:00",
-"updated": "2026-12-20T06:22:50.965582+00:00",
-"headline": "‘불의 고리’서 잇따라 지진...대재앙의 전조인가",
-"cat": "재난",
-"regions": [],
-"sources": [
-"조선일보"
-],
-"updates": [
-{
-"title": "‘불의 고리’서 잇따라 지진...대재앙의 전조인가",
-"source": "조선일보",
-"link": "https://www.chosun.com/international/international_general/2026/12/20/MTM6E3AICFDZHLRICAC6Z6TZ6Q/",
-"time": "2026-12-20T06:19:33+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "‘불의 고리’서 잇따라 지진...대재앙의 전조인가",
-"tok": [
-"고리",
-"대재앙",
-"불의",
-"잇따라",
-"전조인",
-"지진"
-]
 }
 ],
 "sns": {
@@ -3636,7 +3644,7 @@
 },
 "정전": {
 "n30": 3,
-"base": 0.1,
+"base": 0.3,
 "spike": false
 },
 "폭발": {
@@ -3646,12 +3654,12 @@
 },
 "붕괴": {
 "n30": 0,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "대피": {
 "n30": 0,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "미사일": {
@@ -3671,12 +3679,12 @@
 },
 "사고": {
 "n30": 3,
-"base": 4.1,
+"base": 4.0,
 "spike": false
 },
 "실종": {
 "n30": 1,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "단수": {
@@ -3921,22 +3929,22 @@
 "n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-20T12:13:08.987432+00:00"
+"since": "2026-12-20T12:15:28.214135+00:00"
 }
 ],
 "baseline": {
-"지진": 0.48,
+"지진": 0.43,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.34,
+"정전": 0.51,
 "폭발": 0.96,
-"붕괴": 0.69,
-"대피": 0.5,
+"붕괴": 0.62,
+"대피": 0.45,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 4.02,
-"실종": 0.55,
+"사고": 3.92,
+"실종": 0.6,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -4138,24 +4146,6 @@
 "new": true
 },
 {
-"term": "klasemen arema fc vs persib bandung",
-"traffic": "500+",
-"time": "2026-12-20T11:10:00+00:00",
-"news": [
-{
-"title": "Hasil Babak Pertama Arema FC vs Persib 2-2: Maung Tak Sepele! Menalo dan Balsa Balas dua Gol Careca, Adam Alis Masuk Gantikan Loncar!",
-"source": "AFU.id",
-"link": "https://afu.id/olahraga/hasil-babak-pertama-arema-fc-vs-persib-22-maung-tak-sepele-menalo-dan-balsa-balas-dua-gol-careca-adam-alis-masuk-gantikan-loncar"
-},
-{
-"title": "Maung Bandung Berhasil Menenggelamkan Singo Edan di Stadion Kanjuruhan",
-"source": "TINTAHIJAU.com",
-"link": "https://www.tintahijau.com/olahraga/maung-bandung-berhasil-menenggelamkan-singo-edan-di-stadion-kanjuruhan/"
-}
-],
-"new": true
-},
-{
 "term": "나이키",
 "traffic": "100+",
 "time": "2026-12-20T11:10:00+00:00",
@@ -4257,6 +4247,24 @@
 "traffic": "5000+",
 "time": "2026-12-20T09:50:00+00:00",
 "news": [],
+"new": true
+},
+{
+"term": "갬빗",
+"traffic": "100+",
+"time": "2026-12-20T09:10:00+00:00",
+"news": [
+{
+"title": "Channing Tatum Explains Gambit Accent in ‘Avengers: Doomsday’ & Why It’s Hard to Understand Him",
+"source": "IMDb",
+"link": "https://www.imdb.com/news/ni66159078/?ref_=nwc_art_perm"
+},
+{
+"title": "Channing Tatum Explains Gambits Missing Comic Book Eyes",
+"source": "Peradaban.id",
+"link": "https://peradaban.id/en/tatum-explains-gambit-missing-eyes"
+}
+],
 "new": true
 }
 ],
