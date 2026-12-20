@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T04:02:42.158957+00:00",
+"updated": "2026-12-20T04:04:56.275297+00:00",
 "errors": [],
 "events": [
 {
@@ -2693,19 +2693,19 @@
 "spike": false
 },
 "속보": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "지하철": {
 "n30": 2,
-"base": 1.1,
+"base": 1.2,
 "spike": false
 },
 "사고": {
-"n30": 5,
-"base": 1.5,
-"spike": true
+"n30": 4,
+"base": 1.8,
+"spike": false
 },
 "실종": {
 "n30": 0,
@@ -2966,15 +2966,7 @@
 "url": "https://www.youtube.com/watch?v=gXI_z6c7smM"
 }
 ],
-"spikes": [
-{
-"term": "사고",
-"n30": 5,
-"base": 1.5,
-"spike": true,
-"since": "2026-12-20T04:02:42.158957+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
@@ -2985,8 +2977,8 @@
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 1.23,
-"사고": 1.83,
+"지하철": 1.31,
+"사고": 2.05,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3190,7 +3182,7 @@
 },
 {
 "term": "매일경제",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-20T02:30:00+00:00",
 "news": [],
 "new": true
@@ -3209,6 +3201,24 @@
 "title": "백종원 맞아? 미국서 푸드트럭 ‘포착’…몰라보게 야윈 모습",
 "source": "서울신문",
 "link": "https://seoul.co.kr/news/entertainment/starinterN/2026/12/19/20261219500033"
+}
+],
+"new": true
+},
+{
+"term": "청담르엘",
+"traffic": "100+",
+"time": "2026-12-20T02:00:00+00:00",
+"news": [
+{
+"title": "배달 라이더 분신 ‘천룡인 아파트’…정부·플랫폼 방관만 하나",
+"source": "한겨레",
+"link": "https://www.hani.co.kr/arti/society/labor/1292709.html"
+},
+{
+"title": "‘배달 오토바이 금지’ 아파트 갈등…국토부·플랫폼업계 해법 찾는다",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/realestate/12238525"
 }
 ],
 "new": true
@@ -3317,24 +3327,6 @@
 "title": "의사♥40세 개그우먼, 결혼한다..'하관운명설' 반응 폭발 \"닮았나요?\"",
 "source": "스포츠조선",
 "link": "https://www.sportschosun.com/entertainment/2026-12-19/202612190100109810008429"
-}
-],
-"new": true
-},
-{
-"term": "김윤식",
-"traffic": "100+",
-"time": "2026-12-20T00:50:00+00:00",
-"news": [
-{
-"title": "배우 김윤식 팬미팅서 난투극 벌어져…객석 ‘아수라장’",
-"source": "스포츠경향",
-"link": "https://sports.khan.co.kr/article/202612200730003"
-},
-{
-"title": "[엔터, 지금 뉴시스]김우빈 피지컬 와우, 팬미팅 난투극 아휴",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261220_0003916310"
 }
 ],
 "new": true
