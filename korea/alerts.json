@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T06:11:42.154468+00:00",
+"updated": "2026-12-20T06:13:59.332150+00:00",
 "errors": [],
 "events": [
 {
@@ -2973,12 +2973,12 @@
 },
 "정전": {
 "n30": 0,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "폭발": {
 "n30": 0,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "붕괴": {
@@ -2997,9 +2997,9 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
-"base": 0.2,
-"spike": true
+"n30": 3,
+"base": 0.3,
+"spike": false
 },
 "지하철": {
 "n30": 0,
@@ -3007,8 +3007,8 @@
 "spike": false
 },
 "사고": {
-"n30": 3,
-"base": 1.3,
+"n30": 2,
+"base": 1.5,
 "spike": false
 },
 "실종": {
@@ -3113,16 +3113,6 @@
 "time": "2026-12-20T05:42:36Z",
 "term": "속보",
 "url": "https://www.youtube.com/watch?v=NGtX85apFzE"
-},
-{
-"text": "국도에서 사고가 나면 우리 책임이 아니니 조아쓰?",
-"handle": "inspektor.bsky.social",
-"name": "국철진",
-"time": "2026-12-20T05:41:48.244Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/inspektor.bsky.social/post/3n53ct4ebj22u",
-"term": "사고"
 },
 {
 "platform": "YouTube",
@@ -3269,27 +3259,19 @@
 "url": "https://www.youtube.com/watch?v=8OGmirEt_EA"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 0.2,
-"spike": true,
-"since": "2026-12-20T06:11:42.154468+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.71,
+"지진": 0.74,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.33,
-"폭발": 0.59,
+"정전": 0.3,
+"폭발": 0.53,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.32,
-"지하철": 0.31,
-"사고": 1.51,
+"속보": 0.39,
+"지하철": 0.28,
+"사고": 1.56,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3483,6 +3465,24 @@
 },
 "trends": [
 {
+"term": "파산",
+"traffic": "200+",
+"time": "2026-12-20T05:10:00+00:00",
+"news": [
+{
+"title": "개인회생·파산 부채증명서 한 번에 발급…수수료 5천원",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261219037600002"
+},
+{
+"title": "발언하는 노경필 법원행정처장",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISI20261218_0021573282"
+}
+],
+"new": true
+},
+{
 "term": "안양 정관장 대 대구 한국가스공사",
 "traffic": "500+",
 "time": "2026-12-20T04:50:00+00:00",
@@ -3521,24 +3521,6 @@
 "title": "Austin Reaves leaves no doubt on star status after another win without Luka Doncic",
 "source": "Lake Show Life",
 "link": "https://lakeshowlife.com/los-angeles-lakers-austin-reaves-leaves-no-doubt-star-status-after-win-without-luka-doncic-nuggets"
-}
-],
-"new": true
-},
-{
-"term": "심은경",
-"traffic": "500+",
-"time": "2026-12-20T04:30:00+00:00",
-"news": [
-{
-"title": "이광수, 핑계고 시상식의 숨은 주역…버블 이행시·풍향중 오디션까지 웃음 선사",
-"source": "제민일보",
-"link": "https://www.jemin.com/news/articleView.html?idxno=853497"
-},
-{
-"title": "송혜교, '핑계고' 신인상 수상 \"이 영광을 공유에게…데뷔 30주년에 신인상 받았다\"",
-"source": "Chosunbiz",
-"link": "https://biz.chosun.com/entertainment/tv/2026/12/20/GY3WCNRYMI3GCNBXME4WMMZQMI/"
 }
 ],
 "new": true
