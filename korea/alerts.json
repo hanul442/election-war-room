@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T20:11:04.908127+00:00",
+"updated": "2026-12-20T20:13:16.781868+00:00",
 "errors": [],
 "events": [
 {
@@ -1204,7 +1204,7 @@
 },
 "속보": {
 "n30": 11,
-"base": 0.2,
+"base": 0.1,
 "spike": true
 },
 "지하철": {
@@ -1214,7 +1214,7 @@
 },
 "사고": {
 "n30": 0,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "실종": {
@@ -1411,9 +1411,9 @@
 {
 "term": "속보",
 "n30": 11,
-"base": 0.2,
+"base": 0.1,
 "spike": true,
-"since": "2026-12-20T20:11:04.908127+00:00"
+"since": "2026-12-20T20:13:16.781868+00:00"
 }
 ],
 "baseline": {
@@ -1421,13 +1421,13 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.09,
+"폭발": 0.08,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.15,
+"속보": 0.14,
 "지하철": 0.05,
-"사고": 0.42,
+"사고": 0.38,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -1603,6 +1603,24 @@
 },
 "trends": [
 {
+"term": "데포르티보 대 레알 마드리드",
+"traffic": "500+",
+"time": "2026-12-20T19:10:00+00:00",
+"news": [
+{
+"title": "데포르티보 라 코루냐 vs 레알 마드리드 예측: 좋은 컨디션을 유지하고 있는 두 팀의 맞대결.",
+"source": "Vietnam.vn",
+"link": "https://www.vietnam.vn/ko/nhan-dinh-deportivo-la-coruna-vs-real-madrid-man-so-tai-cua-hai-doi-vao-phom"
+},
+{
+"title": "경기 프리뷰: 데포르티보 vs 레알 마드리드, 12월 21일 새벽 3시: 실수는 용납되지 않는다.",
+"source": "Vietnam.vn",
+"link": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-deportivo-vs-real-madrid-3h00-ngay-21-12-khong-duoc-phep-buoc-hut"
+}
+],
+"new": true
+},
+{
 "term": "프리미어리그 순위",
 "traffic": "100+",
 "time": "2026-12-20T18:40:00+00:00",
@@ -1760,24 +1778,6 @@
 "title": "우니온 베를린, 호펜하임에 1-5 대패…리그 6연패",
 "source": "재경일보",
 "link": "https://news.jkn.co.kr/post/1181674"
-}
-],
-"new": true
-},
-{
-"term": "celta vs atlético",
-"traffic": "100+",
-"time": "2026-12-20T16:00:00+00:00",
-"news": [
-{
-"title": "El calendario de los próximos 5 partidos del Atlético de Madrid tras vencer 2-0 al Celta",
-"source": "Sports Illustrated",
-"link": "https://www.si.com/es-us/el-calendario-de-los-proximos-5-partidos-del-atletico-de-madrid-tras-vencer-2-0-al-celta"
-},
-{
-"title": "¡EN VIVO! Arsenal y Manchester United juegan un partidazo en la Premier League",
-"source": "ESPN Deportes",
-"link": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17661804/arsenal-vs-manchester-united-por-la-premier-league-equipo-fecha-hora-y-tv-en-vivo"
 }
 ],
 "new": true
