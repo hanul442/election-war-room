@@ -1,7 +1,41 @@
 {
-"updated": "2026-12-20T07:31:34.200465+00:00",
+"updated": "2026-12-20T07:34:07.133767+00:00",
 "errors": [],
 "events": [
+{
+"id": "ZTOMRQGE3TSYZZMFSDKZDFMY0721",
+"first": "2026-12-20T07:21:00+00:00",
+"last": "2026-12-20T07:21:00+00:00",
+"updated": "2026-12-20T07:34:07.133767+00:00",
+"headline": "'대상받고 오열' 윤경호, 빅뱅 대성 만난다..김혜윤과 '집대성' 출연",
+"cat": "기타",
+"regions": [],
+"sources": [
+"조선일보"
+],
+"updates": [
+{
+"title": "[단독] '대상받고 오열' 윤경호, 빅뱅 대성 만난다..김혜윤과 '집대성' 출연",
+"source": "조선일보",
+"link": "https://www.chosun.com/entertainments/broadcast/2026/12/20/MUZTOMRQGE3TSYZZMFSDKZDFMY/",
+"time": "2026-12-20T07:21:00+00:00",
+"stage": "단독"
+}
+],
+"level": "URGENT",
+"latest": "'대상받고 오열' 윤경호, 빅뱅 대성 만난다..김혜윤과 '집대성' 출연",
+"tok": [
+"김혜윤",
+"대상받고",
+"대성",
+"만난다",
+"빅뱅",
+"오열",
+"윤경호",
+"집대성",
+"출연"
+]
+},
 {
 "id": "viewAKR202612200232000010211",
 "first": "2026-12-20T02:11:07+00:00",
@@ -3245,48 +3279,13 @@
 "지방이전",
 "한은"
 ]
-},
-{
-"id": "wNISX20261218_00039155660131",
-"first": "2026-12-20T01:31:50+00:00",
-"last": "2026-12-20T01:31:50+00:00",
-"updated": "2026-12-20T01:33:57.061540+00:00",
-"headline": "쇄신 시험대 오른 충주문화재단…내년 예산도 6억 삭감",
-"cat": "재난",
-"regions": [
-"충북"
-],
-"sources": [
-"뉴시스"
-],
-"updates": [
-{
-"title": "쇄신 시험대 오른 충주문화재단…내년 예산도 6억 삭감",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261218_0003915566",
-"time": "2026-12-20T01:31:50+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "쇄신 시험대 오른 충주문화재단…내년 예산도 6억 삭감",
-"tok": [
-"6억",
-"내년",
-"삭감",
-"쇄신",
-"시험대",
-"예산",
-"오른",
-"충주문화재단"
-]
 }
 ],
 "sns": {
 "terms": {
 "지진": {
 "n30": 2,
-"base": 0.2,
+"base": 0.3,
 "spike": false
 },
 "화재": {
@@ -3305,12 +3304,12 @@
 "spike": false
 },
 "폭발": {
-"n30": 3,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
 "붕괴": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -3325,13 +3324,13 @@
 "spike": false
 },
 "속보": {
-"n30": 6,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 0,
-"base": 1.1,
+"base": 1.0,
 "spike": false
 },
 "사고": {
@@ -3418,7 +3417,7 @@
 "name": "Aku.C",
 "time": "2026-12-20T07:18:35.042Z",
 "likes": 3,
-"reposts": 0,
+"reposts": 1,
 "url": "https://bsky.app/profile/kuch01.bsky.social/post/3n53iadb7422v",
 "term": "사고"
 },
@@ -3569,17 +3568,9 @@
 "url": "https://www.youtube.com/watch?v=zbWaifB7JBE"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 6,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-20T07:31:34.200465+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.32,
+"지진": 0.39,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
@@ -3588,8 +3579,8 @@
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 1.03,
-"사고": 2.53,
+"지하철": 0.93,
+"사고": 2.58,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3802,7 +3793,7 @@
 },
 {
 "term": "황우여",
-"traffic": "1000+",
+"traffic": "2000+",
 "time": "2026-12-20T05:50:00+00:00",
 "news": [
 {
@@ -3860,14 +3851,32 @@
 "time": "2026-12-20T05:40:00+00:00",
 "news": [
 {
-"title": "안철수 \"曺 탄핵 대리인단, 헌정사 대역죄인…이름 낱낱이 박제해야\"",
-"source": "연합뉴스TV",
-"link": "https://www.yonhapnewstv.co.kr/news/AKR20261220121314Oiv"
+"title": "대구경북기자협회 2026년 올해의 기자상 시상식",
+"source": "경북매일",
+"link": "https://www.kbmaeil.com/article/20261220500530"
 },
 {
-"title": "안철수 \"李대통령, 공소취소해도 다음 대통령이 감옥 보낼 것\"",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261218_0003914398"
+"title": "매일신문 `대구고립보고서`, 대구경북기자협회 올해의 기자상 장려상",
+"source": "매일신문",
+"link": "https://www.imaeil.com/page/view/2026121416351817198"
+}
+],
+"new": true
+},
+{
+"term": "정호연",
+"traffic": "100+",
+"time": "2026-12-20T05:30:00+00:00",
+"news": [
+{
+"title": "한국영화제작가협회상...'암살자(들)' 작품상, '가능한 사랑' 감독상",
+"source": "KBS연예",
+"link": "https://kstar.kbs.co.kr/list_view.html?idx=417228"
+},
+{
+"title": "이창동 ’가능한 사랑’, 한국영화제작가협회상 4관왕",
+"source": "연합뉴스TV",
+"link": "https://www.yonhapnewstv.co.kr/news/AKR20261218143312PRx"
 }
 ],
 "new": true
@@ -3922,24 +3931,6 @@
 "title": "[Photo] Anyang's Thomas Gets Past Daegu's Ra Gun-a for Shot in KBL Game",
 "source": "스타뉴스",
 "link": "https://www.starnewskorea.com/en/sports/2026/12/20/2026122015080325501"
-}
-],
-"new": true
-},
-{
-"term": "이하늘",
-"traffic": "100+",
-"time": "2026-12-20T04:40:00+00:00",
-"news": [
-{
-"title": "가수 이하늘 “한준호 같은 사람이 장관되는 거 처음 봐”",
-"source": "문화일보",
-"link": "https://www.munhwa.com/article/11639935"
-},
-{
-"title": "이하늘 “한준호 같은 사람 장관 되는 건 태어나서 처음 봐”",
-"source": "주간경향",
-"link": "https://weekly.khan.co.kr/article/202612200847001"
 }
 ],
 "new": true
