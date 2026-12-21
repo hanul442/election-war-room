@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T18:23:51.264907+00:00",
+"updated": "2026-12-21T18:26:08.621099+00:00",
 "errors": [],
 "events": [
 {
@@ -3358,7 +3358,7 @@
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "화재": {
@@ -3377,9 +3377,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 4,
 "base": 0.3,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 2,
@@ -3408,7 +3408,7 @@
 },
 "사고": {
 "n30": 0,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "실종": {
@@ -3622,33 +3622,26 @@
 ],
 "spikes": [
 {
-"term": "폭발",
-"n30": 5,
-"base": 0.3,
-"spike": true,
-"since": "2026-12-21T18:23:51.264907+00:00"
-},
-{
 "term": "속보",
 "n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-21T18:23:51.264907+00:00"
+"since": "2026-12-21T18:26:08.621099+00:00"
 }
 ],
 "baseline": {
-"지진": 0.56,
+"지진": 0.6,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.3,
-"붕괴": 0.12,
+"폭발": 0.27,
+"붕괴": 0.11,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 0.69,
-"실종": 0.09,
+"사고": 0.62,
+"실종": 0.08,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -3868,8 +3861,26 @@
 "new": true
 },
 {
+"term": "대한민국",
+"traffic": "200+",
+"time": "2026-12-21T14:20:00+00:00",
+"news": [
+{
+"title": "\"박수 넘어 합당한 보상으로\"...과학자 예우 강화",
+"source": "YTN 사이언스",
+"link": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612211102314873"
+},
+{
+"title": "심흥선·김동욱·심재윤·강기석 교수, 2026년 대한민국 과학상·공학상 수상",
+"source": "전자신문",
+"link": "https://www.etnews.com/20261221000153"
+}
+],
+"new": true
+},
+{
 "term": "버거킹",
-"traffic": "500+",
+"traffic": "1000+",
 "time": "2026-12-21T14:10:00+00:00",
 "news": [
 {
@@ -3958,6 +3969,24 @@
 "new": true
 },
 {
+"term": "이시아",
+"traffic": "100+",
+"time": "2026-12-21T13:50:00+00:00",
+"news": [
+{
+"title": "고라니 괴성 지르는 여배우ㅋㅋㅋㅋ 고해형은 굿즈도 직접 배송갑니다 | #솔로라서2 EP.03 SBS Plus 매주 (월) 밤 8시 40분",
+"source": "programs.sbs.co.kr",
+"link": "https://programs.sbs.co.kr/plus/solo2/clip/90887/22000641513"
+},
+{
+"title": "이시아, 사람들 밟는 황토를 얼굴에?..조윤희 경악 “기안84, 긴장해야” (‘솔로라서2’)",
+"source": "Chosunbiz",
+"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/21/GNRGMOLEGA2WGNRYGRSTMYRYGY/"
+}
+],
+"new": true
+},
+{
 "term": "오영준",
 "traffic": "500+",
 "time": "2026-12-21T13:40:00+00:00",
@@ -3971,42 +4000,6 @@
 "title": "이 대통령 모교 중앙대, 2384명 정족수 모여 학생총회 개회",
 "source": "JTBC",
 "link": "https://news.jtbc.co.kr/article/NB12334140"
-}
-],
-"new": true
-},
-{
-"term": "홍원식",
-"traffic": "100+",
-"time": "2026-12-21T13:20:00+00:00",
-"news": [
-{
-"title": "'눈물 사과' 홍원식 전 남양유업 회장‥반전에 반전 '법정구속'",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/news/2026/society/article/10002131_36918.html"
-},
-{
-"title": "‘횡령·배임’ 홍원식 전 남양유업 회장 2심 징역 5년...법정 구속",
-"source": "조선일보",
-"link": "https://www.chosun.com/national/court_law/2026/12/21/5MQDOTFKQBAWJJQFKA2ILEA7SA/"
-}
-],
-"new": false
-},
-{
-"term": "말자쇼",
-"traffic": "200+",
-"time": "2026-12-21T13:10:00+00:00",
-"news": [
-{
-"title": "성시경이 짚는 ‘오빠부대’ 30년… KBS 특별기획 ‘팬덤’ 오늘 첫 방송",
-"source": "스포츠동아",
-"link": "https://sports.donga.com/ent/article/all/20261221/135235949/1"
-},
-{
-"title": "KBS 다큐 ‘팬덤’ 21일 첫 방송…팬 문화 30년 조명",
-"source": "제주교통복지신문",
-"link": "https://www.jejutwn.com/news/article.html?no=465803"
 }
 ],
 "new": true
