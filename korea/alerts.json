@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T13:01:56.405306+00:00",
+"updated": "2026-12-21T13:04:12.938673+00:00",
 "errors": [],
 "events": [
 {
@@ -4260,7 +4260,7 @@
 "terms": {
 "지진": {
 "n30": 2,
-"base": 0.2,
+"base": 0.3,
 "spike": false
 },
 "화재": {
@@ -4305,17 +4305,17 @@
 },
 "지하철": {
 "n30": 2,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "사고": {
-"n30": 3,
+"n30": 2,
 "base": 3.3,
 "spike": false
 },
 "실종": {
 "n30": 1,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "단수": {
@@ -4561,16 +4561,6 @@
 "term": "사고"
 },
 {
-"text": "그냥 그 옷이나 사고 빠져야겠다 아님 평온 얘나사거나",
-"handle": "not-used.bsky.social",
-"name": "나유",
-"time": "2026-12-21T12:33:06.247Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/not-used.bsky.social/post/3n56kbori3c2h",
-"term": "사고"
-},
-{
 "platform": "YouTube",
 "text": "[🔴이슈를 켜라] [LIVE] [속보] 이재명 대통령 발탁 이병태 \"정권 사실상 끝나\" / 채널A",
 "handle": "UCfq4V1DAuaojnr2ryvWNysw",
@@ -4586,11 +4576,11 @@
 "n30": 8,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-21T13:01:56.405306+00:00"
+"since": "2026-12-21T13:04:12.938673+00:00"
 }
 ],
 "baseline": {
-"지진": 0.27,
+"지진": 0.34,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
@@ -4598,10 +4588,10 @@
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.56,
-"지하철": 0.51,
-"사고": 3.31,
-"실종": 0.24,
+"속보": 0.5,
+"지하철": 0.46,
+"사고": 3.18,
+"실종": 0.32,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -4803,6 +4793,42 @@
 },
 "trends": [
 {
+"term": "병사",
+"traffic": "1000+",
+"time": "2026-12-21T12:00:00+00:00",
+"news": [
+{
+"title": "“60만원 하루 이자 22만원”···휴가 첫날 숨진 육군 병사, 불법 채권추심 시달린 정황",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612211415001"
+},
+{
+"title": "60만원 빌렸는데 하루 이자 22만원…휴가 첫날 숨진 군인",
+"source": "JTBC",
+"link": "https://news.jtbc.co.kr/article/NB12334013"
+}
+],
+"new": true
+},
+{
+"term": "중앙대 학생총회",
+"traffic": "500+",
+"time": "2026-12-21T11:50:00+00:00",
+"news": [
+{
+"title": "[속보] ‘李 모교’ 중앙대도 학생총회... 2500명 모였다",
+"source": "조선일보",
+"link": "https://www.chosun.com/national/national_general/2026/12/21/MOF5JSBXHRE7ZG2G4CCQOB3XWI/"
+},
+{
+"title": "전북대 총학, 조희대 대법원장 탄핵 규탄 28일 학생총회 개최 확정",
+"source": "파이낸셜뉴스",
+"link": "https://www.fnnews.com/news/202612212151566461"
+}
+],
+"new": true
+},
+{
 "term": "의정부",
 "traffic": "100+",
 "time": "2026-12-21T11:30:00+00:00",
@@ -4837,24 +4863,6 @@
 }
 ],
 "new": true
-},
-{
-"term": "학생총회",
-"traffic": "500+",
-"time": "2026-12-21T11:00:00+00:00",
-"news": [
-{
-"title": "[속보] ‘李 모교’ 중앙대도 학생총회... 2500명 모였다",
-"source": "조선일보",
-"link": "https://www.chosun.com/national/national_general/2026/12/21/MOF5JSBXHRE7ZG2G4CCQOB3XWI/"
-},
-{
-"title": "중앙대도 \"탄핵규탄\" 총회 소집‥내란 땐 '미달' 이번엔?",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10002151_37004.html"
-}
-],
-"new": false
 },
 {
 "term": "삼성역",
@@ -4894,7 +4902,7 @@
 },
 {
 "term": "한국",
-"traffic": "500+",
+"traffic": "1000+",
 "time": "2026-12-21T09:50:00+00:00",
 "news": [
 {
@@ -4960,24 +4968,6 @@
 "title": "앤트로픽 사전학습 연구 차단에 '사다리 걷어차기' 비판",
 "source": "연합뉴스",
 "link": "https://www.yna.co.kr/view/AKR20261221113700009"
-}
-],
-"new": true
-},
-{
-"term": "천대엽",
-"traffic": "2000+",
-"time": "2026-12-21T08:50:00+00:00",
-"news": [
-{
-"title": "[속보]천대엽 대법원장 권한대행, 전원합의체 심리 진행한다…법원장 인사는 보류",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202612211654001"
-},
-{
-"title": "\"전합 심리·법관 인사 가능\"...권한대행 업무범위 '현상유지' 초점",
-"source": "YTN",
-"link": "https://www.ytn.co.kr/_ln/0103_202612212036347385"
 }
 ],
 "new": true
