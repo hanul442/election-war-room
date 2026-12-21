@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T19:15:25.760822+00:00",
+"updated": "2026-12-21T19:17:39.176373+00:00",
 "errors": [],
 "events": [
 {
@@ -37,7 +37,7 @@
 "id": "ENMMVZTeGhKSnVCRTVfUQoc51900",
 "first": "2026-12-21T19:00:48+00:00",
 "last": "2026-12-21T19:00:48+00:00",
-"updated": "2026-12-21T19:04:06.982480+00:00",
+"updated": "2026-12-21T19:17:39.176373+00:00",
 "headline": "평택제천고속도로 화물차관련 사고처리중",
 "cat": "교통",
 "regions": [
@@ -54,6 +54,13 @@
 "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFeElSTllvWUJMMWJmdkxGYTNUanhLU05pN0V4S3lERkJmcFlSakFZWDQwOE1UYWhBOWVRZGg0S0ZGVV9aM0VTbmxTXzhxNDVFWGNYQmJkVnlteV9idGFrazZWTENMMVZTeGhKSnVCRTVfUQ?oc=5",
 "time": "2026-12-21T19:00:48+00:00",
 "stage": "얼럿"
+},
+{
+"title": "[속보] 평택제천고속도로 화물차관련 사고처리중",
+"source": "스페셜타임스",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YWVZZZkhTS055ZTBXbUh5UGljdTFSa0lBcGROamxmeHlkM2wtbWNCajRtLUs2blQxZEtjUnNhYlJJaUdPU0QxYlZSbjNXMXVyZkNIY1VvY2ZuTy1XY3Q5SmtSS3RMVnpYOFlDb19iQU5OVnM?oc=5",
+"time": "2026-12-21T19:00:48+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
@@ -68,7 +75,7 @@
 "id": "lpWbHpTVE9uemVaNnBnZwoc51900",
 "first": "2026-12-21T19:00:39+00:00",
 "last": "2026-12-21T19:00:39+00:00",
-"updated": "2026-12-21T19:04:06.982480+00:00",
+"updated": "2026-12-21T19:17:39.176373+00:00",
 "headline": "평택제천고속도로 화물차 화재발생으로 평택방향 차단 중 03:25 1차로 소통재개",
 "cat": "재난",
 "regions": [
@@ -85,6 +92,13 @@
 "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1hUDRfNnVGRXotdmt4bms2STV6Nm0yNFBhaEY3RU1SVmhCNE9hOG1jcVA4MHUyZXZpdndSOXhyeDNqZng3WWdLSlRjZ18xTVdwMm9sek5TTmttRlFRcGY2aFpWZlpWbHpTVE9uemVaNnBnZw?oc=5",
 "time": "2026-12-21T19:00:39+00:00",
 "stage": "얼럿"
+},
+{
+"title": "[속보] 평택제천고속도로 화물차 화재발생으로 평택방향 차단 중 03:25 1차로 소통재개",
+"source": "스페셜타임스",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xQkhUN1R0NlI2Z1A1NDR6NWVKaDNONEtNNHJqYkRhb1FpTTBXelZCVUdjc3ZndFYweXdBUUZTUFNKdjZONHRpUGh6aHRhanhiOTNGN3hNQjgtTVh2cDEyaHpsVkdxZ1pUajN4bHFUVVg4bVE?oc=5",
+"time": "2026-12-21T19:00:39+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
@@ -3307,7 +3321,7 @@
 "spike": false
 },
 "화재": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -3342,8 +3356,8 @@
 "spike": false
 },
 "속보": {
-"n30": 6,
-"base": 1.2,
+"n30": 5,
+"base": 1.4,
 "spike": true
 },
 "지하철": {
@@ -3635,24 +3649,24 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 6,
-"base": 1.2,
+"n30": 5,
+"base": 1.4,
 "spike": true,
-"since": "2026-12-21T19:15:25.760822+00:00"
+"since": "2026-12-21T19:17:39.176373+00:00"
 }
 ],
 "baseline": {
-"지진": 0.62,
+"지진": 0.66,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.71,
+"정전": 0.74,
 "폭발": 0.05,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 1.43,
+"속보": 1.59,
 "지하철": 0.05,
-"사고": 0.06,
+"사고": 0.05,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
