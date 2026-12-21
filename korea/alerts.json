@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T21:14:38.514401+00:00",
+"updated": "2026-12-21T21:16:50.918986+00:00",
 "errors": [],
 "events": [
 {
@@ -51,7 +51,7 @@
 "id": "FfR0tmZ2JJcWhPbXNiekEoc52102",
 "first": "2026-12-21T21:02:47+00:00",
 "last": "2026-12-21T21:12:32+00:00",
-"updated": "2026-12-21T21:14:38.514401+00:00",
+"updated": "2026-12-21T21:16:50.918986+00:00",
 "headline": "뉴욕증시 나흘 연속 상승…AI 기술주 반등에 나스닥 2만5000 회복",
 "cat": "경제",
 "regions": [],
@@ -59,6 +59,7 @@
 "SBS Biz",
 "뉴스1",
 "뉴시스",
+"연합뉴스",
 "이투데이"
 ],
 "updates": [
@@ -91,6 +92,13 @@
 "stage": "속보"
 },
 {
+"title": "뉴욕증시, 기술주 강세에 나흘 연속 상승…S&P 0.7%↑",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261222009300072",
+"time": "2026-12-21T21:11:33+00:00",
+"stage": "후속"
+},
+{
 "title": "[속보] 美증시 상승 마감…다우 +0.45%, S&P500 +0.66%, 나스닥 +0.52%",
 "source": "SBS Biz",
 "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oRm1rMG9BQXpYMnc1Y0M4ZG04eFVZbFVBY0xpLXRRSDZQSHppRmJNOTh0QTlKR2JzUWVxVnFVVlNaUlZxSDNWUnR2MWtfVHFtUXBn0gFYQVVfeXFMTlEyRXFTbmFkcEdiYUhyOGtNekRiNnRmaGRDenJvRDdCdmU3RFlOYUZmeXcxckFfb0VtREM3UXVtd1BncWZUaHpqSlBSOUZHazFabjFSMmRhaA?oc=5",
@@ -106,6 +114,7 @@
 "P500",
 "amp",
 "美증시",
+"강세",
 "기술주",
 "나스닥",
 "나흘",
@@ -116,6 +125,71 @@
 "상승",
 "연속",
 "회복"
+]
+},
+{
+"id": "viewAKR202612220095005042112",
+"first": "2026-12-21T21:12:13+00:00",
+"last": "2026-12-21T21:12:13+00:00",
+"updated": "2026-12-21T21:16:50.918986+00:00",
+"headline": "김정은 \"핵무력 강화노선 견지…일방적 현상변경시도 용납 안해\"",
+"cat": "기타",
+"regions": [],
+"sources": [
+"연합뉴스"
+],
+"updates": [
+{
+"title": "[속보] 김정은 \"핵무력 강화노선 견지…일방적 현상변경시도 용납 안해\"",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261222009500504",
+"time": "2026-12-21T21:12:13+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "김정은 \"핵무력 강화노선 견지…일방적 현상변경시도 용납 안해\"",
+"tok": [
+"강화노선",
+"견지",
+"김정",
+"안해",
+"용납",
+"일방적",
+"핵무력",
+"현상변경시"
+]
+},
+{
+"id": "wamw3Mkd1ZU5XajFzN1o4oc52110",
+"first": "2026-12-21T21:10:24+00:00",
+"last": "2026-12-21T21:10:24+00:00",
+"updated": "2026-12-21T21:16:50.918986+00:00",
+"headline": "北 김정은 \"대외정책·국방 노선에 어떤 변화도 없을 것\"",
+"cat": "정치",
+"regions": [],
+"sources": [
+"뉴스1"
+],
+"updates": [
+{
+"title": "[속보] 北 김정은 \"대외정책·국방 노선에 어떤 변화도 없을 것\"",
+"source": "뉴스1",
+"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91NEVrNEItblRUTlQ3aVBCMU5nMUxmQmJ2c21zWjVxY1NzS1l1dWJ3ODhhVlRBWm16YVVpVVRkZ1dWdXBRc25FZV9SdVNSV0xwamw3Mkd1ZU5XajFzN1o4?oc=5",
+"time": "2026-12-21T21:10:24+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "北 김정은 \"대외정책·국방 노선에 어떤 변화도 없을 것\"",
+"tok": [
+"국방",
+"김정",
+"노선",
+"대외정책",
+"변화",
+"어떤",
+"없을"
 ]
 },
 {
@@ -2565,11 +2639,11 @@
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "화재": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -2580,16 +2654,16 @@
 },
 "정전": {
 "n30": 0,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "폭발": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "붕괴": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -2604,18 +2678,18 @@
 "spike": false
 },
 "속보": {
-"n30": 6,
-"base": 0.5,
-"spike": true
+"n30": 3,
+"base": 0.4,
+"spike": false
 },
 "지하철": {
 "n30": 1,
-"base": 0.3,
+"base": 0.4,
 "spike": false
 },
 "사고": {
 "n30": 4,
-"base": 2.3,
+"base": 2.5,
 "spike": false
 },
 "실종": {
@@ -2914,31 +2988,23 @@
 "url": "https://www.youtube.com/watch?v=V8TyrtB3g1o"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 6,
-"base": 0.5,
-"spike": true,
-"since": "2026-12-21T21:14:38.514401+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.45,
+"지진": 0.51,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.69,
+"정전": 0.62,
 "폭발": 0.05,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.41,
-"지하철": 0.4,
-"사고": 2.48,
+"속보": 0.37,
+"지하철": 0.46,
+"사고": 2.63,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.51,
+"먹통": 0.56,
 "산불": 0.05
 },
 "errors": [],
@@ -3219,7 +3285,7 @@
 },
 {
 "term": "opus 5.6",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-21T19:20:00+00:00",
 "news": [
 {
@@ -3255,7 +3321,7 @@
 },
 {
 "term": "억만장자",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-21T18:00:00+00:00",
 "news": [
 {
@@ -3313,14 +3379,14 @@
 "time": "2026-12-21T14:40:00+00:00",
 "news": [
 {
-"title": "추경호 대구시장 \"돔구장 유치 마지막까지 최선을 다해달라\"",
+"title": "금투협 \"K자본시장포럼, 출범후 8차례 포럼…내년 하반기 정책보고서\"",
 "source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261221123200053"
+"link": "https://www.yna.co.kr/view/AKR20261221057200008"
 },
 {
-"title": "“광명에 5만 석 돔구장을” 11개 지자체 지지 선언",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Society/article/all/20261222/135242114/2"
+"title": "금투협, 'K-자본시장포럼' 8차례 개최…자본시장 미래 전략 구체화",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261221_0003917192"
 }
 ],
 "new": true
