@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T11:37:05.674279+00:00",
+"updated": "2026-12-21T11:39:18.688247+00:00",
 "errors": [],
 "events": [
 {
@@ -91,12 +91,13 @@
 "id": "wNISX20261221_00039183011021",
 "first": "2026-12-21T10:21:59+00:00",
 "last": "2026-12-21T11:11:35+00:00",
-"updated": "2026-12-21T11:14:32.389309+00:00",
+"updated": "2026-12-21T11:39:18.688247+00:00",
 "headline": "정청래 \"최민희 윤심원 기각 서류 오는 순간 가처분 신청 낼 것\"",
 "cat": "기타",
 "regions": [],
 "sources": [
 "뉴시스",
+"아시아경제",
 "연합뉴스 한민족센터",
 "중앙일보",
 "헤럴드경제"
@@ -128,6 +129,13 @@
 "source": "중앙일보",
 "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JUGRJeE05YVNYMGxURm9DM1R5bEcyMUJBNjExNmVIWnh3Q3djZ3VOMkV4YjRPMnhicTlnUmZDaDA2NWx0WWdNM3RYb3d6S2QyTWxkclh3?oc=5",
 "time": "2026-12-21T10:38:35+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보]정청래, 최민희 중징계에 \"공식서류 오는 순간 가처분 신청\"",
+"source": "아시아경제",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IcTNUMGtiVktxMklrckZuWUxBNEk2TzMxT09EWGhOUjZGOU1uMm5rM0REV2htNXVvUFYwTUlua18xdWZ4RVVJU2JsX3oyNGwyc1JyQ1FKckVVQjNiWEdmbQ?oc=5",
+"time": "2026-12-21T10:40:49+00:00",
 "stage": "속보"
 },
 {
@@ -3892,18 +3900,18 @@
 "spike": false
 },
 "속보": {
-"n30": 6,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
-"n30": 5,
-"base": 1.2,
-"spike": true
+"n30": 4,
+"base": 1.3,
+"spike": false
 },
 "사고": {
 "n30": 1,
-"base": 1.2,
+"base": 1.1,
 "spike": false
 },
 "실종": {
@@ -3933,6 +3941,16 @@
 }
 },
 "posts": [
+{
+"text": "아ㅋㅋㅋㅋㅋㅋㅋ\n영문에서는 tide였다고 하더라고요. 한국인들만 의문의 동공지진했던 문장이었던 듯 합니다ㅋㅋㅋ",
+"handle": "nainrutas.bsky.social",
+"name": "Nain",
+"time": "2026-12-21T11:38:34.044Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/nainrutas.bsky.social/post/3n56ha4q6e22s",
+"term": "지진"
+},
 {
 "text": "치한플 야노플 야외플 능욕플\n관심있는 발정기 여자 연락줘요\n초보자, 여군, 여경, 여교사 등 환영\n\n광역버스 지하철 도서관 스카 공원\n영화관 서점 카페 등등\n사람 많은 곳에서 안전하면서도\n느껴보지 못했던 스릴 넘지는 일탈\n\n이야기 나누면서 플 수위 조절 가능\n스릴 넘치는 로망을 실현해봐요\n\n라인 : edd379\n\n#능욕플 #치한플 #치한 #야노\n#여군 #여경 #여교사\n#야외플 #암캐 #능욕 ",
 "handle": "ddjj15.bsky.social",
@@ -4144,36 +4162,21 @@
 "url": "https://www.youtube.com/watch?v=53-NfNA4CgA"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 6,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-21T11:37:05.674279+00:00"
-},
-{
-"term": "지하철",
-"n30": 5,
-"base": 1.2,
-"spike": true,
-"since": "2026-12-21T11:37:05.674279+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.05,
+"지진": 0.15,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.2,
-"붕괴": 0.18,
+"폭발": 0.18,
+"붕괴": 0.16,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.12,
-"지하철": 1.32,
-"사고": 1.15,
+"속보": 0.11,
+"지하철": 1.39,
+"사고": 1.14,
 "실종": 0.05,
-"단수": 0.06,
+"단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
