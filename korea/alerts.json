@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-21T15:46:37.718137+00:00",
+"updated": "2026-12-21T15:48:51.643752+00:00",
 "errors": [],
 "events": [
 {
 "id": "ssutm_campaigntotal_news1210",
 "first": "2026-12-21T12:10:00+00:00",
-"last": "2026-12-21T15:43:33+00:00",
-"updated": "2026-12-21T15:46:37.718137+00:00",
+"last": "2026-12-21T15:44:35+00:00",
+"updated": "2026-12-21T15:48:51.643752+00:00",
 "headline": "“대법원장 탄핵 규탄” 중앙대에서 13년만에 학생총회 열려…12.3 내란 때는 무산",
 "cat": "정치",
 "regions": [
@@ -19,7 +19,9 @@
 "동아일보",
 "매일신문",
 "부산일보",
+"시사저널",
 "채널A",
+"천지일보",
 "파이낸셜뉴스"
 ],
 "updates": [
@@ -94,6 +96,13 @@
 "stage": "속보"
 },
 {
+"title": "[속보] 연세대 의사정족수 2710명 충족…학생총회 개의",
+"source": "시사저널",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tUEd3am03c25UUjlGOEtKUkRlYjBYNDNITkNCV2Zkb05Nd2JrUmFDeExJZXd0aE5TNEU0UXprejlQUGxnM3BmdVlMQjNYRFlMcUs1MFVHbDhtMGFxeDQtR01maHhOX3FLYzVsdm91c9IBc0FVX3lxTFA5TzUzdUdBQkdianNMSjFKVzJaUnV6NENrUlhhLVAzOC1PUkg0cFNkc0NHLWRqY3RsTjZ1YlNyU3QxTy0tdHJnZ2xMQ2pKdjcwOEllYXhabHJMeHJMVW1CdjFmS0k4SnUwZDY2M29xMUdGZ1U?oc=5",
+"time": "2026-12-21T15:42:05+00:00",
+"stage": "속보"
+},
+{
 "title": "[속보] 연세대 학생총회 개의…정족수 2710명 넘겨",
 "source": "매일신문",
 "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PMXl6V2x2ZDJQZ0YxZmNad1RHUFFqakF2ck5yZHdVeUt5T3ZsZ25JeFRWNzRsOTcteWRaWkF6ME96bjhYV0pfRkJwZlVFdFVKZS1pcHFKRGw5a190VEFuc0pB?oc=5",
@@ -106,15 +115,23 @@
 "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GTUJVaF9tSU1JMlM0cDY1am04aGFHTG5FcGNDNGgtU1RDN0ZZV1p5cF9sNmlYbWJtVFBsUGp0RzEwV19aOHAxd3pjRWFfSkdSLTlwTlY1R2hMUQ?oc=5",
 "time": "2026-12-21T15:43:33+00:00",
 "stage": "속보"
+},
+{
+"title": "[속보] 연세대 학생총회 소집 약 40분 만에 의사 정족수 충족",
+"source": "천지일보",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xTnQyUWwzTTV1WlZGM1ZDNzlxZzBiVG92dXgxT1UyWTFzdnRBa2VRVTJhRU0zU3NMU0xVMmJGeE01VWdRa1RUMnZtQlRFblkzc0xqZU14blhEemIyUi15eG9VVnU4REh2bkE?oc=5",
+"time": "2026-12-21T15:44:35+00:00",
+"stage": "속보"
 }
 ],
 "level": "BULLETIN",
-"latest": "연세대, 학생총회 정족수 2710명 충족…개의 임박",
+"latest": "연세대 학생총회 소집 약 40분 만에 의사 정족수 충족",
 "tok": [
 "11시께",
 "13년만",
 "2710명",
 "3164명",
+"40분",
 "개의",
 "개최",
 "개회",
@@ -126,14 +143,18 @@
 "논의",
 "대법원장",
 "때는",
+"만에",
 "모여",
 "무산",
 "부산대",
 "삼권분립",
+"소집",
 "수호",
 "연세대",
 "열려",
 "오후",
+"의사",
+"의사정족수",
 "임박",
 "정족수",
 "조희대",
@@ -4131,7 +4152,7 @@
 },
 "붕괴": {
 "n30": 2,
-"base": 0.2,
+"base": 0.3,
 "spike": false
 },
 "대피": {
@@ -4145,18 +4166,18 @@
 "spike": false
 },
 "속보": {
-"n30": 4,
+"n30": 3,
 "base": 0.1,
 "spike": false
 },
 "지하철": {
-"n30": 3,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
 "사고": {
 "n30": 0,
-"base": 2.4,
+"base": 2.1,
 "spike": false
 },
 "실종": {
@@ -4385,15 +4406,15 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.55,
-"붕괴": 0.32,
+"폭발": 0.5,
+"붕괴": 0.39,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.12,
-"사고": 2.14,
-"실종": 0.89,
-"단수": 0.74,
+"지하철": 0.11,
+"사고": 1.93,
+"실종": 0.9,
+"단수": 0.77,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
