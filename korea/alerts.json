@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T19:29:23.582449+00:00",
+"updated": "2026-12-21T19:31:36.843302+00:00",
 "errors": [],
 "events": [
 {
@@ -3328,7 +3328,7 @@
 "spike": false
 },
 "화재": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -3339,11 +3339,11 @@
 },
 "정전": {
 "n30": 0,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "폭발": {
-"n30": 4,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
@@ -3363,12 +3363,12 @@
 "spike": false
 },
 "속보": {
-"n30": 11,
-"base": 2.1,
-"spike": true
+"n30": 5,
+"base": 2.2,
+"spike": false
 },
 "지하철": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -3516,16 +3516,6 @@
 "url": "https://www.youtube.com/watch?v=OJjSmm48ywM"
 },
 {
-"text": "속보: 미국이 이라크 남부에서 친이란 무장 단체 지도자를 표적으로 삼아 공습을 단행함",
-"handle": "spectatorindexko.bsky.social",
-"name": "The Spectator Index 한국어",
-"time": "2026-12-21T19:01:10.655Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n577xlnyu42d",
-"term": "속보"
-},
-{
 "platform": "YouTube",
 "text": "[새벽을 여는 부자들] 이 시각 뉴스속보? 이 시각 뉴욕증시 분석? 오늘의 한국증시 전망? 원달러 환율? 비트코인? 국제금값? 국제유가? 자영업자?",
 "handle": "UCGF6SQDqskBZXubOiHiuq8Q",
@@ -3634,25 +3624,17 @@
 "url": "https://www.youtube.com/watch?v=ICq9h28lFnc"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 11,
-"base": 2.1,
-"spike": true,
-"since": "2026-12-21T19:29:23.582449+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.8,
+"지진": 0.82,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.5,
+"정전": 0.45,
 "폭발": 0.05,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 2.16,
+"속보": 2.14,
 "지하철": 0.05,
 "사고": 0.05,
 "실종": 0.05,
