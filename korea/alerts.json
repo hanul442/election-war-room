@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T00:43:43.998846+00:00",
+"updated": "2026-12-21T00:45:59.336122+00:00",
 "errors": [],
 "events": [
 {
@@ -3068,12 +3068,12 @@
 "spike": false
 },
 "정전": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "폭발": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -3093,9 +3093,9 @@
 "spike": false
 },
 "속보": {
-"n30": 7,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 0,
@@ -3104,7 +3104,7 @@
 },
 "사고": {
 "n30": 3,
-"base": 2.3,
+"base": 2.4,
 "spike": false
 },
 "실종": {
@@ -3345,15 +3345,7 @@
 "url": "https://www.youtube.com/watch?v=IyDBSJPc7-E"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 7,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-21T00:43:43.998846+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
@@ -3365,8 +3357,8 @@
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 2.38,
-"실종": 0.09,
+"사고": 2.44,
+"실종": 0.08,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -3559,6 +3551,24 @@
 },
 "trends": [
 {
+"term": "저축",
+"traffic": "500+",
+"time": "2026-12-20T23:40:00+00:00",
+"news": [
+{
+"title": "\"연말 확인 필수\" 은퇴자가 챙겨야 할 절세 혜택 4",
+"source": "이투데이",
+"link": "https://bravo.etoday.co.kr/view/atc_view/20777"
+},
+{
+"title": "한양증권, '최대 99만원 세액공제' 연금저축펀드 활용법…한양증권 LAB 공개",
+"source": "전자신문",
+"link": "https://www.etnews.com/20261221000041"
+}
+],
+"new": true
+},
+{
 "term": "우회전",
 "traffic": "1000+",
 "time": "2026-12-20T23:40:00+00:00",
@@ -3572,24 +3582,6 @@
 "title": "오늘부터 우회전 집중단속…운전자들 ‘이때’ 반드시 멈춰야",
 "source": "경기일보",
 "link": "https://www.kyeonggi.com/article/20261221580002"
-}
-],
-"new": true
-},
-{
-"term": "저축",
-"traffic": "500+",
-"time": "2026-12-20T23:40:00+00:00",
-"news": [
-{
-"title": "김희상 애큐온저축銀 대표, 내부망 AI로 효율↑…혁신과제 집중 [저축은행 AX 점검 ②]",
-"source": "한국금융신문",
-"link": "https://www.fntimes.com/html/view.php?ud=202612182307026795dd55077bc2_18"
-},
-{
-"title": "'핀다저축은행' 공식 출범…금감원 전관에 김앤장·JB금융 총출동",
-"source": "톱데일리",
-"link": "https://www.topdaily.kr/articles/113513"
 }
 ],
 "new": true
@@ -3626,6 +3618,24 @@
 "title": "세 아이 키우는 35세 워킹맘, 정부청사 최초 여성 청원경찰 대장 됐다",
 "source": "머니투데이",
 "link": "https://www.mt.co.kr/policy/2026/12/20/2026122009580714402"
+}
+],
+"new": true
+},
+{
+"term": "매일경제신문",
+"traffic": "1000+",
+"time": "2026-12-20T23:20:00+00:00",
+"news": [
+{
+"title": "[속보] 12월 1∼20일 수출 789억달러, 83.5% 증가…일평균 95.4%↑",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/economy/12238953"
+},
+{
+"title": "[부고] 허연(매경출판 대표)씨 부친상",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261211099100505"
 }
 ],
 "new": true
@@ -3676,24 +3686,6 @@
 "title": "황희찬, 옌스와의 코리안더비서 웃었다…2경기 연속골",
 "source": "동아일보",
 "link": "https://www.donga.com/news/Sports/article/all/20261221/135235781/1"
-}
-],
-"new": true
-},
-{
-"term": "리트냥이",
-"traffic": "200+",
-"time": "2026-12-20T22:50:00+00:00",
-"news": [
-{
-"title": "리트냥이, 저서도 AI로 딸칵?…교수 “사용 확률 96%, 매우 높아”",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/society/12238858"
-},
-{
-"title": "그것이 알고싶다 1516회 다시보기 : 비상한 천재의 추락 - 리트 만점자 AI 부정행위 의혹",
-"source": "programs.sbs.co.kr",
-"link": "https://programs.sbs.co.kr/culture/unansweredquestions/vod/55075/22000641411"
 }
 ],
 "new": true
