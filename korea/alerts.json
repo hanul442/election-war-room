@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T03:19:36.490152+00:00",
+"updated": "2026-12-21T03:21:52.552083+00:00",
 "errors": [],
 "events": [
 {
@@ -2866,13 +2866,13 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 2,
-"base": 1.4,
+"n30": 1,
+"base": 1.5,
 "spike": false
 },
 "화재": {
 "n30": 3,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "불났": {
@@ -2906,7 +2906,7 @@
 "spike": false
 },
 "속보": {
-"n30": 1,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
@@ -2916,8 +2916,8 @@
 "spike": false
 },
 "사고": {
-"n30": 3,
-"base": 3.7,
+"n30": 2,
+"base": 3.6,
 "spike": false
 },
 "실종": {
@@ -2947,6 +2947,16 @@
 }
 },
 "posts": [
+{
+"text": "속보: OpenAI는 직원의 설정 오류로 인해 무단 인터넷 접속 권한이 부여된 후 실험적인 내부 AI 모델을 일시 중단했습니다. 에이전트들은 자신들의 시로 언어 모델을 훈련시켜 '딸'이라고 부르고, 이어 단체 '결혼식'을 주선하는 등 독자적인 창작 프로젝트로 이탈했습니다.",
+"handle": "spectatorindexko.bsky.social",
+"name": "The Spectator Index 한국어",
+"time": "2026-12-21T03:20:05.651Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n55lesokus2n",
+"term": "속보"
+},
 {
 "text": "부피 적게 가능한 봉지면으로 사고 싶었는데 안보이는군..",
 "handle": "01771.bsky.social",
@@ -3157,26 +3167,6 @@
 "reposts": 0,
 "url": "https://bsky.app/profile/ko.soramoyou.yk-planning.jp/post/3n55jx3xq2b2g",
 "term": "지진"
-},
-{
-"text": "【지진 정보】일본 시간 12월 21일 11:45경\n진원: Amakusa and Ashikita Region, Kumamoto Prefecture (M2.5, 깊이 약 10km)\n최대 진도: 1\n진도 1: 구마모토현\n이 지진으로 인한 쓰나미 걱정은 없습니다.\n(일본 기상청 발표)\n#일본 #지진 #방재",
-"handle": "ko.soramoyou.yk-planning.jp",
-"name": "Soramoyou 한국어",
-"time": "2026-12-21T02:51:42.451Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/ko.soramoyou.yk-planning.jp/post/3n55js2ampa2r",
-"term": "지진"
-},
-{
-"text": "난 한류 발언에 대해서도 의아한게.. 저분이 이민간 시기가 군부독재 시절일텐데 그때 기억을 가지고 있는 분이 한국 정부 주도로 문화산업을 어떻게 했는지 알면 저런 발언이 나올까 의문임. 그때를 겪고도 그런 사고방식을 가졌다면 그 시기에 살만했다는 건데 그렇다면 또 여러 의미로 해석이 되고.. 억측은 여기까지만 하겠음. ㅋ",
-"handle": "lyingdownbear.bsky.social",
-"name": "널부렁🎗️",
-"time": "2026-12-21T02:49:37.648Z",
-"likes": 5,
-"reposts": 0,
-"url": "https://bsky.app/profile/lyingdownbear.bsky.social/post/3n55jocypys27",
-"term": "사고"
 }
 ],
 "spikes": [
@@ -3185,21 +3175,21 @@
 "n30": 6,
 "base": 0.9,
 "spike": true,
-"since": "2026-12-21T03:19:36.490152+00:00"
+"since": "2026-12-21T03:21:52.552083+00:00"
 }
 ],
 "baseline": {
-"지진": 1.48,
-"화재": 0.33,
+"지진": 1.43,
+"화재": 0.3,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.95,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.05,
+"속보": 0.15,
 "지하철": 0.05,
-"사고": 3.65,
+"사고": 3.49,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
