@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-21T11:43:48.153271+00:00",
+"updated": "2026-12-21T11:46:02.481174+00:00",
 "errors": [],
 "events": [
 {
 "id": "0Nmx0ZXB5ek9xaFpkck1koc50907",
 "first": "2026-12-21T09:07:11+00:00",
 "last": "2026-12-21T11:41:14+00:00",
-"updated": "2026-12-21T11:43:48.153271+00:00",
+"updated": "2026-12-21T11:46:02.481174+00:00",
 "headline": "횡단보도 건너던 고3 여학생, 우회전 레미콘 트럭에 치여 숨져",
 "cat": "기타",
 "regions": [
@@ -14,6 +14,7 @@
 ],
 "sources": [
 "SBS",
+"YTN",
 "www.dt.co.kr",
 "문화일보",
 "연합뉴스",
@@ -50,6 +51,13 @@
 "stage": "얼럿"
 },
 {
+"title": "'우회전 집중단속' 첫날에...레미콘에 치인 10대 '참변'",
+"source": "YTN",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42aVNDN1AwZndzTzFTRFc0V3AyME95VW04c2pncDRGVHlkaUhFU3NJYVd4QTVqQzE4QmM5MWRzU25xUEFRUGZ1dktvbkE4dGMwLS15Z29qZnZvWkliSDN6NDF0VE96SlNjWW90ZUM0SzRRempxX1E?oc=5",
+"time": "2026-12-21T09:33:00+00:00",
+"stage": "후속"
+},
+{
 "title": "[속보] “못 봤다”…횡단보도 건너던 여고생, 60대 운전 우회전 트럭에 치여 숨져",
 "source": "www.dt.co.kr",
 "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ETmZsUWJ1WGo1azBYbWFRMVNaYUpxekIwSnl0QXBMRGNOOXVIdmtnRDJFNWFWT3FTR2xGRmNheEVRQ1JMU1pSbG9sQ3dvMnpiWnNZVEFMRVM1YUk?oc=5",
@@ -81,9 +89,12 @@
 "여학생",
 "우회전",
 "운전",
+"집중단속",
 "차량",
 "참변",
+"첫날",
 "치여",
+"치인",
 "트럭",
 "횡단보"
 ]
@@ -3896,7 +3907,7 @@
 "terms": {
 "지진": {
 "n30": 2,
-"base": 0.2,
+"base": 0.3,
 "spike": false
 },
 "화재": {
@@ -3915,8 +3926,8 @@
 "spike": false
 },
 "폭발": {
-"n30": 3,
-"base": 0.2,
+"n30": 1,
+"base": 0.1,
 "spike": false
 },
 "붕괴": {
@@ -3935,13 +3946,13 @@
 "spike": false
 },
 "속보": {
-"n30": 4,
+"n30": 3,
 "base": 0.1,
 "spike": false
 },
 "지하철": {
 "n30": 3,
-"base": 1.4,
+"base": 1.5,
 "spike": false
 },
 "사고": {
@@ -4199,17 +4210,17 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.32,
+"지진": 0.39,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.14,
-"붕괴": 0.13,
+"폭발": 0.13,
+"붕괴": 0.12,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.09,
-"지하철": 1.5,
-"사고": 1.12,
+"속보": 0.08,
+"지하철": 1.55,
+"사고": 1.11,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4404,7 +4415,7 @@
 "trends": [
 {
 "term": "대구 도시철도 1호선",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-21T10:30:00+00:00",
 "news": [
 {
@@ -4413,9 +4424,9 @@
 "link": "https://www.yeongnam.com/web/view.php?key=20261220023477690"
 },
 {
-"title": "주민 반발에 다시 그린 도시철도 1호선 영천 연장안…이번에는 동의 얻을까",
-"source": "대구일보",
-"link": "https://www.idaegu.com/news/articleView.html?idxno=667829"
+"title": "\"추가검토로는 안 된다\"…대경선 청도 연장 촉구 목소리 커진다",
+"source": "http://www.reporternside.com/",
+"link": "https://www.reporternside.com/news/articleView.html?idxno=440923"
 }
 ],
 "new": true
@@ -4426,14 +4437,14 @@
 "time": "2026-12-21T09:50:00+00:00",
 "news": [
 {
-"title": "'8강 7자리' 휩쓴 한국 바둑, 세계기선전 2연패 청신호",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261221152000007"
+"title": "이기형 김포시장, ‘2026 한국청년의정 행정대상’ 수상",
+"source": "경기일보",
+"link": "https://www.kyeonggi.com/article/20261221580095"
 },
 {
-"title": "[매경주최 신한은행 세계 기선전] 바둑 세계 메이저 8강에 한국 7명 점령",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/sports/12239629"
+"title": "[김포소식]이기형 시장, 한국청년의정 '행정대상' 등",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261221_0003918138"
 }
 ],
 "new": false
