@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T03:41:57.498843+00:00",
+"updated": "2026-12-21T03:44:14.268057+00:00",
 "errors": [],
 "events": [
 {
@@ -2754,7 +2754,7 @@
 "terms": {
 "지진": {
 "n30": 0,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "화재": {
@@ -2773,7 +2773,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 6,
+"n30": 5,
 "base": 1.1,
 "spike": true
 },
@@ -2793,8 +2793,8 @@
 "spike": false
 },
 "속보": {
-"n30": 3,
-"base": 0.6,
+"n30": 2,
+"base": 0.7,
 "spike": false
 },
 "지하철": {
@@ -2943,7 +2943,7 @@
 "name": "The Spectator Index 한국어",
 "time": "2026-12-21T03:20:05.651Z",
 "likes": 0,
-"reposts": 0,
+"reposts": 1,
 "url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n55lesokus2n",
 "term": "속보"
 },
@@ -3051,24 +3051,24 @@
 "spikes": [
 {
 "term": "폭발",
-"n30": 6,
+"n30": 5,
 "base": 1.1,
 "spike": true,
-"since": "2026-12-21T03:41:57.498843+00:00"
+"since": "2026-12-21T03:44:14.268057+00:00"
 }
 ],
 "baseline": {
-"지진": 0.6,
-"화재": 0.12,
+"지진": 0.54,
+"화재": 0.11,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 1.05,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.68,
+"속보": 0.71,
 "지하철": 0.05,
-"사고": 3.71,
+"사고": 3.74,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3235,8 +3235,62 @@
 },
 "trends": [
 {
+"term": "배정대",
+"traffic": "1000+",
+"time": "2026-12-21T02:40:00+00:00",
+"news": [
+{
+"title": "프로야구 FA 배정대, kt 떠나 사인 앤드 트레이드로 두산행",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261221075800007"
+},
+{
+"title": "‘사인앤드트레이드’ 배정대, 두산 유니폼 입는다…KT서 김기연·천현재 맞교환",
+"source": "제민일보",
+"link": "https://www.jemin.com/news/articleView.html?idxno=853892"
+}
+],
+"new": true
+},
+{
+"term": "김소유",
+"traffic": "500+",
+"time": "2026-12-21T02:40:00+00:00",
+"news": [
+{
+"title": "트로트 가수 김소유 결혼…\"평생 함께하기로 약속\"",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261221039900005"
+},
+{
+"title": "’미스트롯’ 출신 김소유 결혼…절친 송가인·박구윤 축가",
+"source": "연합뉴스TV",
+"link": "https://www.yonhapnewstv.co.kr/news/AKR20261221111128wcU"
+}
+],
+"new": true
+},
+{
+"term": "한지민",
+"traffic": "200+",
+"time": "2026-12-21T02:40:00+00:00",
+"news": [
+{
+"title": "한지민, 블랙 드레스로 뽐낸 ‘우아美’..시상식 사로잡은 미모",
+"source": "조선일보",
+"link": "https://www.chosun.com/entertainments/broadcast/2026/12/20/GZSDIMRUGQ3DAMBRGUYGCYZTHE/"
+},
+{
+"title": "한지민부터 박보영까지…다들 늙지를 않네",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261221_0003916995"
+}
+],
+"new": false
+},
+{
 "term": "박동원",
-"traffic": "5000+",
+"traffic": "10000+",
 "time": "2026-12-21T02:30:00+00:00",
 "news": [
 {
@@ -3263,9 +3317,9 @@
 "link": "https://www.mk.co.kr/news/economy/12239040"
 },
 {
-"title": "포미닛 권소현 \"번 돈은 다 부모님이, 버겁다\" 고백…母는 눈물",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/entertainment/2026/12/20/2026122019231362777"
+"title": "함안군, 하반기 아이(손주)돌봄교실 성료",
+"source": "경남도민뉴스",
+"link": "https://www.gndnews1.com/news/article.html?no=1294145"
 }
 ],
 "new": true
@@ -3359,60 +3413,6 @@
 }
 ],
 "new": true
-},
-{
-"term": "행정",
-"traffic": "100+",
-"time": "2026-12-21T02:00:00+00:00",
-"news": [
-{
-"title": "의성군, 기초지자체 최다 'AI챔피언' 26명 배출",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/policy/2026/12/21/2026122110323779574"
-},
-{
-"title": "정영두 김해시장 \"AI 정부 실험실 전국 최우수…특교세 2억 원 확보\"",
-"source": "뉴스핌",
-"link": "https://www.newspim.com/news/view/20261221000497"
-}
-],
-"new": false
-},
-{
-"term": "국민명령서",
-"traffic": "500+",
-"time": "2026-12-21T01:50:00+00:00",
-"news": [
-{
-"title": "국회 앞 시설물에 올라가 시위...서강대교 북단 전면 통제",
-"source": "YTN",
-"link": "https://www.ytn.co.kr/_cs/_ln_0103_202612211054219526_005.html"
-},
-{
-"title": "고공시위로 서강대교 통행제한‥'생방송 연결' 요구",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/replay/2026/nw1200/article/10002051_36967.html"
-}
-],
-"new": true
-},
-{
-"term": "한양증권",
-"traffic": "200+",
-"time": "2026-12-21T01:50:00+00:00",
-"news": [
-{
-"title": "한양증권, '최대 99만원 세액공제' 연금저축펀드 활용법…한양증권 LAB 공개",
-"source": "전자신문",
-"link": "https://www.etnews.com/20261221000041"
-},
-{
-"title": "한양증권, 연금저축 절세법 쉽게 푼 '한양증권 LAB' 공개",
-"source": "이투데이",
-"link": "https://www.etoday.co.kr/news/view/2663318"
-}
-],
-"new": false
 }
 ],
 "trendSeen": [
