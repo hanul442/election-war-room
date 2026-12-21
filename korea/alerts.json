@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T06:59:09.364361+00:00",
+"updated": "2026-12-21T07:01:22.158242+00:00",
 "errors": [],
 "events": [
 {
@@ -131,11 +131,12 @@
 "id": "CamVCZGgwR2hNYWRzeENRoc50655",
 "first": "2026-12-21T06:55:00+00:00",
 "last": "2026-12-21T06:55:00+00:00",
-"updated": "2026-12-21T06:59:09.364361+00:00",
+"updated": "2026-12-21T07:01:22.158242+00:00",
 "headline": "민주당 최민희, 김민석 지도부에 \"민주당 길 잃었다. 민주도 없다\" 날 세워",
 "cat": "정치",
 "regions": [],
 "sources": [
+"MBC 뉴스",
 "국제신문",
 "연합뉴스"
 ],
@@ -145,6 +146,13 @@
 "source": "연합뉴스",
 "link": "https://www.yna.co.kr/view/AKR20261221113500001",
 "time": "2026-12-21T06:26:50+00:00",
+"stage": "후속"
+},
+{
+"title": "최민희, 징계 재심날 \"민주당 길 잃었다‥김민석·송영길 징계 청원\"",
+"source": "MBC 뉴스",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8wYWl5czIwSE53UmlaY3czTVZkUEszTmlqYVlnamV2MDdiTkJySHJKQ0x5c09rZE85YUdtODdqaUVnTU41eGt1VUwtTmJjT2s0elN3b0FidlVHbkV1V1dYMHdGSDFCcGNwLW1aX0lPc2NMMVkwa2dKeVdR0gF6QVVfeXFMTzhCR1ZjX3dqdlljTVAwWVktelVhTlZkdWpaN3pzQ2RxdmxuMlZMZi1wUktwa0gzS3oxeVJfMjlqMVEzOHRYa2gydEhraWtzWFcwQmM4RlhfX3FKRU5EbGtJX0FheVZpRmNITEpjNkRvQ0g5aTI0aDd5bGc?oc=5",
+"time": "2026-12-21T06:27:14+00:00",
 "stage": "후속"
 },
 {
@@ -162,12 +170,16 @@
 "민주",
 "민주당",
 "세워",
+"송영길",
 "앞두고",
 "없다",
 "잃었다",
 "재심",
+"재심날",
 "지도부",
 "직격",
+"징계",
+"청원",
 "최민희"
 ]
 },
@@ -3931,17 +3943,17 @@
 "spike": false
 },
 "정전": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 3,
 "base": 1.1,
-"spike": true
+"spike": false
 },
 "붕괴": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -3951,18 +3963,18 @@
 "spike": false
 },
 "미사일": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 4,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "지하철": {
 "n30": 0,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "사고": {
@@ -4180,27 +4192,19 @@
 "url": "https://www.youtube.com/watch?v=CRhCyBqNDwA"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 5,
-"base": 1.1,
-"spike": true,
-"since": "2026-12-21T06:59:09.364361+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.15,
+"지진": 0.24,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.11,
+"폭발": 1.1,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.62,
-"사고": 0.56,
+"지하철": 0.56,
+"사고": 0.5,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
