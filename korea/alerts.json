@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T04:41:12.795302+00:00",
+"updated": "2026-12-21T04:43:26.082486+00:00",
 "errors": [],
 "events": [
 {
@@ -2939,7 +2939,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 4,
+"n30": 3,
 "base": 0.1,
 "spike": false
 },
@@ -2959,18 +2959,18 @@
 "spike": false
 },
 "속보": {
-"n30": 7,
+"n30": 5,
 "base": 0.1,
 "spike": true
 },
 "지하철": {
-"n30": 3,
-"base": 0.4,
+"n30": 2,
+"base": 0.5,
 "spike": false
 },
 "사고": {
 "n30": 2,
-"base": 1.4,
+"base": 1.5,
 "spike": false
 },
 "실종": {
@@ -3195,24 +3195,24 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 7,
+"n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-21T04:41:12.795302+00:00"
+"since": "2026-12-21T04:43:26.082486+00:00"
 }
 ],
 "baseline": {
-"지진": 0.3,
+"지진": 0.27,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.13,
+"폭발": 0.12,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.07,
-"지하철": 0.45,
-"사고": 1.48,
+"속보": 0.06,
+"지하철": 0.51,
+"사고": 1.53,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3397,6 +3397,24 @@
 },
 "trends": [
 {
+"term": "신인감독 김연경 2",
+"traffic": "500+",
+"time": "2026-12-21T03:40:00+00:00",
+"news": [
+{
+"title": "신인감독 김연경2",
+"source": "MBC",
+"link": "https://m.imbc.com/VOD/VodView?progCode=1006929100000100000&broadcastID=1006929100052100004&type=Clip"
+},
+{
+"title": "원더독스, SOOP 수퍼스와 시즌2 마지막 직관 맞대결",
+"source": "제주교통복지신문",
+"link": "https://www.jejutwn.com/news/article.html?no=465775"
+}
+],
+"new": true
+},
+{
 "term": "ai 버블",
 "traffic": "100+",
 "time": "2026-12-21T03:30:00+00:00",
@@ -3443,9 +3461,9 @@
 "link": "https://www.cricketworld.com/match-predictions-icc-cricket-world-cup-qualifier-playoff-2026-27th-28th-match-nepal-vs-kuwait-canada-vs-uganda-21st-december-2026/114918.htm"
 },
 {
-"title": "Nepal Faces Kuwait in Cricket World Cup Qualifier Play-Off",
-"source": "cwibc.co.id",
-"link": "https://cwibc.co.id/en/nepal-faces-kuwait-in-cricket-world-cup-qualifier-play-off"
+"title": "NEP vs KUW Live Score, 27th Match | Nepal vs Kuwait 27th Match Live Score & Ball by Ball Commentary Updates",
+"source": "CricTracker",
+"link": "https://www.crictracker.com/live-scores/nep-vs-kuw-27th-match-odi-icc-cricket-world-cup-qualifier-play-off-21-dec-2026/"
 }
 ],
 "new": true
@@ -3515,9 +3533,9 @@
 "link": "https://www.chosun.com/entertainments/broadcast/2026/12/20/GZSDIMRUGQ3DAMBRGUYGCYZTHE/"
 },
 {
-"title": "한지민부터 박보영까지…다들 늙지를 않네",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261221_0003916995"
+"title": "한효주·한지민·박보영·정호연·공명, ‘핑계고’ 시상식서 만나 인생네컷",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Entertainment/article/all/20261221/135235420/1"
 }
 ],
 "new": false
@@ -3554,24 +3572,6 @@
 "title": "외손주 15만엔, 친손주 3000엔…손주 용돈 차이가 부른 거리두기",
 "source": "재경일보",
 "link": "https://news.jkn.co.kr/post/1182675"
-}
-],
-"new": true
-},
-{
-"term": "중앙일보",
-"traffic": "2000+",
-"time": "2026-12-21T02:00:00+00:00",
-"news": [
-{
-"title": "[알림] 중앙일보의 미래를 함께 개척해 나갈 패기와 열정을 지닌 인재를 찾습니다",
-"source": "미주중앙일보",
-"link": "https://www.koreadaily.com/article/20261220120038282"
-},
-{
-"title": "\"팀장님이 이삭 이순채처럼 일하래요\"…50분 혼난 직장인 하소연",
-"source": "JTBC",
-"link": "https://news.jtbc.co.kr/article/NB12333973"
 }
 ],
 "new": true
