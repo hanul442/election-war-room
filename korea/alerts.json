@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T14:50:17.676912+00:00",
+"updated": "2026-12-21T14:52:32.353911+00:00",
 "errors": [],
 "events": [
 {
@@ -4424,88 +4424,6 @@
 "호주",
 "호주도피"
 ]
-},
-{
-"id": "nkRSSLINKcooperRSSREADER0716",
-"first": "2026-12-21T07:16:52+00:00",
-"last": "2026-12-21T08:51:47+00:00",
-"updated": "2026-12-21T08:56:51.481408+00:00",
-"headline": "중국산 테슬라, FSD 쓸 수 있을까…'기술 검토' 본격 착수",
-"cat": "국제",
-"regions": [],
-"sources": [
-"SBS"
-],
-"updates": [
-{
-"title": "[단독] 중국산 테슬라, FSD 쓸 수 있을까…'기술 검토' 본격 착수",
-"source": "SBS",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903147&plink=RSSLINK&cooper=RSSREADER",
-"time": "2026-12-21T07:16:52+00:00",
-"stage": "단독"
-},
-{
-"title": "[단독] 중국산 테슬라, FSD 쓸 수 있을까…'기술 검토' 본격 착수",
-"source": "SBS",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903164&plink=RSSLINK&cooper=RSSREADER",
-"time": "2026-12-21T08:08:43+00:00",
-"stage": "단독"
-},
-{
-"title": "[D리포트] 중국산 테슬라, FSD 쓸 수 있을까…'기술 검토' 본격 착수",
-"source": "SBS",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903302&plink=RSSLINK&cooper=RSSREADER",
-"time": "2026-12-21T08:51:47+00:00",
-"stage": "후속"
-}
-],
-"level": "URGENT",
-"latest": "[D리포트] 중국산 테슬라, FSD 쓸 수 있을까…'기술 검토' 본격 착수",
-"tok": [
-"D리포트",
-"FSD",
-"검토",
-"기술",
-"본격",
-"있을까",
-"중국산",
-"착수",
-"테슬라"
-]
-},
-{
-"id": "wNISX20261221_00039182140851",
-"first": "2026-12-21T08:51:18+00:00",
-"last": "2026-12-21T08:51:18+00:00",
-"updated": "2026-12-21T08:54:35.967131+00:00",
-"headline": "정전·단수 잇따른 우크라, 러 순항미사일 막을 독일 방공체계 더 받았다",
-"cat": "재난",
-"regions": [],
-"sources": [
-"뉴시스"
-],
-"updates": [
-{
-"title": "정전·단수 잇따른 우크라, 러 순항미사일 막을 독일 방공체계 더 받았다",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261221_0003918214",
-"time": "2026-12-21T08:51:18+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "정전·단수 잇따른 우크라, 러 순항미사일 막을 독일 방공체계 더 받았다",
-"tok": [
-"단수",
-"독일",
-"막을",
-"받았다",
-"방공체계",
-"순항미사일",
-"우크라",
-"잇따른",
-"정전"
-]
 }
 ],
 "sns": {
@@ -4532,17 +4450,17 @@
 },
 "폭발": {
 "n30": 2,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "붕괴": {
 "n30": 0,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "대피": {
 "n30": 0,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "미사일": {
@@ -4551,23 +4469,23 @@
 "spike": false
 },
 "속보": {
-"n30": 6,
+"n30": 3,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 4,
-"base": 1.7,
+"base": 1.5,
 "spike": false
 },
 "사고": {
 "n30": 1,
-"base": 1.7,
+"base": 1.6,
 "spike": false
 },
 "실종": {
 "n30": 3,
-"base": 0.1,
+"base": 0.4,
 "spike": false
 },
 "단수": {
@@ -4597,7 +4515,7 @@
 "handle": "scalie-sea.bsky.social",
 "name": "←🧿S케일🦈🏳️‍🌈🏳️‍⚧️→",
 "time": "2026-12-21T14:48:43.541Z",
-"likes": 1,
+"likes": 2,
 "reposts": 0,
 "url": "https://bsky.app/profile/scalie-sea.bsky.social/post/3n56ru2mihc2g",
 "term": "실종"
@@ -4777,28 +4695,20 @@
 "url": "https://www.youtube.com/watch?v=z_qDrv73ozw"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 6,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-21T14:50:17.676912+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.06,
+"지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.5,
-"붕괴": 0.6,
-"대피": 0.14,
+"폭발": 0.45,
+"붕괴": 0.54,
+"대피": 0.13,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 1.52,
-"사고": 1.62,
-"실종": 0.44,
+"지하철": 1.37,
+"사고": 1.56,
+"실종": 0.7,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
