@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-21T13:29:02.218254+00:00",
+"updated": "2026-12-21T13:31:17.512200+00:00",
 "errors": [],
 "events": [
 {
 "id": "ZpTktnQy1Jem1lRjBiNzQoc51256",
 "first": "2026-12-21T12:56:23+00:00",
-"last": "2026-12-21T13:26:00+00:00",
-"updated": "2026-12-21T13:29:02.218254+00:00",
+"last": "2026-12-21T13:29:23+00:00",
+"updated": "2026-12-21T13:31:17.512200+00:00",
 "headline": "李대통령, 김규하 합동참모의장 임명안 재가",
 "cat": "정치",
 "regions": [],
@@ -16,6 +16,7 @@
 "뉴스1",
 "뉴시스",
 "매일신문",
+"문화일보",
 "아주경제",
 "조선일보",
 "중앙일보",
@@ -99,10 +100,17 @@
 "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZFJvaWNfcWFWVVBDV0RGOE8zc3FxZEszNk5XbHVwcUJTYUp4UWxmbk1tbTVfTGNUWDFQakE5dFZHclJ3a0twdmRFajZla0s0bXlISWp2bzNiUzA2U05yVHVZN0ZxaFMtZjhQUzhrTDlMdmt6ZnpmZldtTDlPUHJXdG44dnJBQlo4dk80?oc=5",
 "time": "2026-12-21T13:26:00+00:00",
 "stage": "속보"
+},
+{
+"title": "[속보]李대통령, 김규하 합참의장 임명 재가",
+"source": "문화일보",
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4yODBNSGdNTVBOVVZOa2JpVEdZYnBBdzdhZmllcUM0R2w4bVAtUk81eklKaHphd1hFT2U1Q3VRR2RaWENmeWNYMGNoYnE5UGot?oc=5",
+"time": "2026-12-21T13:29:23+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
-"latest": "이 대통령, 김규하 합참의장 임명안 재가",
+"latest": "李대통령, 김규하 합참의장 임명 재가",
 "tok": [
 "3주",
 "李대통령",
@@ -4375,9 +4383,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 7,
+"n30": 1,
 "base": 0.7,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 0,
@@ -4390,18 +4398,18 @@
 "spike": false
 },
 "미사일": {
-"n30": 2,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 4,
+"n30": 1,
 "base": 0.8,
 "spike": false
 },
 "지하철": {
-"n30": 2,
-"base": 0.4,
+"n30": 1,
+"base": 0.5,
 "spike": false
 },
 "사고": {
@@ -4411,7 +4419,7 @@
 },
 "실종": {
 "n30": 0,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "단수": {
@@ -4696,28 +4704,20 @@
 "url": "https://www.youtube.com/watch?v=DQTXvoTO9oQ"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 7,
-"base": 0.7,
-"spike": true,
-"since": "2026-12-21T13:29:02.218254+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 1.05,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.71,
+"폭발": 0.74,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.85,
-"지하철": 0.49,
-"사고": 2.42,
-"실종": 0.69,
+"속보": 0.86,
+"지하철": 0.54,
+"사고": 2.48,
+"실종": 0.62,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -5014,9 +5014,9 @@
 "time": "2026-12-21T10:40:00+00:00",
 "news": [
 {
-"title": "철근 2개를 ‘점 하나’로 표시…GTX 삼성역 도면 오류, 시공·감리도 놓쳤다",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Economy/article/all/20261221/135238917/1"
+"title": "'철근 누락' GTX 삼성역 보강방안 결정‥내년 5월 무정차 통과",
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10002173_37004.html"
 },
 {
 "title": "기둥 80개 모두 철근 누락…수백억 손실보전 책임은?",
