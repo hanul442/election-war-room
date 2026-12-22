@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T19:51:04.294657+00:00",
+"updated": "2026-12-22T19:53:20.175892+00:00",
 "errors": [],
 "events": [
 {
@@ -2478,7 +2478,7 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -2518,7 +2518,7 @@
 "spike": false
 },
 "속보": {
-"n30": 6,
+"n30": 7,
 "base": 0.4,
 "spike": true
 },
@@ -2528,7 +2528,7 @@
 "spike": false
 },
 "사고": {
-"n30": 1,
+"n30": 0,
 "base": 1.0,
 "spike": false
 },
@@ -2559,6 +2559,16 @@
 }
 },
 "posts": [
+{
+"text": "속보: 악시오스(Axios) 보도에 따르면 트럼프는 네타냐후가 이스라엘 새 정부를 '방해'하려 하고 있다고 말했다.",
+"handle": "spectatorindexko.bsky.social",
+"name": "The Spectator Index 한국어",
+"time": "2026-12-22T19:52:34.052Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n5btcfnv3r2o",
+"term": "속보"
+},
 {
 "platform": "YouTube",
 "text": "아무리 열심히 해도 혼나는 이유 | 새벽 목욕탕 #인간관계 #직장인 #회사원 #공무원 #스트레스 #살림 #학생 #부모자식 #속보",
@@ -2630,16 +2640,6 @@
 "time": "2026-12-22T19:24:30Z",
 "term": "지진",
 "url": "https://www.youtube.com/watch?v=wFRGb1dC2yo"
-},
-{
-"text": "요즘 파판14에서 사고친 사람들은 연운으로 가나보네\n\n최근에 파판14 커뮤니티에서 문제 일으킨 사람 연운 하러 갔다고 함\n\n근데 그 전에 파판14에서 다른 문제 일으킨 사람도 연운 갔다고 하던데 \n\n연운은 유저가 많으니까 문제 일으켜도 소수의 클러스터에서만 화자되는 문제가 되려나",
-"handle": "sunnyblue.bsky.social",
-"name": "놀고싶은 써니",
-"time": "2026-12-22T19:22:36.559Z",
-"likes": 2,
-"reposts": 3,
-"url": "https://bsky.app/profile/sunnyblue.bsky.social/post/3n5brmt547s23",
-"term": "사고"
 },
 {
 "platform": "YouTube",
@@ -2762,10 +2762,10 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 6,
+"n30": 7,
 "base": 0.4,
 "spike": true,
-"since": "2026-12-22T19:51:04.294657+00:00"
+"since": "2026-12-22T19:53:20.175892+00:00"
 }
 ],
 "baseline": {
@@ -2777,11 +2777,11 @@
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.37,
+"속보": 0.43,
 "지하철": 0.05,
-"사고": 1.04,
+"사고": 0.94,
 "실종": 0.05,
-"단수": 0.11,
+"단수": 0.1,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
