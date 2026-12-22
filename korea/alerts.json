@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-22T22:24:25.330951+00:00",
+"updated": "2026-12-22T22:26:41.833367+00:00",
 "errors": [],
 "events": [
 {
 "id": "m1Xa1hHQk9oTVFLZVVzYwoc52144",
 "first": "2026-12-22T21:44:00+00:00",
 "last": "2026-12-22T22:22:00+00:00",
-"updated": "2026-12-22T22:24:25.330951+00:00",
+"updated": "2026-12-22T22:26:41.833367+00:00",
 "headline": "뉴욕증시, 엔비디아 신용등급 강등…반도체주 매도세에 3대 지수 일제히 하락 마감",
 "cat": "경제",
 "regions": [],
@@ -23,6 +23,13 @@
 "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIcTNScEdBd3U1U1VTUkdnT1VJVjE5bnBxYVpIaVllY1lhN0VoR1p5RFotNVZQVlZ1bzZqU2xvVWJRZTBUSWM1Tm1Xa1hHQk9oTVFLZVVzYw?oc=5",
 "time": "2026-12-22T21:44:00+00:00",
 "stage": "얼럿"
+},
+{
+"title": "[속보] 뉴욕증시, 엔비디아 신용등급 강등…반도체주 매도세에 3대 지수 일제히 하락",
+"source": "데일리안",
+"link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOTC0yd3RuMTRFRnI4ZFM1T0s1WUstOW1CRnVhSG1rdmtIRjNVYzRockdDWHJZRnBnd0MySTNSc0VyZXRNWlV6Zkt4MVpSTjBhaDY1X2xjUTFVdDNGOVlpTmQ2cEV6RmdBUFFSUlB1d1lGdHZfd3FpeVYwc25SbC1sVi1WVXRRLWFYTnlLNnFJS3hDSEZoMHBfLXM2ZzQtTExYMlpEZU9ma1QxNERjM2VTUnloQ2JGQy1Vam03RzdrVDhfeHkwTXZmcnpobW42djAwNnEtb2EyLXk5cEtpZkhCM2VqRC1raHFGTVdhRjBMaUE4cDRYUF9KNHRaYVhWNHFpZUtTQ2lITGg1UXhMWU9RdHNRMThtV21XZVdBQ1lfM1lDbG8?oc=5",
+"time": "2026-12-22T21:44:00+00:00",
+"stage": "속보"
 },
 {
 "title": "[속보]엔비디아 신용등급 강등, 뉴욕증시 일제 하락…필리 4.5%↓",
@@ -67,6 +74,35 @@
 "지수",
 "필리",
 "하락"
+]
+},
+{
+"id": "0tkbFdwaEVPd0I1eWNXUQoc52221",
+"first": "2026-12-22T22:21:45+00:00",
+"last": "2026-12-22T22:21:45+00:00",
+"updated": "2026-12-22T22:26:41.833367+00:00",
+"headline": "경부고속도로 화물차 화재사고 처리중",
+"cat": "재난",
+"regions": [],
+"sources": [
+"스페셜타임스"
+],
+"updates": [
+{
+"title": "[속보] 경부고속도로 화물차 화재사고 처리중",
+"source": "스페셜타임스",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vZVNISzJINFF2VC13VFpCZkF0S01TM0F3QmNGNHFoM0MzVFphTFFKWlRocVg0cTVjMGlqUDlZNXlLQmg5OGktWFh1TjUyQ0pXWEJFWk1zbVJDc2tKckgwWXJrR0tkbFdwaEVPd0I1eWNXUQ?oc=5",
+"time": "2026-12-22T22:21:45+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "경부고속도로 화물차 화재사고 처리중",
+"tok": [
+"경부고속도",
+"처리중",
+"화물차",
+"화재사고"
 ]
 },
 {
@@ -2931,7 +2967,7 @@
 },
 "정전": {
 "n30": 1,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "폭발": {
@@ -2956,12 +2992,12 @@
 },
 "속보": {
 "n30": 1,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "지하철": {
 "n30": 7,
-"base": 0.7,
+"base": 0.8,
 "spike": true
 },
 "사고": {
@@ -3213,28 +3249,28 @@
 "n30": 6,
 "base": 1.1,
 "spike": true,
-"since": "2026-12-22T22:24:25.330951+00:00"
+"since": "2026-12-22T22:26:41.833367+00:00"
 },
 {
 "term": "지하철",
 "n30": 7,
-"base": 0.7,
+"base": 0.8,
 "spike": true,
-"since": "2026-12-22T22:24:25.330951+00:00"
+"since": "2026-12-22T22:26:41.833367+00:00"
 }
 ],
 "baseline": {
-"지진": 1.12,
+"지진": 1.11,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.24,
+"정전": 0.32,
 "폭발": 0.05,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.15,
-"지하철": 0.77,
-"사고": 0.07,
+"속보": 0.14,
+"지하철": 0.79,
+"사고": 0.06,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3469,14 +3505,14 @@
 "time": "2026-12-22T20:30:00+00:00",
 "news": [
 {
-"title": "새벽 경기 용인서 대형 돈사 화재…돼지 6,780마리 폐사",
-"source": "돼지와사람",
-"link": "https://www.pigpeople.net/news/article.html?no=20542"
-},
-{
 "title": "찬바람 막아주려던 것인데…겨울마다 반복되는 돼지 떼죽음",
 "source": "한겨레",
 "link": "https://www.hani.co.kr/arti/area/honam/1293210.html"
+},
+{
+"title": "새벽 경기 용인서 대형 돈사 화재…돼지 6,780마리 폐사",
+"source": "돼지와사람",
+"link": "https://www.pigpeople.net/news/article.html?no=20542"
 }
 ],
 "new": true
