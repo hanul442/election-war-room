@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T23:21:30.315485+00:00",
+"updated": "2026-12-22T23:23:45.538854+00:00",
 "errors": [],
 "events": [
 {
@@ -3019,13 +3019,13 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 12,
-"base": 2.6,
+"n30": 11,
+"base": 2.7,
 "spike": true
 },
 "화재": {
 "n30": 1,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "불났": {
@@ -3040,7 +3040,7 @@
 },
 "폭발": {
 "n30": 2,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "붕괴": {
@@ -3050,7 +3050,7 @@
 },
 "대피": {
 "n30": 1,
-"base": 0.2,
+"base": 0.3,
 "spike": false
 },
 "미사일": {
@@ -3060,7 +3060,7 @@
 },
 "속보": {
 "n30": 6,
-"base": 0.9,
+"base": 1.1,
 "spike": true
 },
 "지하철": {
@@ -3070,7 +3070,7 @@
 },
 "사고": {
 "n30": 3,
-"base": 1.6,
+"base": 1.8,
 "spike": false
 },
 "실종": {
@@ -3280,7 +3280,7 @@
 "handle": "rivian.bsky.social",
 "name": "Rivian",
 "time": "2026-12-22T23:01:12.250Z",
-"likes": 0,
+"likes": 1,
 "reposts": 4,
 "url": "https://bsky.app/profile/rivian.bsky.social/post/3n5c5tndtls2i",
 "term": "속보"
@@ -3351,16 +3351,6 @@
 "term": "사고"
 },
 {
-"text": "헉 ㄷㄷ 그 지진이 어디까지 간 거에요?",
-"handle": "hamin2048.bsky.social",
-"name": "하민(hamin)",
-"time": "2026-12-22T22:52:18.346Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/hamin2048.bsky.social/post/3n5c5drheik2j",
-"term": "지진"
-},
-{
 "platform": "YouTube",
 "text": "[🔴속보] 전국 23개 대학 공동행동, 23일 신촌서 집회 후 국회로 행진 / 연합뉴스TV(YonhapnewsTV)",
 "handle": "UCTHCOPwqNfZ0uiKOvFyhGwg",
@@ -3373,31 +3363,31 @@
 "spikes": [
 {
 "term": "지진",
-"n30": 12,
-"base": 2.6,
+"n30": 11,
+"base": 2.7,
 "spike": true,
-"since": "2026-12-22T23:21:30.315485+00:00"
+"since": "2026-12-22T23:23:45.538854+00:00"
 },
 {
 "term": "속보",
 "n30": 6,
-"base": 0.9,
+"base": 1.1,
 "spike": true,
-"since": "2026-12-22T23:21:30.315485+00:00"
+"since": "2026-12-22T23:23:45.538854+00:00"
 }
 ],
 "baseline": {
-"지진": 2.68,
-"화재": 0.45,
+"지진": 2.61,
+"화재": 0.51,
 "불났": 0.05,
-"정전": 0.18,
-"폭발": 0.45,
+"정전": 0.16,
+"폭발": 0.51,
 "붕괴": 0.05,
-"대피": 0.32,
+"대피": 0.39,
 "미사일": 0.05,
-"속보": 1.05,
-"지하철": 0.07,
-"사고": 1.76,
+"속보": 1.15,
+"지하철": 0.06,
+"사고": 1.88,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3600,6 +3590,24 @@
 },
 "trends": [
 {
+"term": "nvda",
+"traffic": "200+",
+"time": "2026-12-22T22:20:00+00:00",
+"news": [
+{
+"title": "🔎Nvidia’s Margins Look Remarkably Smooth",
+"source": "WSJ",
+"link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/-nvidia-s-margins-look-remarkably-smooth-CGozLRyNkHc1oJrgLRWL"
+},
+{
+"title": "Is Nvidia Stock A Buy Right Now?",
+"source": "Trefis",
+"link": "https://www.trefis.com/stock/nvda/articles/637568/is-nvidia-stock-a-buy-right-now-2/2026-12-22"
+}
+],
+"new": true
+},
+{
 "term": "오픈ai",
 "traffic": "500+",
 "time": "2026-12-22T22:10:00+00:00",
@@ -3748,24 +3756,6 @@
 "traffic": "100+",
 "time": "2026-12-22T21:40:00+00:00",
 "news": [],
-"new": true
-},
-{
-"term": "inter vs lazio",
-"traffic": "200+",
-"time": "2026-12-22T21:20:00+00:00",
-"news": [
-{
-"title": "Lazio Defeats Inter Milan to Claim 6th Italian Super Cup Title",
-"source": "news.sbs.co.kr",
-"link": "https://news.sbs.co.kr/english/article.do?news_id=N1008905807"
-},
-{
-"title": "Licensable picture: Italy: FC Internazionale v SS Lazio, Italian Supercup Final, Football",
-"source": "Reuters Connect",
-"link": "https://www.reutersconnect.com/item/italy-fc-internazionale-v-ss-lazio-italian-supercup-final-football/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBDSDhXM0s"
-}
-],
 "new": true
 }
 ],
