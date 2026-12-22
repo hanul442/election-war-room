@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T02:18:31.155168+00:00",
+"updated": "2026-12-22T02:20:52.440750+00:00",
 "errors": [],
 "events": [
 {
@@ -99,11 +99,12 @@
 "id": "iZmpZcVV2clAyOV9GcjJ1oc50134",
 "first": "2026-12-22T01:34:24+00:00",
 "last": "2026-12-22T02:14:16+00:00",
-"updated": "2026-12-22T02:18:31.155168+00:00",
+"updated": "2026-12-22T02:20:52.440750+00:00",
 "headline": "李대통령 \"'왜 부당요구 당했나' 공격은 국익 부합하지 않아\"",
 "cat": "정치",
 "regions": [],
 "sources": [
+"강원도민일보",
 "뉴시스",
 "스페셜타임스",
 "연합뉴스",
@@ -169,6 +170,13 @@
 "stage": "후속"
 },
 {
+"title": "[속보] 이재명, 한미회담 비판에 “‘왜 갈등 있나’ 공격 국익 부합하지 않아”",
+"source": "강원도민일보",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nS1FVOFpTeU5lMWJQczN3NVE0XzBwWE1zZzI0dGdCdXRDMlh1UzRWX0MwTTdXRnFoUS1rVHNjdXhnQkwyczUxLUpkLTRrTmswQVAxYl9vWFNObDZDOE9XOUhaY0x6TUU?oc=5",
+"time": "2026-12-22T02:13:00+00:00",
+"stage": "속보"
+},
+{
 "title": "이 대통령 \"국가 간 갈등 있기 마련…'왜 부당요구 당했나' 공격은 국익부합 안해\"",
 "source": "뉴시스",
 "link": "https://www.newsis.com/view/NISX20261222_0003919132",
@@ -192,11 +200,15 @@
 "부당요구",
 "부합",
 "부합하지",
+"비판",
 "안해",
 "않아",
 "외교엔",
 "요구",
+"이재명",
 "있기",
+"있나",
+"한미회담",
 "李대통령"
 ]
 },
@@ -3304,7 +3316,7 @@
 "spike": false
 },
 "화재": {
-"n30": 3,
+"n30": 4,
 "base": 0.1,
 "spike": false
 },
@@ -3320,7 +3332,7 @@
 },
 "폭발": {
 "n30": 4,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "붕괴": {
@@ -3329,7 +3341,7 @@
 "spike": false
 },
 "대피": {
-"n30": 2,
+"n30": 1,
 "base": 0.7,
 "spike": false
 },
@@ -3381,11 +3393,21 @@
 },
 "posts": [
 {
+"text": "#광고\n오늘의 뉴스\n화재 가장 많은 계절은 겨울…소방청 예방대책 실시\n기사 보기: https://dailyissue.net/SO3wHL",
+"handle": "todaypicknews.bsky.social",
+"name": "todaypicknews.bsky.social",
+"time": "2026-12-22T02:20:07.241Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/todaypicknews.bsky.social/post/3n57yiho2s42d",
+"term": "화재"
+},
+{
 "text": "반기문처럼 되면 좋겠다. 곧 뭐 된 것처럼 하루 아침에 붕 떴다가 지하철도 못 타는 바보 앞치마도 못 두르는 멍청함만 회자되듯이.",
 "handle": "minamonaca.bsky.social",
 "name": "들버드나무",
 "time": "2026-12-22T02:17:32.742Z",
-"likes": 0,
+"likes": 1,
 "reposts": 0,
 "url": "https://bsky.app/profile/minamonaca.bsky.social/post/3n57ydumsh22n",
 "term": "지하철"
@@ -3581,16 +3603,6 @@
 "time": "2026-12-22T01:58:46Z",
 "term": "화재",
 "url": "https://www.youtube.com/watch?v=N34SLXppMAg"
-},
-{
-"text": "도시여자대피소 넘 재밋어",
-"handle": "duuuuuuuuuu.bsky.social",
-"name": "로록 (상태: 열심히살자🗯️)",
-"time": "2026-12-22T01:50:15.553Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/duuuuuuuuuu.bsky.social/post/3n57wt3ihvs2a",
-"term": "대피"
 }
 ],
 "spikes": [
@@ -3599,21 +3611,21 @@
 "n30": 7,
 "base": 0.3,
 "spike": true,
-"since": "2026-12-22T02:18:31.155168+00:00"
+"since": "2026-12-22T02:20:52.440750+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 0.05,
+"화재": 0.15,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.54,
-"붕괴": 0.12,
-"대피": 0.74,
+"폭발": 0.69,
+"붕괴": 0.11,
+"대피": 0.67,
 "미사일": 0.05,
-"속보": 0.26,
-"지하철": 0.15,
-"사고": 1.06,
+"속보": 0.23,
+"지하철": 0.24,
+"사고": 1.05,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
