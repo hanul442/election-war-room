@@ -1,7 +1,36 @@
 {
-"updated": "2026-12-22T17:42:58.096386+00:00",
+"updated": "2026-12-22T17:45:12.164602+00:00",
 "errors": [],
 "events": [
+{
+"id": "YUHBmMnVWQk9Kd3VOcGFBoc51741",
+"first": "2026-12-22T17:41:14+00:00",
+"last": "2026-12-22T17:41:14+00:00",
+"updated": "2026-12-22T17:45:12.164602+00:00",
+"headline": "코스피, 2.2% 하락해 5,173 마감…코스닥도 2.0%↓",
+"cat": "경제",
+"regions": [],
+"sources": [
+"라디오코리아"
+],
+"updates": [
+{
+"title": "[속보] 코스피, 2.2% 하락해 5,173 마감…코스닥도 2.0%↓",
+"source": "라디오코리아",
+"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Sa2Z5MzRwWFh1SElpa1BXeDlObmZ3Rlh2cV9iS3N3VnJCd2Z4OGt3Qzl6Sk1abjlVMHMtc3k1VTlNYVNLczJCZ1pEN0hrTUZYUHBmMnVWQk9Kd3VOcGFB?oc=5",
+"time": "2026-12-22T17:41:14+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "코스피, 2.2% 하락해 5,173 마감…코스닥도 2.0%↓",
+"tok": [
+"마감",
+"코스닥",
+"코스피",
+"하락해"
+]
+},
 {
 "id": "1pHRGdTbjlxZzY5cVFBdwoc51726",
 "first": "2026-12-22T17:26:38+00:00",
@@ -3193,53 +3222,17 @@
 "조사단",
 "조작"
 ]
-},
-{
-"id": "FwUkNNQmJXSFFzT3czdTgoc51144",
-"first": "2026-12-22T11:44:32+00:00",
-"last": "2026-12-22T11:44:32+00:00",
-"updated": "2026-12-22T12:34:22.983096+00:00",
-"headline": "서울대 아크로 광장, 정족수 채워…서강대·이대·경희대도 집결중",
-"cat": "기타",
-"regions": [
-"서울"
-],
-"sources": [
-"www.dt.co.kr"
-],
-"updates": [
-{
-"title": "[속보] 서울대 아크로 광장, 정족수 채워…서강대·이대·경희대도 집결중",
-"source": "www.dt.co.kr",
-"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kRF8yQ2NsbGtGSlVta1pyVDVBV1RXUXNYWDBMcUFxYmh6WUs0a0VWdi1wUFdkYkdKclZQemZJTWRQOGR6Zy1KQVlQNXFwUkNNQmJXSFFzT3czdTg?oc=5",
-"time": "2026-12-22T11:44:32+00:00",
-"stage": "얼럿"
-}
-],
-"level": "URGENT",
-"latest": "서울대 아크로 광장, 정족수 채워…서강대·이대·경희대도 집결중",
-"tok": [
-"경희대",
-"광장",
-"서강대",
-"서울대",
-"아크",
-"이대",
-"정족수",
-"집결중",
-"채워"
-]
 }
 ],
 "sns": {
 "terms": {
 "지진": {
-"n30": 6,
-"base": 1.1,
+"n30": 5,
+"base": 1.0,
 "spike": true
 },
 "화재": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -3274,7 +3267,7 @@
 "spike": false
 },
 "속보": {
-"n30": 4,
+"n30": 3,
 "base": 0.1,
 "spike": false
 },
@@ -3285,7 +3278,7 @@
 },
 "사고": {
 "n30": 1,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "실종": {
@@ -3527,14 +3520,14 @@
 "spikes": [
 {
 "term": "지진",
-"n30": 6,
-"base": 1.1,
+"n30": 5,
+"base": 1.0,
 "spike": true,
-"since": "2026-12-22T17:42:58.096386+00:00"
+"since": "2026-12-22T17:45:12.164602+00:00"
 }
 ],
 "baseline": {
-"지진": 1.0,
+"지진": 0.9,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
@@ -3544,7 +3537,7 @@
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 0.45,
+"사고": 0.51,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
