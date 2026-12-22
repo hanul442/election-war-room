@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T23:12:17.217149+00:00",
+"updated": "2026-12-22T23:14:34.028103+00:00",
 "errors": [],
 "events": [
 {
@@ -91,10 +91,44 @@
 ]
 },
 {
+"id": "viewAKR202612230214000512307",
+"first": "2026-12-22T23:07:57+00:00",
+"last": "2026-12-22T23:07:57+00:00",
+"updated": "2026-12-22T23:14:34.028103+00:00",
+"headline": "[부산소식] 부산시, 산림청 산불예방·대응 평가 최우수",
+"cat": "재난",
+"regions": [
+"부산"
+],
+"sources": [
+"연합뉴스"
+],
+"updates": [
+{
+"title": "[부산소식] 부산시, 산림청 산불예방·대응 평가 최우수",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261223021400051",
+"time": "2026-12-22T23:07:57+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "[부산소식] 부산시, 산림청 산불예방·대응 평가 최우수",
+"tok": [
+"대응",
+"부산소식",
+"부산시",
+"산림청",
+"산불예방",
+"최우수",
+"평가"
+]
+},
+{
 "id": "viewAKR202612230201510532306",
 "first": "2026-12-22T23:06:56+00:00",
 "last": "2026-12-22T23:06:56+00:00",
-"updated": "2026-12-22T23:12:17.217149+00:00",
+"updated": "2026-12-22T23:14:34.028103+00:00",
 "headline": "칠곡 경부고속도로서 추돌·화재 사고 잇달아…양방향 일부 차단",
 "cat": "재난",
 "regions": [
@@ -104,6 +138,13 @@
 "연합뉴스"
 ],
 "updates": [
+{
+"title": "칠곡 경부고속도로서 화물차 3대 추돌…차로 일부 차단",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261223020100053",
+"time": "2026-12-22T22:47:56+00:00",
+"stage": "후속"
+},
 {
 "title": "칠곡 경부고속도로서 추돌·화재 사고 잇달아…양방향 일부 차단(종합)",
 "source": "연합뉴스",
@@ -115,14 +156,17 @@
 "level": "URGENT",
 "latest": "칠곡 경부고속도로서 추돌·화재 사고 잇달아…양방향 일부 차단",
 "tok": [
+"3대",
 "경부고속도로서",
 "사고",
 "양방향",
 "일부",
 "잇달아",
 "차단",
+"차로",
 "추돌",
 "칠곡",
+"화물차",
 "화재"
 ]
 },
@@ -2876,8 +2920,8 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 5,
-"base": 2.4,
+"n30": 3,
+"base": 2.5,
 "spike": false
 },
 "화재": {
@@ -2917,7 +2961,7 @@
 },
 "속보": {
 "n30": 2,
-"base": 0.4,
+"base": 0.6,
 "spike": false
 },
 "지하철": {
@@ -2927,7 +2971,7 @@
 },
 "사고": {
 "n30": 3,
-"base": 0.9,
+"base": 1.1,
 "spike": false
 },
 "실종": {
@@ -3053,16 +3097,6 @@
 "time": "2026-12-22T22:44:54Z",
 "term": "화재",
 "url": "https://www.youtube.com/watch?v=rKN23oxtt-I"
-},
-{
-"text": "아... 자다 흔들린게 지진이었나?\n\n이사 직전에 지진이라니 끝내주는군. 새아파트 데뷔하자마자 지진 체험이다.",
-"handle": "raccoondaxter.bsky.social",
-"name": "라쿤 덱스터",
-"time": "2026-12-22T22:44:16.542Z",
-"likes": 11,
-"reposts": 0,
-"url": "https://bsky.app/profile/raccoondaxter.bsky.social/post/3n5c4vh3v4k2g",
-"term": "지진"
 },
 {
 "platform": "YouTube",
@@ -3202,17 +3236,17 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 2.52,
-"화재": 0.15,
+"지진": 2.57,
+"화재": 0.24,
 "불났": 0.05,
-"정전": 0.27,
-"폭발": 0.15,
+"정전": 0.24,
+"폭발": 0.24,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.55,
-"지하철": 0.11,
-"사고": 1.11,
+"속보": 0.7,
+"지하철": 0.1,
+"사고": 1.3,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3388,6 +3422,78 @@
 },
 "trends": [
 {
+"term": "오픈ai",
+"traffic": "500+",
+"time": "2026-12-22T22:10:00+00:00",
+"news": [
+{
+"title": "“최고 성능 쓰고 싶으면 1억달러 내라”...본색 드러낸 오픈AI·앤트로픽",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/world/12240736"
+},
+{
+"title": "차세대 게임 개발",
+"source": "OpenAI",
+"link": "https://openai.com/ko-KR/index/next-generation-game-development/"
+}
+],
+"new": true
+},
+{
+"term": "환태평양 조산대",
+"traffic": "500+",
+"time": "2026-12-22T22:10:00+00:00",
+"news": [
+{
+"title": "“80년 전 난카이 대지진보다 큰 지진 에너지 이미 축적 가능성”···NHK “8.5 규모 대비 필요” 보도",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612211501011"
+},
+{
+"title": "겨울에 지진나면 이것부터 챙겨야…日 주민들 사재기 나선 휴대용 물품",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/world/12240835"
+}
+],
+"new": true
+},
+{
+"term": "나스닥 100",
+"traffic": "200+",
+"time": "2026-12-22T22:10:00+00:00",
+"news": [
+{
+"title": "나스닥100 들어가며 잘나가던 앤트로픽, 장중 11%대 급락 이유는",
+"source": "연합인포맥스",
+"link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450678"
+},
+{
+"title": "아시아 증시 혼조세…투자자들 AI 랠리 지속성 저울질",
+"source": "마켓인",
+"link": "https://marketin.edaily.co.kr/News/ReadE?newsId=04136086645681144"
+}
+],
+"new": true
+},
+{
+"term": "한국은행",
+"traffic": "5000+",
+"time": "2026-12-22T22:10:00+00:00",
+"news": [
+{
+"title": "(보도설명) 재경부는 한국은행 이전 법안 관련정부의 공공기관 이전계획과 연계하여검토가 필요하다는 의견을 낸 바 있습니다.",
+"source": "대한민국 정책브리핑",
+"link": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978435"
+},
+{
+"title": "정부, 서민금융 지원 확대에 한은 발권력 활용도 검토",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261222168000002"
+}
+],
+"new": false
+},
+{
 "term": "필라델피아 반도체 지수",
 "traffic": "500+",
 "time": "2026-12-22T22:00:00+00:00",
@@ -3424,24 +3530,6 @@
 "new": true
 },
 {
-"term": "추미애",
-"traffic": "200+",
-"time": "2026-12-22T21:50:00+00:00",
-"news": [
-{
-"title": "민주당 경기도당 '재정혁신 TF' 첫발…4대 핵심과제 추진",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261222161300061"
-},
-{
-"title": "경기도 내년 예산 42조2천억원…밤샘 논의 끝 새벽 의결",
-"source": "경기일보",
-"link": "https://www.kyeonggi.com/article/20261223580003"
-}
-],
-"new": true
-},
-{
 "term": "디지털타임스",
 "traffic": "2000+",
 "time": "2026-12-22T21:50:00+00:00",
@@ -3455,6 +3543,24 @@
 "title": "이 대통령 “외교엔 긴장 있기 마련…갈등 문제 삼는 것은 국익에 부합하지 못 해” [현장영상]",
 "source": "채널A",
 "link": "https://ichannela.com/news/detail/000000565666.do"
+}
+],
+"new": true
+},
+{
+"term": "추미애",
+"traffic": "200+",
+"time": "2026-12-22T21:50:00+00:00",
+"news": [
+{
+"title": "민주당 경기도당 '재정혁신 TF' 첫발…4대 핵심과제 추진",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261222161300061"
+},
+{
+"title": "경기도 내년 예산 42조2천억원…밤샘 논의 끝 새벽 의결",
+"source": "경기일보",
+"link": "https://www.kyeonggi.com/article/20261223580003"
 }
 ],
 "new": true
@@ -3483,82 +3589,9 @@
 }
 ],
 "new": true
-},
-{
-"term": "연금",
-"traffic": "10000+",
-"time": "2026-12-22T21:10:00+00:00",
-"news": [
-{
-"title": "중소기업 퇴직연금 '푸른씨앗' 적립금 4년만에 2조원 돌파",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261222043900530"
-},
-{
-"title": "중소기업 노동자 22만 명의 노후를 함께 준비하는 '푸른씨앗 ' 적립금 2조원 돌파, 2027년 더 큰 도약 시작...",
-"source": "서울Pn",
-"link": "https://go.seoul.co.kr/news/prnewsView.php?id=463649"
-}
-],
-"new": true
-},
-{
-"term": "돼지",
-"traffic": "100+",
-"time": "2026-12-22T20:30:00+00:00",
-"news": [
-{
-"title": "새벽 경기 용인서 대형 돈사 화재…돼지 6,780마리 폐사",
-"source": "돼지와사람",
-"link": "https://www.pigpeople.net/news/article.html?no=20542"
-},
-{
-"title": "찬바람 막아주려던 것인데…겨울마다 반복되는 돼지 떼죽음",
-"source": "한겨레",
-"link": "https://www.hani.co.kr/arti/area/honam/1293210.html"
-}
-],
-"new": true
-},
-{
-"term": "스페이스x 주가",
-"traffic": "200+",
-"time": "2026-12-22T20:20:00+00:00",
-"news": [
-{
-"title": "머스크, 미 아동에 스페이스X 2주씩 쐈다...트럼프 \"위대한 인물\"",
-"source": "YTN 사이언스",
-"link": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612221102443685"
-},
-{
-"title": "머스크·스페이스X, 미국 어린이 투자 계좌에 28억 달러 상당 주식 기부",
-"source": "VOA 한국어 홈페이지",
-"link": "https://www.voakorea.com/a/us-trump-accounts-spacex-/8238974.html"
-}
-],
-"new": true
-},
-{
-"term": "중앙일보",
-"traffic": "100+",
-"time": "2026-12-22T20:10:00+00:00",
-"news": [
-{
-"title": "공정위, 다우-CJ 컨소시엄의 중앙일보 인수 승인",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Economy/article/all/20261223/135251008/2"
-},
-{
-"title": "[M&A 캘린더][12월 21~25일] 중앙일보, 23일 5200억원 투자금 납입 예정 : 네이버 블로그",
-"source": "Naver Blog",
-"link": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224526246491&redirect=Dlog"
-}
-],
-"new": true
 }
 ],
 "trendSeen": [
-"하비에르 아기레",
 "하사",
 "하석진",
 "하워드 러트닉",
@@ -3816,6 +3849,7 @@
 "환승",
 "환율",
 "환자",
+"환태평양 조산대",
 "환호공원 스페이스워크",
 "환희",
 "황교안",
