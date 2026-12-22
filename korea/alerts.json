@@ -1,17 +1,18 @@
 {
-"updated": "2026-12-22T18:42:29.465347+00:00",
+"updated": "2026-12-22T18:44:47.669436+00:00",
 "errors": [],
 "events": [
 {
 "id": "1pHRGdTbjlxZzY5cVFBdwoc51726",
 "first": "2026-12-22T17:26:38+00:00",
-"last": "2026-12-22T18:09:36+00:00",
-"updated": "2026-12-22T18:14:59.324861+00:00",
+"last": "2026-12-22T18:35:37+00:00",
+"updated": "2026-12-22T18:44:47.669436+00:00",
 "headline": "S&P, 엔비디아 신용등급 강등",
 "cat": "기타",
 "regions": [],
 "sources": [
 "연합뉴스",
+"토큰포스트",
 "파이낸셜뉴스"
 ],
 "updates": [
@@ -28,10 +29,17 @@
 "link": "https://www.yna.co.kr/view/AKR20261223004000075",
 "time": "2026-12-22T18:09:36+00:00",
 "stage": "후속"
+},
+{
+"title": "엔비디아, S&P 장기 신용등급 AA-로 하향",
+"source": "토큰포스트",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wT3pjWmdzY2ZkQ3FteThGSFBBRjNGNy0tLVNYamx5X2RCQ2dsYm9iZG41dnMzYVZ3c2QxRXlOUVQtbGJGYU1URGtLOV9nVEJOZUR1ai1VbnTSAV5BVV95cUxPNTFpXzY5YS1Pdk5zcTNVUUlKeHFoNlo1RVJCeEppbmRDalYxamJTVklJTWs4OEZlV0tFVWJmcUNpeWEzZWVVQjlCS0xCWnB4ZGoxVzdlSWJZTlJtaC1R?oc=5",
+"time": "2026-12-22T18:35:37+00:00",
+"stage": "후속"
 }
 ],
 "level": "URGENT",
-"latest": "S&P, 엔비디아 신용등급 'AA-'로 강등…\"안보위험 식별력 의문\"",
+"latest": "엔비디아, S&P 장기 신용등급 AA-로 하향",
 "tok": [
 "AA",
 "강등",
@@ -39,7 +47,9 @@
 "신용등급",
 "안보위험",
 "엔비디아",
-"의문"
+"의문",
+"장기",
+"하향"
 ]
 },
 {
@@ -3103,7 +3113,7 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 4,
+"n30": 3,
 "base": 0.1,
 "spike": false
 },
@@ -3123,7 +3133,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 3,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
@@ -3164,7 +3174,7 @@
 },
 "단수": {
 "n30": 1,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "통신 장애": {
@@ -3368,7 +3378,7 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.07,
+"지진": 0.06,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
@@ -3380,7 +3390,7 @@
 "지하철": 0.05,
 "사고": 0.05,
 "실종": 0.05,
-"단수": 0.24,
+"단수": 0.32,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
