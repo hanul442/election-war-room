@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T23:05:26.615110+00:00",
+"updated": "2026-12-22T23:07:41.718547+00:00",
 "errors": [],
 "events": [
 {
@@ -88,7 +88,7 @@
 "id": "nFtYlZGVXJReEF6ay16OQoc52254",
 "first": "2026-12-22T22:54:00+00:00",
 "last": "2026-12-22T22:54:00+00:00",
-"updated": "2026-12-22T22:56:23.346481+00:00",
+"updated": "2026-12-22T23:07:41.718547+00:00",
 "headline": "경부고속도로 칠곡물류IC 인근 화물차 화재 발생",
 "cat": "재난",
 "regions": [
@@ -104,6 +104,13 @@
 "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xVXNGUjNGODZmbW9lSVJnMGt1YmR2Q1JZRTJxU1B3b1ljZ3RJcExrS1V1aldtMnRlZXBXRTFEbkVfQXFBWW1xSnN0cTBYSTBGTTBEZ3kzdEVVX0N3YnFtYlZGVXJReEF6ay16OQ?oc=5",
 "time": "2026-12-22T22:54:00+00:00",
 "stage": "얼럿"
+},
+{
+"title": "[속보] 경부고속도로 칠곡물류IC 인근 화물차 화재 발생",
+"source": "이투데이",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3eWlMcGxPOE5tOU9fY0x6Q2hFdnFyeUcyMExjVTBYUDFtOFpLb0s4RzdQOXZ5UWdTWXMtY2o3Nk50OF9JZ2NpS0dsZUxneHh1LXQ2bw?oc=5",
+"time": "2026-12-22T22:54:00+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
@@ -2808,8 +2815,8 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 9,
-"base": 1.8,
+"n30": 6,
+"base": 2.0,
 "spike": true
 },
 "화재": {
@@ -2849,17 +2856,17 @@
 },
 "속보": {
 "n30": 1,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "지하철": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "사고": {
 "n30": 2,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "실종": {
@@ -3125,24 +3132,24 @@
 "spikes": [
 {
 "term": "지진",
-"n30": 9,
-"base": 1.8,
+"n30": 6,
+"base": 2.0,
 "spike": true,
-"since": "2026-12-22T23:05:26.615110+00:00"
+"since": "2026-12-22T23:07:41.718547+00:00"
 }
 ],
 "baseline": {
-"지진": 1.98,
+"지진": 2.18,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.37,
+"정전": 0.33,
 "폭발": 0.05,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.24,
-"지하철": 0.14,
-"사고": 0.64,
+"속보": 0.32,
+"지하철": 0.13,
+"사고": 0.78,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
