@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T01:42:11.821136+00:00",
+"updated": "2026-12-22T01:44:31.294325+00:00",
 "errors": [],
 "events": [
 {
@@ -3260,11 +3260,11 @@
 },
 "폭발": {
 "n30": 2,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "붕괴": {
-"n30": 1,
+"n30": 0,
 "base": 0.6,
 "spike": false
 },
@@ -3290,7 +3290,7 @@
 },
 "사고": {
 "n30": 0,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "실종": {
@@ -3490,7 +3490,7 @@
 "n30": 6,
 "base": 1.1,
 "spike": true,
-"since": "2026-12-22T01:42:11.821136+00:00"
+"since": "2026-12-22T01:44:31.294325+00:00"
 }
 ],
 "baseline": {
@@ -3498,13 +3498,13 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.42,
-"붕괴": 0.56,
+"폭발": 0.38,
+"붕괴": 0.5,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 1.13,
+"속보": 1.12,
 "지하철": 0.05,
-"사고": 0.34,
+"사고": 0.31,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3671,6 +3671,60 @@
 },
 "trends": [
 {
+"term": "가디 아이젠코트",
+"traffic": "100+",
+"time": "2026-12-22T00:40:00+00:00",
+"news": [
+{
+"title": "이스라엘 총리실 \"트럼프-아이젠코트 회담, 이란 핵 대응 집중\"",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261222004300079"
+},
+{
+"title": "이 총리실 \"美정상회담, 이란 핵 문제 집중…공습으로 이란 전복 못해\"",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261222_0003918431"
+}
+],
+"new": true
+},
+{
+"term": "접종",
+"traffic": "100+",
+"time": "2026-12-22T00:40:00+00:00",
+"news": [
+{
+"title": "옆 동네는 무료인데…대상포진 접종도 지역 격차",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8744584"
+},
+{
+"title": "[기고] 피부 발진보다 먼저 찾아오는 대상포진 신경통… 조기 치료와 통증 관리 중요",
+"source": "공감신문",
+"link": "https://www.gokorea.kr/news/articleView.html?idxno=889741"
+}
+],
+"new": true
+},
+{
+"term": "의원님이 보우하사",
+"traffic": "100+",
+"time": "2026-12-22T00:30:00+00:00",
+"news": [
+{
+"title": "‘의원님이 보우하사’ 김윤석, 김선호에게만 보이는 귀신 된다",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/broadcasting-service/12239092"
+},
+{
+"title": "김윤석 사망→김선호 운명적 첫 만남…27년 1월 16일 첫방 (의보사)",
+"source": "스포츠동아",
+"link": "https://sports.donga.com/ent/article/all/20261221/135236009/1"
+}
+],
+"new": true
+},
+{
 "term": "동지팥죽",
 "traffic": "200+",
 "time": "2026-12-22T00:30:00+00:00",
@@ -3748,14 +3802,14 @@
 "time": "2026-12-22T00:10:00+00:00",
 "news": [
 {
-"title": "Source: 76ers' Joel Embiid (ankle) to be reevaluated in 1 week",
-"source": "ESPN",
-"link": "https://www.espn.com/nba/story/_/id/50841347/source-joel-embiid-ankle-reevaluated-one-week"
+"title": "76ers Hornets Basketball",
+"source": "Corsicana Daily Sun",
+"link": "https://www.corsicanadailysun.com/sports/national_sports/76ers-hornets-basketball/image_6ac7036a-1322-57ae-af16-5f2e954ace2e.html"
 },
 {
-"title": "Joel Embiid to miss Monday’s game with ankle injury, will be re-evaluated in a week",
-"source": "Inquirer.com",
-"link": "https://www.inquirer.com/sixers/joel-embiid-injury-report-ankle-re-evaluated-week-20261220.html"
+"title": "Wizards Basketball",
+"source": "sharonherald.com",
+"link": "https://www.sharonherald.com/news/nation/wizards-basketball/image_e19ae8f8-94fa-54bb-80a6-a3bf58696d69.html"
 }
 ],
 "new": true
@@ -3792,60 +3846,6 @@
 "title": "코브라, 사토시 비트코인(BTC) 110만개 이동이 최선이라며…동결·재산권 논쟁 재점화",
 "source": "제민일보",
 "link": "https://www.jemin.com/news/articleView.html?idxno=853421"
-}
-],
-"new": true
-},
-{
-"term": "아리엘 후라도",
-"traffic": "100+",
-"time": "2026-12-21T23:40:00+00:00",
-"news": [
-{
-"title": "'쉽지 않다'던 후라도·디아즈 재계약, 삼성은 어떻게 붙잡았나",
-"source": "뉴스1",
-"link": "https://www.news1.kr/sports/baseball/6393388"
-},
-{
-"title": "6700만 원에 프로 데뷔→팔꿈치 수술→한국서 67억 벌었다…美 매체가 주목한 후라도의 인생 역전",
-"source": "조선일보",
-"link": "https://www.chosun.com/sports/baseball/2026/12/20/GVTDANDGGQZDIYTCMFRTGYZYGA/"
-}
-],
-"new": true
-},
-{
-"term": "에일리",
-"traffic": "10000+",
-"time": "2026-12-21T23:30:00+00:00",
-"news": [
-{
-"title": "에일리·최시훈, 결혼 1년8개월 만에 파경…“서로의 앞날 응원”",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Culture/article/all/20261222/135243862/1"
-},
-{
-"title": "에일리, 최시훈과 2년 만에 이혼…\"서로의 앞날 응원\"",
-"source": "연합뉴스TV",
-"link": "https://www.yonhapnewstv.co.kr/news/AKR202612221020089KR"
-}
-],
-"new": true
-},
-{
-"term": "군산시",
-"traffic": "500+",
-"time": "2026-12-21T23:30:00+00:00",
-"news": [
-{
-"title": "군산항, 해상풍력 기자재 수송 기지로…1천200억원 민간 투자",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261221099400055"
-},
-{
-"title": "정부, 해상풍력 경쟁력 강화 전략 마련…비용절감·공급망 육성 추진",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261222_0003918595"
 }
 ],
 "new": true
