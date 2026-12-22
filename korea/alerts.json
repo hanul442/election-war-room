@@ -1,19 +1,21 @@
 {
-"updated": "2026-12-22T02:48:21.430862+00:00",
+"updated": "2026-12-22T02:50:38.775232+00:00",
 "errors": [],
 "events": [
 {
 "id": "viewAKR202612220916000040233",
 "first": "2026-12-22T02:33:49+00:00",
-"last": "2026-12-22T02:43:25+00:00",
-"updated": "2026-12-22T02:48:21.430862+00:00",
+"last": "2026-12-22T02:47:44+00:00",
+"updated": "2026-12-22T02:50:38.775232+00:00",
 "headline": "중수청, 한화오션 거제 본사 압수수색…직원 기술유출 혐의",
 "cat": "기타",
 "regions": [
-"경남"
+"경남",
+"서울"
 ],
 "sources": [
 "연합뉴스",
+"조선일보",
 "천지일보"
 ],
 "updates": [
@@ -30,19 +32,65 @@
 "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxRWtyVHhCNTdjNGxjMFVmWTRQMEdaT0F6VjNYbEY1QXJZSnA5WlJQbmV0aVVpZHV4ZE1zNlJnbUw2Tk9LeW9tRkF4aGM2VlNTTjRCSDh5XzdJUjdiR3JFNXNpcXh4N3BFSlE?oc=5",
 "time": "2026-12-22T02:43:25+00:00",
 "stage": "속보"
+},
+{
+"title": "서울중수청, '前직장 기술유출' 한화오션 거제본사 압수수색",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261222092600004",
+"time": "2026-12-22T02:43:29+00:00",
+"stage": "후속"
+},
+{
+"title": "중수청, 한화오션 압수수색…기술 유출 의혹",
+"source": "조선일보",
+"link": "https://www.chosun.com/national/court_law/2026/12/22/5ZSI626EUZF4RDJIQ2IEMYA4IY/",
+"time": "2026-12-22T02:47:44+00:00",
+"stage": "후속"
 }
 ],
 "level": "URGENT",
-"latest": "한화오션 직원 기술유출 의혹… 중수청, 거제 본사 압수수색",
+"latest": "중수청, 한화오션 압수수색…기술 유출 의혹",
 "tok": [
+"前직장",
 "거제",
+"거제본사",
+"기술",
 "기술유출",
 "본사",
+"서울중수청",
 "압수수색",
+"유출",
 "중수청",
 "직원",
 "한화오션",
 "혐의"
+]
+},
+{
+"id": "3Z0V1hHSmRBS1pjQVFXdwoc50246",
+"first": "2026-12-22T02:46:02+00:00",
+"last": "2026-12-22T02:46:02+00:00",
+"updated": "2026-12-22T02:50:38.775232+00:00",
+"headline": "경부고속도로 사고처리중",
+"cat": "교통",
+"regions": [],
+"sources": [
+"스페셜타임스"
+],
+"updates": [
+{
+"title": "[속보] 경부고속도로 사고처리중",
+"source": "스페셜타임스",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWdDY1VXR6dHBNSmZ6OFpod2VoNW56Z2JLNHRfZjMxbFlBU1Q2M09aNXNiWk1mYjVGTVAtMUU0Nm5sS19zbDB3R1VWOVpIOVl2WkZPU3Jlbkc4a3NQLWpabXN4R3Z0V1hHSmRBS1pjQVFXdw?oc=5",
+"time": "2026-12-22T02:46:02+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "경부고속도로 사고처리중",
+"tok": [
+"경부고속도",
+"사고처리중"
 ]
 },
 {
@@ -3348,41 +3396,6 @@
 "피의자",
 "한국인"
 ]
-},
-{
-"id": "wNISX20261222_00039188970109",
-"first": "2026-12-22T01:09:40+00:00",
-"last": "2026-12-22T01:09:40+00:00",
-"updated": "2026-12-22T01:12:22.687374+00:00",
-"headline": "택배 배송 민원 2년 새 62% 급증…권익위, 연말연시 '민원주의보'",
-"cat": "재난",
-"regions": [
-"강원"
-],
-"sources": [
-"뉴시스"
-],
-"updates": [
-{
-"title": "택배 배송 민원 2년 새 62% 급증…권익위, 연말연시 '민원주의보'",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261222_0003918897",
-"time": "2026-12-22T01:09:40+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "택배 배송 민원 2년 새 62% 급증…권익위, 연말연시 '민원주의보'",
-"tok": [
-"2년",
-"권익위",
-"급증",
-"민원",
-"민원주의보",
-"배송",
-"연말연시",
-"택배"
-]
 }
 ],
 "sns": {
@@ -3393,8 +3406,8 @@
 "spike": false
 },
 "화재": {
-"n30": 1,
-"base": 0.7,
+"n30": 0,
+"base": 0.8,
 "spike": false
 },
 "불났": {
@@ -3408,9 +3421,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 6,
+"n30": 4,
 "base": 1.6,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 0,
@@ -3428,7 +3441,7 @@
 "spike": false
 },
 "속보": {
-"n30": 13,
+"n30": 11,
 "base": 0.1,
 "spike": true
 },
@@ -3439,7 +3452,7 @@
 },
 "사고": {
 "n30": 0,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "실종": {
@@ -3634,16 +3647,6 @@
 "url": "https://www.youtube.com/watch?v=ND0-_JypU2k"
 },
 {
-"text": "#광고\n오늘의 뉴스\n화재 가장 많은 계절은 겨울…소방청 예방대책 실시\n기사 보기: https://dailyissue.net/SO3wHL",
-"handle": "todaypicknews.bsky.social",
-"name": "todaypicknews.bsky.social",
-"time": "2026-12-22T02:20:07.241Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/todaypicknews.bsky.social/post/3n57yiho2s42d",
-"term": "화재"
-},
-{
 "platform": "YouTube",
 "text": "\"대통령이 지시했는데 왜?\" 폭발한 이 대통령 결국… / KNN",
 "handle": "UC1ifSsWUG241rRfK0ezYCgA",
@@ -3682,32 +3685,25 @@
 ],
 "spikes": [
 {
-"term": "폭발",
-"n30": 6,
-"base": 1.6,
-"spike": true,
-"since": "2026-12-22T02:48:21.430862+00:00"
-},
-{
 "term": "속보",
-"n30": 13,
+"n30": 11,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-22T02:48:21.430862+00:00"
+"since": "2026-12-22T02:50:38.775232+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 0.77,
+"화재": 0.69,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.58,
+"폭발": 1.52,
 "붕괴": 0.05,
-"대피": 0.19,
+"대피": 0.17,
 "미사일": 0.05,
-"속보": 0.07,
+"속보": 0.06,
 "지하철": 1.04,
-"사고": 0.69,
+"사고": 0.62,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
