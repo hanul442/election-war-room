@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-23T21:32:31.056888+00:00",
+"updated": "2026-12-23T21:34:46.698130+00:00",
 "errors": [],
 "events": [
 {
 "id": "wNISX20261224_00039221362056",
 "first": "2026-12-23T20:56:47+00:00",
-"last": "2026-12-23T21:26:12+00:00",
-"updated": "2026-12-23T21:30:14.953630+00:00",
+"last": "2026-12-23T21:27:00+00:00",
+"updated": "2026-12-23T21:34:46.698130+00:00",
 "headline": "美재무 \"미중 무역휴전 6개월 연장…내년 7월10일까지\"",
 "cat": "경제",
 "regions": [],
@@ -22,6 +22,7 @@
 "스페셜타임스",
 "아시아경제",
 "연합뉴스",
+"연합뉴스TV",
 "파이낸셜뉴스"
 ],
 "updates": [
@@ -143,10 +144,17 @@
 "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907655&plink=RSSLINK&cooper=RSSREADER",
 "time": "2026-12-23T21:26:12+00:00",
 "stage": "속보"
+},
+{
+"title": "[속보] 美재무 \"中과 무역휴전 내년 7월10일까지 연장\"",
+"source": "연합뉴스TV",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PU0V2b2RpWXlXWE9MaWpTUnM0d09wNl9vMDNiQzlVVkVLWlVNd3MxVlo5U1FKR1IxT2dHZTZfZFpOc0hqM3FaRWtMQTlqRkNNZThPMmJtS2tuSndzVlJfcGhOZ1BNYjA?oc=5",
+"time": "2026-12-23T21:27:00+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
-"latest": "미 재무 \"중국과 무역휴전 내년 7월 10일까지 6개월 연장합의\"",
+"latest": "美재무 \"中과 무역휴전 내년 7월10일까지 연장\"",
 "tok": [
 "10일까지",
 "6개월",
@@ -2212,8 +2220,8 @@
 "spike": false
 },
 "폭발": {
-"n30": 4,
-"base": 0.8,
+"n30": 3,
+"base": 0.7,
 "spike": false
 },
 "붕괴": {
@@ -2243,7 +2251,7 @@
 },
 "사고": {
 "n30": 1,
-"base": 1.8,
+"base": 1.7,
 "spike": false
 },
 "실종": {
@@ -2497,21 +2505,21 @@
 "n30": 10,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-23T21:32:31.056888+00:00"
+"since": "2026-12-23T21:34:46.698130+00:00"
 }
 ],
 "baseline": {
-"지진": 0.37,
+"지진": 0.33,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.69,
+"폭발": 0.62,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.1,
+"속보": 0.09,
 "지하철": 0.05,
-"사고": 1.69,
+"사고": 1.62,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2732,6 +2740,42 @@
 },
 "trends": [
 {
+"term": "보험",
+"traffic": "200+",
+"time": "2026-12-23T20:30:00+00:00",
+"news": [
+{
+"title": "보험개발원 부원장에 임주혁 손해보험부문장 선임",
+"source": "이투데이",
+"link": "https://bravo.etoday.co.kr/view/atc_view/20802"
+},
+{
+"title": "보험개발원, 신임 부원장에 임주혁 상무 선임",
+"source": "연합인포맥스",
+"link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451001"
+}
+],
+"new": true
+},
+{
+"term": "대구광역시",
+"traffic": "100+",
+"time": "2026-12-23T20:30:00+00:00",
+"news": [
+{
+"title": "대구광역시, 중앙로 전용지구 운영 개선 논의 착수...시민협의회 첫 회의",
+"source": "국제뉴스",
+"link": "https://www.gukjenews.com/news/articleView.html?idxno=3791288"
+},
+{
+"title": "대구시, 중앙로 대중교통전용지구 운영 개선 논의 본격화",
+"source": "브레이크뉴스",
+"link": "https://www.breaknews.com/1263340"
+}
+],
+"new": true
+},
+{
 "term": "김민석",
 "traffic": "500+",
 "time": "2026-12-23T19:00:00+00:00",
@@ -2871,42 +2915,6 @@
 "title": "심형탁, 사야 쌍둥이 임신 방송 첫 공개…\"다섯 식구 완성됐다\"",
 "source": "제민일보",
 "link": "https://www.jemin.com/news/articleView.html?idxno=854726"
-}
-],
-"new": true
-},
-{
-"term": "김희애",
-"traffic": "200+",
-"time": "2026-12-23T14:40:00+00:00",
-"news": [
-{
-"title": "김희애 목에 밀착한 노상현, 단추 풀어내며 치명적 무드…'골드디거' 포스터 공개",
-"source": "Chosunbiz",
-"link": "https://biz.chosun.com/entertainment/tv/2026/12/23/GUYDAM3CMRTDIOLGGVQTQNDDMQ/"
-},
-{
-"title": "김희애, 23세 연하와 아슬아슬 로맨스 끝 \"스태프들 고마워\"",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261222_0003919818"
-}
-],
-"new": true
-},
-{
-"term": "신유빈",
-"traffic": "100+",
-"time": "2026-12-23T14:10:00+00:00",
-"news": [
-{
-"title": "신유빈·임종훈, 종합탁구선수권 출격…혼합복식 2연패 도전",
-"source": "이투데이",
-"link": "https://www.etoday.co.kr/news/view/2664449"
-},
-{
-"title": "전국남녀종합탁구선수권대회 제천서 23일 개막",
-"source": "충청매일",
-"link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119158"
 }
 ],
 "new": true
