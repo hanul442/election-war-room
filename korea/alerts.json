@@ -1,7 +1,67 @@
 {
-"updated": "2026-12-23T22:20:41.695208+00:00",
+"updated": "2026-12-23T22:23:00.617629+00:00",
 "errors": [],
 "events": [
+{
+"id": "XZmWllHbF8zMFNsaHlXQQoc52220",
+"first": "2026-12-23T22:20:27+00:00",
+"last": "2026-12-23T22:20:27+00:00",
+"updated": "2026-12-23T22:23:00.617629+00:00",
+"headline": "경부고속도로 화물차 사고처리중",
+"cat": "교통",
+"regions": [],
+"sources": [
+"스페셜타임스"
+],
+"updates": [
+{
+"title": "[속보] 경부고속도로 화물차 사고처리중",
+"source": "스페셜타임스",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QMGJnSTVYVjNkRm1GVHRTMmt6cUZlR2ZoZWJHOFF0aThIVXFjcDh5RVozVUlsakNZb0drckFYVHJqOEVoelJRV0RCa2tVMmtScGJ4ME1MaF9mamwwWDV5ZGtySXZmWllHbF8zMFNsaHlXQQ?oc=5",
+"time": "2026-12-23T22:20:27+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "경부고속도로 화물차 사고처리중",
+"tok": [
+"경부고속도",
+"사고처리중",
+"화물차"
+]
+},
+{
+"id": "wNISX20261224_00039221442218",
+"first": "2026-12-23T22:18:50+00:00",
+"last": "2026-12-23T22:18:50+00:00",
+"updated": "2026-12-23T22:23:00.617629+00:00",
+"headline": "파라과이 대통령, 전국 홍수에 엘니뇨 기후재앙을 선포",
+"cat": "재난",
+"regions": [],
+"sources": [
+"뉴시스"
+],
+"updates": [
+{
+"title": "파라과이 대통령, 전국 홍수에 엘니뇨 기후재앙을 선포",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261224_0003922144",
+"time": "2026-12-23T22:18:50+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "파라과이 대통령, 전국 홍수에 엘니뇨 기후재앙을 선포",
+"tok": [
+"기후재앙",
+"대통령",
+"선포",
+"엘니뇨",
+"전국",
+"파라과",
+"홍수"
+]
+},
 {
 "id": "wNISX20261224_00039221362056",
 "first": "2026-12-23T20:56:47+00:00",
@@ -242,7 +302,7 @@
 "id": "viewAKR202612240104000712142",
 "first": "2026-12-23T21:42:09+00:00",
 "last": "2026-12-23T22:14:00+00:00",
-"updated": "2026-12-23T22:15:57.526545+00:00",
+"updated": "2026-12-23T22:23:00.617629+00:00",
 "headline": "트럼프 \"미중 무역휴전 연장으로 추가 긴장고조 없을 것\"",
 "cat": "경제",
 "regions": [],
@@ -309,6 +369,13 @@
 "title": "[속보] 트럼프 “미·중 무역휴전 연장, 추가 긴장고조 없을 것”",
 "source": "경향신문",
 "link": "https://www.khan.co.kr/article/202612240714001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+"time": "2026-12-23T22:14:00+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보] 트럼프 “미·중 무역휴전 연장, 추가 긴장고조 없을 것”",
+"source": "경향신문",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45ajBTeFJhaXkzVmpvZDEwVHZFSWRIVFE0WVhJR3dob3B2dEdaVE1xUXZfd2VGVGtnTm5UTFRqekhDWnNKNXV4LXlhbWh4ek5UR1p3S013VWVhZ9IBX0FVX3lxTE9CSUhaci1iX0NSN3c5YmJxemlnME56aTBwRDBkak90ajVYb2lFejlUZFlCTENfV0xtckY1eE9GaVR3ZWEzQ29TaUR5Q2dIUDgyR2lMM3Fna3plUFdMaHpr?oc=5",
 "time": "2026-12-23T22:14:00+00:00",
 "stage": "속보"
 }
@@ -2124,8 +2191,8 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 3,
-"base": 0.9,
+"n30": 2,
+"base": 1.0,
 "spike": false
 },
 "화재": {
@@ -2169,13 +2236,13 @@
 "spike": false
 },
 "지하철": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "사고": {
 "n30": 0,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "실종": {
@@ -2372,17 +2439,17 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 1.0,
+"지진": 1.1,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.08,
+"폭발": 0.07,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 0.35,
+"사고": 0.32,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
