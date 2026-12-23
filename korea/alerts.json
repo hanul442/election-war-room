@@ -1,18 +1,19 @@
 {
-"updated": "2026-12-23T00:09:46.291622+00:00",
+"updated": "2026-12-23T00:12:01.956499+00:00",
 "errors": [],
 "events": [
 {
 "id": "yREpId25XNVphdkdYRThZoc50000",
 "first": "2026-12-23T00:00:00+00:00",
-"last": "2026-12-23T00:04:37+00:00",
-"updated": "2026-12-23T00:07:29.370670+00:00",
+"last": "2026-12-23T00:05:34+00:00",
+"updated": "2026-12-23T00:12:01.956499+00:00",
 "headline": "코스닥 1.38p(0.19%) 오른 745.65(개장)",
 "cat": "경제",
 "regions": [],
 "sources": [
 "MTN 머니투데이방송",
 "뉴시스",
+"아주경제",
 "연합뉴스",
 "이투데이",
 "파이낸셜뉴스"
@@ -73,15 +74,33 @@
 "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UZl9venVVZnFNVzIzb2VsSnptcTZla0xxZ1JxaTE4ZmYxYUo3a042Rl9wNnBYeUs5NHBuWmlIaUtFRl9MZU4wUWlEQktNbWE0QkJjZUY3SGlCNzkxbjNN?oc=5",
 "time": "2026-12-23T00:04:37+00:00",
 "stage": "속보"
+},
+{
+"title": "코스피, 개장초 1%대 상승 출발…코스닥은 약보합세",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261223035300008",
+"time": "2026-12-23T00:05:04+00:00",
+"stage": "후속"
+},
+{
+"title": "[속보] 코스피, 27.23p(0.53%) 상승한 5200.64 출발",
+"source": "아주경제",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBia2ZmTGJ3TDVoOFByQmUxV0l0SE15SDFXRHBnYzZ5U0lCNUlvbDJIT0RQZ3c4eFJ1TDAwQmZ4Y0FTV3JTeEFhVFNBa1FUSF9OaFgwRnRDM0d1QQ?oc=5",
+"time": "2026-12-23T00:05:34+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
-"latest": "코스피, 0.53% 오른 5200.64 출발",
+"latest": "코스피, 27.23p(0.53%) 상승한 5200.64 출발",
 "tok": [
 "23p",
 "38p",
 "38포인트",
 "개장",
+"개장초",
+"상승",
+"상승한",
+"약보합세",
 "오른",
 "출발",
 "코스닥",
@@ -3486,8 +3505,8 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 4,
-"base": 3.0,
+"n30": 2,
+"base": 2.8,
 "spike": false
 },
 "화재": {
@@ -3497,7 +3516,7 @@
 },
 "불났": {
 "n30": 1,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "정전": {
@@ -3517,7 +3536,7 @@
 },
 "대피": {
 "n30": 0,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "미사일": {
@@ -3526,18 +3545,18 @@
 "spike": false
 },
 "속보": {
-"n30": 1,
-"base": 0.4,
+"n30": 0,
+"base": 0.3,
 "spike": false
 },
 "지하철": {
-"n30": 5,
-"base": 0.8,
-"spike": true
+"n30": 2,
+"base": 0.9,
+"spike": false
 },
 "사고": {
 "n30": 0,
-"base": 1.1,
+"base": 1.0,
 "spike": false
 },
 "실종": {
@@ -3632,16 +3651,6 @@
 "time": "2026-12-22T23:41:19Z",
 "term": "지하철",
 "url": "https://www.youtube.com/watch?v=1FUiGFcucF4"
-},
-{
-"text": "지진알리미선 알림 안왔어..",
-"handle": "akrud885.bsky.social",
-"name": "쿠로🔒",
-"time": "2026-12-22T23:41:14.741Z",
-"likes": 1,
-"reposts": 0,
-"url": "https://bsky.app/profile/akrud885.bsky.social/post/3n5ca3cnfic2c",
-"term": "지진"
 },
 {
 "platform": "YouTube",
@@ -3779,27 +3788,19 @@
 "url": "https://www.youtube.com/watch?v=lCI8dg97xes"
 }
 ],
-"spikes": [
-{
-"term": "지하철",
-"n30": 5,
-"base": 0.8,
-"spike": true,
-"since": "2026-12-23T00:09:46.291622+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 2.77,
-"화재": 0.2,
-"불났": 0.24,
+"지진": 2.49,
+"화재": 0.18,
+"불났": 0.32,
 "정전": 0.05,
-"폭발": 0.2,
+"폭발": 0.18,
 "붕괴": 0.05,
-"대피": 0.24,
+"대피": 0.22,
 "미사일": 0.05,
-"속보": 0.32,
-"지하철": 0.95,
-"사고": 1.01,
+"속보": 0.29,
+"지하철": 1.05,
+"사고": 0.91,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
