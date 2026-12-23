@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T04:43:55.903380+00:00",
+"updated": "2026-12-23T04:46:10.897135+00:00",
 "errors": [],
 "events": [
 {
@@ -500,7 +500,7 @@
 "id": "NjaVVmOVozQk9mQXlhWEUoc50427",
 "first": "2026-12-23T04:27:32+00:00",
 "last": "2026-12-23T04:27:32+00:00",
-"updated": "2026-12-23T04:34:49.191115+00:00",
+"updated": "2026-12-23T04:46:10.897135+00:00",
 "headline": "메지온 주가 9% 급등…장중 VI 발동",
 "cat": "경제",
 "regions": [],
@@ -514,6 +514,13 @@
 "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRQzJiTmY4U2I1LU9xSmdnYkZvODhWdmJlR1VIemRWY3FnbEFGbE5Ea0JVMjdCMjFER3cwSFVmVmNBVkZsNnRWNnNHaVJJX3E5YWk3cXZfOUNjaVVmOVozQk9mQXlhWEU?oc=5",
 "time": "2026-12-23T04:27:32+00:00",
 "stage": "얼럿"
+},
+{
+"title": "[속보] 메지온 주가 9% 급등…장중 VI 발동",
+"source": "CBC뉴스",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hM3JkakdrV2JCRHFDbzVJS3g2clNoU2pYbi15THRYY1dNZFBkUDBVLWNBQ080azlTdmRqQjJ1ZlhvdEJFRUdqZWY2MGo0Z0RZaUJaSXQ2NFYzdE1Dd2ViazEyRnU0d25f?oc=5",
+"time": "2026-12-23T04:27:32+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
@@ -4113,13 +4120,13 @@
 "spike": false
 },
 "정전": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "폭발": {
 "n30": 1,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "붕괴": {
@@ -4138,18 +4145,18 @@
 "spike": false
 },
 "속보": {
-"n30": 6,
+"n30": 5,
 "base": 0.9,
 "spike": true
 },
 "지하철": {
-"n30": 2,
-"base": 0.4,
+"n30": 1,
+"base": 0.5,
 "spike": false
 },
 "사고": {
 "n30": 3,
-"base": 1.5,
+"base": 1.6,
 "spike": false
 },
 "실종": {
@@ -4417,28 +4424,28 @@
 "n30": 5,
 "base": 0.5,
 "spike": true,
-"since": "2026-12-23T04:43:55.903380+00:00"
+"since": "2026-12-23T04:46:10.897135+00:00"
 },
 {
 "term": "속보",
-"n30": 6,
+"n30": 5,
 "base": 0.9,
 "spike": true,
-"since": "2026-12-23T04:43:55.903380+00:00"
+"since": "2026-12-23T04:46:10.897135+00:00"
 }
 ],
 "baseline": {
-"지진": 0.51,
+"지진": 0.56,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.42,
+"폭발": 0.38,
 "붕괴": 0.05,
-"대피": 0.16,
+"대피": 0.14,
 "미사일": 0.05,
-"속보": 0.9,
-"지하철": 0.47,
-"사고": 1.63,
+"속보": 0.91,
+"지하철": 0.52,
+"사고": 1.77,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4623,6 +4630,24 @@
 },
 "trends": [
 {
+"term": "뮤즈",
+"traffic": "500+",
+"time": "2026-12-23T03:40:00+00:00",
+"news": [
+{
+"title": "메타, AI 에이전트끼리 대화해 약속 잡는 '뮤즈 네트워크' 출시",
+"source": "제민일보",
+"link": "https://www.jemin.com/news/articleView.html?idxno=854236"
+},
+{
+"title": "韓 이어 대만서도 메타와 거리 둔 쿠팡…AI 쇼핑 독자노선 걷나",
+"source": "아이뉴스24",
+"link": "http://www.inews24.com/view/9990918"
+}
+],
+"new": true
+},
+{
 "term": "김문수",
 "traffic": "200+",
 "time": "2026-12-23T03:40:00+00:00",
@@ -4646,14 +4671,14 @@
 "time": "2026-12-23T03:40:00+00:00",
 "news": [
 {
-"title": "트로트 가수 신성, 단양 여행에서 자연과 여유 만끽",
-"source": "전남일보|진일보",
-"link": "https://www.jnilbo.com/news/articleView.html?idxno=90000096703"
+"title": "트로트 가수 성민지, ‘사랑나눔 종이비행기 후원의 밤’서 열창",
+"source": "더퍼블릭",
+"link": "https://www.thepublic.kr/news/articleView.html?idxno=332856"
 },
 {
-"title": "트로트 가수 김소유 결혼…\"평생 함께하기로 약속\"",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261221039900005"
+"title": "[단독]가수 성민지, 제20회 ‘종이나눔사랑비행기’ 송년회 특별무대",
+"source": "더퍼블릭",
+"link": "https://www.thepublic.kr/news/articleView.html?idxno=332502"
 }
 ],
 "new": true
@@ -4682,21 +4707,21 @@
 "time": "2026-12-23T03:10:00+00:00",
 "news": [
 {
+"title": "[속보]문재인 전 대통령 ‘뇌물 혐의’ 국민참여재판 배제결정 수용…일반 재판 절차 밟기로",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612231114011"
+},
+{
 "title": "文 “국민참여재판 배제 결정 수용”… 항고 포기",
 "source": "동아일보",
 "link": "https://www.donga.com/news/Society/article/all/20261223/135253774/1"
-},
-{
-"title": "문재인 측, 국민참여재판 배제결정 수용…\"재판지연 원치 않아\"",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261223078500004"
 }
 ],
 "new": true
 },
 {
 "term": "삼전닉스",
-"traffic": "1000+",
+"traffic": "2000+",
 "time": "2026-12-23T03:10:00+00:00",
 "news": [
 {
@@ -4714,7 +4739,7 @@
 },
 {
 "term": "이재용",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-23T02:50:00+00:00",
 "news": [
 {
@@ -4780,24 +4805,6 @@
 "title": "'우아한형제들' 간판 내린다…김범석표 '배민' 2.0 속도↑",
 "source": "지디넷코리아",
 "link": "https://zdnet.co.kr/view/?no=20261217151751"
-}
-],
-"new": true
-},
-{
-"term": "통장",
-"traffic": "2000+",
-"time": "2026-12-23T02:30:00+00:00",
-"news": [
-{
-"title": "NH농협은행, 고금리 파킹통장 출시…1억까지 연 2% 이자",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261222_0003919022"
-},
-{
-"title": "[경제스냅] NH농협은행, 연 2.0% 파킹통장 'NH머니플러스박스' 출시",
-"source": "매일경제 마켓",
-"link": "https://stock.mk.co.kr/news/view/1221755"
 }
 ],
 "new": true
