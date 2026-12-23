@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T08:00:44.537172+00:00",
+"updated": "2026-12-23T08:02:59.533768+00:00",
 "errors": [],
 "events": [
 {
@@ -360,7 +360,7 @@
 "id": "wNISX20261223_00039217260747",
 "first": "2026-12-23T07:47:50+00:00",
 "last": "2026-12-23T07:54:34+00:00",
-"updated": "2026-12-23T08:00:44.537172+00:00",
+"updated": "2026-12-23T08:02:59.533768+00:00",
 "headline": "서울중앙지법 판사들 \"탄핵소추·직무정지에 깊은 우려와 유감\"",
 "cat": "정치",
 "regions": [
@@ -374,6 +374,7 @@
 "이투데이",
 "조선일보",
 "중앙일보",
+"채널A",
 "파이낸셜뉴스"
 ],
 "updates": [
@@ -423,6 +424,13 @@
 "title": "[속보] 서울중앙지법 전체판사 \"대법원장 탄핵소추와 직무정지, 깊은 우려와 유감\"",
 "source": "이투데이",
 "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1CSEFicHZTVWUyR3Fkbllnb0swSVlXcUVKR2xsb3ltV1hFbm43QjVvYzlGNExXQ2xCeTJQcDcwajNseFpmMU5jaFlMMHlmWTBNVFA5Xw?oc=5",
+"time": "2026-12-23T07:53:00+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보]서울중앙지법 판사들 “초유의 대법원장 탄핵 및 직무정지에 깊은 유감”",
+"source": "채널A",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xT3JBLW9ReE0zNm95Qk1BQkM0V2JyLVl6dVByd1JRN3BfYW5HOGlFbVdhUUYzQlB0VG8taGhTNzFTc0JPZjcwNW5YRmFmR0J2QmdVc0p3Q05jYVVvYWZqZEVrek5TSS16ZEgySGlRcmNXYVlIZmtsVFZiV2ZEd9IBY0FVX3lxTFBGajk1b3QtU0prbzdjMlFwUi00WVF6SFFzdHRRTHdORXIwQUZSZTFvdnlEZmVVNm15SVNjbHNvUnVNc09DLWVuN1RGV3B0LXFMcEczYk5DVElONzBkMllLamRnUQ?oc=5",
 "time": "2026-12-23T07:53:00+00:00",
 "stage": "속보"
 },
@@ -4429,13 +4437,13 @@
 "spike": false
 },
 "폭발": {
-"n30": 3,
+"n30": 2,
 "base": 0.8,
 "spike": false
 },
 "붕괴": {
 "n30": 0,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "대피": {
@@ -4449,18 +4457,18 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 4,
 "base": 0.8,
-"spike": true
+"spike": false
 },
 "지하철": {
-"n30": 3,
-"base": 0.9,
+"n30": 2,
+"base": 0.8,
 "spike": false
 },
 "사고": {
 "n30": 6,
-"base": 4.6,
+"base": 4.8,
 "spike": false
 },
 "실종": {
@@ -4470,7 +4478,7 @@
 },
 "단수": {
 "n30": 0,
-"base": 1.1,
+"base": 1.0,
 "spike": false
 },
 "통신 장애": {
@@ -4740,29 +4748,21 @@
 "url": "https://www.youtube.com/watch?v=3_gq-CiLZPc"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 0.8,
-"spike": true,
-"since": "2026-12-23T08:00:44.537172+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.13,
+"지진": 0.12,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.81,
-"붕괴": 0.33,
+"폭발": 0.83,
+"붕괴": 0.3,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.78,
-"지하철": 0.84,
-"사고": 4.75,
-"실종": 0.09,
-"단수": 1.0,
+"속보": 0.8,
+"지하철": 0.76,
+"사고": 4.88,
+"실종": 0.08,
+"단수": 0.9,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
@@ -4963,6 +4963,42 @@
 },
 "trends": [
 {
+"term": "hd현대중공업",
+"traffic": "500+",
+"time": "2026-12-23T07:00:00+00:00",
+"news": [
+{
+"title": "HD현대중공업, 외국인 근로자에 성과급 등 500억원 지급",
+"source": "해사신문",
+"link": "http://www.haesanews.com/news/articleView.html?idxno=154166"
+},
+{
+"title": "HD현대중, 외국인 근로자 1인당 최대 660만원 성과·격려금 지급",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261223067700057"
+}
+],
+"new": true
+},
+{
+"term": "강동윤",
+"traffic": "200+",
+"time": "2026-12-23T07:00:00+00:00",
+"news": [
+{
+"title": "강동윤·오유진 9단 백년가약…바둑 '세계 챔피언' 부부 탄생",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261223094200007"
+},
+{
+"title": "바둑계 '세계 챔피언 부부' 탄생…강동윤·오유진, 내년 2월 결혼",
+"source": "뉴스1",
+"link": "https://www.news1.kr/sports/general-sport/6396417"
+}
+],
+"new": true
+},
+{
 "term": "이부진",
 "traffic": "100+",
 "time": "2026-12-23T06:50:00+00:00",
@@ -4973,9 +5009,9 @@
 "link": "https://woman.chosun.com/news/articleView.html?idxno=127033"
 },
 {
-"title": "문체부, '2027 코리아그랜드세일' 개막…1천800개 기업 참여",
-"source": "매일경제 마켓",
-"link": "https://stock.mk.co.kr/news/view/1222396"
+"title": "1800개 기업 참여 '코리아그랜드세일' 개막…지역 관광·소비 확대",
+"source": "전자신문",
+"link": "https://www.etnews.com/20261223000353"
 }
 ],
 "new": true
@@ -5105,42 +5141,6 @@
 }
 ],
 "new": true
-},
-{
-"term": "파면",
-"traffic": "2000+",
-"time": "2026-12-23T05:30:00+00:00",
-"news": [
-{
-"title": "교수·연구자 500여명 “조희대 임기 전 파면해야, 대학가 극우 침투 우려”",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202612231501001"
-},
-{
-"title": "2026년 겨울, 法治의 위기",
-"source": "법률신문",
-"link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231560"
-}
-],
-"new": true
-},
-{
-"term": "한국은행 기준금리",
-"traffic": "200+",
-"time": "2026-12-23T05:30:00+00:00",
-"news": [
-{
-"title": "한은 “서울·수도권 아파트값, 2028년 하반기에 10% 이상 하락할 수도”",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Economy/article/all/20261223/135254067/1"
-},
-{
-"title": "한은 \"금리 0.75%p 올리면 서울 아파트값 11.3% 하락 효과\"",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/news/2026/econo/article/10002656_36932.html"
-}
-],
-"new": false
 }
 ],
 "trendSeen": [
