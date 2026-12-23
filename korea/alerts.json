@@ -1,17 +1,18 @@
 {
-"updated": "2026-12-23T13:30:11.619569+00:00",
+"updated": "2026-12-23T13:32:31.965984+00:00",
 "errors": [],
 "events": [
 {
 "id": "viewAKR202612231811000041306",
 "first": "2026-12-23T13:06:52+00:00",
 "last": "2026-12-23T13:27:03+00:00",
-"updated": "2026-12-23T13:30:11.619569+00:00",
+"updated": "2026-12-23T13:32:31.965984+00:00",
 "headline": "'曺탄핵소추 규탄' 대학생 등 국회앞 총궐기 집회 시작",
 "cat": "정치",
 "regions": [],
 "sources": [
 "매일신문",
+"시사저널",
 "연합뉴스"
 ],
 "updates": [
@@ -21,6 +22,13 @@
 "link": "https://www.yna.co.kr/view/AKR20261223181100004",
 "time": "2026-12-23T13:06:52+00:00",
 "stage": "얼럿"
+},
+{
+"title": "[속보] ‘曺 탄핵소추 규탄’ 대학생·시민 국회 앞 총궐기 집회 시작",
+"source": "시사저널",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIYjhHa1JkVUZOT0VfSVVWeUdHa3ZaQ2VHTTFYTnpkVWRlNmxKeTloM1VOWkhtZ245WTd5Y1ZtdnBoUGIxaGF0aG1IbWNzdnBXMFBiOUhZZUZrcXU1WFVPRTJZZVZZWVhNX0VSejF2ONIBc0FVX3lxTE1KYjB6N3NPeHNmOUVFcTV5dnhsbWVwaVhCNTNFd0JUWnNJVEZlcE9zcTVHM2hpVXRxOGRlcllMSE1qQ1Y5QVFud3psdkNWLUhIdmV6ZS1aLWNtRXZ5dlBDcjBDM21RZXRjLU1jYlZSTDc0eWc?oc=5",
+"time": "2026-12-23T13:19:43+00:00",
+"stage": "속보"
 },
 {
 "title": "[속보] `曺탄핵소추 규탄` 대학생 등 국회앞 총궐기 `오후 10시 8천500명 참여`",
@@ -36,14 +44,17 @@
 "10시",
 "8천500명",
 "曺탄핵소추",
+"국회",
 "국회앞",
 "규탄",
 "대학생",
+"시민",
 "시작",
 "오후",
 "집회",
 "참여",
-"총궐기"
+"총궐기",
+"탄핵소추"
 ]
 },
 {
@@ -4849,12 +4860,12 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 2,
+"n30": 5,
 "base": 1.5,
-"spike": false
+"spike": true
 },
 "화재": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -4869,8 +4880,8 @@
 "spike": false
 },
 "폭발": {
-"n30": 0,
-"base": 0.7,
+"n30": 3,
+"base": 0.6,
 "spike": false
 },
 "붕괴": {
@@ -4879,28 +4890,28 @@
 "spike": false
 },
 "대피": {
-"n30": 0,
-"base": 0.1,
-"spike": false
-},
-"미사일": {
-"n30": 0,
-"base": 0.1,
-"spike": false
-},
-"속보": {
-"n30": 0,
-"base": 0.1,
-"spike": false
-},
-"지하철": {
 "n30": 1,
 "base": 0.1,
 "spike": false
 },
+"미사일": {
+"n30": 1,
+"base": 0.1,
+"spike": false
+},
+"속보": {
+"n30": 10,
+"base": 0.1,
+"spike": true
+},
+"지하철": {
+"n30": 1,
+"base": 0.2,
+"spike": false
+},
 "사고": {
 "n30": 2,
-"base": 2.3,
+"base": 2.2,
 "spike": false
 },
 "실종": {
@@ -4931,6 +4942,52 @@
 },
 "posts": [
 {
+"platform": "YouTube",
+"text": "[속보] 135 대 44 압승! 제3대 순천시체육회장 이상대 3선 확정 #순천시체육회 #순천독립신문 #shorts",
+"handle": "UC3bqdtEdGQLVnWbZgoTaENg",
+"name": "순천독립신문",
+"time": "2026-12-23T13:31:38Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=WoaLMzYHIMI"
+},
+{
+"text": "네 지진 난 쿠키가 사브레^^;",
+"handle": "miluny.bsky.social",
+"name": "Milu_Seo",
+"time": "2026-12-23T13:31:22.744Z",
+"likes": 1,
+"reposts": 0,
+"url": "https://bsky.app/profile/miluny.bsky.social/post/3n5dohodqvc2j",
+"term": "지진"
+},
+{
+"platform": "YouTube",
+"text": "새벽 1시 41분의 신고 | 씨랜드 화재 참사 2",
+"handle": "UC4xH93DvpAskvBRN2U1XW6w",
+"name": "사건레코드 REC",
+"time": "2026-12-23T13:30:27Z",
+"term": "화재",
+"url": "https://www.youtube.com/watch?v=L8ph231MVoc"
+},
+{
+"platform": "YouTube",
+"text": "지진 같은 진동에 마을이 폐허로… 세르비아 폭약공장 대폭발 #shorts #해외이슈",
+"handle": "UC_xVZmoUB1875LGsIRDK7SQ",
+"name": "귀쫑일보",
+"time": "2026-12-23T13:30:25Z",
+"term": "지진",
+"url": "https://www.youtube.com/watch?v=7ibbHPrwlBM"
+},
+{
+"platform": "YouTube",
+"text": "[🔴 속보] YS 차남 김현철, 민주당에 격앙···\"주인 무는 적반하장의 미친 개들\" [이슈PLAY]",
+"handle": "UCWlV3Lz_55UaX4JsMj-z__Q",
+"name": "뉴스TVCHOSUN",
+"time": "2026-12-23T13:30:14Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=sY6zEdTKe5k"
+},
+{
 "text": "열차시간 때문에 전전긍긍하다가 별님 폴더인사를 못 찍었는데 이게 넘 아쉽네 섬세하고 진중한 사람 넘좋아 귀여워 근데 예정해둔 지하철 못 탔으면 열차 놓쳤겠다;; 이거 막차인데;; 다행",
 "handle": "jnxander.bsky.social",
 "name": "🌱🥔썬더방구 (두두지가없어)",
@@ -4939,6 +4996,24 @@
 "reposts": 0,
 "url": "https://bsky.app/profile/jnxander.bsky.social/post/3n5doa4nygc2r",
 "term": "지하철"
+},
+{
+"platform": "YouTube",
+"text": "[🔴 속보] 한국은행까지 세종으로···한은 노조 \"중앙은행을 욕보였다\" 맹반발 [이슈PLAY]",
+"handle": "UCWlV3Lz_55UaX4JsMj-z__Q",
+"name": "뉴스TVCHOSUN",
+"time": "2026-12-23T13:24:35Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=WP985WWaPiU"
+},
+{
+"platform": "YouTube",
+"text": "축구 경기 중 벌떼 난입에 선수들 전원 포복 대피?",
+"handle": "UC78eqdoi9LyZ4ttIMdHmOlw",
+"name": "오늘의 이슈 브리핑",
+"time": "2026-12-23T13:21:12Z",
+"term": "대피",
+"url": "https://www.youtube.com/watch?v=Blcuv1bbJho"
 },
 {
 "text": "파판\n뭐 풀크가 다시 사고를 쳤다고요? 이자식 당장 출동하겠습니다",
@@ -4951,6 +5026,87 @@
 "term": "사고"
 },
 {
+"platform": "YouTube",
+"text": "[SK텔레콤 주가전망] *장마감 속보* 희망퇴직 5800억 적자 우려와 4조 투자 의무, 지금 보유자분들 이 흐름 꼭 보세요.",
+"handle": "UCDD7F65-TmhV8BIPe0_yDWg",
+"name": "주식대첩TV",
+"time": "2026-12-23T13:18:25Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=MfaohUcX0xE"
+},
+{
+"platform": "YouTube",
+"text": "[시사팩트 오늘] [속보] 전남대생들, 46년 전 '민주화' 외쳤던 광장에서 학생총회",
+"handle": "UCWlV3Lz_55UaX4JsMj-z__Q",
+"name": "뉴스TVCHOSUN",
+"time": "2026-12-23T13:15:48Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=nl3rXaoHpVM"
+},
+{
+"platform": "YouTube",
+"text": "[오원익스체인지코인] 업비트 세력 659억 매집 초대형 속보! 폭등 직전 전량 매도 타점 #오원익스체인지코인전망",
+"handle": "UCp91XPuRonevk9BavL4OtBg",
+"name": "두바이 코인쿠키",
+"time": "2026-12-23T13:15:07Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=mKdO2NWB4Tc"
+},
+{
+"platform": "YouTube",
+"text": "[비에이치아이 주가전망] *마감 속보* 와..5만원 문턱 윗꼬리 속 숨겨진 외인 이탈, 지금 추격하면 후회할 확률 82%",
+"handle": "UCbRKyx8QDRGiK3YjiJw7IYA",
+"name": "슬기로운 주식생활",
+"time": "2026-12-23T13:15:06Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=wG4XEho17sY"
+},
+{
+"platform": "YouTube",
+"text": "(속보) 역사에 기록될 날, 국회로 대국민 행진...",
+"handle": "UCsteJIK-yA1PRfi4_VGBC2A",
+"name": "우팔롬아",
+"time": "2026-12-23T13:14:22Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=wzzCwgPaIh8"
+},
+{
+"platform": "YouTube",
+"text": "진해성 | 이날은 순둥미 폭발! 귀여움 한가득 우리 진스타💙",
+"handle": "UC3-L41kuhbLTtVC3W8-gGXw",
+"name": "진해성, 당신은 가왕 ",
+"time": "2026-12-23T13:14:21Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=5hCrQWtt5c4"
+},
+{
+"platform": "YouTube",
+"text": "오늘도 텐션 폭발💕 울둥이들🫰 #갈마동 #합기도 #천무#갈마초 #천무시범단#유치부#서부초#천무사랑1",
+"handle": "UCe3tbL4PGRFg2UGyvh4ZKEg",
+"name": "천무사랑2",
+"time": "2026-12-23T13:13:58Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=uZS0hwzOyZU"
+},
+{
+"platform": "YouTube",
+"text": "김정은, 핵무력 확대 재선언…2026년 탄도미사일 21회(전년 3.5배) [2026.12.23 기사] #Shorts",
+"handle": "UCxeozL5CRu_rB3QOFQ5ycFg",
+"name": "솔로몬뉴스 SOLOMON NEWS",
+"time": "2026-12-23T13:13:44Z",
+"term": "미사일",
+"url": "https://www.youtube.com/watch?v=lxVBydSwCig"
+},
+{
+"platform": "YouTube",
+"text": "단단한 땅이 흔들리는 이유: 지진과 단층 원리",
+"handle": "UC4ZQLpLvCUUoYa-hjb0rvCQ",
+"name": "당연한 비밀",
+"time": "2026-12-23T13:13:12Z",
+"term": "지진",
+"url": "https://www.youtube.com/watch?v=BcFvXev9hN8"
+},
+{
 "text": "머리 띵한게 좀 나아졌다고 이런거나 보고 있으니 조만간 사고 한 번 터질라나.",
 "handle": "nicehide.bsky.social",
 "name": "백충덕",
@@ -4959,6 +5115,33 @@
 "reposts": 0,
 "url": "https://bsky.app/profile/nicehide.bsky.social/post/3n5dngisef22m",
 "term": "사고"
+},
+{
+"platform": "YouTube",
+"text": "🔴LIVE [속보] 국회앞 총궐기 집회 시작 / 26.12.23 / KNN",
+"handle": "UC1ifSsWUG241rRfK0ezYCgA",
+"name": "KNN NEWS",
+"time": "2026-12-23T13:11:49Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=eYxWmIfQ040"
+},
+{
+"platform": "YouTube",
+"text": "집도 옷도 못 고르는 김용빈 때문에 기다리다 폭발해버린 몰사#노준#엄태웅#박찬우#곽준성#영우형#전사무엘#김용빈 [청주김용빈]",
+"handle": "UCNHW9mJpt4rXqC-sU8wUfCw",
+"name": "음지월드",
+"time": "2026-12-23T13:11:44Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=_P9fHszSStA"
+},
+{
+"platform": "YouTube",
+"text": "[속보] 5·18 발원지 전남대 학생총회 정족수 돌파…지금 표결 대기, 결과는? #shorts",
+"handle": "UCiT2b7tenYwWVAK7Sy-Rm0w",
+"name": "짤막뉴스",
+"time": "2026-12-23T13:11:38Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=rnRT7WVtMjI"
 },
 {
 "text": "【지진 정보】일본 시간 12월 23일 22:03경\n진원: Adjacent Sea of Tokara Islands (M2.0, 깊이 약 10km)\n최대 진도: 1\n진도 1: 가고시마현\n이 지진으로 인한 쓰나미 걱정은 없습니다.\n(일본 기상청 발표)\n#일본 #지진 #방재",
@@ -4979,30 +5162,226 @@
 "reposts": 0,
 "url": "https://bsky.app/profile/ko.soramoyou.yk-planning.jp/post/3n5dmzjxdwe2y",
 "term": "지진"
+},
+{
+"platform": "YouTube",
+"text": "[🔴속보] '체감 -20도' 지옥 한파에 8㎝ 대설까지…성탄절 '비상' / 연합뉴스TV(YonhapnewsTV)",
+"handle": "UCTHCOPwqNfZ0uiKOvFyhGwg",
+"name": "연합뉴스TV",
+"time": "2026-12-23T12:49:18Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=tzbSqSkGwoM"
 }
 ],
-"spikes": [],
+"spikes": [
+{
+"term": "지진",
+"n30": 5,
+"base": 1.5,
+"spike": true,
+"since": "2026-12-23T13:32:31.965984+00:00"
+},
+{
+"term": "속보",
+"n30": 10,
+"base": 0.1,
+"spike": true,
+"since": "2026-12-23T13:32:31.965984+00:00"
+}
+],
 "baseline": {
-"지진": 1.53,
+"지진": 1.68,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.62,
+"폭발": 0.56,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.24,
-"사고": 2.23,
-"실종": 0.22,
+"지하철": 0.32,
+"사고": 2.21,
+"실종": 0.2,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
 },
 "errors": [],
-"ytPosts": [],
-"ytAt": "2026-12-23T13:00:11.746601+00:00"
+"ytPosts": [
+{
+"platform": "YouTube",
+"text": "지진 같은 진동에 마을이 폐허로… 세르비아 폭약공장 대폭발 #shorts #해외이슈",
+"handle": "UC_xVZmoUB1875LGsIRDK7SQ",
+"name": "귀쫑일보",
+"time": "2026-12-23T13:30:25Z",
+"term": "지진",
+"url": "https://www.youtube.com/watch?v=7ibbHPrwlBM"
+},
+{
+"platform": "YouTube",
+"text": "[🔴 속보] YS 차남 김현철, 민주당에 격앙···\"주인 무는 적반하장의 미친 개들\" [이슈PLAY]",
+"handle": "UCWlV3Lz_55UaX4JsMj-z__Q",
+"name": "뉴스TVCHOSUN",
+"time": "2026-12-23T13:30:14Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=sY6zEdTKe5k"
+},
+{
+"platform": "YouTube",
+"text": "[속보] 135 대 44 압승! 제3대 순천시체육회장 이상대 3선 확정 #순천시체육회 #순천독립신문 #shorts",
+"handle": "UC3bqdtEdGQLVnWbZgoTaENg",
+"name": "순천독립신문",
+"time": "2026-12-23T13:31:38Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=WoaLMzYHIMI"
+},
+{
+"platform": "YouTube",
+"text": "새벽 1시 41분의 신고 | 씨랜드 화재 참사 2",
+"handle": "UC4xH93DvpAskvBRN2U1XW6w",
+"name": "사건레코드 REC",
+"time": "2026-12-23T13:30:27Z",
+"term": "화재",
+"url": "https://www.youtube.com/watch?v=L8ph231MVoc"
+},
+{
+"platform": "YouTube",
+"text": "[🔴 속보] 한국은행까지 세종으로···한은 노조 \"중앙은행을 욕보였다\" 맹반발 [이슈PLAY]",
+"handle": "UCWlV3Lz_55UaX4JsMj-z__Q",
+"name": "뉴스TVCHOSUN",
+"time": "2026-12-23T13:24:35Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=WP985WWaPiU"
+},
+{
+"platform": "YouTube",
+"text": "축구 경기 중 벌떼 난입에 선수들 전원 포복 대피?",
+"handle": "UC78eqdoi9LyZ4ttIMdHmOlw",
+"name": "오늘의 이슈 브리핑",
+"time": "2026-12-23T13:21:12Z",
+"term": "대피",
+"url": "https://www.youtube.com/watch?v=Blcuv1bbJho"
+},
+{
+"platform": "YouTube",
+"text": "[SK텔레콤 주가전망] *장마감 속보* 희망퇴직 5800억 적자 우려와 4조 투자 의무, 지금 보유자분들 이 흐름 꼭 보세요.",
+"handle": "UCDD7F65-TmhV8BIPe0_yDWg",
+"name": "주식대첩TV",
+"time": "2026-12-23T13:18:25Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=MfaohUcX0xE"
+},
+{
+"platform": "YouTube",
+"text": "[오원익스체인지코인] 업비트 세력 659억 매집 초대형 속보! 폭등 직전 전량 매도 타점 #오원익스체인지코인전망",
+"handle": "UCp91XPuRonevk9BavL4OtBg",
+"name": "두바이 코인쿠키",
+"time": "2026-12-23T13:15:07Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=mKdO2NWB4Tc"
+},
+{
+"platform": "YouTube",
+"text": "[비에이치아이 주가전망] *마감 속보* 와..5만원 문턱 윗꼬리 속 숨겨진 외인 이탈, 지금 추격하면 후회할 확률 82%",
+"handle": "UCbRKyx8QDRGiK3YjiJw7IYA",
+"name": "슬기로운 주식생활",
+"time": "2026-12-23T13:15:06Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=wG4XEho17sY"
+},
+{
+"platform": "YouTube",
+"text": "[시사팩트 오늘] [속보] 전남대생들, 46년 전 '민주화' 외쳤던 광장에서 학생총회",
+"handle": "UCWlV3Lz_55UaX4JsMj-z__Q",
+"name": "뉴스TVCHOSUN",
+"time": "2026-12-23T13:15:48Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=nl3rXaoHpVM"
+},
+{
+"platform": "YouTube",
+"text": "단단한 땅이 흔들리는 이유: 지진과 단층 원리",
+"handle": "UC4ZQLpLvCUUoYa-hjb0rvCQ",
+"name": "당연한 비밀",
+"time": "2026-12-23T13:13:12Z",
+"term": "지진",
+"url": "https://www.youtube.com/watch?v=BcFvXev9hN8"
+},
+{
+"platform": "YouTube",
+"text": "김정은, 핵무력 확대 재선언…2026년 탄도미사일 21회(전년 3.5배) [2026.12.23 기사] #Shorts",
+"handle": "UCxeozL5CRu_rB3QOFQ5ycFg",
+"name": "솔로몬뉴스 SOLOMON NEWS",
+"time": "2026-12-23T13:13:44Z",
+"term": "미사일",
+"url": "https://www.youtube.com/watch?v=lxVBydSwCig"
+},
+{
+"platform": "YouTube",
+"text": "진해성 | 이날은 순둥미 폭발! 귀여움 한가득 우리 진스타💙",
+"handle": "UC3-L41kuhbLTtVC3W8-gGXw",
+"name": "진해성, 당신은 가왕 ",
+"time": "2026-12-23T13:14:21Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=5hCrQWtt5c4"
+},
+{
+"platform": "YouTube",
+"text": "오늘도 텐션 폭발💕 울둥이들🫰 #갈마동 #합기도 #천무#갈마초 #천무시범단#유치부#서부초#천무사랑1",
+"handle": "UCe3tbL4PGRFg2UGyvh4ZKEg",
+"name": "천무사랑2",
+"time": "2026-12-23T13:13:58Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=uZS0hwzOyZU"
+},
+{
+"platform": "YouTube",
+"text": "(속보) 역사에 기록될 날, 국회로 대국민 행진...",
+"handle": "UCsteJIK-yA1PRfi4_VGBC2A",
+"name": "우팔롬아",
+"time": "2026-12-23T13:14:22Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=wzzCwgPaIh8"
+},
+{
+"platform": "YouTube",
+"text": "🔴LIVE [속보] 국회앞 총궐기 집회 시작 / 26.12.23 / KNN",
+"handle": "UC1ifSsWUG241rRfK0ezYCgA",
+"name": "KNN NEWS",
+"time": "2026-12-23T13:11:49Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=eYxWmIfQ040"
+},
+{
+"platform": "YouTube",
+"text": "집도 옷도 못 고르는 김용빈 때문에 기다리다 폭발해버린 몰사#노준#엄태웅#박찬우#곽준성#영우형#전사무엘#김용빈 [청주김용빈]",
+"handle": "UCNHW9mJpt4rXqC-sU8wUfCw",
+"name": "음지월드",
+"time": "2026-12-23T13:11:44Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=_P9fHszSStA"
+},
+{
+"platform": "YouTube",
+"text": "[속보] 5·18 발원지 전남대 학생총회 정족수 돌파…지금 표결 대기, 결과는? #shorts",
+"handle": "UCiT2b7tenYwWVAK7Sy-Rm0w",
+"name": "짤막뉴스",
+"time": "2026-12-23T13:11:38Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=rnRT7WVtMjI"
+},
+{
+"platform": "YouTube",
+"text": "[🔴속보] '체감 -20도' 지옥 한파에 8㎝ 대설까지…성탄절 '비상' / 연합뉴스TV(YonhapnewsTV)",
+"handle": "UCTHCOPwqNfZ0uiKOvFyhGwg",
+"name": "연합뉴스TV",
+"time": "2026-12-23T12:49:18Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=tzbSqSkGwoM"
+}
+],
+"ytAt": "2026-12-23T13:32:31.965984+00:00"
 },
 "trends": [
 {
