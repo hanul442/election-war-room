@@ -1,7 +1,37 @@
 {
-"updated": "2026-12-23T00:35:18.943844+00:00",
+"updated": "2026-12-23T00:37:36.836169+00:00",
 "errors": [],
 "events": [
+{
+"id": "TdXeG5XdzI1NFBWYk0zdwoc50034",
+"first": "2026-12-23T00:34:22+00:00",
+"last": "2026-12-23T00:34:22+00:00",
+"updated": "2026-12-23T00:37:36.836169+00:00",
+"headline": "대전남부고속도로 승용차추돌사고처리중",
+"cat": "교통",
+"regions": [
+"대전",
+"전남"
+],
+"sources": [
+"스페셜타임스"
+],
+"updates": [
+{
+"title": "[속보] 대전남부고속도로 승용차추돌사고처리중",
+"source": "스페셜타임스",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9fcUliakYwRzZ1dWVXQnI2amNiUWVtMUlsSERBNFdlM3hYc1VxSXQ4a2FZcktmSW1vd3hMcWVtNlNILTV2Wk9kOUdBWHFGUndzS1FYS3hpa3N2R0dsenlyZHJCSTdXeG5XdzI1NFBWYk0zdw?oc=5",
+"time": "2026-12-23T00:34:22+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "대전남부고속도로 승용차추돌사고처리중",
+"tok": [
+"대전남부고속도",
+"승용차추돌사고처리중"
+]
+},
 {
 "id": "1owODdzd1AtanR0dkRRVQoc50002",
 "first": "2026-12-23T00:02:00+00:00",
@@ -3718,9 +3748,9 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 5,
-"base": 1.0,
-"spike": true
+"n30": 4,
+"base": 0.9,
+"spike": false
 },
 "화재": {
 "n30": 0,
@@ -3728,8 +3758,8 @@
 "spike": false
 },
 "불났": {
-"n30": 1,
-"base": 0.7,
+"n30": 0,
+"base": 0.8,
 "spike": false
 },
 "정전": {
@@ -3738,7 +3768,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -3758,18 +3788,18 @@
 "spike": false
 },
 "속보": {
-"n30": 6,
+"n30": 5,
 "base": 0.1,
 "spike": true
 },
 "지하철": {
-"n30": 5,
+"n30": 4,
 "base": 2.0,
 "spike": false
 },
 "사고": {
 "n30": 2,
-"base": 1.0,
+"base": 1.1,
 "spike": false
 },
 "실종": {
@@ -3948,16 +3978,6 @@
 "url": "https://www.youtube.com/watch?v=iJzKHEc8R8Y"
 },
 {
-"text": "헐 더쿠 어제 밤부터 완전 난리던데 불났네 불났어. 이정도면 여기도 큰일이다-_-",
-"handle": "eunda.bsky.social",
-"name": "‪은다🔒",
-"time": "2026-12-23T00:06:42.648Z",
-"likes": 2,
-"reposts": 0,
-"url": "https://bsky.app/profile/eunda.bsky.social/post/3n5cbinvv6s2v",
-"term": "불났"
-},
-{
 "platform": "YouTube",
 "text": "지난밤 한동훈 메시지 폭발한 까닭은? #shorts",
 "handle": "UCpdX2GikqD6d0D9XhwOO1bw",
@@ -4014,32 +4034,25 @@
 ],
 "spikes": [
 {
-"term": "지진",
-"n30": 5,
-"base": 1.0,
-"spike": true,
-"since": "2026-12-23T00:35:18.943844+00:00"
-},
-{
 "term": "속보",
-"n30": 6,
+"n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-23T00:35:18.943844+00:00"
+"since": "2026-12-23T00:37:36.836169+00:00"
 }
 ],
 "baseline": {
-"지진": 0.87,
-"화재": 0.06,
-"불났": 0.77,
+"지진": 0.78,
+"화재": 0.05,
+"불났": 0.69,
 "정전": 0.05,
-"폭발": 0.06,
+"폭발": 0.05,
 "붕괴": 0.05,
-"대피": 0.08,
+"대피": 0.07,
 "미사일": 0.05,
-"속보": 0.11,
+"속보": 0.1,
 "지하철": 2.01,
-"사고": 1.07,
+"사고": 1.16,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
