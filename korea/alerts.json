@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T06:01:46.561854+00:00",
+"updated": "2026-12-23T06:04:03.000268+00:00",
 "errors": [],
 "events": [
 {
@@ -3832,13 +3832,13 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "화재": {
-"n30": 1,
-"base": 0.7,
+"n30": 0,
+"base": 0.8,
 "spike": false
 },
 "불났": {
@@ -3852,8 +3852,8 @@
 "spike": false
 },
 "폭발": {
-"n30": 2,
-"base": 0.7,
+"n30": 0,
+"base": 0.8,
 "spike": false
 },
 "붕괴": {
@@ -3872,7 +3872,7 @@
 "spike": false
 },
 "속보": {
-"n30": 3,
+"n30": 1,
 "base": 1.7,
 "spike": false
 },
@@ -3882,8 +3882,8 @@
 "spike": false
 },
 "사고": {
-"n30": 5,
-"base": 3.7,
+"n30": 4,
+"base": 3.8,
 "spike": false
 },
 "실종": {
@@ -3961,16 +3961,6 @@
 "time": "2026-12-23T05:33:55Z",
 "term": "폭발",
 "url": "https://www.youtube.com/watch?v=CiUmxF45jqg"
-},
-{
-"text": "📰 [재난 속보 · 화재·폭발]\n\n경기 용인시 SK하이닉스 반도체클러스터 건설 현장에서 리프트 수리 중 작업자가 끼임 사고로 중상을 입었다.\n📍 경기 용인시\n\n(AI 요약 · 원문은 아래 기사)",
-"handle": "bsky.korea-alert.co.kr",
-"name": "bsky.korea-alert.co.kr",
-"time": "2026-12-23T05:32:50.543Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/bsky.korea-alert.co.kr/post/3n5ctpyevwbue",
-"term": "화재"
 },
 {
 "platform": "YouTube",
@@ -4147,16 +4137,16 @@
 "spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.77,
+"화재": 0.69,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.77,
-"붕괴": 0.56,
+"폭발": 0.69,
+"붕괴": 0.5,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 1.7,
+"속보": 1.63,
 "지하철": 0.05,
-"사고": 3.83,
+"사고": 3.85,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4350,8 +4340,26 @@
 },
 "trends": [
 {
+"term": "warriors vs mavericks",
+"traffic": "100+",
+"time": "2026-12-23T05:00:00+00:00",
+"news": [
+{
+"title": "MMBets Game of the Week: Can the Mavs avoid disaster against the Steph-less Warriors?",
+"source": "Mavs Moneyball",
+"link": "https://www.mavsmoneyball.com/dallas-mavericks-game-coverage/64777/dallas-mavericks-at-golden-state-warriors-fanduel-betting-preview-december-22-flagg-curry"
+},
+{
+"title": "Dabble Promo Code YAHOOBONUS: 100% Deposit Match up to $50 for Tuesday Warriors vs. Mavericks",
+"source": "Yahoo Sports",
+"link": "https://sports.yahoo.com/betting/promos/article/dabble-promo-code-yahoobonus-100-deposit-match-up-to-50-for-tuesday-warriors-vs-mavericks-230000744.html"
+}
+],
+"new": true
+},
+{
 "term": "김용빈",
-"traffic": "500+",
+"traffic": "1000+",
 "time": "2026-12-23T04:50:00+00:00",
 "news": [
 {
@@ -4422,24 +4430,6 @@
 "new": true
 },
 {
-"term": "경남신문",
-"traffic": "200+",
-"time": "2026-12-23T04:20:00+00:00",
-"news": [
-{
-"title": "2차 공공기관 이전 6곳 불과 경남 \"전혀 예상 못해…당황스러워\"",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261223084100052"
-},
-{
-"title": "진주시, 공공기관 2차 이전 전면 재검토 촉구[공공기관 이전]",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261223_0003921108"
-}
-],
-"new": true
-},
-{
 "term": "에어서울",
 "traffic": "200+",
 "time": "2026-12-23T04:20:00+00:00",
@@ -4453,6 +4443,24 @@
 "title": "‘통합 진에어’ 출범 앞둔 에어서울…승무원 과실 인정하고 소비자원엔 ‘소통 이력 없다’ 주장",
 "source": "네이버 프리미엄콘텐츠",
 "link": "https://contents.premium.naver.com/newsfield/newsfieldpremium/contents/261221133216442hu"
+}
+],
+"new": true
+},
+{
+"term": "경남신문",
+"traffic": "200+",
+"time": "2026-12-23T04:20:00+00:00",
+"news": [
+{
+"title": "2차 공공기관 이전 6곳 불과 경남 \"전혀 예상 못해…당황스러워\"",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261223084100052"
+},
+{
+"title": "진주시, 공공기관 2차 이전 전면 재검토 촉구[공공기관 이전]",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261223_0003921108"
 }
 ],
 "new": true
@@ -4476,6 +4484,24 @@
 "new": true
 },
 {
+"term": "yg",
+"traffic": "100+",
+"time": "2026-12-23T04:00:00+00:00",
+"news": [
+{
+"title": "Exclusive: YG to Debut Five-Member Boy Group and Four-Member Girl Group Next Year",
+"source": "조선일보",
+"link": "https://www.chosun.com/english/kpop-culture-en/2026/12/22/S7LJTUSSVNGNTEJN6JKLVWWRLE/"
+},
+{
+"title": "Yang Hyun-suk focuses on new groups and music production",
+"source": "Chosunbiz",
+"link": "https://biz.chosun.com/en/en-entertainment/2026/12/22/UNZ6U7EL7VBWJFFEHLQCHG6H44/"
+}
+],
+"new": true
+},
+{
 "term": "안경",
 "traffic": "1000+",
 "time": "2026-12-23T03:50:00+00:00",
@@ -4489,42 +4515,6 @@
 "title": "양산 스마트안경 부정행위 30대 구속송치…자격시험 7건서 범행",
 "source": "연합뉴스",
 "link": "https://www.yna.co.kr/view/AKR20261223057600052"
-}
-],
-"new": true
-},
-{
-"term": "전남대",
-"traffic": "10000+",
-"time": "2026-12-23T03:40:00+00:00",
-"news": [
-{
-"title": "서울대·서강대도 탄핵규탄 결의‥오늘 총궐기대회",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/replay/2026/nw1200/article/10002615_36967.html"
-},
-{
-"title": "’신촌에서 국회로’…학생들은 왜 거리로 나오나",
-"source": "연합뉴스TV",
-"link": "https://www.yonhapnewstv.co.kr/news/MYH202612231416097N7"
-}
-],
-"new": true
-},
-{
-"term": "반지",
-"traffic": "200+",
-"time": "2026-12-23T03:40:00+00:00",
-"news": [
-{
-"title": "\"1300만원짜리 반지 사려다 포기\"…주가 급락에 달라진 연말",
-"source": "한국경제",
-"link": "https://www.hankyung.com/article/202612225533i"
-},
-{
-"title": "고물가에 장바구니 바꿨다… 구매량 줄이고 저가 선택",
-"source": "한국영농신문",
-"link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72936"
 }
 ],
 "new": true
