@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T01:41:29.693292+00:00",
+"updated": "2026-12-23T01:43:46.247807+00:00",
 "errors": [],
 "events": [
 {
@@ -3482,9 +3482,9 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 5,
-"base": 0.7,
-"spike": true
+"n30": 3,
+"base": 0.8,
+"spike": false
 },
 "화재": {
 "n30": 0,
@@ -3502,7 +3502,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -3522,8 +3522,8 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
-"base": 2.1,
+"n30": 2,
+"base": 2.2,
 "spike": false
 },
 "지하철": {
@@ -3533,7 +3533,7 @@
 },
 "사고": {
 "n30": 2,
-"base": 3.9,
+"base": 3.7,
 "spike": false
 },
 "실종": {
@@ -3563,6 +3563,16 @@
 }
 },
 "posts": [
+{
+"text": "모든 것을 배터리 달린 태블릿으로 바꿔버리는 이 사악한 무선 사회 용서할 수 없다 배터리가 만만해?!(배터리가 수명을 다 하면 폭발하는 일이 두려운 사람)",
+"handle": "sd3l5.bsky.social",
+"name": "심달",
+"time": "2026-12-23T01:41:30.246Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/sd3l5.bsky.social/post/3n5cgscktl22l",
+"term": "폭발"
+},
 {
 "text": "[속보] 부산에 코트라 서울보증보험 등 14개 기관 이전…산은은 빠져\nwww.busan.com/view/busan/v...\n\n\"이번에 부산에 이전하는 기관은 한국어촌어항공단, 한국해운조합, 한국해양조사협회, 해양환경공단, 해양수산과학기술진흥원, 한국해양교통안전공단, 한국항로표지기술원 등 해양수산 분야의 공공기관이 있다. 또 코트라, 한국국제협력단, 한국해외인프라도시개발지원공사가 이전하면 금융",
 "handle": "boknews.bsky.social",
@@ -3657,16 +3667,6 @@
 "time": "2026-12-23T01:12:17Z",
 "term": "속보",
 "url": "https://www.youtube.com/watch?v=s91BEkp3ZVs"
-},
-{
-"text": "[속보] 오늘 대학생 총궐기대회...경찰기동대 9개 부대 배치\n\n오늘 집회 현장에 의도적으로 폭력 사태를 유발하려는 세력이 섞여 있을 가능성이 큼.\n학생 여러분은 절대 이에 휘말리지 마시고, 폭력을 선동하거나 시도하는 사람이 보이면 주변에서 단호하게 제지해 주세요.\n끝까지 평화롭고 안전한 집회가 될 수 있도록 모두 주의해 주시길🙏",
-"handle": "yellowknife000.bsky.social",
-"name": "빌레로이앤🎗️",
-"time": "2026-12-23T01:12:04.544Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/yellowknife000.bsky.social/post/3n5cf5ngv622f",
-"term": "속보"
 },
 {
 "platform": "YouTube",
@@ -3804,27 +3804,19 @@
 "url": "https://www.youtube.com/watch?v=F6A_fBANnVo"
 }
 ],
-"spikes": [
-{
-"term": "지진",
-"n30": 5,
-"base": 0.7,
-"spike": true,
-"since": "2026-12-23T01:41:29.693292+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.77,
+"지진": 0.79,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.05,
+"폭발": 0.15,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 2.18,
-"지하철": 0.37,
-"사고": 3.71,
+"속보": 2.16,
+"지하철": 0.33,
+"사고": 3.54,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4018,6 +4010,24 @@
 },
 "trends": [
 {
+"term": "계약직",
+"traffic": "200+",
+"time": "2026-12-23T00:40:00+00:00",
+"news": [
+{
+"title": "공공기관 무기계약직 ‘복지3종’ 총인건비서 빠진다",
+"source": "매일노동뉴스",
+"link": "https://www.labortoday.co.kr/news/articleView.html?idxno=238377"
+},
+{
+"title": "통폐합 앞당긴 공공기관 인건비 5.9% 인상…직원에 최대 480만원 수당",
+"source": "뉴스핌",
+"link": "https://www.newspim.com/news/view/20261223000408"
+}
+],
+"new": true
+},
+{
 "term": "성리",
 "traffic": "200+",
 "time": "2026-12-23T00:20:00+00:00",
@@ -4145,7 +4155,7 @@
 },
 {
 "term": "공공기관 지방이전",
-"traffic": "10000+",
+"traffic": "5000+",
 "time": "2026-12-22T23:40:00+00:00",
 "news": [
 {
@@ -4175,24 +4185,6 @@
 "title": "노원 상계한신1·2차 재건축 속도…최고 35층·1140가구 추진",
 "source": "이데일리",
 "link": "https://www.edaily.co.kr/News/Read?newsId=02640406645681472&mediaCodeNo=257"
-}
-],
-"new": true
-},
-{
-"term": "정미애",
-"traffic": "200+",
-"time": "2026-12-22T23:30:00+00:00",
-"news": [
-{
-"title": "국악 소녀에서 ‘미스트롯’ 선(善)까지…시련 딛고 피어난 트롯 여왕 정미애",
-"source": "경남도민신문",
-"link": "http://www.gndomin.com/news/articleView.html?idxno=502232"
-},
-{
-"title": "'가요무대' 1978회 문희옥·최유나·정미애·김국환 등 총출동",
-"source": "국제뉴스",
-"link": "https://www.gukjenews.com/news/articleView.html?idxno=3788974"
 }
 ],
 "new": true
