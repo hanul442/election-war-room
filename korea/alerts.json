@@ -1,7 +1,40 @@
 {
-"updated": "2026-12-23T03:37:46.727424+00:00",
+"updated": "2026-12-23T03:40:05.011121+00:00",
 "errors": [],
 "events": [
+{
+"id": "nkRSSLINKcooperRSSREADER0337",
+"first": "2026-12-23T03:37:19+00:00",
+"last": "2026-12-23T03:37:19+00:00",
+"updated": "2026-12-23T03:40:05.011121+00:00",
+"headline": "성탄절 연휴 덮친 '눈폭풍'…우박·폭설에 마비된 도시",
+"cat": "재난",
+"regions": [],
+"sources": [
+"SBS"
+],
+"updates": [
+{
+"title": "성탄절 연휴 덮친 '눈폭풍'…우박·폭설에 마비된 도시",
+"source": "SBS",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906421&plink=RSSLINK&cooper=RSSREADER",
+"time": "2026-12-23T03:37:19+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "성탄절 연휴 덮친 '눈폭풍'…우박·폭설에 마비된 도시",
+"tok": [
+"눈폭풍",
+"덮친",
+"도시",
+"마비된",
+"성탄절",
+"연휴",
+"우박",
+"폭설"
+]
+},
 {
 "id": "wNISX20261223_00039210680331",
 "first": "2026-12-23T03:31:32+00:00",
@@ -366,7 +399,7 @@
 "id": "4aWl3SHZSTTY1cDM4TWxZoc50310",
 "first": "2026-12-23T03:10:51+00:00",
 "last": "2026-12-23T03:10:51+00:00",
-"updated": "2026-12-23T03:24:09.498681+00:00",
+"updated": "2026-12-23T03:40:05.011121+00:00",
 "headline": "[잡담] 속보) 삼라만상 이제 ㅈ밥",
 "cat": "기타",
 "regions": [],
@@ -380,6 +413,13 @@
 "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9odEhOVjFtMGtOVU5fVDFBR2xBXzl5bmRQLUVxdV9kRnM2aVpqRlVVRi1yRzQ4azZOcEhhWFhuaFN1U0E2SXlJendSYm9lTGU4aWl3SHZSTTY1cDM4TWxZ?oc=5",
 "time": "2026-12-23T03:10:51+00:00",
 "stage": "1보"
+},
+{
+"title": "[잡담] 속보) 삼라만상 이제 ㅈ밥",
+"source": "인벤",
+"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10WkZydHFwVWNjWndIcDBRYTdvY0lEY2N4OU5fSHhNXzlzbEhxaVZ4QnF2QUpzRXBsZVdUdjNKYlluRlNnUlNSMEN6OEZvSTI4V3JoUjZ1RmRqMXpX?oc=5",
+"time": "2026-12-23T03:10:51+00:00",
+"stage": "후속"
 }
 ],
 "level": "ALERT",
@@ -4057,38 +4097,6 @@
 "절반",
 "환경공단"
 ]
-},
-{
-"id": "zBLaTFyUVBGbW1QdDJ1cwoc50129",
-"first": "2026-12-23T01:29:03+00:00",
-"last": "2026-12-23T01:29:03+00:00",
-"updated": "2026-12-23T01:30:11.251313+00:00",
-"headline": "한국공항공사 청주행…방통심의위·코바코 등 세종행",
-"cat": "기타",
-"regions": [
-"충북"
-],
-"sources": [
-"이데일리TV"
-],
-"updates": [
-{
-"title": "[속보]한국공항공사 청주행…방통심의위·코바코 등 세종행",
-"source": "이데일리TV",
-"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxSU50T3R6UmRwVDNjcXI5bmdLMkozZU53Q2xMaU5ubk5TZmdZNUhwSk9IRENBYTJ0WkNETHBkZnNEekZqOHVWUVpQZzNha2x6czBQXzdZcFBmMzBlNHdTWjVycVo0cThNcTllXzBLaTFyUVBGbW1QdDJ1cw?oc=5",
-"time": "2026-12-23T01:29:03+00:00",
-"stage": "얼럿"
-}
-],
-"level": "URGENT",
-"latest": "한국공항공사 청주행…방통심의위·코바코 등 세종행",
-"tok": [
-"방통심의위",
-"세종행",
-"청주행",
-"코바코",
-"한국공항공사"
-]
 }
 ],
 "sns": {
@@ -4114,13 +4122,13 @@
 "spike": false
 },
 "폭발": {
-"n30": 1,
+"n30": 0,
 "base": 0.5,
 "spike": false
 },
 "붕괴": {
 "n30": 1,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "대피": {
@@ -4134,8 +4142,8 @@
 "spike": false
 },
 "속보": {
-"n30": 3,
-"base": 1.2,
+"n30": 2,
+"base": 1.1,
 "spike": false
 },
 "지하철": {
@@ -4144,13 +4152,13 @@
 "spike": true
 },
 "사고": {
-"n30": 3,
-"base": 4.1,
+"n30": 4,
+"base": 4.0,
 "spike": false
 },
 "실종": {
 "n30": 0,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "단수": {
@@ -4175,6 +4183,16 @@
 }
 },
 "posts": [
+{
+"text": "[정치 그 놈의 구조적 다수 타령]\n\n그놈의 말도 안되는 구조적다수 전략의 실체가 지지 철회 못하는 민주당 네이티브들 붙잡아 두고, 보수쪽 떨거지들 규합하는 거였나 본데... 그 보수 떨거지들이 주장하는 게 사실상 극우와 큰 차이는 없어서 이 전략은 애초에 실행 불가능한 것이었다.\n\n여기에서 이걸 밀어붙힌 세력은 외통수에 빠지는데, 실행불가능성을 모르고 진행한다면 그 구린 감과 고장난 사고가",
+"handle": "realgsong.planet.moe.ap.brid.gy",
+"name": "realgsong",
+"time": "2026-12-23T03:37:16.051Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/realgsong.planet.moe.ap.brid.gy/post/3n5cnbadhndh2",
+"term": "사고"
+},
 {
 "text": "읍내 파판계 어쩌다 들어가서 추탐에서 연운 소식만 보고 나오다보니까 사건사고 뭐가 일어나도 걍 불타는 피자짤 상태로 보는 덧 걍 이게 낫다 논란거리 봐봤자 기력만 빨림",
 "handle": "chickpeashr.bsky.social",
@@ -4358,22 +4376,22 @@
 "n30": 5,
 "base": 1.1,
 "spike": true,
-"since": "2026-12-23T03:37:46.727424+00:00"
+"since": "2026-12-23T03:40:05.011121+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 0.64,
+"화재": 0.68,
 "불났": 0.05,
-"정전": 0.06,
-"폭발": 0.46,
-"붕괴": 0.42,
+"정전": 0.05,
+"폭발": 0.41,
+"붕괴": 0.38,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 1.12,
+"속보": 1.01,
 "지하철": 1.05,
 "사고": 3.97,
-"실종": 0.62,
+"실종": 0.56,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -4558,9 +4576,9 @@
 "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
 },
 {
-"title": "Clint Eastwood, ‘Dirty Harry’ Star and Oscar-Winning Director, Dies at 96",
-"source": "Variety",
-"link": "https://variety.com/2026/film/news/clint-eastwood-dead-dirty-harry-oscar-winning-director-1236983344/"
+"title": "Actor and Director Clint Eastwood Passes Away at Age 96: NYT",
+"source": "news.sbs.co.kr",
+"link": "https://news.sbs.co.kr/english/article.do?news_id=N1008906215"
 }
 ],
 "new": true
