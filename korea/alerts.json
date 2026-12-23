@@ -1,7 +1,38 @@
 {
-"updated": "2026-12-23T00:44:34.071011+00:00",
+"updated": "2026-12-23T00:46:53.100133+00:00",
 "errors": [],
 "events": [
+{
+"id": "viewAKR202612230453000040042",
+"first": "2026-12-23T00:42:45+00:00",
+"last": "2026-12-23T00:42:45+00:00",
+"updated": "2026-12-23T00:46:53.100133+00:00",
+"headline": "동작구 '드론순찰대' 뜬다…\"재난상황 골든타임 확보\"",
+"cat": "재난",
+"regions": [],
+"sources": [
+"연합뉴스"
+],
+"updates": [
+{
+"title": "동작구 '드론순찰대' 뜬다…\"재난상황 골든타임 확보\"",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261223045300004",
+"time": "2026-12-23T00:42:45+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "동작구 '드론순찰대' 뜬다…\"재난상황 골든타임 확보\"",
+"tok": [
+"골든타임",
+"동작구",
+"드론순찰대",
+"뜬다",
+"재난상황",
+"확보"
+]
+},
 {
 "id": "fR216NGRGWU5SYzZJaE4zoc50039",
 "first": "2026-12-23T00:39:42+00:00",
@@ -3787,46 +3818,6 @@
 "유예",
 "제안"
 ]
-},
-{
-"id": "2lSVWRxMl92a1lxdWpVUQoc51901",
-"first": "2026-12-22T19:01:33+00:00",
-"last": "2026-12-22T19:01:33+00:00",
-"updated": "2026-12-22T19:16:46.038849+00:00",
-"headline": "남해고속도로(순천-부산) 승용차 사고처리중",
-"cat": "교통",
-"regions": [
-"부산",
-"전남"
-],
-"sources": [
-"스페셜타임스"
-],
-"updates": [
-{
-"title": "[속보] 남해고속도로(순천-부산) 승용차 사고처리중",
-"source": "스페셜타임스",
-"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE84cW1HcnpPRWExUGFGaWp1WXNxWWR1bGFJNFJwV012Q1BNdXA1MzdmMlh2U0szZmlYbl9KaHJHUUZDU193TDNyMndaNEhKOUY5OEwzWnVES1ltMDRSVWZabXlJV2lSVWRxMl92a1lxdWpVUQ?oc=5",
-"time": "2026-12-22T19:01:33+00:00",
-"stage": "얼럿"
-},
-{
-"title": "[속보] 남해고속도로(순천-부산) 승용차 사고처리중",
-"source": "스페셜타임스",
-"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9mYWFYMS1rdFVRUERRN0pYb21TRmxKazRhT0RTdmRzTjl1bGJlc3Q3S19wNl8tckN6UGtjUkJGTzV4Rkt0c1I3eHBEMDBla0FZcnhZY0hGYnBJbVNZMXNJTWRYU1ZHMllGOXJ2QU5GemdVbGc?oc=5",
-"time": "2026-12-22T19:01:33+00:00",
-"stage": "속보"
-}
-],
-"level": "URGENT",
-"latest": "남해고속도로(순천-부산) 승용차 사고처리중",
-"tok": [
-"남해고속도",
-"부산",
-"사고처리중",
-"순천",
-"승용차"
-]
 }
 ],
 "sns": {
@@ -3843,7 +3834,7 @@
 },
 "불났": {
 "n30": 0,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "정전": {
@@ -3878,12 +3869,12 @@
 },
 "지하철": {
 "n30": 2,
-"base": 2.0,
+"base": 1.9,
 "spike": false
 },
 "사고": {
 "n30": 3,
-"base": 1.3,
+"base": 1.5,
 "spike": false
 },
 "실종": {
@@ -3913,6 +3904,16 @@
 }
 },
 "posts": [
+{
+"text": "지하철인데 앞에서 무ㅏ가 푸드덕움직여서 보니까\n왕큰강아지가",
+"handle": "haea0531.bsky.social",
+"name": "박해ㅇㅏㄱ",
+"time": "2026-12-23T00:44:38.645Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/haea0531.bsky.social/post/3n5cdmoihkc2x",
+"term": "지하철"
+},
 {
 "text": "어제 팥붕 사고 기다리고 있는ㄷㅔ 지나가던 분이 이거 팥붕이에요? 하더니 같이 주문하심 그리고 다시 한번 가게 주인에게 팥붕 맞죠? 확인함 팥이 중요하니께요",
 "handle": "cupthecup.bsky.social",
@@ -4118,17 +4119,17 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.57,
+"지진": 0.51,
 "화재": 0.05,
-"불났": 0.5,
+"불났": 0.45,
 "정전": 0.05,
 "폭발": 0.05,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.07,
-"지하철": 1.91,
-"사고": 1.49,
+"속보": 0.06,
+"지하철": 1.92,
+"사고": 1.64,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
