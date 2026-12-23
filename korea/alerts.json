@@ -1,17 +1,20 @@
 {
-"updated": "2026-12-23T14:22:36.613720+00:00",
+"updated": "2026-12-23T14:24:52.515486+00:00",
 "errors": [],
 "events": [
 {
 "id": "5sM2VWZm5hcW8tS3BiSlEoc51413",
 "first": "2026-12-23T14:13:00+00:00",
-"last": "2026-12-23T14:17:53+00:00",
-"updated": "2026-12-23T14:20:21.989650+00:00",
+"last": "2026-12-23T14:21:00+00:00",
+"updated": "2026-12-23T14:24:52.515486+00:00",
 "headline": "숭실대 학생총회 ‘曺 탄핵소추 규탄’ 결의...찬성 98%",
 "cat": "정치",
-"regions": [],
+"regions": [
+"제주"
+],
 "sources": [
 "Chosunbiz",
+"경향신문",
 "뉴시스"
 ],
 "updates": [
@@ -35,10 +38,17 @@
 "link": "https://www.newsis.com/view/NISX20261223_0003922017",
 "time": "2026-12-23T14:17:53+00:00",
 "stage": "종합"
+},
+{
+"title": "제주대 학생총회 “대법원장 탄핵소추 규탄” 의결",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612232321001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+"time": "2026-12-23T14:21:00+00:00",
+"stage": "후속"
 }
 ],
 "level": "BULLETIN",
-"latest": "숭실대 학생총회, '대법원장 탄핵소추 규탄' 결의안 가결…98% 찬성",
+"latest": "제주대 학생총회 “대법원장 탄핵소추 규탄” 의결",
 "tok": [
 "曺탄핵",
 "가결",
@@ -51,6 +61,8 @@
 "성대",
 "숙의",
 "숭실대",
+"의결",
+"제주대",
 "찬성",
 "탄핵소추",
 "학생총회",
@@ -4518,13 +4530,13 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 2,
-"base": 0.9,
+"base": 0.8,
 "spike": false
 },
 "사고": {
@@ -4785,29 +4797,22 @@
 "n30": 5,
 "base": 0.5,
 "spike": true,
-"since": "2026-12-23T14:22:36.613720+00:00"
-},
-{
-"term": "속보",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-23T14:22:36.613720+00:00"
+"since": "2026-12-23T14:24:52.515486+00:00"
 }
 ],
 "baseline": {
-"지진": 0.45,
+"지진": 0.41,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.6,
+"붕괴": 0.64,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.85,
-"사고": 2.11,
-"실종": 0.38,
+"지하철": 0.77,
+"사고": 2.1,
+"실종": 0.34,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -5055,9 +5060,9 @@
 "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
 },
 {
-"title": "Stock market today: Dow, S&P 500, Nasdaq waver as PCE inflation data comes in hotter-than-expected",
+"title": "PCE inflation: Prices rose 3.8% last month, cementing January rate hike odds",
 "source": "Yahoo Finance",
-"link": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+"link": "https://finance.yahoo.com/economy/policy/article/pce-inflation-prices-rose-38-last-month-cementing-january-rate-hike-odds-135002930.html"
 }
 ],
 "new": true
@@ -5094,24 +5099,6 @@
 "title": "\"27만원 바이올린으로 이런 소리를\"…떡갈비 식당서 지내는 유진박",
 "source": "아시아경제",
 "link": "https://view.asiae.co.kr/article/2026122308175660857"
-}
-],
-"new": true
-},
-{
-"term": "괴산사랑",
-"traffic": "500+",
-"time": "2026-12-23T12:10:00+00:00",
-"news": [
-{
-"title": "괴산군 \"내년부터 '걷다보니 통장부자' 인센티브 확대\"",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261223058600064"
-},
-{
-"title": "괴산군, 걷기 보상 ‘두 배’로… 연 최대 24만원으로 상향",
-"source": "충청매일",
-"link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119539"
 }
 ],
 "new": true
@@ -5184,6 +5171,24 @@
 "title": "[패트롤]경북도-경북교육청",
 "source": "기후에너지데이터뱅크",
 "link": "https://edata.ekn.kr/article/view/ekn202612230031"
+}
+],
+"new": true
+},
+{
+"term": "괴산군수",
+"traffic": "1000+",
+"time": "2026-12-23T11:10:00+00:00",
+"news": [
+{
+"title": "\"4인 가족이면 960만원 들어온다\"…내년부터 매달 '1인당 20만원' 주는 지자체",
+"source": "아시아경제",
+"link": "https://view.asiae.co.kr/article/2026122220553635084"
+},
+{
+"title": "금산군, 농어촌 기본소득 선정 등 10대 뉴스 선정",
+"source": "충청매일",
+"link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119220"
 }
 ],
 "new": true
