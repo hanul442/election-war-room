@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T16:52:34.050737+00:00",
+"updated": "2026-12-24T16:54:52.797419+00:00",
 "errors": [],
 "events": [
 {
@@ -3049,7 +3049,7 @@
 },
 "대피": {
 "n30": 1,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "미사일": {
@@ -3069,12 +3069,12 @@
 },
 "사고": {
 "n30": 0,
-"base": 1.0,
+"base": 0.9,
 "spike": false
 },
 "실종": {
 "n30": 0,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "단수": {
@@ -3278,14 +3278,14 @@
 "n30": 5,
 "base": 0.2,
 "spike": true,
-"since": "2026-12-24T16:52:34.050737+00:00"
+"since": "2026-12-24T16:54:52.797419+00:00"
 },
 {
 "term": "속보",
 "n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-24T16:52:34.050737+00:00"
+"since": "2026-12-24T16:54:52.797419+00:00"
 }
 ],
 "baseline": {
@@ -3293,14 +3293,14 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.16,
+"폭발": 0.14,
 "붕괴": 0.05,
-"대피": 0.24,
-"미사일": 0.11,
+"대피": 0.32,
+"미사일": 0.1,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 0.89,
-"실종": 0.69,
+"사고": 0.8,
+"실종": 0.62,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -3475,6 +3475,42 @@
 },
 "trends": [
 {
+"term": "fc온라인",
+"traffic": "200+",
+"time": "2026-12-24T15:50:00+00:00",
+"news": [
+{
+"title": "FC온라인, 서비스 종료 우려에 운영진까지 나섰으나... 차가운 시선은 계속",
+"source": "금강일보",
+"link": "https://www.ggilbo.com/news/articleView.html?idxno=1200731"
+},
+{
+"title": "넥슨, 대한축구협회와 공식 파트너십 2030년까지 연장… 국가대표팀 라이선스 확보",
+"source": "OSEN",
+"link": "https://www.osen.co.kr/article/G1112927098"
+}
+],
+"new": true
+},
+{
+"term": "india national cricket team vs sri lanka national cricket team",
+"traffic": "500+",
+"time": "2026-12-24T15:30:00+00:00",
+"news": [
+{
+"title": "Ball by Ball Commentary & Live Score - IND vs SL, 2nd T20I",
+"source": "Cricinfo",
+"link": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-t20i-1529239/ball-by-ball-commentary"
+},
+{
+"title": "Record-breaker Ishan Kishan powers Team India with a commanding 82 off 54",
+"source": "BCCI",
+"link": "https://www.bcci.tv/videos/s-record-breaker-ishan-kishan-powers-team-india-with-a-commanding-82-off-54-9v8yje"
+}
+],
+"new": true
+},
+{
 "term": "천천히 강렬하게 파트3",
 "traffic": "100+",
 "time": "2026-12-24T14:50:00+00:00",
@@ -3603,42 +3639,6 @@
 "title": "이상민, 채권자들 직접 만났다⋯이혜영 40억 대위변제 주장에 \"그런 사실 없다\"",
 "source": "이투데이",
 "link": "https://www.etoday.co.kr/news/view/2665300"
-}
-],
-"new": true
-},
-{
-"term": "india national cricket team vs sri lanka national cricket team match scorecard",
-"traffic": "500+",
-"time": "2026-12-24T13:10:00+00:00",
-"news": [
-{
-"title": "India look for more of the same in Cuttack, Sri Lanka need much more",
-"source": "Cricinfo",
-"link": "https://www.cricinfo.com/story/ind-vs-sl-india-look-for-more-of-the-same-in-cuttack-while-sri-lanka-need-to-do-much-more-1568108"
-},
-{
-"title": "India vs Sri Lanka T20 cricket series: Schedule, time, teams, livestreaming",
-"source": "Al Jazeera",
-"link": "https://www.aljazeera.com/sports/2026/12/21/india-sri-lanka-cricket-t20-series-schedule-time-teams-livestreaming"
-}
-],
-"new": true
-},
-{
-"term": "나홀로집에2",
-"traffic": "200+",
-"time": "2026-12-24T13:10:00+00:00",
-"news": [
-{
-"title": "크리스마스는 ‘나홀로 집에’... 36년째 함께하는 케빈",
-"source": "조선일보",
-"link": "https://www.chosun.com/culture-life/culture_general/2026/12/24/Q3IJJUMMSBFH3AEUSPIIIISX54/"
-},
-{
-"title": "크리스마스 영화 편성표…‘나 홀로 집에’ OCN 방송",
-"source": "제주교통복지신문",
-"link": "https://www.jejutwn.com/news/article.html?no=465882"
 }
 ],
 "new": true
