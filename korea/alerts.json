@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T14:49:13.187476+00:00",
+"updated": "2026-12-24T14:51:31.107092+00:00",
 "errors": [],
 "events": [
 {
@@ -4220,35 +4220,6 @@
 "확인",
 "확인했지"
 ]
-},
-{
-"id": "19jZ2FxdVZCSU9uZjdqcgoc50850",
-"first": "2026-12-24T08:50:04+00:00",
-"last": "2026-12-24T08:50:04+00:00",
-"updated": "2026-12-24T08:55:01.279172+00:00",
-"headline": "李대통령 국정지지율 36%…취임 후 최저치",
-"cat": "정치",
-"regions": [],
-"sources": [
-"KBC광주방송"
-],
-"updates": [
-{
-"title": "[속보]李대통령 국정지지율 36%…취임 후 최저치",
-"source": "KBC광주방송",
-"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xbVY2TWNlZm1sb0VxUmhDM3FYQ2RuSGV1aUVqYVlmTkFtZmRWajhJMXJ1dmNqMDQ1aDN3eVE4WUMtakFNRGQtTWNRMlBqSjVRM19jZ2FxdVZCSU9uZjdqcg?oc=5",
-"time": "2026-12-24T08:50:04+00:00",
-"stage": "얼럿"
-}
-],
-"level": "URGENT",
-"latest": "李대통령 국정지지율 36%…취임 후 최저치",
-"tok": [
-"李대통령",
-"국정지지율",
-"최저치",
-"취임"
-]
 }
 ],
 "sns": {
@@ -4274,9 +4245,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 4,
+"n30": 5,
 "base": 0.6,
-"spike": false
+"spike": true
 },
 "붕괴": {
 "n30": 3,
@@ -4300,12 +4271,12 @@
 },
 "지하철": {
 "n30": 0,
-"base": 1.0,
+"base": 0.9,
 "spike": false
 },
 "사고": {
-"n30": 1,
-"base": 1.9,
+"n30": 2,
+"base": 1.8,
 "spike": false
 },
 "실종": {
@@ -4335,6 +4306,26 @@
 }
 },
 "posts": [
+{
+"text": "아이가 생각보다 정신적으로 힘들고 위험한 상태였던 거 깉은데, 다행히 연말이고 수업은 끝났고 다니는 병원에서 병가 말고 뭐라 그러지… 어쨌든 그냥 미리 학교 쉬는게 어떻겠냐고 진단서 써줄까 물어봐주셨는데 애가 눈이 반짝 했다고 ㅋㅋㅋㅋ 그래서 지금 남편이랑도 상의하고 담임이랑도 상의해서 한두주 미리 놀기로. 그리고 애 붙잡고 나도 중학교때 제일 힘들었고 이때 애들이 제일 날뛰는 짐승이라고 한",
+"handle": "jinnys0.bsky.social",
+"name": "이진서🕯️",
+"time": "2026-12-24T14:50:40.248Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/jinnys0.bsky.social/post/3n5gdefjrpc2g",
+"term": "폭발"
+},
+{
+"text": "아 저는 괜찮고요. 관광버스와 고속버스인가 하여간 대형버스 두대가 추돌사고를 냈더라고요. 제 지갑이 다쳤지요...ㅎㅎ",
+"handle": "tchewy-b710.bsky.social",
+"name": "워리vvori🐶🌿",
+"time": "2026-12-24T14:50:08.749Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/tchewy-b710.bsky.social/post/3n5gddh47fs27",
+"term": "사고"
+},
 {
 "platform": "YouTube",
 "text": "별 하나 꽂았다가 온 도시가 정전됨 🎄 #shorts",
@@ -4509,19 +4500,27 @@
 "url": "https://www.youtube.com/watch?v=P99PQ6NLYys"
 }
 ],
-"spikes": [],
+"spikes": [
+{
+"term": "폭발",
+"n30": 5,
+"base": 0.6,
+"spike": true,
+"since": "2026-12-24T14:51:31.107092+00:00"
+}
+],
 "baseline": {
-"지진": 0.07,
+"지진": 0.06,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.64,
-"붕괴": 0.06,
+"폭발": 0.78,
+"붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.3,
-"지하철": 0.93,
-"사고": 1.8,
+"속보": 0.27,
+"지하철": 0.84,
+"사고": 1.82,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
