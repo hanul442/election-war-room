@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T22:28:22.063984+00:00",
+"updated": "2026-12-24T22:30:39.062790+00:00",
 "errors": [],
 "events": [
 {
@@ -54,7 +54,7 @@
 "id": "UQwdUhaRVI2UTB0dFJGQQoc52200",
 "first": "2026-12-24T22:00:50+00:00",
 "last": "2026-12-24T22:00:50+00:00",
-"updated": "2026-12-24T22:02:45.411769+00:00",
+"updated": "2026-12-24T22:30:39.062790+00:00",
 "headline": "경부고속도로 승용차단독 사고처리중",
 "cat": "교통",
 "regions": [],
@@ -68,6 +68,13 @@
 "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MeVJvSUpNdTcwYmlsekdnTVk0NXpZQll3d1FSdUFwQ2F0MENlX1Job08wak13WkRmR1ZlSkZnQTVBbjJsd2JHLW5IbU1jbGVNbW1vTUx2WF94dVF0ZlZodm9zLUQwdUhaRVI2UTB0dFJGQQ?oc=5",
 "time": "2026-12-24T22:00:50+00:00",
 "stage": "얼럿"
+},
+{
+"title": "[속보] 경부고속도로 승용차단독 사고처리중",
+"source": "스페셜타임스",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvU01vQjRic3Y1MFlJcDFNMjNGckU2QzJhYWtuUW11eVptemRYdzd2elZKc2dBY2N6ZUN2WnJaN2FQREJ3VG80bDlrTE44UnZ4c3RaNzVDTnZfRktNLUhIQ0pBeE5GUFhyUEN0OWNnZlFmMFk?oc=5",
+"time": "2026-12-24T22:00:50+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
@@ -1110,9 +1117,9 @@
 "spike": false
 },
 "화재": {
-"n30": 5,
+"n30": 2,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "불났": {
 "n30": 0,
@@ -1125,12 +1132,12 @@
 "spike": false
 },
 "폭발": {
-"n30": 4,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
 "붕괴": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -1140,23 +1147,23 @@
 "spike": false
 },
 "미사일": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 5,
-"base": 0.3,
-"spike": true
+"n30": 4,
+"base": 0.4,
+"spike": false
 },
 "지하철": {
-"n30": 4,
-"base": 0.3,
+"n30": 3,
+"base": 0.4,
 "spike": false
 },
 "사고": {
 "n30": 2,
-"base": 1.3,
+"base": 1.4,
 "spike": false
 },
 "실종": {
@@ -1195,16 +1202,6 @@
 "reposts": 0,
 "url": "https://bsky.app/profile/resmeic.bsky.social/post/3n5h4lohfps2j",
 "term": "사고"
-},
-{
-"text": "뻐킹 어디사는 누군지도 모를인간 생일이라 출근시간인데도 지하철이 텅텅...",
-"handle": "hlepdowoom.bsky.social",
-"name": "명태",
-"time": "2026-12-24T22:20:34.850Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/hlepdowoom.bsky.social/post/3n5h4iveqzc2p",
-"term": "지하철"
 },
 {
 "text": "#광고\n오늘의 뉴스\n[속보] 야산서 10대 여학생 숨진 채 발견…타살 정황 ㄷㄷㄷ\n기사 보기: https://dailyissue.net/SAc8PH",
@@ -1389,22 +1386,7 @@
 "url": "https://www.youtube.com/watch?v=CpT9kdHQpf0"
 }
 ],
-"spikes": [
-{
-"term": "화재",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-24T22:28:22.063984+00:00"
-},
-{
-"term": "속보",
-"n30": 5,
-"base": 0.3,
-"spike": true,
-"since": "2026-12-24T22:28:22.063984+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
@@ -1414,9 +1396,9 @@
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.39,
-"지하철": 0.39,
-"사고": 1.35,
+"속보": 0.45,
+"지하철": 0.35,
+"사고": 1.42,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -1656,9 +1638,9 @@
 "link": "https://www.mt.co.kr/society/2026/12/25/2026122417275069759"
 },
 {
-"title": "대구·경북, 흐리고 비 또는 눈 내려…낮 기온 3~9도",
+"title": "강원 흐리다가 차차 맑아져…낮 최고 9도",
 "source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261225008800053"
+"link": "https://www.yna.co.kr/view/AKR20261225009200062"
 }
 ],
 "new": true
