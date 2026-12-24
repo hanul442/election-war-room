@@ -1,7 +1,35 @@
 {
-"updated": "2026-12-24T22:00:29.600446+00:00",
+"updated": "2026-12-24T22:02:45.411769+00:00",
 "errors": [],
 "events": [
+{
+"id": "UQwdUhaRVI2UTB0dFJGQQoc52200",
+"first": "2026-12-24T22:00:50+00:00",
+"last": "2026-12-24T22:00:50+00:00",
+"updated": "2026-12-24T22:02:45.411769+00:00",
+"headline": "경부고속도로 승용차단독 사고처리중",
+"cat": "교통",
+"regions": [],
+"sources": [
+"스페셜타임스"
+],
+"updates": [
+{
+"title": "[속보] 경부고속도로 승용차단독 사고처리중",
+"source": "스페셜타임스",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MeVJvSUpNdTcwYmlsekdnTVk0NXpZQll3d1FSdUFwQ2F0MENlX1Job08wak13WkRmR1ZlSkZnQTVBbjJsd2JHLW5IbU1jbGVNbW1vTUx2WF94dVF0ZlZodm9zLUQwdUhaRVI2UTB0dFJGQQ?oc=5",
+"time": "2026-12-24T22:00:50+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "경부고속도로 승용차단독 사고처리중",
+"tok": [
+"경부고속도",
+"사고처리중",
+"승용차단독"
+]
+},
 {
 "id": "viewAKR202612250056000342028",
 "first": "2026-12-24T20:28:50+00:00",
@@ -1091,7 +1119,7 @@
 },
 "폭발": {
 "n30": 0,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "붕괴": {
@@ -1114,9 +1142,19 @@
 "base": 0.1,
 "spike": false
 },
+"지하철": {
+"n30": 1,
+"base": 0.1,
+"spike": false
+},
 "사고": {
 "n30": 1,
-"base": 0.6,
+"base": 0.7,
+"spike": false
+},
+"실종": {
+"n30": 0,
+"base": 0.1,
 "spike": false
 },
 "단수": {
@@ -1356,23 +1394,20 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.14,
+"폭발": 0.13,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 0.68,
+"사고": 0.71,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
 },
-"errors": [
-"지하철: HTTPError",
-"실종: HTTPError"
-],
+"errors": [],
 "ytPosts": [
 {
 "platform": "YouTube",
