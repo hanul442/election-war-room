@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T13:28:53.411037+00:00",
+"updated": "2026-12-24T13:31:11.762331+00:00",
 "errors": [],
 "events": [
 {
@@ -4562,11 +4562,11 @@
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "화재": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -4576,18 +4576,18 @@
 "spike": false
 },
 "정전": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "폭발": {
-"n30": 6,
+"n30": 2,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 2,
-"base": 1.3,
+"base": 1.4,
 "spike": false
 },
 "대피": {
@@ -4596,28 +4596,28 @@
 "spike": false
 },
 "미사일": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 3,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "지하철": {
-"n30": 3,
-"base": 0.7,
+"n30": 2,
+"base": 0.6,
 "spike": false
 },
 "사고": {
-"n30": 2,
-"base": 1.3,
+"n30": 3,
+"base": 1.4,
 "spike": false
 },
 "실종": {
 "n30": 0,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "단수": {
@@ -4642,6 +4642,16 @@
 }
 },
 "posts": [
+{
+"text": "만화책 신간 사고 난 뒤 곧바로 구의역으로 이동해 아쉬트리에서 혼술 몇 잔 걸치고 돌아가고 있다.👍🤪✌️",
+"handle": "byundaeri1.bsky.social",
+"name": "머나먼정글",
+"time": "2026-12-24T13:29:59.547Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/byundaeri1.bsky.social/post/3n5g6u2brfk2n",
+"term": "사고"
+},
 {
 "text": "오운완. (이마에 참 잘햇어요를 인두로 지진 채 나타남.)",
 "handle": "perrphecy.bsky.social",
@@ -4837,28 +4847,20 @@
 "url": "https://www.youtube.com/watch?v=jHAcH5fbdAU"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 6,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-24T13:28:53.411037+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.24,
+"지진": 0.32,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 1.36,
+"붕괴": 1.42,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.59,
-"사고": 1.39,
-"실종": 0.24,
+"지하철": 0.53,
+"사고": 1.55,
+"실종": 0.22,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -5092,14 +5094,14 @@
 "time": "2026-12-24T11:30:00+00:00",
 "news": [
 {
-"title": "올해 주식부호 1위 이재용, 얼마길래…상위 10명 중 4명은 삼성가",
-"source": "연합뉴스TV",
-"link": "https://www.yonhapnewstv.co.kr/news/AKR20261223092646wyJ"
-},
-{
 "title": "주식부호 100인 재산 18조↑… 삼성 이재용 회장 ‘39조’ 1위 [경제 레이더]",
 "source": "세계일보",
 "link": "https://www.segye.com/newsView/20261223516050"
+},
+{
+"title": "13세에 주식재산만 308억원, 누구?…국내 최연소 주식부호들 살펴보니",
+"source": "경기일보",
+"link": "https://www.kyeonggi.com/article/20261223580006"
 }
 ],
 "new": true
