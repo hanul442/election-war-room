@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T13:51:14.482711+00:00",
+"updated": "2026-12-24T13:53:28.738019+00:00",
 "errors": [],
 "events": [
 {
@@ -4565,7 +4565,7 @@
 },
 "붕괴": {
 "n30": 1,
-"base": 1.0,
+"base": 0.9,
 "spike": false
 },
 "대피": {
@@ -4579,9 +4579,9 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 3,
@@ -4857,29 +4857,22 @@
 "n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-24T13:51:14.482711+00:00"
-},
-{
-"term": "속보",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-24T13:51:14.482711+00:00"
+"since": "2026-12-24T13:53:28.738019+00:00"
 }
 ],
 "baseline": {
-"지진": 0.74,
+"지진": 0.77,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.91,
+"붕괴": 0.82,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.78,
-"사고": 2.8,
-"실종": 0.09,
+"지하철": 0.8,
+"사고": 2.82,
+"실종": 0.08,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -5072,6 +5065,42 @@
 },
 "trends": [
 {
+"term": "ind vs sl",
+"traffic": "200+",
+"time": "2026-12-24T12:50:00+00:00",
+"news": [
+{
+"title": "Sri Lanka bowl, make three changes against unchanged India",
+"source": "ESPN",
+"link": "http://africa.espn.com/cricket/story/_/id/50872822/ind-vs-sl-sri-lanka-bowl-make-three-changes-unchanged-india"
+},
+{
+"title": "\"Even more satisfying that it came in a win\": Axar Patel on achieving career-best T20I figures on home soil",
+"source": "Big News Network.com",
+"link": "https://www.bignewsnetwork.com/news/279520760/even-more-satisfying-that-it-came-in-a-win-axar-patel-on-achieving-career-best-t20i-figures-on-home-soil"
+}
+],
+"new": true
+},
+{
+"term": "물류",
+"traffic": "100+",
+"time": "2026-12-24T12:50:00+00:00",
+"news": [
+{
+"title": "동원그룹, 임원 인사…박성순 동원로엑스 대표는 사장 승진",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261224147100030"
+},
+{
+"title": "동원그룹, 임원 16명 인사…물류·글로벌 사업 강화",
+"source": "스트레이트뉴스",
+"link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318571"
+}
+],
+"new": true
+},
+{
 "term": "서태지",
 "traffic": "200+",
 "time": "2026-12-24T12:40:00+00:00",
@@ -5211,42 +5240,6 @@
 "title": "Sambut Nataru, PCNU Jakut Ajak Masyarakat Antisipasi Gangguan Keamanan dan Cuaca Ekstrem",
 "source": "NU Online Jakarta",
 "link": "https://jakarta.nu.or.id/jakarta-utara/sambut-nataru-pcnu-jakut-ajak-masyarakat-antisipasi-gangguan-keamanan-dan-cuaca-ekstrem-CNoSy"
-}
-],
-"new": true
-},
-{
-"term": "이재용",
-"traffic": "5000+",
-"time": "2026-12-24T11:30:00+00:00",
-"news": [
-{
-"title": "주식부호 100인 재산 18조↑… 삼성 이재용 회장 ‘39조’ 1위 [경제 레이더]",
-"source": "세계일보",
-"link": "https://www.segye.com/newsView/20261223516050"
-},
-{
-"title": "13세에 주식재산만 308억원, 누구?…국내 최연소 주식부호들 살펴보니",
-"source": "경기일보",
-"link": "https://www.kyeonggi.com/article/20261223580006"
-}
-],
-"new": true
-},
-{
-"term": "김재환",
-"traffic": "500+",
-"time": "2026-12-24T11:30:00+00:00",
-"news": [
-{
-"title": "[송재우의 야구 직관]떠난 선수 향한 분노, 어디까지가 팬심일까",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Opinion/article/all/20261221/135242478/2"
-},
-{
-"title": "“많이 고마웠다, 늘 평온한 시간 기다리고 있기를”…구자욱에게 건넨 삼성 김헌곤의 마지막 인사",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/sports/12239711"
 }
 ],
 "new": true
