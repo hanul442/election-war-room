@@ -1,7 +1,39 @@
 {
-"updated": "2026-12-24T13:33:26.454630+00:00",
+"updated": "2026-12-24T13:35:38.114978+00:00",
 "errors": [],
 "events": [
+{
+"id": "viewAKR202612241747005271330",
+"first": "2026-12-24T13:30:18+00:00",
+"last": "2026-12-24T13:30:18+00:00",
+"updated": "2026-12-24T13:35:38.114978+00:00",
+"headline": "충남 북부 3개 시 초미세먼지주의보 발령",
+"cat": "재난",
+"regions": [
+"충남"
+],
+"sources": [
+"연합뉴스"
+],
+"updates": [
+{
+"title": "충남 북부 3개 시 초미세먼지주의보 발령",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261224174700527",
+"time": "2026-12-24T13:30:18+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "충남 북부 3개 시 초미세먼지주의보 발령",
+"tok": [
+"3개",
+"발령",
+"북부",
+"초미세먼지주의보",
+"충남"
+]
+},
 {
 "id": "INHMxUUpuLXNaTEhXRFJnoc50637",
 "first": "2026-12-24T06:37:10+00:00",
@@ -4524,45 +4556,13 @@
 "폐장",
 "휴장"
 ]
-},
-{
-"id": "U2SzJHY2dTSGFzSEg5cFEoc50758",
-"first": "2026-12-24T07:58:33+00:00",
-"last": "2026-12-24T07:58:33+00:00",
-"updated": "2026-12-24T08:02:40.569070+00:00",
-"headline": "4급 서기관 승진에 최영찬 담당관·곽상혁 읍장",
-"cat": "기타",
-"regions": [],
-"sources": [
-"옥천신문"
-],
-"updates": [
-{
-"title": "[속보] 4급 서기관 승진에 최영찬 담당관·곽상혁 읍장",
-"source": "옥천신문",
-"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3UUR6RW45bWhhd3IzOEtEVDljemJNanJrSk5oWUgtUkh4Ml90WnZfRVNpSi1uTnR0WUU0d2NPd3RwNkx4WkpXbjA1R0UxUFRDVnQweDgtaXpURGU2SzJHY2dTSGFzSEg5cFE?oc=5",
-"time": "2026-12-24T07:58:33+00:00",
-"stage": "얼럿"
-}
-],
-"level": "URGENT",
-"latest": "4급 서기관 승진에 최영찬 담당관·곽상혁 읍장",
-"tok": [
-"4급",
-"곽상혁",
-"담당관",
-"서기관",
-"승진",
-"읍장",
-"최영찬"
-]
 }
 ],
 "sns": {
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.3,
+"base": 0.4,
 "spike": false
 },
 "화재": {
@@ -4587,7 +4587,7 @@
 },
 "붕괴": {
 "n30": 2,
-"base": 1.4,
+"base": 1.5,
 "spike": false
 },
 "대피": {
@@ -4606,13 +4606,13 @@
 "spike": false
 },
 "지하철": {
-"n30": 2,
+"n30": 3,
 "base": 0.5,
 "spike": false
 },
 "사고": {
 "n30": 3,
-"base": 1.6,
+"base": 1.7,
 "spike": false
 },
 "실종": {
@@ -4642,6 +4642,16 @@
 }
 },
 "posts": [
+{
+"text": "악 지하철 노선 갑자기 빗나가다니",
+"handle": "wjdrns26.bsky.social",
+"name": "(백업중인)🌈🎗정군 🕯🇵🇸",
+"time": "2026-12-24T13:33:36.448Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/wjdrns26.bsky.social/post/3n5g72lzis223",
+"term": "지하철"
+},
 {
 "text": "만화책 신간 사고 난 뒤 곧바로 구의역으로 이동해 아쉬트리에서 혼술 몇 잔 걸치고 돌아가고 있다.👍🤪✌️",
 "handle": "byundaeri1.bsky.social",
@@ -4849,18 +4859,18 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.39,
+"지진": 0.45,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 1.48,
+"붕괴": 1.53,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.48,
-"사고": 1.7,
-"실종": 0.2,
+"지하철": 0.53,
+"사고": 1.83,
+"실종": 0.18,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
