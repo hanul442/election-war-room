@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T20:03:55.649230+00:00",
+"updated": "2026-12-24T20:06:11.778761+00:00",
 "errors": [],
 "events": [
 {
@@ -135,10 +135,52 @@
 ]
 },
 {
+"id": "HVseUdlZFYteXNudnI3UQoc52000",
+"first": "2026-12-24T20:00:00+00:00",
+"last": "2026-12-24T20:00:00+00:00",
+"updated": "2026-12-24T20:06:11.778761+00:00",
+"headline": "[기상속보]성탄절 오늘날씨 전국 곳곳 비 또는 눈 전라·제주 이틀간 20㎝ 이상 서울 낮 2도...주말·주간예보",
+"cat": "기타",
+"regions": [
+"서울",
+"제주"
+],
+"sources": [
+"퍼블릭타임스"
+],
+"updates": [
+{
+"title": "[기상속보]성탄절 오늘날씨 전국 곳곳 비 또는 눈 전라·제주 이틀간 20㎝ 이상 서울 낮 2도...주말·주간예보",
+"source": "퍼블릭타임스",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BSENxVU5MamFUZU00SWsyR1UyYzBYWks0VlZwQUUtVFJjM3pUTkVwYXJ2VlQ4UGhuc1hWQXYyNmlYZ3dWQlgwQkxiYXBQRFM5MzN0RE5oVVlSc1NTaFc2MmZPaElhLXVyTEHSAW5BVV95cUxQblQ3NWI2YUVGbzFvcjdjbUNZRVRQSmpUWFRoVnNwdkxIUHdNTTZXaWRxNjVPR0hFNmZuRE9ILTlMZlIyOTNrTnZ0MmptNWl3UzRuSkxVYmN6ZXRDV2stUHVseUdlZFYteXNudnI3UQ?oc=5",
+"time": "2026-12-24T20:00:00+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "[기상속보]성탄절 오늘날씨 전국 곳곳 비 또는 눈 전라·제주 이틀간 20㎝ 이상 서울 낮 2도...주말·주간예보",
+"tok": [
+"2도",
+"곳곳",
+"기상속보",
+"또는",
+"서울",
+"성탄절",
+"오늘날씨",
+"이상",
+"이틀간",
+"전국",
+"전라",
+"제주",
+"주간예보",
+"주말"
+]
+},
+{
 "id": "wNISX20261224_00039238251436",
 "first": "2026-12-24T14:36:28+00:00",
-"last": "2026-12-24T19:29:27+00:00",
-"updated": "2026-12-24T19:36:04.804947+00:00",
+"last": "2026-12-24T19:54:36+00:00",
+"updated": "2026-12-24T20:06:11.778761+00:00",
 "headline": "뉴욕증시, 산타랠리 기대감에 상승 출발…나스닥 0·53%↑",
 "cat": "경제",
 "regions": [],
@@ -146,6 +188,7 @@
 "CBC뉴스",
 "SBS",
 "www.dt.co.kr",
+"국민일보",
 "뉴시스",
 "연합뉴스",
 "연합인포맥스",
@@ -273,16 +316,24 @@
 "link": "https://www.yna.co.kr/view/AKR20261225004151072",
 "time": "2026-12-24T19:29:27+00:00",
 "stage": "종합"
+},
+{
+"title": "[속보] 미·중 무역휴전 연장에 ‘산타랠리’ 기대⋯ 뉴욕증시, 일제히 상승",
+"source": "국민일보",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vYkI3TFJOUzQ0YThrand2ODQ3RjJJVVlMZnZVN19faHQ0Z0dJVFgwcjVtalJNazRSeXFLS0FjMEVKaUxrMmhJYzM2Z2s2c0xQd21NZVhfbFU?oc=5",
+"time": "2026-12-24T19:54:36+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
-"latest": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감",
+"latest": "미·중 무역휴전 연장에 ‘산타랠리’ 기대⋯ 뉴욕증시, 일제히 상승",
 "tok": [
 "3대",
 "5만선",
 "6개월",
 "P500",
 "강세",
+"기대",
 "기대감",
 "나스닥",
 "뉴욕증시",
@@ -2170,7 +2221,7 @@
 },
 "속보": {
 "n30": 9,
-"base": 0.5,
+"base": 0.6,
 "spike": true
 },
 "지하철": {
@@ -2180,7 +2231,7 @@
 },
 "사고": {
 "n30": 2,
-"base": 1.4,
+"base": 1.5,
 "spike": false
 },
 "실종": {
@@ -2425,9 +2476,9 @@
 {
 "term": "속보",
 "n30": 9,
-"base": 0.5,
+"base": 0.6,
 "spike": true,
-"since": "2026-12-24T20:03:55.649230+00:00"
+"since": "2026-12-24T20:06:11.778761+00:00"
 }
 ],
 "baseline": {
@@ -2439,9 +2490,9 @@
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.56,
+"속보": 0.6,
 "지하철": 0.05,
-"사고": 1.5,
+"사고": 1.55,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
