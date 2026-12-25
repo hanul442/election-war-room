@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T07:12:39.047012+00:00",
+"updated": "2026-12-25T07:14:53.382192+00:00",
 "errors": [],
 "events": [
 {
@@ -3374,7 +3374,7 @@
 },
 "화재": {
 "n30": 2,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "불났": {
@@ -3384,11 +3384,11 @@
 },
 "정전": {
 "n30": 1,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "폭발": {
-"n30": 7,
+"n30": 8,
 "base": 1.6,
 "spike": true
 },
@@ -3399,7 +3399,7 @@
 },
 "대피": {
 "n30": 1,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "미사일": {
@@ -3409,17 +3409,17 @@
 },
 "속보": {
 "n30": 5,
-"base": 0.7,
+"base": 0.6,
 "spike": true
 },
 "지하철": {
-"n30": 3,
-"base": 1.9,
+"n30": 2,
+"base": 1.8,
 "spike": false
 },
 "사고": {
 "n30": 2,
-"base": 1.5,
+"base": 1.6,
 "spike": false
 },
 "실종": {
@@ -3449,6 +3449,16 @@
 }
 },
 "posts": [
+{
+"text": "대충 '저작권료 폭발하는 영상' 그거가 시작이던 걸로",
+"handle": "fandh.bsky.social",
+"name": "F.H",
+"time": "2026-12-25T07:14:20.145Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/fandh.bsky.social/post/3n5i2dduuhc2q",
+"term": "폭발"
+},
 {
 "text": "아니요, 엄청 맛있었는데 크림이 몰캉해서 들고 오는 길에 지진 만난 건물마냥 흔들려서 모양 다 망가지구 박스벽면에 다 묻고 그랬어요...",
 "handle": "dearkuro.bsky.social",
@@ -3688,47 +3698,37 @@
 "reposts": 0,
 "url": "https://bsky.app/profile/ggsub88.bsky.social/post/3n5hyx5syec2q",
 "term": "사고"
-},
-{
-"text": "지하철 역!",
-"handle": "ajdn00.bsky.social",
-"name": "ajdn00.bsky.social",
-"time": "2026-12-25T06:44:41.343Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/ajdn00.bsky.social/post/3n5hyoclf7c2j",
-"term": "지하철"
 }
 ],
 "spikes": [
 {
 "term": "폭발",
-"n30": 7,
+"n30": 8,
 "base": 1.6,
 "spike": true,
-"since": "2026-12-25T07:12:39.047012+00:00"
+"since": "2026-12-25T07:14:53.382192+00:00"
 },
 {
 "term": "속보",
 "n30": 5,
-"base": 0.7,
+"base": 0.6,
 "spike": true,
-"since": "2026-12-25T07:12:39.047012+00:00"
+"since": "2026-12-25T07:14:53.382192+00:00"
 }
 ],
 "baseline": {
-"지진": 0.15,
-"화재": 0.32,
+"지진": 0.24,
+"화재": 0.29,
 "불났": 0.05,
-"정전": 0.15,
-"폭발": 1.63,
+"정전": 0.14,
+"폭발": 1.77,
 "붕괴": 0.05,
-"대피": 0.45,
+"대피": 0.51,
 "미사일": 0.05,
-"속보": 0.62,
-"지하철": 1.8,
-"사고": 1.55,
-"실종": 0.16,
+"속보": 0.56,
+"지하철": 1.62,
+"사고": 1.59,
+"실종": 0.14,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -3921,8 +3921,44 @@
 },
 "trends": [
 {
+"term": "외야수",
+"traffic": "2000+",
+"time": "2026-12-25T06:10:00+00:00",
+"news": [
+{
+"title": "[프로야구] 대만 현지 매체 \"페어차일드 KBO 진출, 테임스 같은 'MLB 역수출' 노린 것\"",
+"source": "뉴스핌",
+"link": "https://www.newspim.com/news/view/20261225000041"
+},
+{
+"title": "딱 6일만 더 뛰면 평생 의료보험 혜택 받는데…한화 새 외인은 왜 미국을 떠나 한국에 왔을까",
+"source": "조선일보",
+"link": "https://www.chosun.com/sports/baseball/2026/12/25/GFQTIMZZMEZTIZRSHE4WCNRTGA/"
+}
+],
+"new": true
+},
+{
+"term": "당구",
+"traffic": "1000+",
+"time": "2026-12-25T06:10:00+00:00",
+"news": [
+{
+"title": "조명우, 허정한에 막판 뒤집기 랭킹1위로 올해 마감…女3쿠션 박세정 1위 지켜",
+"source": "mkbn.mk.co.kr",
+"link": "https://mkbn.mk.co.kr/news/sports/12242065"
+},
+{
+"title": "“당구치는 스타일 바꾸며 시행착오도” ‘제천 청풍호배’로 돌아온 당구천재 김행직",
+"source": "mkbn.mk.co.kr",
+"link": "https://mkbn.mk.co.kr/news/sports/12241367"
+}
+],
+"new": true
+},
+{
 "term": "xrp 레저",
-"traffic": "500+",
+"traffic": "1000+",
 "time": "2026-12-25T06:00:00+00:00",
 "news": [
 {
@@ -3952,6 +3988,24 @@
 "title": "아이유 이어 유리도 ’선결제’ 악플 몸살…SM “선처·합의 없다“",
 "source": "연합뉴스TV",
 "link": "https://www.yonhapnewstv.co.kr/news/AKR20261225145349VY8"
+}
+],
+"new": true
+},
+{
+"term": "김제시",
+"traffic": "100+",
+"time": "2026-12-25T05:50:00+00:00",
+"news": [
+{
+"title": "김제시, 두산 3천992억 증설투자 원스톱 행정지원 본격화",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261224105600055"
+},
+{
+"title": "전남광주시, 민선 9기 앰코·HD현대삼호 등 40개 기업 3조7천936억 투자유치",
+"source": "전자신문",
+"link": "https://www.etnews.com/20261221000030"
 }
 ],
 "new": true
@@ -4031,60 +4085,6 @@
 "title": "[AI프리뷰] 25일 KBL 잠실 SK-삼성전, '4승 4패' 크리스마스 S더비 승자는",
 "source": "뉴스핌",
 "link": "https://www.newspim.com/news/view/20261224000805"
-}
-],
-"new": true
-},
-{
-"term": "오픈ai",
-"traffic": "2000+",
-"time": "2026-12-25T04:50:00+00:00",
-"news": [
-{
-"title": "오픈AI, 첫 AI 기기 출시 앞두고 유통망 구축…한국서도 마케팅 인력 채용",
-"source": "서울경제",
-"link": "https://www.sedaily.com/article/20131073"
-},
-{
-"title": "애플 출신 디자이너가 만든 오픈AI 첫 기기 한국서 만나나",
-"source": "한국경제",
-"link": "https://www.hankyung.com/article/2026122519507"
-}
-],
-"new": true
-},
-{
-"term": "창원 lg 대 대구 한국가스공사",
-"traffic": "1000+",
-"time": "2026-12-25T04:50:00+00:00",
-"news": [
-{
-"title": "창원서 성탄절 행사 다채…빙상장 산타·쇼트트랙 시범경기 등",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261223111200052"
-},
-{
-"title": "산사에도 “메리 크리스마스!”…창원 성주사 성탄 명상 콘서트",
-"source": "www.dt.co.kr",
-"link": "https://www.dt.co.kr/article/12102382"
-}
-],
-"new": true
-},
-{
-"term": "마라톤",
-"traffic": "500+",
-"time": "2026-12-25T04:50:00+00:00",
-"news": [
-{
-"title": "韓인플루언서, 풀코스 완주했다더니…'나라 망신' 대만서 내년 마라톤 출전 금지",
-"source": "전자신문",
-"link": "https://www.etnews.com/20261225000057"
-},
-{
-"title": "韓 인플루언서 대만 마라톤서 ‘수박자르기’ 부정행위…기록 취소",
-"source": "미주중앙일보",
-"link": "https://www.koreadaily.com/article/20261224214307220"
 }
 ],
 "new": true
