@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-25T05:20:23.989810+00:00",
+"updated": "2026-12-25T05:22:38.462680+00:00",
 "errors": [],
 "events": [
 {
 "id": "wNISX20261225_00039239840435",
 "first": "2026-12-25T04:35:09+00:00",
 "last": "2026-12-25T05:16:21+00:00",
-"updated": "2026-12-25T05:20:23.989810+00:00",
+"updated": "2026-12-25T05:22:38.462680+00:00",
 "headline": "장흥서 주택 화재, 진화중…남매 추정 10대 3명 '심정지'",
 "cat": "재난",
 "regions": [
@@ -17,6 +17,7 @@
 "KBC광주방송",
 "OBC 뉴스",
 "SBS",
+"YTN",
 "www.dt.co.kr",
 "경향신문",
 "뉴시스",
@@ -56,10 +57,24 @@
 "stage": "속보"
 },
 {
+"title": "[속보] 성탄절 장흥군 주택서 화재…초등생 3명 심정지 이송",
+"source": "헤럴드경제",
+"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4MnhHTTlBSk8xdTRZcUM4YmgyNjgyWS1rQ2Z1SGV5eC1MS3dicG9WcFZMRVJBZkZYTnhaYWxoZ3AxbGd6eUNEZ1pqbldwY0JEeFZWNUp3?oc=5",
+"time": "2026-12-25T04:38:02+00:00",
+"stage": "속보"
+},
+{
 "title": "성탄절 장흥 주택서 불…8·9·11세 어린이 심정지 상태로 이송",
 "source": "경향신문",
 "link": "https://www.khan.co.kr/article/202612251341001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
 "time": "2026-12-25T04:41:00+00:00",
+"stage": "후속"
+},
+{
+"title": "속보 장흥에서 주택 화재...어린이 3명 심정지 상태 이송",
+"source": "YTN",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBM3lsdDZESmFkb2UyZFVYeVNNaURVQmk0UnY3cE1ZTzlxaVN4aWZXV1VJeE9LcVJuVFBSeUE3YmNnU1YtN0p1ZHM3ejdKSlRPWGhEUWFHbWVWc2JSVXc?oc=5",
+"time": "2026-12-25T04:47:00+00:00",
 "stage": "후속"
 },
 {
@@ -148,6 +163,7 @@
 "장흥",
 "장흥군",
 "장흥서",
+"장흥에서",
 "전남광주",
 "주택",
 "주택서",
@@ -3108,7 +3124,7 @@
 },
 "정전": {
 "n30": 0,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "폭발": {
@@ -3118,7 +3134,7 @@
 },
 "붕괴": {
 "n30": 1,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "대피": {
@@ -3132,18 +3148,18 @@
 "spike": false
 },
 "속보": {
-"n30": 3,
-"base": 0.6,
-"spike": false
+"n30": 5,
+"base": 0.9,
+"spike": true
 },
 "지하철": {
 "n30": 2,
-"base": 0.3,
+"base": 0.5,
 "spike": false
 },
 "사고": {
 "n30": 3,
-"base": 2.1,
+"base": 2.2,
 "spike": false
 },
 "실종": {
@@ -3174,6 +3190,26 @@
 },
 "posts": [
 {
+"text": "📰 [재난 속보 · 기상재해]\n\n기상청은 25일 오후 4시를 기해 서해남부 북쪽 바깥 먼바다에 풍랑경보를 발효한다고 밝혔다.\n📍 서해남부 북쪽 바깥 먼바다\n\n(AI 요약 · 원문은 아래 기사)",
+"handle": "bsky.korea-alert.co.kr",
+"name": "bsky.korea-alert.co.kr",
+"time": "2026-12-25T05:20:55.245Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/bsky.korea-alert.co.kr/post/3n5htyjaiyxyw",
+"term": "속보"
+},
+{
+"text": "📰 [재난 속보 · 기상재해]\n\n기상청은 25일 오후 2시를 기해 서귀포시 서부·제주시 동부·제주시 서부에 강풍경보를 발효한다고 밝혔다.\n📍 서귀포시 서부, 제주시 동부, 제주시 서부\n\n(AI 요약 · 원문은 아래 기사)",
+"handle": "bsky.korea-alert.co.kr",
+"name": "bsky.korea-alert.co.kr",
+"time": "2026-12-25T05:20:55.242Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/bsky.korea-alert.co.kr/post/3n5htyjaix6yw",
+"term": "속보"
+},
+{
 "text": "지하철 치한물이 존나 판타지인 이유가 일단 사람 개끼면 치한짓이고 뭐고 할마음이 사라짐 인파에 기빨려서 넋놓게됨 근데 좆본이면 가능할수도",
 "handle": "vxvvvxx.bsky.social",
 "name": "Stolen valor",
@@ -3201,16 +3237,6 @@
 "likes": 0,
 "reposts": 0,
 "url": "https://bsky.app/profile/bsky.korea-alert.co.kr/post/3n5htpkwictyw",
-"term": "속보"
-},
-{
-"text": "📰 [재난 속보 · 재난]\n\n전남 영암에서 두 살배기 아기가 음식물이 목에 걸려 위급한 상황에서 119 영상통화로 구조되었습니다.\n📍 전남 영암\n\n(AI 요약 · 원문은 아래 기사)",
-"handle": "bsky.korea-alert.co.kr",
-"name": "bsky.korea-alert.co.kr",
-"time": "2026-12-25T05:15:54.945Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/bsky.korea-alert.co.kr/post/3n5htpkwib4yw",
 "term": "속보"
 },
 {
@@ -3426,19 +3452,27 @@
 "url": "https://www.youtube.com/watch?v=blKKFNFSVe8"
 }
 ],
-"spikes": [],
+"spikes": [
+{
+"term": "속보",
+"n30": 5,
+"base": 0.9,
+"spike": true,
+"since": "2026-12-25T05:22:38.462680+00:00"
+}
+],
 "baseline": {
 "지진": 0.05,
-"화재": 0.55,
+"화재": 0.5,
 "불났": 0.05,
-"정전": 0.34,
-"폭발": 0.32,
-"붕괴": 0.59,
+"정전": 0.31,
+"폭발": 0.29,
+"붕괴": 0.63,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.87,
-"지하철": 0.49,
-"사고": 2.24,
+"속보": 1.28,
+"지하철": 0.64,
+"사고": 2.32,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
