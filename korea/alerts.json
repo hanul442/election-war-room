@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T05:09:10.976836+00:00",
+"updated": "2026-12-25T05:11:24.995903+00:00",
 "errors": [],
 "events": [
 {
@@ -130,7 +130,7 @@
 "id": "29yNXFnRm5tN2tRTFQ3UQoc50330",
 "first": "2026-12-25T03:30:25+00:00",
 "last": "2026-12-25T05:00:33+00:00",
-"updated": "2026-12-25T05:02:29.297349+00:00",
+"updated": "2026-12-25T05:11:24.995903+00:00",
 "headline": "영동고속도로 승용차관련 사고처리중",
 "cat": "교통",
 "regions": [
@@ -176,9 +176,23 @@
 "stage": "속보"
 },
 {
+"title": "[속보] 영동고속도로 승용차관련 사고 처리중",
+"source": "스페셜타임스",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SMUQxdGREa2FXSWNrOVhLSm04clBpZVQxY2tHLVJNaWlHUHV5XzA2THFETUtZZkZoTzZNN0VxZ3dNTHctYkpwY3h6Z3k5T2hZTDhCV1ZkN0VtNWhtRjhsWU9QOHg3WDJqWDVGbFQtbEZKMFU?oc=5",
+"time": "2026-12-25T05:00:27+00:00",
+"stage": "속보"
+},
+{
 "title": "[속보] 경부고속도로 승용차 추돌사고 처리중",
 "source": "스페셜타임스",
 "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zdWs5RkMyd085TWp3WkZjdGZlbHNtQWZteW16ZU9TUDNBY2lXWEtMSlZiR3dIZHB4WlhKMnV2ekRmVHpmMVh3aHlnZGJJQl92YkZPZml5RG5vZDhJYjRUempTWVF5RkpXY1YtODFxdU85Zw?oc=5",
+"time": "2026-12-25T05:00:33+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보] 경부고속도로 승용차 추돌사고 처리중",
+"source": "스페셜타임스",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PSmV2c2Jwd0dvWWJ1SVJQb3BPcHBIdzBvektoLXZNY29scWN3ZTBmQ1llVFpqVUQxdTdmOUhVWDVEa29xYUhkSmdTb1NydVo0OUIzVUpRa3BJRXhTLWpmelFIY3QzTm1DNDJUX3FTODQ0UkE?oc=5",
 "time": "2026-12-25T05:00:33+00:00",
 "stage": "속보"
 }
@@ -3029,7 +3043,7 @@
 },
 "화재": {
 "n30": 0,
-"base": 1.0,
+"base": 0.9,
 "spike": false
 },
 "불났": {
@@ -3044,12 +3058,12 @@
 },
 "폭발": {
 "n30": 1,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "붕괴": {
 "n30": 1,
-"base": 0.2,
+"base": 0.3,
 "spike": false
 },
 "대피": {
@@ -3058,13 +3072,13 @@
 "spike": false
 },
 "미사일": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "속보": {
 "n30": 1,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "지하철": {
@@ -3104,6 +3118,16 @@
 }
 },
 "posts": [
+{
+"text": "아무래도 대형사고인듯",
+"handle": "s-pike21.bsky.social",
+"name": "s-pike21.bsky.social",
+"time": "2026-12-25T05:09:47.747Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/s-pike21.bsky.social/post/3n5htemmtrc2f",
+"term": "사고"
+},
 {
 "text": "내가 굿즈판을 잘 모르니까 이게 적절한 상품인지 가격은 괜찮은지 다 논외로 치고 퀄리티는 괜찮은가 생각하면... 생각보다 괜찮아 보이는걸?\n아마 오프라인에서 보게 된다면 사고 싶어질지도....",
 "handle": "diadreaming.bsky.social",
@@ -3159,16 +3183,6 @@
 "time": "2026-12-25T04:40:30Z",
 "term": "미사일",
 "url": "https://www.youtube.com/watch?v=omH6HEm7l20"
-},
-{
-"text": "낮에 사리사님 만나러 서일페 다녀왔는데 크리스마스인 거 치곤 사람이 없더라 이미 다 사고 빠져나간 것일까",
-"handle": "ppojakga.bsky.social",
-"name": "뽀",
-"time": "2026-12-25T04:39:57.143Z",
-"likes": 2,
-"reposts": 0,
-"url": "https://bsky.app/profile/ppojakga.bsky.social/post/3n5hrpbsbt223",
-"term": "사고"
 },
 {
 "platform": "YouTube",
@@ -3300,16 +3314,16 @@
 "spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.93,
+"화재": 0.84,
 "불났": 0.05,
-"정전": 0.58,
-"폭발": 0.53,
-"붕괴": 0.3,
+"정전": 0.52,
+"폭발": 0.48,
+"붕괴": 0.37,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.5,
+"속보": 0.45,
 "지하철": 0.05,
-"사고": 1.93,
+"사고": 1.94,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
