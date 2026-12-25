@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T11:29:03.591196+00:00",
+"updated": "2026-12-25T11:31:16.262459+00:00",
 "errors": [],
 "events": [
 {
@@ -3958,12 +3958,12 @@
 "spike": false
 },
 "폭발": {
-"n30": 6,
-"base": 0.9,
-"spike": true
+"n30": 3,
+"base": 1.0,
+"spike": false
 },
 "붕괴": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -3973,17 +3973,17 @@
 "spike": false
 },
 "미사일": {
-"n30": 3,
-"base": 0.4,
+"n30": 1,
+"base": 0.5,
 "spike": false
 },
 "속보": {
-"n30": 7,
-"base": 1.5,
-"spike": true
+"n30": 3,
+"base": 1.6,
+"spike": false
 },
 "지하철": {
-"n30": 3,
+"n30": 2,
 "base": 0.6,
 "spike": false
 },
@@ -3993,8 +3993,8 @@
 "spike": false
 },
 "실종": {
-"n30": 2,
-"base": 1.7,
+"n30": 1,
+"base": 1.8,
 "spike": false
 },
 "단수": {
@@ -4064,7 +4064,7 @@
 "handle": "omija.bsky.social",
 "name": "OMIJA",
 "time": "2026-12-25T11:18:33.848Z",
-"likes": 3,
+"likes": 4,
 "reposts": 0,
 "url": "https://bsky.app/profile/omija.bsky.social/post/3n5ihxip2ok2t",
 "term": "사고"
@@ -4255,16 +4255,6 @@
 "url": "https://www.youtube.com/watch?v=Ot8phvAqchg"
 },
 {
-"text": "원래 크루스무어 중심으로 동부 남부 서부 일케 세 국가만 만들고, 그 아래에 반도국가가 있긴한데 설정은 안짤거다 했단말임... (당시 문서 쓰면서 진짜 저래말함)\n근데 ㅋㅋㅋ 라도르-보그다 설정에 심취해서 환생설정 추가하면서 아르사림이 생기고,, 첨엔 라도르랑 보그다는 실종! 여기서 끝냈는데, 실종 이후 은둔하고 도망다니고 라도르 죽고 보그다 망명하고 뭐 그런 설정까지 줄줄이 나왔다",
-"handle": "passawayplz.rip",
-"name": "장마 [내일계정비활|메인글참고]",
-"time": "2026-12-25T11:00:16.949Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/passawayplz.rip/post/3n5igxc3rrc2j",
-"term": "실종"
-},
-{
 "platform": "YouTube",
 "text": "'성탄절 비극' 장흥서 주택 화재로 어린 3남매 숨져 [MBN 뉴스7]",
 "handle": "UCG9aFJTZ-lMCHAiO1KJsirg",
@@ -4274,35 +4264,20 @@
 "url": "https://www.youtube.com/watch?v=sdb2AGnZkKo"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 6,
-"base": 0.9,
-"spike": true,
-"since": "2026-12-25T11:29:03.591196+00:00"
-},
-{
-"term": "속보",
-"n30": 7,
-"base": 1.5,
-"spike": true,
-"since": "2026-12-25T11:29:03.591196+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.87,
+"화재": 0.88,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.98,
+"폭발": 1.08,
 "붕괴": 0.05,
 "대피": 0.05,
-"미사일": 0.45,
-"속보": 1.59,
-"지하철": 0.61,
-"사고": 3.36,
-"실종": 1.77,
+"미사일": 0.51,
+"속보": 1.63,
+"지하철": 0.65,
+"사고": 3.32,
+"실종": 1.69,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
