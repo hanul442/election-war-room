@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T07:41:44.784766+00:00",
+"updated": "2026-12-25T07:44:00.200952+00:00",
 "errors": [],
 "events": [
 {
@@ -3447,12 +3447,12 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 2,
-"base": 0.8,
+"n30": 1,
+"base": 0.7,
 "spike": false
 },
 "화재": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -3478,7 +3478,7 @@
 },
 "대피": {
 "n30": 0,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "미사일": {
@@ -3487,18 +3487,18 @@
 "spike": false
 },
 "속보": {
-"n30": 6,
+"n30": 5,
 "base": 0.9,
 "spike": true
 },
 "지하철": {
-"n30": 3,
+"n30": 2,
 "base": 1.1,
 "spike": false
 },
 "사고": {
 "n30": 5,
-"base": 3.2,
+"base": 3.4,
 "spike": false
 },
 "실종": {
@@ -3627,7 +3627,7 @@
 "handle": "attre.bsky.social",
 "name": "앨리스빌",
 "time": "2026-12-25T07:25:15.744Z",
-"likes": 4,
+"likes": 5,
 "reposts": 0,
 "url": "https://bsky.app/profile/attre.bsky.social/post/3n5i2wrwc3k2w",
 "term": "폭발"
@@ -3766,24 +3766,24 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 6,
+"n30": 5,
 "base": 0.9,
 "spike": true,
-"since": "2026-12-25T07:41:44.784766+00:00"
+"since": "2026-12-25T07:44:00.200952+00:00"
 }
 ],
 "baseline": {
-"지진": 0.69,
-"화재": 0.09,
+"지진": 0.62,
+"화재": 0.08,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 2.09,
-"붕괴": 0.6,
-"대피": 0.14,
+"폭발": 2.08,
+"붕괴": 0.64,
+"대피": 0.13,
 "미사일": 0.05,
-"속보": 0.87,
-"지하철": 1.12,
-"사고": 3.4,
+"속보": 0.88,
+"지하철": 1.11,
+"사고": 3.56,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3941,19 +3941,55 @@
 },
 "trends": [
 {
-"term": "조희대 대법원장 탄핵소추",
+"term": "세종역",
 "traffic": "100+",
-"time": "2026-12-25T06:30:00+00:00",
+"time": "2026-12-25T06:40:00+00:00",
 "news": [
 {
-"title": "'범여' 曺탄핵소추단, 헌재에 '주 2~3회 집중심리' 요청키로(종합)",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261225026051001"
+"title": "[간추린 단신] 청주 오송 주민 “고속철도 세종 연결선 철회해야” 외",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8744527"
 },
 {
-"title": "[사설]헌재는 대법원장 탄핵 심판 집중심리로 신속·충실하게 결론내야",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202612251609001"
+"title": "“세종연결선 평택~오송 2복선화 공사 개통 전 시공해야”",
+"source": "뉴데일리 충청세종",
+"link": "https://cc.newdaily.co.kr/site/data/html/2026/12/24/2026122450096.html"
+}
+],
+"new": true
+},
+{
+"term": "노화",
+"traffic": "1000+",
+"time": "2026-12-25T06:40:00+00:00",
+"news": [
+{
+"title": "저속 노화를 가능하게 해주는 NAD 스킨케어 아이템 7",
+"source": "보그 코리아 (Vogue Korea)",
+"link": "https://www.vogue.co.kr/2026/12/25/%EC%A0%80%EC%86%8D-%EB%85%B8%ED%99%94%EB%A5%BC-%EA%B0%80%EB%8A%A5%ED%95%98%EA%B2%8C-%ED%95%B4%EC%A3%BC%EB%8A%94-nad-%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4-%EC%95%84%EC%9D%B4%ED%85%9C-7/"
+},
+{
+"title": "수십만 원짜리 '역노화 영양제', 알고 보니 1만원대 화장품 성분과 같은 성분 [똑똑한 웰니스]",
+"source": "파이낸셜뉴스",
+"link": "https://www.fnnews.com/news/202612221434478320"
+}
+],
+"new": true
+},
+{
+"term": "석유",
+"traffic": "100+",
+"time": "2026-12-25T06:40:00+00:00",
+"news": [
+{
+"title": "석유 최고가, 이번엔 동결…내년 휘발유부터 단계적 정상화 검토",
+"source": "이데일리",
+"link": "https://www.edaily.co.kr/News/Read?newsId=04752726645681800&mediaCodeNo=257"
+},
+{
+"title": "기름값 다시 ‘동결’…최고가격제 해제시 물가 괜찮나?",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8748031"
 }
 ],
 "new": true
@@ -3964,14 +4000,14 @@
 "time": "2026-12-25T06:10:00+00:00",
 "news": [
 {
-"title": "[프로야구] 대만 현지 매체 \"페어차일드 KBO 진출, 테임스 같은 'MLB 역수출' 노린 것\"",
-"source": "뉴스핌",
-"link": "https://www.newspim.com/news/view/20261225000041"
+"title": "프로야구 NC, 김주원과 10년 310억원 역대 최대 규모 계약",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8746387"
 },
 {
-"title": "딱 6일만 더 뛰면 평생 의료보험 혜택 받는데…한화 새 외인은 왜 미국을 떠나 한국에 왔을까",
+"title": "첫 FA 때는 미아 신세였는데…36세 외야수, 2번째 FA도 쉽지 않네, 팀 후배는 310억 초대박",
 "source": "조선일보",
-"link": "https://www.chosun.com/sports/baseball/2026/12/25/GFQTIMZZMEZTIZRSHE4WCNRTGA/"
+"link": "https://www.chosun.com/sports/baseball/2026/12/25/ME2GKZTEGI4TAMZWMUZTIOJVG4/"
 }
 ],
 "new": true
@@ -4008,6 +4044,24 @@
 "title": "리플·XRPL 재단, 내년 양자 내성 체계로 전환 추진",
 "source": "블루밍비트",
 "link": "https://bloomingbit.io/feed/news/127224"
+}
+],
+"new": true
+},
+{
+"term": "이자",
+"traffic": "5000+",
+"time": "2026-12-25T05:50:00+00:00",
+"news": [
+{
+"title": "\"금리 0.75%P 오를땐 서울 집값 11% 뚝\"",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/economy/12241478"
+},
+{
+"title": "주택 하락거래 속출 속 '아직 덜 왔다'는 한은…통화정책 변수 될까",
+"source": "연합인포맥스",
+"link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451214"
 }
 ],
 "new": true
@@ -4065,49 +4119,6 @@
 }
 ],
 "new": false
-},
-{
-"term": "두산 베어스",
-"traffic": "500+",
-"time": "2026-12-25T05:30:00+00:00",
-"news": [
-{
-"title": "프로야구 두산, 곽빈 연봉 10억원에 계약…구단 비FA 역대 최고",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261224081800007"
-},
-{
-"title": "파격 넘어 충격, MVP가 8억인데...시장 질서 뒤흔든 10억 연봉, 도대체 두산은 왜?",
-"source": "조선일보",
-"link": "https://www.chosun.com/sports/baseball/2026/12/25/GM4DGM3DHFQWIOJWMJSWIYZWGA/"
-}
-],
-"new": true
-},
-{
-"term": "제주시",
-"traffic": "100+",
-"time": "2026-12-25T05:20:00+00:00",
-"news": [],
-"new": true
-},
-{
-"term": "땅집고",
-"traffic": "2000+",
-"time": "2026-12-25T05:00:00+00:00",
-"news": [
-{
-"title": "[단독] 은마 상가, 조합과 설계변경 협력안 통과…아파트 200가구 추가 논의 탄력 받나",
-"source": "아주경제",
-"link": "https://www.ajunews.com/view/20261222155702931"
-},
-{
-"title": "땅집고 은마상가 재건축 갈등…금융비용 2410억원 쟁점",
-"source": "재경일보",
-"link": "https://news.jkn.co.kr/post/1195999"
-}
-],
-"new": true
 }
 ],
 "trendSeen": [
