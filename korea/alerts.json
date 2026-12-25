@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T22:51:14.576977+00:00",
+"updated": "2026-12-25T22:53:28.414780+00:00",
 "errors": [],
 "events": [
 {
@@ -1256,49 +1256,17 @@
 "승용차",
 "처리중"
 ]
-},
-{
-"id": "viewAKR202612260012000091651",
-"first": "2026-12-25T16:51:31+00:00",
-"last": "2026-12-25T16:51:31+00:00",
-"updated": "2026-12-25T16:59:56.474851+00:00",
-"headline": "남반구 브라질·아르헨, 체감온도 40도 넘는 폭염 속 성탄절",
-"cat": "재난",
-"regions": [],
-"sources": [
-"연합뉴스"
-],
-"updates": [
-{
-"title": "남반구 브라질·아르헨, 체감온도 40도 넘는 폭염 속 성탄절",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261226001200009",
-"time": "2026-12-25T16:51:31+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "남반구 브라질·아르헨, 체감온도 40도 넘는 폭염 속 성탄절",
-"tok": [
-"남반구",
-"넘는",
-"브라질",
-"성탄절",
-"아르헨",
-"체감온",
-"폭염"
-]
 }
 ],
 "sns": {
 "terms": {
 "지진": {
-"n30": 0,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
 "화재": {
-"n30": 0,
+"n30": 3,
 "base": 0.1,
 "spike": false
 },
@@ -1308,12 +1276,12 @@
 "spike": false
 },
 "정전": {
-"n30": 0,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
 "폭발": {
-"n30": 0,
+"n30": 3,
 "base": 0.1,
 "spike": false
 },
@@ -1323,22 +1291,22 @@
 "spike": false
 },
 "대피": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "미사일": {
-"n30": 0,
+"n30": 3,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 0,
+"n30": 5,
 "base": 0.1,
-"spike": false
+"spike": true
 },
 "지하철": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -1376,150 +1344,185 @@
 "posts": [
 {
 "platform": "YouTube",
-"text": "지하철 스크린도어 위가 뚫려 있는 진짜 이유 #shorts",
-"handle": "UCa5HN7NcFVXph0wuOqU5l_A",
-"name": "세상의 설계도",
-"time": "2026-12-25T22:21:24Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=etl8_9P5sRw"
-},
-{
-"platform": "YouTube",
-"text": "송파구 빌라 화재로 7명 부상｜12월 26일 하루픽 아침 뉴스 #shorts",
-"handle": "UCPf-wp2kUYrOy3rEEK7swKQ",
-"name": "하루픽 HaruPick",
-"time": "2026-12-25T22:21:03Z",
-"term": "화재",
-"url": "https://www.youtube.com/watch?v=4HNZjIc3Bbc"
-},
-{
-"platform": "YouTube",
-"text": "귀여움 폭발한 여돌 레전드 TOP5ㅋㅋ 눈물 그렁그렁 입 삐죽부터 애교 발사까지",
-"handle": "UCscIwQ4pfU1MkLMXxMnc28g",
-"name": "이슈스낵",
-"time": "2026-12-25T22:19:40Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=eFZepqnxSXc"
-},
-{
-"platform": "YouTube",
-"text": "일본 버블 붕괴 직전, 도쿄는 떨어지고 외곽은 올랐다… 한국은?",
-"handle": "UCl-1ImOVxOXrC-9I4pyxgig",
-"name": "happyday",
-"time": "2026-12-25T22:18:32Z",
-"term": "붕괴",
-"url": "https://www.youtube.com/watch?v=TE6kJNIpnbI"
-},
-{
-"platform": "YouTube",
-"text": "이진숙 필리버스터 현장 위원장 제지에도 폭발한 고성",
-"handle": "UCyl3uBM87g5zs55Bb4SsCfA",
-"name": "대한민국의 주권은국민에게있다",
-"time": "2026-12-25T22:15:25Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=O1fHSvEMxi8"
-},
-{
-"platform": "YouTube",
-"text": "[속보] 쿠웨이트 미군 기지 드론 공격·요격 #Shorts",
-"handle": "UCZG9qxI6LxE5O9EJg4Ltl9w",
-"name": "지금 세계",
-"time": "2026-12-25T22:13:50Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=W2HY2M3RfcQ"
-},
-{
-"platform": "YouTube",
-"text": "[핫이슈] 성탄절 송파 빌라 화재 7명 부상, 1층 필로티 주차장에서 시작된 이유 #shorts",
+"text": "[속보] 제주공항 항공기 4편 중 1편 결항, 오늘 오전 11시까지 경보 이유 #shorts",
 "handle": "UCgB4nO8y7U5VvIkxwRseq0Q",
 "name": "코카야",
-"time": "2026-12-25T22:11:47Z",
+"time": "2026-12-25T22:52:21Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=xn4bs1_3xG8"
+},
+{
+"platform": "YouTube",
+"text": "사이렌이 울리면 절대 창문부터 보지 마세요｜전쟁·대정전 생존 수칙 6가지",
+"handle": "UCY4Voo9tlJlfWGG5EIVKoGg",
+"name": "한국의 소리",
+"time": "2026-12-25T22:52:15Z",
+"term": "정전",
+"url": "https://www.youtube.com/watch?v=C6c_ClOS4l8"
+},
+{
+"platform": "YouTube",
+"text": "전기장판·전기난로 5년간 화재 2,354건·37명 사망…부주의 87%, 오늘 밤 점검 | 생활안전 #Shorts",
+"handle": "UCiGeuY4t5Ser-AXWjrauRdQ",
+"name": "15초 생존 다락방",
+"time": "2026-12-25T22:48:54Z",
 "term": "화재",
-"url": "https://www.youtube.com/watch?v=N0ddF29qiMI"
+"url": "https://www.youtube.com/watch?v=k0vXEr9juZA"
 },
 {
 "platform": "YouTube",
-"text": "재난지원금·송파 다세대 화재·리사 | 12월 25일 종합 이슈특포",
-"handle": "UCn7D9P4xk_6SUo5g64Guyyw",
-"name": "이슈특포",
-"time": "2026-12-25T22:10:25Z",
-"term": "화재",
-"url": "https://www.youtube.com/watch?v=PM2sDwIR7DY"
+"text": "지진과 댐이 하루의 길이를 바꾼다",
+"handle": "UCPdCLSoY1ZsvW4UE2FAECcA",
+"name": "왜와만약",
+"time": "2026-12-25T22:48:31Z",
+"term": "지진",
+"url": "https://www.youtube.com/watch?v=B-qFBABD7U4"
 },
 {
 "platform": "YouTube",
-"text": "지하철에서 참전 상사에게 시비 건 남자",
-"handle": "UC_654FwVtRTFYXbT2QNlGWw",
-"name": "궁금팝",
-"time": "2026-12-25T22:09:27Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=JOE6yWfWgpo"
+"text": "규모 9.5 지진이 칠레를 덮쳤다! 1960 발디비아 대지진·쓰나미 ㄷㄷ #shorts",
+"handle": "UCojXrapr6xQhotpY6XSvBDg",
+"name": "신기한 영상모음",
+"time": "2026-12-25T22:46:36Z",
+"term": "지진",
+"url": "https://www.youtube.com/watch?v=UzCcixcchO0"
 },
 {
 "platform": "YouTube",
-"text": "[포스코퓨처엠 주가전망] *주말 속보* 와.. 설마했던 일이 벌어졌네요. 미국장 혼조 속 다음 장 운명, 여기 달렸습니다.",
-"handle": "UCDxcUb833NGzX543SrpZY0g",
-"name": "아테나 주식",
-"time": "2026-12-25T22:08:26Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=KS6r6uSgYcQ"
-},
-{
-"platform": "YouTube",
-"text": "[속보] 한민수 \"다음은 정청래를 징계하고 그다음은 한민수 차례입니까\"…최민희 본인도 \"헷갈린 점이 있었던 모양입니다\", 2년 전 \"움직이면 죽습니다\"는 누구에게 돌아왔나?",
-"handle": "UCQ6znVk72jsNSdypSb6jQCw",
-"name": "나라정치",
-"time": "2026-12-25T22:05:38Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=3ezt9w64Vyo"
-},
-{
-"platform": "YouTube",
-"text": "총알도 튕겨내는 유리방울이 꼬리만 자르면 폭발하는 이유 #shorts",
-"handle": "UC6cPON9VaukRa_Qn1S2t3uA",
-"name": "생각 한 겹",
-"time": "2026-12-25T22:05:36Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=NzJBpy4jWbs"
-},
-{
-"platform": "YouTube",
-"text": "속보) 이재명 날벼락!!충격적 재판 재개!?청와대 난리났다!!발칵 뒤집어져!!",
-"handle": "UCrBML79auXt-4UuWt9byqbw",
-"name": "태근TV (정치 평론가)",
-"time": "2026-12-25T22:05:21Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=9lrBo9NYExE"
-},
-{
-"platform": "YouTube",
-"text": "핀란드 영공 러시아 순항미사일 격추! 2차대전 이후 첫 실탄, 나토 긴장",
-"handle": "UCIXQfK1NMm7qWGt0Le8JJMQ",
-"name": "킴8TIMES",
-"time": "2026-12-25T22:05:18Z",
+"text": "핀란드, 러시아 미사일 격추? 나토까지 나섰다 #shorts",
+"handle": "UCz3jKLxXipFVG6EMb_DZbVw",
+"name": "세상은변해",
+"time": "2026-12-25T22:44:36Z",
 "term": "미사일",
-"url": "https://www.youtube.com/watch?v=1JaUFlM-I8k"
+"url": "https://www.youtube.com/watch?v=oIYdwg07TzM"
 },
 {
 "platform": "YouTube",
-"text": "수입술·증류주 11배 폭발, 소주·맥주는 | 한국인의 술 2005-2025 #Shorts",
-"handle": "UCOddz-Qbl09Oz3BCsexPGIA",
-"name": "움직이는 데이터 노트",
-"time": "2026-12-25T22:05:08Z",
+"text": "핵미사일 쏘라는 명령 앞에서 부함장 혼자 안 된다고 버티자 벌어진 일 #shorts",
+"handle": "UCt5W_m4ame84yHRqc-2MWvQ",
+"name": "리뷰곱",
+"time": "2026-12-25T22:40:34Z",
+"term": "미사일",
+"url": "https://www.youtube.com/watch?v=KjpQUJDXTzc"
+},
+{
+"platform": "YouTube",
+"text": "#뉴스 #속보 #석유최고가격제 #유류비 #난방비 | 1분 쟁점 #9 #Shorts",
+"handle": "UCIKWz4WeNM8T9x8Zdfdi2eg",
+"name": "1분 쟁점",
+"time": "2026-12-25T22:38:09Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=kc1XWvJ0YkQ"
+},
+{
+"platform": "YouTube",
+"text": "관세청마저 AI 해킹에 뚫렸다! 86만 명 개인정보 유출 충격 #Shorts #이슈플래시 #속보",
+"handle": "UCw2HorK7rtiTrZLNvvc4iuA",
+"name": "이슈플래시",
+"time": "2026-12-25T22:35:18Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=A16xxwYhPvA"
+},
+{
+"platform": "YouTube",
+"text": "(속보) 꾸꾸지니 유튜브 채널 삭제",
+"handle": "UCAt7n5vJzINo6tplY9uwrtA",
+"name": "가자재구명",
+"time": "2026-12-25T22:34:55Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=MP85_dxP958"
+},
+{
+"platform": "YouTube",
+"text": "[속보] 대학가 반발 사흘째 침묵…이 대통령 탄핵 딜레마와 연초 개각 카드 #shorts",
+"handle": "UCRXILDdZfny3NnQgSWKOXhg",
+"name": "짤깍",
+"time": "2026-12-25T22:31:54Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=vDgt6VMb-88"
+},
+{
+"platform": "YouTube",
+"text": "생방송 중 안유진 눈가에 붉은 점…레이저 의혹에 팬들 폭발 #Shorts",
+"handle": "UCUXXeeFSAAFW-v17Zo_w1tw",
+"name": "1분 핫이슈",
+"time": "2026-12-25T22:30:38Z",
 "term": "폭발",
-"url": "https://www.youtube.com/watch?v=qlIe1qh80PY"
+"url": "https://www.youtube.com/watch?v=24Wqy_vJ7hw"
 },
 {
 "platform": "YouTube",
-"text": "[AION Ω] 1편 — 붕괴와 강하 | 블랙 유리 투구 병력 vs 1:500 초거대 괴수, 최후의 균열 돌파",
-"handle": "UCzat4895ptO5UMKuH925fvA",
-"name": "알파와오메가하늘과땅",
-"time": "2026-12-25T22:03:38Z",
-"term": "붕괴",
-"url": "https://www.youtube.com/watch?v=SIrusPrIjP4"
+"text": "일본제를 벤치마크 했다고? 차세대 대함미사일 함대함유도탄-II를!",
+"handle": "UCUV_Kf-EUpLgveL0iKfV0nA",
+"name": "글로벌국방이슈",
+"time": "2026-12-25T22:30:33Z",
+"term": "미사일",
+"url": "https://www.youtube.com/watch?v=ywqMCY0tzCU"
+},
+{
+"platform": "YouTube",
+"text": "화산 앞 미리 대피! 오늘의 영어 \"Better safe than sorry.\" #shorts",
+"handle": "UCZFRbbTsGvsO4LDaltqCuKw",
+"name": "프랭크 남 쇼Frank Nam Show TV",
+"time": "2026-12-25T22:30:33Z",
+"term": "대피",
+"url": "https://www.youtube.com/watch?v=k19Px5Rc8Ag"
+},
+{
+"platform": "YouTube",
+"text": "#화재대피요령 #성탄절화재 #아파트화재 #불나면대피먼저 #화재시행동요령",
+"handle": "UCuPQ4Yc3uz4jTS0U1tddhzw",
+"name": "챙겨드림",
+"time": "2026-12-25T22:30:29Z",
+"term": "화재",
+"url": "https://www.youtube.com/watch?v=617PCqZfcak"
+},
+{
+"platform": "YouTube",
+"text": "낯선 사람 노크에 숨죽인 딸 #집보기 #아이안전교육 #노크 #차분한아이 #정전",
+"handle": "UC0_q3fTybjUIX7FYcCjInEA",
+"name": "2박스",
+"time": "2026-12-25T22:30:09Z",
+"term": "정전",
+"url": "https://www.youtube.com/watch?v=NDxuxei5uYw"
+},
+{
+"platform": "YouTube",
+"text": "이미 본 별의 폭발이 어디서 또 보일지 어떻게 알았을까? | 중력 렌즈",
+"handle": "UCidA9WGw9QnilKRrJ93JaBg",
+"name": "신비한과학나라",
+"time": "2026-12-25T22:30:09Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=0z4mXAjTBhE"
+},
+{
+"platform": "YouTube",
+"text": "시어머니가 시험관 하라는 말에 결국 폭발해 버렸습니다...",
+"handle": "UCGGEvLBis9BQ-5TbK9SGMMg",
+"name": "응원극장 - 사연 라디오",
+"time": "2026-12-25T22:30:08Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=ibDzUcgJ8Us"
+},
+{
+"platform": "YouTube",
+"text": "스프링클러 화재 소송 승소 더 쉬운 쪽은? #shorts #스프링클러 #화재소송 #AI밸런스",
+"handle": "UCoyvurCsbq3gljs6hwOVJ8g",
+"name": "도시와사람 이승태의 사람사는 법",
+"time": "2026-12-25T22:30:08Z",
+"term": "화재",
+"url": "https://www.youtube.com/watch?v=4NkLr_yocj0"
 }
 ],
-"spikes": [],
+"spikes": [
+{
+"term": "속보",
+"n30": 5,
+"base": 0.1,
+"spike": true,
+"since": "2026-12-25T22:53:28.414780+00:00"
+}
+],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
@@ -1529,9 +1532,9 @@
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.13,
+"속보": 0.12,
 "지하철": 0.05,
-"사고": 0.27,
+"사고": 0.24,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -1542,150 +1545,177 @@
 "ytPosts": [
 {
 "platform": "YouTube",
-"text": "송파구 빌라 화재로 7명 부상｜12월 26일 하루픽 아침 뉴스 #shorts",
-"handle": "UCPf-wp2kUYrOy3rEEK7swKQ",
-"name": "하루픽 HaruPick",
-"time": "2026-12-25T22:21:03Z",
-"term": "화재",
-"url": "https://www.youtube.com/watch?v=4HNZjIc3Bbc"
+"text": "사이렌이 울리면 절대 창문부터 보지 마세요｜전쟁·대정전 생존 수칙 6가지",
+"handle": "UCY4Voo9tlJlfWGG5EIVKoGg",
+"name": "한국의 소리",
+"time": "2026-12-25T22:52:15Z",
+"term": "정전",
+"url": "https://www.youtube.com/watch?v=C6c_ClOS4l8"
 },
 {
 "platform": "YouTube",
-"text": "지하철 스크린도어 위가 뚫려 있는 진짜 이유 #shorts",
-"handle": "UCa5HN7NcFVXph0wuOqU5l_A",
-"name": "세상의 설계도",
-"time": "2026-12-25T22:21:24Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=etl8_9P5sRw"
-},
-{
-"platform": "YouTube",
-"text": "귀여움 폭발한 여돌 레전드 TOP5ㅋㅋ 눈물 그렁그렁 입 삐죽부터 애교 발사까지",
-"handle": "UCscIwQ4pfU1MkLMXxMnc28g",
-"name": "이슈스낵",
-"time": "2026-12-25T22:19:40Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=eFZepqnxSXc"
-},
-{
-"platform": "YouTube",
-"text": "일본 버블 붕괴 직전, 도쿄는 떨어지고 외곽은 올랐다… 한국은?",
-"handle": "UCl-1ImOVxOXrC-9I4pyxgig",
-"name": "happyday",
-"time": "2026-12-25T22:18:32Z",
-"term": "붕괴",
-"url": "https://www.youtube.com/watch?v=TE6kJNIpnbI"
-},
-{
-"platform": "YouTube",
-"text": "이진숙 필리버스터 현장 위원장 제지에도 폭발한 고성",
-"handle": "UCyl3uBM87g5zs55Bb4SsCfA",
-"name": "대한민국의 주권은국민에게있다",
-"time": "2026-12-25T22:15:25Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=O1fHSvEMxi8"
-},
-{
-"platform": "YouTube",
-"text": "[속보] 쿠웨이트 미군 기지 드론 공격·요격 #Shorts",
-"handle": "UCZG9qxI6LxE5O9EJg4Ltl9w",
-"name": "지금 세계",
-"time": "2026-12-25T22:13:50Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=W2HY2M3RfcQ"
-},
-{
-"platform": "YouTube",
-"text": "[핫이슈] 성탄절 송파 빌라 화재 7명 부상, 1층 필로티 주차장에서 시작된 이유 #shorts",
+"text": "[속보] 제주공항 항공기 4편 중 1편 결항, 오늘 오전 11시까지 경보 이유 #shorts",
 "handle": "UCgB4nO8y7U5VvIkxwRseq0Q",
 "name": "코카야",
-"time": "2026-12-25T22:11:47Z",
-"term": "화재",
-"url": "https://www.youtube.com/watch?v=N0ddF29qiMI"
-},
-{
-"platform": "YouTube",
-"text": "재난지원금·송파 다세대 화재·리사 | 12월 25일 종합 이슈특포",
-"handle": "UCn7D9P4xk_6SUo5g64Guyyw",
-"name": "이슈특포",
-"time": "2026-12-25T22:10:25Z",
-"term": "화재",
-"url": "https://www.youtube.com/watch?v=PM2sDwIR7DY"
-},
-{
-"platform": "YouTube",
-"text": "[포스코퓨처엠 주가전망] *주말 속보* 와.. 설마했던 일이 벌어졌네요. 미국장 혼조 속 다음 장 운명, 여기 달렸습니다.",
-"handle": "UCDxcUb833NGzX543SrpZY0g",
-"name": "아테나 주식",
-"time": "2026-12-25T22:08:26Z",
+"time": "2026-12-25T22:52:21Z",
 "term": "속보",
-"url": "https://www.youtube.com/watch?v=KS6r6uSgYcQ"
+"url": "https://www.youtube.com/watch?v=xn4bs1_3xG8"
 },
 {
 "platform": "YouTube",
-"text": "지하철에서 참전 상사에게 시비 건 남자",
-"handle": "UC_654FwVtRTFYXbT2QNlGWw",
-"name": "궁금팝",
-"time": "2026-12-25T22:09:27Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=JOE6yWfWgpo"
+"text": "전기장판·전기난로 5년간 화재 2,354건·37명 사망…부주의 87%, 오늘 밤 점검 | 생활안전 #Shorts",
+"handle": "UCiGeuY4t5Ser-AXWjrauRdQ",
+"name": "15초 생존 다락방",
+"time": "2026-12-25T22:48:54Z",
+"term": "화재",
+"url": "https://www.youtube.com/watch?v=k0vXEr9juZA"
 },
 {
 "platform": "YouTube",
-"text": "수입술·증류주 11배 폭발, 소주·맥주는 | 한국인의 술 2005-2025 #Shorts",
-"handle": "UCOddz-Qbl09Oz3BCsexPGIA",
-"name": "움직이는 데이터 노트",
-"time": "2026-12-25T22:05:08Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=qlIe1qh80PY"
+"text": "지진과 댐이 하루의 길이를 바꾼다",
+"handle": "UCPdCLSoY1ZsvW4UE2FAECcA",
+"name": "왜와만약",
+"time": "2026-12-25T22:48:31Z",
+"term": "지진",
+"url": "https://www.youtube.com/watch?v=B-qFBABD7U4"
 },
 {
 "platform": "YouTube",
-"text": "총알도 튕겨내는 유리방울이 꼬리만 자르면 폭발하는 이유 #shorts",
-"handle": "UC6cPON9VaukRa_Qn1S2t3uA",
-"name": "생각 한 겹",
-"time": "2026-12-25T22:05:36Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=NzJBpy4jWbs"
+"text": "규모 9.5 지진이 칠레를 덮쳤다! 1960 발디비아 대지진·쓰나미 ㄷㄷ #shorts",
+"handle": "UCojXrapr6xQhotpY6XSvBDg",
+"name": "신기한 영상모음",
+"time": "2026-12-25T22:46:36Z",
+"term": "지진",
+"url": "https://www.youtube.com/watch?v=UzCcixcchO0"
 },
 {
 "platform": "YouTube",
-"text": "핀란드 영공 러시아 순항미사일 격추! 2차대전 이후 첫 실탄, 나토 긴장",
-"handle": "UCIXQfK1NMm7qWGt0Le8JJMQ",
-"name": "킴8TIMES",
-"time": "2026-12-25T22:05:18Z",
+"text": "핀란드, 러시아 미사일 격추? 나토까지 나섰다 #shorts",
+"handle": "UCz3jKLxXipFVG6EMb_DZbVw",
+"name": "세상은변해",
+"time": "2026-12-25T22:44:36Z",
 "term": "미사일",
-"url": "https://www.youtube.com/watch?v=1JaUFlM-I8k"
+"url": "https://www.youtube.com/watch?v=oIYdwg07TzM"
 },
 {
 "platform": "YouTube",
-"text": "[속보] 한민수 \"다음은 정청래를 징계하고 그다음은 한민수 차례입니까\"…최민희 본인도 \"헷갈린 점이 있었던 모양입니다\", 2년 전 \"움직이면 죽습니다\"는 누구에게 돌아왔나?",
-"handle": "UCQ6znVk72jsNSdypSb6jQCw",
-"name": "나라정치",
-"time": "2026-12-25T22:05:38Z",
+"text": "핵미사일 쏘라는 명령 앞에서 부함장 혼자 안 된다고 버티자 벌어진 일 #shorts",
+"handle": "UCt5W_m4ame84yHRqc-2MWvQ",
+"name": "리뷰곱",
+"time": "2026-12-25T22:40:34Z",
+"term": "미사일",
+"url": "https://www.youtube.com/watch?v=KjpQUJDXTzc"
+},
+{
+"platform": "YouTube",
+"text": "#뉴스 #속보 #석유최고가격제 #유류비 #난방비 | 1분 쟁점 #9 #Shorts",
+"handle": "UCIKWz4WeNM8T9x8Zdfdi2eg",
+"name": "1분 쟁점",
+"time": "2026-12-25T22:38:09Z",
 "term": "속보",
-"url": "https://www.youtube.com/watch?v=3ezt9w64Vyo"
+"url": "https://www.youtube.com/watch?v=kc1XWvJ0YkQ"
 },
 {
 "platform": "YouTube",
-"text": "속보) 이재명 날벼락!!충격적 재판 재개!?청와대 난리났다!!발칵 뒤집어져!!",
-"handle": "UCrBML79auXt-4UuWt9byqbw",
-"name": "태근TV (정치 평론가)",
-"time": "2026-12-25T22:05:21Z",
+"text": "(속보) 꾸꾸지니 유튜브 채널 삭제",
+"handle": "UCAt7n5vJzINo6tplY9uwrtA",
+"name": "가자재구명",
+"time": "2026-12-25T22:34:55Z",
 "term": "속보",
-"url": "https://www.youtube.com/watch?v=9lrBo9NYExE"
+"url": "https://www.youtube.com/watch?v=MP85_dxP958"
 },
 {
 "platform": "YouTube",
-"text": "[AION Ω] 1편 — 붕괴와 강하 | 블랙 유리 투구 병력 vs 1:500 초거대 괴수, 최후의 균열 돌파",
-"handle": "UCzat4895ptO5UMKuH925fvA",
-"name": "알파와오메가하늘과땅",
-"time": "2026-12-25T22:03:38Z",
-"term": "붕괴",
-"url": "https://www.youtube.com/watch?v=SIrusPrIjP4"
+"text": "관세청마저 AI 해킹에 뚫렸다! 86만 명 개인정보 유출 충격 #Shorts #이슈플래시 #속보",
+"handle": "UCw2HorK7rtiTrZLNvvc4iuA",
+"name": "이슈플래시",
+"time": "2026-12-25T22:35:18Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=A16xxwYhPvA"
+},
+{
+"platform": "YouTube",
+"text": "[속보] 대학가 반발 사흘째 침묵…이 대통령 탄핵 딜레마와 연초 개각 카드 #shorts",
+"handle": "UCRXILDdZfny3NnQgSWKOXhg",
+"name": "짤깍",
+"time": "2026-12-25T22:31:54Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=vDgt6VMb-88"
+},
+{
+"platform": "YouTube",
+"text": "일본제를 벤치마크 했다고? 차세대 대함미사일 함대함유도탄-II를!",
+"handle": "UCUV_Kf-EUpLgveL0iKfV0nA",
+"name": "글로벌국방이슈",
+"time": "2026-12-25T22:30:33Z",
+"term": "미사일",
+"url": "https://www.youtube.com/watch?v=ywqMCY0tzCU"
+},
+{
+"platform": "YouTube",
+"text": "시어머니가 시험관 하라는 말에 결국 폭발해 버렸습니다...",
+"handle": "UCGGEvLBis9BQ-5TbK9SGMMg",
+"name": "응원극장 - 사연 라디오",
+"time": "2026-12-25T22:30:08Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=ibDzUcgJ8Us"
+},
+{
+"platform": "YouTube",
+"text": "#화재대피요령 #성탄절화재 #아파트화재 #불나면대피먼저 #화재시행동요령",
+"handle": "UCuPQ4Yc3uz4jTS0U1tddhzw",
+"name": "챙겨드림",
+"time": "2026-12-25T22:30:29Z",
+"term": "화재",
+"url": "https://www.youtube.com/watch?v=617PCqZfcak"
+},
+{
+"platform": "YouTube",
+"text": "스프링클러 화재 소송 승소 더 쉬운 쪽은? #shorts #스프링클러 #화재소송 #AI밸런스",
+"handle": "UCoyvurCsbq3gljs6hwOVJ8g",
+"name": "도시와사람 이승태의 사람사는 법",
+"time": "2026-12-25T22:30:08Z",
+"term": "화재",
+"url": "https://www.youtube.com/watch?v=4NkLr_yocj0"
+},
+{
+"platform": "YouTube",
+"text": "낯선 사람 노크에 숨죽인 딸 #집보기 #아이안전교육 #노크 #차분한아이 #정전",
+"handle": "UC0_q3fTybjUIX7FYcCjInEA",
+"name": "2박스",
+"time": "2026-12-25T22:30:09Z",
+"term": "정전",
+"url": "https://www.youtube.com/watch?v=NDxuxei5uYw"
+},
+{
+"platform": "YouTube",
+"text": "이미 본 별의 폭발이 어디서 또 보일지 어떻게 알았을까? | 중력 렌즈",
+"handle": "UCidA9WGw9QnilKRrJ93JaBg",
+"name": "신비한과학나라",
+"time": "2026-12-25T22:30:09Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=0z4mXAjTBhE"
+},
+{
+"platform": "YouTube",
+"text": "화산 앞 미리 대피! 오늘의 영어 \"Better safe than sorry.\" #shorts",
+"handle": "UCZFRbbTsGvsO4LDaltqCuKw",
+"name": "프랭크 남 쇼Frank Nam Show TV",
+"time": "2026-12-25T22:30:33Z",
+"term": "대피",
+"url": "https://www.youtube.com/watch?v=k19Px5Rc8Ag"
+},
+{
+"platform": "YouTube",
+"text": "생방송 중 안유진 눈가에 붉은 점…레이저 의혹에 팬들 폭발 #Shorts",
+"handle": "UCUXXeeFSAAFW-v17Zo_w1tw",
+"name": "1분 핫이슈",
+"time": "2026-12-25T22:30:38Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=24Wqy_vJ7hw"
 }
 ],
-"ytAt": "2026-12-25T22:22:09.910281+00:00"
+"ytAt": "2026-12-25T22:53:28.414780+00:00"
 },
 "trends": [
 {
