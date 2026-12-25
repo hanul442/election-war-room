@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T14:43:11.264610+00:00",
+"updated": "2026-12-25T14:45:27.067949+00:00",
 "errors": [],
 "events": [
 {
@@ -3825,7 +3825,7 @@
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.3,
+"base": 0.4,
 "spike": false
 },
 "화재": {
@@ -3844,7 +3844,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -3860,12 +3860,12 @@
 },
 "미사일": {
 "n30": 3,
-"base": 0.9,
+"base": 1.0,
 "spike": false
 },
 "속보": {
 "n30": 2,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "지하철": {
@@ -3875,7 +3875,7 @@
 },
 "사고": {
 "n30": 0,
-"base": 0.9,
+"base": 0.8,
 "spike": false
 },
 "실종": {
@@ -3930,7 +3930,7 @@
 "handle": "pyeonjeon.bsky.social",
 "name": "편전",
 "time": "2026-12-25T14:29:41.145Z",
-"likes": 2,
+"likes": 3,
 "reposts": 4,
 "url": "https://bsky.app/profile/pyeonjeon.bsky.social/post/3n5isnskkn22o",
 "term": "미사일"
@@ -4110,19 +4110,19 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.39,
+"지진": 0.45,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.11,
+"폭발": 0.1,
 "붕괴": 0.05,
 "대피": 0.05,
-"미사일": 0.97,
-"속보": 0.6,
+"미사일": 1.07,
+"속보": 0.54,
 "지하철": 0.05,
-"사고": 0.8,
-"실종": 0.71,
-"단수": 0.45,
+"사고": 0.72,
+"실종": 0.74,
+"단수": 0.41,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
@@ -4296,6 +4296,24 @@
 },
 "trends": [
 {
+"term": "배준호",
+"traffic": "100+",
+"time": "2026-12-25T13:30:00+00:00",
+"news": [
+{
+"title": "EPL, 5대 축구 리그 중 유일하게 크리스마스에도 쉬지 않는다?",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Inter/article/all/20261225/135266433/1"
+},
+{
+"title": "'성탄절 연휴' 축구 파티…배준호·백승호·엄지성, 英 박싱데이 출격[주목! 이 종목]",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261224_0003923399"
+}
+],
+"new": true
+},
+{
 "term": "시가총액",
 "traffic": "500+",
 "time": "2026-12-25T13:20:00+00:00",
@@ -4314,24 +4332,6 @@
 "new": true
 },
 {
-"term": "너의 그라운드",
-"traffic": "200+",
-"time": "2026-12-25T13:20:00+00:00",
-"news": [
-{
-"title": "‘너의 그라운드’ 한효주·공명, 13년 만에 재회한 첫사랑…크리스마스 안방극장 출격",
-"source": "제민일보",
-"link": "http://www.jemin.com/news/articleView.html?idxno=855097"
-},
-{
-"title": "'미스터 션샤인' 도미가 얄미운 내야수?!…고우림, '너의 그라운드' 합류",
-"source": "전자신문",
-"link": "https://www.etnews.com/20261224000188"
-}
-],
-"new": true
-},
-{
 "term": "성시경",
 "traffic": "200+",
 "time": "2026-12-25T13:20:00+00:00",
@@ -4345,6 +4345,24 @@
 "title": "60대 신승훈, \"진짜 솔로세요?\" 질문에 \"독거가 어울리지 않을까\" (고막남친)",
 "source": "Chosunbiz",
 "link": "https://biz.chosun.com/entertainment/tv/2026/12/25/GY2WCNBYGMZDENDFGZSDOYJTME/"
+}
+],
+"new": true
+},
+{
+"term": "너의 그라운드",
+"traffic": "200+",
+"time": "2026-12-25T13:20:00+00:00",
+"news": [
+{
+"title": "‘너의 그라운드’ 한효주·공명, 13년 만에 재회한 첫사랑…크리스마스 안방극장 출격",
+"source": "제민일보",
+"link": "https://www.jemin.com/news/articleView.html?idxno=855097"
+},
+{
+"title": "'미스터 션샤인' 도미가 얄미운 내야수?!…고우림, '너의 그라운드' 합류",
+"source": "전자신문",
+"link": "https://www.etnews.com/20261224000188"
 }
 ],
 "new": true
@@ -4456,24 +4474,6 @@
 }
 ],
 "new": false
-},
-{
-"term": "카이",
-"traffic": "100+",
-"time": "2026-12-25T12:40:00+00:00",
-"news": [
-{
-"title": "김희은 셰프, ‘산타셰프’ 환아 가정에 1000만원 기부",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/broadcasting-service/12242191"
-},
-{
-"title": "'산타셰프' 엑소 카이·세훈, 피원하모니 인탁·지웅 합류",
-"source": "국제뉴스",
-"link": "https://www.gukjenews.com/news/articleView.html?idxno=3793083"
-}
-],
-"new": true
 }
 ],
 "trendSeen": [
