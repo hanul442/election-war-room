@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T12:53:06.327446+00:00",
+"updated": "2026-12-25T12:55:43.156221+00:00",
 "errors": [],
 "events": [
 {
@@ -3988,7 +3988,7 @@
 "spike": false
 },
 "화재": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -4009,7 +4009,7 @@
 },
 "붕괴": {
 "n30": 2,
-"base": 0.7,
+"base": 0.9,
 "spike": false
 },
 "대피": {
@@ -4024,12 +4024,12 @@
 },
 "속보": {
 "n30": 9,
-"base": 0.7,
+"base": 0.8,
 "spike": true
 },
 "지하철": {
 "n30": 2,
-"base": 1.1,
+"base": 1.2,
 "spike": false
 },
 "사고": {
@@ -4039,7 +4039,7 @@
 },
 "실종": {
 "n30": 1,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "단수": {
@@ -4069,7 +4069,7 @@
 "handle": "rovor.bsky.social",
 "name": "비타민C",
 "time": "2026-12-25T12:47:15.849Z",
-"likes": 0,
+"likes": 1,
 "reposts": 0,
 "url": "https://bsky.app/profile/rovor.bsky.social/post/3n5imwjv2sk2i",
 "term": "지하철"
@@ -4146,8 +4146,8 @@
 "handle": "togonine.bsky.social",
 "name": "ฅ^•ﻌ•^ฅ6°⍢°1-Episode 2ฅ^•ﻌ•^ฅ",
 "time": "2026-12-25T12:36:20.946Z",
-"likes": 0,
-"reposts": 0,
+"likes": 1,
+"reposts": 1,
 "url": "https://bsky.app/profile/togonine.bsky.social/post/3n5imd4eces2v",
 "term": "사고"
 },
@@ -4156,7 +4156,7 @@
 "handle": "cocoakwa.bsky.social",
 "name": "콰",
 "time": "2026-12-25T12:35:56.042Z",
-"likes": 6,
+"likes": 7,
 "reposts": 5,
 "url": "https://bsky.app/profile/cocoakwa.bsky.social/post/3n5imcfjrgc2o",
 "term": "지하철"
@@ -4332,29 +4332,29 @@
 "n30": 5,
 "base": 0.4,
 "spike": true,
-"since": "2026-12-25T12:53:06.327446+00:00"
+"since": "2026-12-25T12:55:43.156221+00:00"
 },
 {
 "term": "속보",
 "n30": 9,
-"base": 0.7,
+"base": 0.8,
 "spike": true,
-"since": "2026-12-25T12:53:06.327446+00:00"
+"since": "2026-12-25T12:55:43.156221+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 0.07,
+"화재": 0.06,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.37,
-"붕괴": 0.87,
+"폭발": 0.33,
+"붕괴": 0.98,
 "대피": 0.05,
-"미사일": 0.55,
-"속보": 0.76,
-"지하철": 1.23,
-"사고": 3.09,
-"실종": 0.45,
+"미사일": 0.5,
+"속보": 0.78,
+"지하철": 1.31,
+"사고": 3.08,
+"실종": 0.51,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -4556,6 +4556,24 @@
 "new": true
 },
 {
+"term": "cuaca besok",
+"traffic": "500+",
+"time": "2026-12-25T11:40:00+00:00",
+"news": [
+{
+"title": "BMKG Peringatkan Hujan Lebat Disertai Petir di 9 Kecamatan Kep. Bangka Belitung Sore Ini, Mulai Pukul 15.00 WIB",
+"source": "Databoks",
+"link": "https://databoks.katadata.co.id/lingkungan/statistik/6308a78a901378a/bmkg-peringatkan-hujan-lebat-disertai-petir-di-9-kecamatan-kep-bangka-belitung-sore-ini-mulai-pukul-15-00-wib"
+},
+{
+"title": "Peringatan Dini Cuaca Babel Hujan Lebat Disertai Petir Pagi Ini, Berlaku Pukul 05.40 hingga 07.20 Wib. - babelpos.disway.id",
+"source": "Babelpos.id",
+"link": "https://babelpos.disway.id/berita-utama/read/693514/peringatan-dini-cuaca-babel-hujan-lebat-disertai-petir-pagi-ini-berlaku-pukul-0540-hingga-0720-wib"
+}
+],
+"new": true
+},
+{
 "term": "thời tiết ngày mai",
 "traffic": "2000+",
 "time": "2026-12-25T11:40:00+00:00",
@@ -4569,24 +4587,6 @@
 "title": "Dự báo Bắc bộ rét nhất vào đêm 26 và ngày 27-12, phổ biến 8-11 độ C",
 "source": "BÁO SÀI GÒN GIẢI PHÓNG",
 "link": "https://www.sggp.org.vn/du-bao-bac-bo-ret-nhat-vao-dem-26-va-ngay-27-12-pho-bien-8-11-do-c-post888567.html"
-}
-],
-"new": true
-},
-{
-"term": "cuaca besok",
-"traffic": "200+",
-"time": "2026-12-25T11:40:00+00:00",
-"news": [
-{
-"title": "BMKG Peringatkan Hujan Lebat Disertai Petir di 9 Kecamatan Kep. Bangka Belitung Sore Ini, Mulai Pukul 15.00 WIB",
-"source": "Databoks",
-"link": "https://databoks.katadata.co.id/lingkungan/statistik/6308a78a901378a/bmkg-peringatkan-hujan-lebat-disertai-petir-di-9-kecamatan-kep-bangka-belitung-sore-ini-mulai-pukul-15-00-wib"
-},
-{
-"title": "Peringatan Dini Cuaca Babel Hujan Lebat Disertai Petir Pagi Ini, Berlaku Pukul 05.40 hingga 07.20 Wib. - babelpos.disway.id",
-"source": "Babelpos.id",
-"link": "https://babelpos.disway.id/berita-utama/read/693514/peringatan-dini-cuaca-babel-hujan-lebat-disertai-petir-pagi-ini-berlaku-pukul-0540-hingga-0720-wib"
 }
 ],
 "new": true
