@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T10:42:33.982119+00:00",
+"updated": "2026-12-25T10:44:46.648204+00:00",
 "errors": [],
 "events": [
 {
@@ -3863,8 +3863,8 @@
 "spike": false
 },
 "화재": {
-"n30": 3,
-"base": 0.3,
+"n30": 2,
+"base": 0.2,
 "spike": false
 },
 "불났": {
@@ -3878,8 +3878,8 @@
 "spike": false
 },
 "폭발": {
-"n30": 6,
-"base": 1.5,
+"n30": 5,
+"base": 1.6,
 "spike": true
 },
 "붕괴": {
@@ -3903,13 +3903,13 @@
 "spike": false
 },
 "지하철": {
-"n30": 2,
+"n30": 1,
 "base": 1.8,
 "spike": false
 },
 "사고": {
 "n30": 5,
-"base": 2.6,
+"base": 2.8,
 "spike": false
 },
 "실종": {
@@ -3944,8 +3944,8 @@
 "handle": "adocavo91.bsky.social",
 "name": "(연말배/E6)혼애",
 "time": "2026-12-25T10:42:23.442Z",
-"likes": 0,
-"reposts": 0,
+"likes": 4,
+"reposts": 1,
 "url": "https://bsky.app/profile/adocavo91.bsky.social/post/3n5ifxc74zc27",
 "term": "지하철"
 },
@@ -3954,7 +3954,7 @@
 "handle": "sfbd553.bsky.social",
 "name": "정인",
 "time": "2026-12-25T10:42:12.644Z",
-"likes": 0,
+"likes": 2,
 "reposts": 0,
 "url": "https://bsky.app/profile/sfbd553.bsky.social/post/3n5ifx2wsh22t",
 "term": "사고"
@@ -4119,16 +4119,6 @@
 "url": "https://www.youtube.com/watch?v=8g3DcVkLMFs"
 },
 {
-"text": "지하철애 경찰관이 색스한놈 잡는중",
-"handle": "superstargimi.bsky.social",
-"name": "김가노",
-"time": "2026-12-25T10:14:25.445Z",
-"likes": 2,
-"reposts": 0,
-"url": "https://bsky.app/profile/superstargimi.bsky.social/post/3n5iefeeyxc2n",
-"term": "지하철"
-},
-{
 "platform": "YouTube",
 "text": "딴 남자한테만 기댄 민자,질투가 폭발한 남자 #천천히강렬하게",
 "handle": "UCPmQX301W3ElLHQ8_YGy3Hg",
@@ -4177,24 +4167,24 @@
 "spikes": [
 {
 "term": "폭발",
-"n30": 6,
-"base": 1.5,
+"n30": 5,
+"base": 1.6,
 "spike": true,
-"since": "2026-12-25T10:42:33.982119+00:00"
+"since": "2026-12-25T10:44:46.648204+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 0.23,
+"화재": 0.21,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.55,
+"폭발": 1.59,
 "붕괴": 0.05,
 "대피": 0.05,
-"미사일": 0.14,
-"속보": 1.39,
-"지하철": 1.78,
-"사고": 2.8,
+"미사일": 0.13,
+"속보": 1.35,
+"지하철": 1.7,
+"사고": 3.02,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4352,8 +4342,44 @@
 },
 "trends": [
 {
+"term": "삼전동 화재",
+"traffic": "500+",
+"time": "2026-12-25T09:40:00+00:00",
+"news": [
+{
+"title": "[속보] 오후 4시 26분 신고 접수…\"검은 연기 솟구쳐\"",
+"source": "연합뉴스TV",
+"link": "https://www.yonhapnewstv.co.kr/news/MYH20261225180233DmG"
+},
+{
+"title": "송파구 빌라 화재로 7명 부상…이재민 숙소 마련(종합2보)",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261225050452004"
+}
+],
+"new": true
+},
+{
+"term": "크로스2",
+"traffic": "100+",
+"time": "2026-12-25T09:30:00+00:00",
+"news": [
+{
+"title": "차인표, 24년차 윤경호에 \"신인인 줄\"…'무례' 갑론을박 [Oh!쎈 이슈]",
+"source": "조선일보",
+"link": "https://www.chosun.com/entertainments/broadcast/2026/12/25/GU4GGYRTGA4WENRSHBSTQOBZME/"
+},
+{
+"title": "황정민·염정아 vs 해리 포터…크리스마스 OTT 대전 [양추리]",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/hot-issues/12241552"
+}
+],
+"new": true
+},
+{
 "term": "채소",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-25T09:10:00+00:00",
 "news": [
 {
@@ -4389,7 +4415,7 @@
 },
 {
 "term": "가요대전 라인업",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-25T08:30:00+00:00",
 "news": [
 {
@@ -4406,37 +4432,19 @@
 "new": true
 },
 {
-"term": "불",
-"traffic": "500+",
-"time": "2026-12-25T08:30:00+00:00",
-"news": [
-{
-"title": "[속보] 오후 4시 26분 신고 접수…\"검은 연기 솟구쳐\"",
-"source": "연합뉴스TV",
-"link": "https://www.yonhapnewstv.co.kr/news/MYH20261225180233DmG"
-},
-{
-"title": "송파구 빌라 화재로 7명 부상…이재민 숙소 마련(종합2보)",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261225050452004"
-}
-],
-"new": true
-},
-{
 "term": "sbs",
 "traffic": "500+",
 "time": "2026-12-25T08:20:00+00:00",
 "news": [
 {
-"title": "Fire Breaks Out at Villa in Songpa-gu, Seoul; 7 Injured",
+"title": "Amid AI Hacking Crisis, Australia Shuts Down Government Online Services for Holiday Period",
 "source": "news.sbs.co.kr",
-"link": "https://news.sbs.co.kr/english/article.do?news_id=N1008909912"
+"link": "https://news.sbs.co.kr/english/article.do?news_id=N1008909924"
 },
 {
-"title": "2 injured in fire at multi-unit residential building in southern Seoul",
-"source": "Yonhap News Agency",
-"link": "https://en.yna.co.kr/view/AEN20261225003700315"
+"title": "Australia Shuts Down Government Online Services for Christmas as AI-Driven Cyberattacks Spread Worldwide",
+"source": "국민일보",
+"link": "https://www.kmib.co.kr/en/article/20261225500278"
 }
 ],
 "new": true
@@ -4509,24 +4517,6 @@
 "title": "관세청도 털렸다…86만명 이름·여권번호 일부 등 개인정보 유출",
 "source": "JTBC",
 "link": "https://news.jtbc.co.kr/article/NB12334830"
-}
-],
-"new": true
-},
-{
-"term": "세종역",
-"traffic": "500+",
-"time": "2026-12-25T06:40:00+00:00",
-"news": [
-{
-"title": "[간추린 단신] 청주 오송 주민 “고속철도 세종 연결선 철회해야” 외",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/view.do?ncd=8744527"
-},
-{
-"title": "“세종연결선 평택~오송 2복선화 공사 개통 전 시공해야”",
-"source": "뉴데일리 충청세종",
-"link": "https://cc.newdaily.co.kr/site/data/html/2026/12/24/2026122450096.html"
 }
 ],
 "new": true
