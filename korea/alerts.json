@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T02:31:29.448539+00:00",
+"updated": "2026-12-25T02:33:45.538873+00:00",
 "errors": [],
 "events": [
 {
@@ -406,7 +406,7 @@
 "id": "viewAKR202612250272005270205",
 "first": "2026-12-25T02:05:10+00:00",
 "last": "2026-12-25T02:15:19+00:00",
-"updated": "2026-12-25T02:29:14.373050+00:00",
+"updated": "2026-12-25T02:33:45.538873+00:00",
 "headline": "오늘 오후 9시 서울 전역에 한파주의보",
 "cat": "재난",
 "regions": [
@@ -429,6 +429,13 @@
 "title": "[속보] 기상청, 오후 9시 서울 전역 한파주의보…전국 한파특보",
 "source": "헤럴드경제",
 "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nTlQ2ZjFvbUR0c29NeDNqQUM0b2MtSjJHWGdwXzJYcWdkSTVQSEhOdXBuMnJScnFldnkyTEM4ZlZKQkFZWDJSNzgxWlBLMjFjVGJaeW9xcmFFLWh1Zk9RT3l2UQ?oc=5",
+"time": "2026-12-25T02:15:19+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보] 기상청, 오후 9시 서울 전역 한파주의보…전국 한파특보",
+"source": "헤럴드경제",
+"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vdXZPX2Jmc0xJVkk0XzdsRW5KZHVSbmNqZ25tSUhvQXZIaFlZcWhMeThRVjYxRTZENG9VZktrUlNMVWVtTVZmcl8wYkp4RkFlOGlkUVlB?oc=5",
 "time": "2026-12-25T02:15:19+00:00",
 "stage": "속보"
 }
@@ -2873,8 +2880,8 @@
 "spike": false
 },
 "폭발": {
-"n30": 3,
-"base": 0.7,
+"n30": 0,
+"base": 0.8,
 "spike": false
 },
 "붕괴": {
@@ -2893,18 +2900,18 @@
 "spike": false
 },
 "속보": {
-"n30": 8,
+"n30": 7,
 "base": 0.2,
 "spike": true
 },
 "지하철": {
-"n30": 8,
-"base": 0.3,
+"n30": 7,
+"base": 0.4,
 "spike": true
 },
 "사고": {
 "n30": 4,
-"base": 2.6,
+"base": 2.7,
 "spike": false
 },
 "실종": {
@@ -3112,16 +3119,6 @@
 "url": "https://www.youtube.com/watch?v=H2LyHmXupsU"
 },
 {
-"text": "에이닷 강제 전환 반발 폭발, '모두의 AI' 출시 첫 주 DAU 21.6% 하락\n\nSKT가 에이닷을 에이닷올로 강제 전환하면서 기존 이용자의 반발이 폭발했습니다. 정부 2500억원 투입 '모두의 AI' 출시 첫 주, SKT·KT DAU가 하락하는 동안 네이버 버드는 104.7% 급등한 배경을 분석합니다.\n\nm.blog.naver.com/hampi2/22453...",
-"handle": "hampi2.bsky.social",
-"name": "hampi2.bsky.social",
-"time": "2026-12-25T02:03:42.352Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/hampi2.bsky.social/post/3n5hixtodh225",
-"term": "폭발"
-},
-{
 "platform": "YouTube",
 "text": "[속보] 진도 해상 선박 2척 충돌, 벙커C유 유출 방제대응 3단계 이유 #shorts",
 "handle": "UCgB4nO8y7U5VvIkxwRseq0Q",
@@ -3188,31 +3185,31 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 8,
+"n30": 7,
 "base": 0.2,
 "spike": true,
-"since": "2026-12-25T02:31:29.448539+00:00"
+"since": "2026-12-25T02:33:45.538873+00:00"
 },
 {
 "term": "지하철",
-"n30": 8,
-"base": 0.3,
+"n30": 7,
+"base": 0.4,
 "spike": true,
-"since": "2026-12-25T02:31:29.448539+00:00"
+"since": "2026-12-25T02:33:45.538873+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.64,
-"폭발": 0.77,
+"정전": 0.68,
+"폭발": 0.69,
 "붕괴": 0.05,
 "대피": 0.05,
-"미사일": 0.06,
-"속보": 0.17,
-"지하철": 0.39,
-"사고": 2.71,
+"미사일": 0.05,
+"속보": 0.15,
+"지하철": 0.45,
+"사고": 2.84,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3406,6 +3403,42 @@
 },
 "trends": [
 {
+"term": "주거",
+"traffic": "500+",
+"time": "2026-12-25T01:30:00+00:00",
+"news": [
+{
+"title": "인천시·iH 광역주거복지센터, 주거복지 발전 공로 국토부 장관 표창",
+"source": "뉴스타운",
+"link": "https://www.newstown.co.kr/news/articleView.html?idxno=726750"
+},
+{
+"title": "인천도시공사(iH), 6년간 363가구 집수리...국토부 장관 표창",
+"source": "아주경제",
+"link": "https://www.ajunews.com/view/20261224141055176"
+}
+],
+"new": true
+},
+{
+"term": "세종경찰청",
+"traffic": "100+",
+"time": "2026-12-25T01:20:00+00:00",
+"news": [
+{
+"title": "부하 직원 추행 의혹 세종 경찰관 대기발령",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261224171900063"
+},
+{
+"title": "회식자리서 부하 직원 추행 의혹...세종경찰 간부 대기발령",
+"source": "조선일보",
+"link": "https://www.chosun.com/national/regional/2026/12/24/TWF4UBGFEJCZZHBWXFFL5ZG4XE/"
+}
+],
+"new": true
+},
+{
 "term": "수수료",
 "traffic": "100+",
 "time": "2026-12-25T01:10:00+00:00",
@@ -3447,14 +3480,14 @@
 "time": "2026-12-25T01:00:00+00:00",
 "news": [
 {
-"title": "충주시·진천군, 기후부 주관 '분산에너지 특화지역' 선정",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261224136700064"
+"title": "‘역도’ 박혜정 “전현무 올림픽 중계 보고 눈물 났다” (전현무계획5)",
+"source": "스포츠동아",
+"link": "https://sports.donga.com/ent/article/all/20261225/135265618/1"
 },
 {
-"title": "여주 가남읍 일대 분산에너지특화지역 지정…재생에너지 전력 자급 추진",
-"source": "경기일보",
-"link": "https://www.kyeonggi.com/article/20261224580125"
+"title": "전현무, 스무 살 아들 생겼다? \"아빠가 먼저 먹었으니까\"",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261223_0003921721"
 }
 ],
 "new": true
@@ -3515,7 +3548,7 @@
 },
 {
 "term": "이규한",
-"traffic": "500+",
+"traffic": "1000+",
 "time": "2026-12-25T00:40:00+00:00",
 "news": [
 {
@@ -3542,48 +3575,12 @@
 "link": "https://www.mk.co.kr/news/economy/12242691"
 },
 {
-"title": "“우린 공공기관 아닌데”…지방 이전 금융권 반발, 왜?",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/view.do?ncd=8747840"
+"title": "공공기관 이전 반발 지속...성탄 연휴 직후 본격화",
+"source": "YTN",
+"link": "https://www.ytn.co.kr/_cs/_ln_0102_202612251059184509_005.html"
 }
 ],
 "new": false
-},
-{
-"term": "안민석",
-"traffic": "200+",
-"time": "2026-12-25T00:30:00+00:00",
-"news": [
-{
-"title": "안민석 \"가족을 돌봐야만 하는 학생, 교육청이 돌보겠다\"… 교육·돌봄 벽 허문다",
-"source": "OhmyNews",
-"link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297236"
-},
-{
-"title": "경기도교육청, 가족돌봄청소년 학습·휴식 지원… 경기도사회서비스원과 협력",
-"source": "로이슈",
-"link": "https://www.lawissue.co.kr/view.php?ud=202612241704197528d94aa4ada6_12"
-}
-],
-"new": true
-},
-{
-"term": "연차",
-"traffic": "200+",
-"time": "2026-12-25T00:30:00+00:00",
-"news": [
-{
-"title": "내년부터 연차로 불이익 금지…개근수당, 미리 손봐야 벌금 피한다",
-"source": "월간노동법률",
-"link": "https://www.worklaw.co.kr/main2022/view/view.asp?in_cate=123&in_cate2=0&bi_pidx=39829"
-},
-{
-"title": "연차 개수, 무엇으로 정해지고 어떻게 확인하나",
-"source": "스페셜타임스",
-"link": "https://www.specialtimes.co.kr/news/articleView.html?idxno=502248"
-}
-],
-"new": true
 }
 ],
 "trendSeen": [
