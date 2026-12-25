@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T05:33:45.684605+00:00",
+"updated": "2026-12-25T05:36:01.117125+00:00",
 "errors": [],
 "events": [
 {
@@ -260,14 +260,22 @@
 "id": "TVuZlk2M1FMWUxKME53Sgoc50524",
 "first": "2026-12-25T05:24:37+00:00",
 "last": "2026-12-25T05:24:37+00:00",
-"updated": "2026-12-25T05:33:45.684605+00:00",
+"updated": "2026-12-25T05:36:01.117125+00:00",
 "headline": "연세대, 두 달 만에 또 해킹…랜섬웨어 공격 추정, 홈페이지·학사정보시스템 접속 불가",
 "cat": "기타",
 "regions": [],
 "sources": [
+"SBS",
 "데일리시큐"
 ],
 "updates": [
+{
+"title": "[자막뉴스] 연세대 두 달 만에 또 '해킹'…랜섬웨어 공격 추정",
+"source": "SBS",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909682&plink=RSSLINK&cooper=RSSREADER",
+"time": "2026-12-25T05:03:26+00:00",
+"stage": "후속"
+},
 {
 "title": "[긴급] 연세대, 두 달 만에 또 해킹…랜섬웨어 공격 추정, 홈페이지·학사정보시스템 접속 불가",
 "source": "데일리시큐",
@@ -284,6 +292,7 @@
 "만에",
 "불가",
 "연세대",
+"자막뉴스",
 "접속",
 "추정",
 "학사정보시스템",
@@ -3015,13 +3024,13 @@
 },
 "폭발": {
 "n30": 3,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "붕괴": {
-"n30": 5,
+"n30": 4,
 "base": 0.8,
-"spike": true
+"spike": false
 },
 "대피": {
 "n30": 0,
@@ -3035,17 +3044,17 @@
 },
 "속보": {
 "n30": 12,
-"base": 2.5,
+"base": 2.8,
 "spike": true
 },
 "지하철": {
 "n30": 6,
-"base": 1.1,
+"base": 1.3,
 "spike": true
 },
 "사고": {
 "n30": 5,
-"base": 2.9,
+"base": 3.1,
 "spike": false
 },
 "실종": {
@@ -3278,7 +3287,7 @@
 "handle": "samu0-0.bsky.social",
 "name": "samu",
 "time": "2026-12-25T05:15:12.151Z",
-"likes": 0,
+"likes": 1,
 "reposts": 0,
 "url": "https://bsky.app/profile/samu0-0.bsky.social/post/3n5htoaq3uc2v",
 "term": "사고"
@@ -3365,53 +3374,36 @@
 "time": "2026-12-25T05:08:21Z",
 "term": "지하철",
 "url": "https://www.youtube.com/watch?v=eSbxBqsldqw"
-},
-{
-"text": "그러니까요 세상 어느 유리멘탈이 그 고난과 역경의 시간을 버팁니까\n솔직히 회귀전 7년도 견하준이니까 버틴거고 보통은 최대 7개월만에 손절이고\n루프 조뺑이?\n견하준 아니었으면 6년은 무슨 최대 6주 안에 멘탈 붕괴되고 끝",
-"handle": "buranglife.bsky.social",
-"name": "MYU",
-"time": "2026-12-25T05:04:22.044Z",
-"likes": 1,
-"reposts": 0,
-"url": "https://bsky.app/profile/buranglife.bsky.social/post/3n5ht2txkt22u",
-"term": "붕괴"
 }
 ],
 "spikes": [
 {
-"term": "붕괴",
-"n30": 5,
-"base": 0.8,
-"spike": true,
-"since": "2026-12-25T05:33:45.684605+00:00"
-},
-{
 "term": "속보",
 "n30": 12,
-"base": 2.5,
+"base": 2.8,
 "spike": true,
-"since": "2026-12-25T05:33:45.684605+00:00"
+"since": "2026-12-25T05:36:01.117125+00:00"
 },
 {
 "term": "지하철",
 "n30": 6,
-"base": 1.1,
+"base": 1.3,
 "spike": true,
-"since": "2026-12-25T05:33:45.684605+00:00"
+"since": "2026-12-25T05:36:01.117125+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 0.71,
+"화재": 0.74,
 "불났": 0.05,
-"정전": 0.19,
-"폭발": 0.58,
-"붕괴": 0.78,
+"정전": 0.17,
+"폭발": 0.62,
+"붕괴": 0.7,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 2.79,
-"지하철": 1.3,
-"사고": 3.13,
+"속보": 3.01,
+"지하철": 1.47,
+"사고": 3.32,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3723,14 +3715,14 @@
 "time": "2026-12-25T02:50:00+00:00",
 "news": [
 {
-"title": "차인표, 24년차 윤경호에 \"신인인 줄\"…'무례' 갑론을박 [Oh!쎈 이슈]",
-"source": "조선일보",
-"link": "https://www.chosun.com/entertainments/broadcast/2026/12/25/GU4GGYRTGA4WENRSHBSTQOBZME/"
+"title": "“아마존 CEO, 오픈AI 비판 영화 '아티피셜' 배급포기 지시”",
+"source": "전자신문",
+"link": "https://www.etnews.com/20261225000026"
 },
 {
-"title": "황정민·염정아 vs 해리 포터…크리스마스 OTT 대전 [양추리]",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/hot-issues/12241552"
+"title": "오픈AI 탄생 뒤에 숨은 욕망과 권력 다툼",
+"source": "미주중앙일보",
+"link": "https://www.koreadaily.com/article/20261223193659469"
 }
 ],
 "new": true
