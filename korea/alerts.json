@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T06:39:07.199423+00:00",
+"updated": "2026-12-25T06:41:20.929386+00:00",
 "errors": [],
 "events": [
 {
@@ -470,7 +470,7 @@
 "id": "viewAKR202612250380000020543",
 "first": "2026-12-25T05:43:20+00:00",
 "last": "2026-12-25T06:25:19+00:00",
-"updated": "2026-12-25T06:32:24.131736+00:00",
+"updated": "2026-12-25T06:41:20.929386+00:00",
 "headline": "관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\"",
 "cat": "기타",
 "regions": [
@@ -516,6 +516,13 @@
 "title": "[속보]관세청도 AI 해킹에 당했다…86만명 세관신고 정보 등 유출",
 "source": "동아일보",
 "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jVHBHS1RIc1N4NXQyMy1kZXZhVW1hZGdrT0ZPVkxLTGZqMUt0TXhWY2FIZEtOQWh3aE9rOWdIMllISTV3YXRLZktYM0g2cTBGaEw3b3BJa2dZY3dueWREd1VINGUtVUF5amd6S2JvZVpBb0t4Z1HSAWZBVV95cUxNMTY5NEt5dnN6dUFRczlISWRpOFhxbjVHZ3FCSUtHeTBRZVU4dGhvSXlBbnowSDBLaGRrbXZULVpkVEZNcFUwLWt1ODNHNGlzLWFSZ1laeW5rLTVyYVVabUdlbTZDd1E?oc=5",
+"time": "2026-12-25T05:47:24+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보]관세청 “여행지 세관신고 웹 AI해킹…86만명 정보 유출 추정”",
+"source": "동아일보",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xNjk0S3l2c3p1QVFzOUhJZGk4WHFuNUdncUJJS0d5MFFlVTh0aG9JeUFuejBIMEtoZGttdlQtWmRURk1wVTAta3U4M0c0aXMtYVJnWVp5bmstNXJhVVptR2VtNkN3UdIBZkFVX3lxTE0xNjk0S3l2c3p1QVFzOUhJZGk4WHFuNUdncUJJS0d5MFFlVTh0aG9JeUFuejBIMEtoZGttdlQtWmRURk1wVTAta3U4M0c0aXMtYVJnWVp5bmstNXJhVVptR2VtNkN3UQ?oc=5",
 "time": "2026-12-25T05:47:24+00:00",
 "stage": "속보"
 },
@@ -607,6 +614,7 @@
 "신고",
 "여권번호",
 "여행자",
+"여행지",
 "유출",
 "이름",
 "정보",
@@ -3260,7 +3268,7 @@
 },
 "화재": {
 "n30": 4,
-"base": 0.8,
+"base": 0.9,
 "spike": false
 },
 "불났": {
@@ -3270,12 +3278,12 @@
 },
 "정전": {
 "n30": 1,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "폭발": {
 "n30": 3,
-"base": 1.9,
+"base": 1.8,
 "spike": false
 },
 "붕괴": {
@@ -3295,12 +3303,12 @@
 },
 "속보": {
 "n30": 7,
-"base": 1.6,
+"base": 1.7,
 "spike": true
 },
 "지하철": {
 "n30": 5,
-"base": 2.5,
+"base": 2.6,
 "spike": false
 },
 "사고": {
@@ -3310,7 +3318,7 @@
 },
 "실종": {
 "n30": 0,
-"base": 0.9,
+"base": 0.8,
 "spike": false
 },
 "단수": {
@@ -3535,24 +3543,24 @@
 {
 "term": "속보",
 "n30": 7,
-"base": 1.6,
+"base": 1.7,
 "spike": true,
-"since": "2026-12-25T06:39:07.199423+00:00"
+"since": "2026-12-25T06:41:20.929386+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 0.86,
+"화재": 0.87,
 "불났": 0.05,
-"정전": 0.71,
-"폭발": 1.77,
+"정전": 0.64,
+"폭발": 1.69,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 1.67,
-"지하철": 2.56,
+"속보": 1.7,
+"지하철": 2.6,
 "사고": 1.05,
-"실종": 0.77,
+"실종": 0.69,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
