@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T20:11:49.197706+00:00",
+"updated": "2026-12-25T20:14:02.350913+00:00",
 "errors": [],
 "events": [
 {
@@ -843,7 +843,7 @@
 "spike": false
 },
 "화재": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -864,7 +864,7 @@
 },
 "붕괴": {
 "n30": 1,
-"base": 0.3,
+"base": 0.4,
 "spike": false
 },
 "대피": {
@@ -889,7 +889,7 @@
 },
 "사고": {
 "n30": 0,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "실종": {
@@ -1144,12 +1144,12 @@
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.42,
+"붕괴": 0.48,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 0.62,
+"사고": 0.56,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -1370,19 +1370,37 @@
 },
 "trends": [
 {
+"term": "재난지원금",
+"traffic": "200+",
+"time": "2026-12-25T19:10:00+00:00",
+"news": [
+{
+"title": "일조량 부족…시설 재배 작물도 직격탄",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8747698"
+},
+{
+"title": "농협중앙회, 겨울철 재해 복구에 6천435억원 추가 투입(종합)",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261224108251030"
+}
+],
+"new": true
+},
+{
 "term": "nba",
 "traffic": "200+",
 "time": "2026-12-25T18:10:00+00:00",
 "news": [
 {
-"title": "10 numbers to know for NBA on Christmas Day 2026",
-"source": "NBA.com",
-"link": "https://www.nba.com/news/10-numbers-to-know-for-nba-on-christmas-day-2026"
+"title": "Victor Wembanyama returns to Spurs-Knicks after rolling ankle on flagrant Karl-Anthony Towns closeout",
+"source": "Yahoo Sports",
+"link": "https://sports.yahoo.com/nba/breaking-news/article/victor-wembanyama-returns-to-spurs-knicks-after-rolling-ankle-on-flagrant-karl-anthony-towns-closeout-190018737.html"
 },
 {
-"title": "NBA on Christmas Day: Key storylines, bold predictions, fantasy stats and more",
-"source": "ESPN",
-"link": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats"
+"title": "Spurs get revenge on Knicks, win Christmas Day rematch of NBA Finals",
+"source": "DAZN",
+"link": "https://www.dazn.com/en-CA/news/basketball/new-york-knicks-san-antonio-spurs-live-score-updates-highlights/13uok1nqebf271ip0kt8luzsgk"
 }
 ],
 "new": true
@@ -1505,24 +1523,6 @@
 "title": "‘천천히 강렬하게’ 한류 화제성 1위…송혜교·공유 동반 상승에 아역 연기 호평",
 "source": "톱스타뉴스",
 "link": "https://www.topstarnews.net/news/articleView.html?idxno=16308615"
-}
-],
-"new": true
-},
-{
-"term": "시가총액",
-"traffic": "1000+",
-"time": "2026-12-25T13:20:00+00:00",
-"news": [
-{
-"title": "앤트로픽 상장후 최고가…스페이스X 시총 턱밑 추격",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261225005300009"
-},
-{
-"title": "앤트로픽 상장 후 최고가…21일 나스닥100 지수 편입 뒤 변동성 확대",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/view.do?ncd=8748080"
 }
 ],
 "new": true
