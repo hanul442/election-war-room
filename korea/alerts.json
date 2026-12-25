@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-25T21:12:34.299063+00:00",
+"updated": "2026-12-25T21:14:50.061437+00:00",
 "errors": [],
 "events": [
 {
 "id": "G9JVV80QzlqZ1ZWUkxHdwoc52108",
 "first": "2026-12-25T21:08:36+00:00",
 "last": "2026-12-25T21:08:36+00:00",
-"updated": "2026-12-25T21:12:34.299063+00:00",
+"updated": "2026-12-25T21:14:50.061437+00:00",
 "headline": "성탄절 지나자 영하 16도 한파…낮에도 체감온도 뚝",
 "cat": "재난",
 "regions": [],
@@ -20,6 +20,13 @@
 "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE82Z1pXRWNfT25VNXB6SnFMNmF5NUhUQzBZZVhZdlpOOFFRWFhNSGd0dUJDLXAwNnpTZW4tWTR3QU91ZXVSUGczUGZVb0pXYmQtRlJjTDF1U1lNVlpFQkJZS3RrRG9JVV80QzlqZ1ZWUkxHdw?oc=5",
 "time": "2026-12-25T21:08:36+00:00",
 "stage": "1보"
+},
+{
+"title": "성탄절 지나자 영하 16도 한파…낮에도 체감온도 뚝",
+"source": "스페셜타임스",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wZVZiUU9sTkprdG1naUdjOWgxUG5CMVFVVHo1bVhKU1ozcEdvV3Jvb1Z0bjBJaldJeUpnZ2U5VkpBYjBFVUl4V2JVR0NSaFRnR1E5NEtMNmVNcUYzUmpua0NJVHhoV2NjNldRaTBJTko3VzQ?oc=5",
+"time": "2026-12-25T21:08:36+00:00",
+"stage": "후속"
 }
 ],
 "level": "ALERT",
@@ -909,8 +916,13 @@
 ],
 "sns": {
 "terms": {
+"지진": {
+"n30": 0,
+"base": 0.1,
+"spike": false
+},
 "화재": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -946,7 +958,7 @@
 },
 "속보": {
 "n30": 0,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "지하철": {
@@ -1174,21 +1186,19 @@
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.14,
+"붕괴": 0.13,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.25,
+"속보": 0.23,
 "지하철": 0.05,
-"사고": 0.28,
+"사고": 0.25,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
 },
-"errors": [
-"지진: HTTPError"
-],
+"errors": [],
 "ytPosts": [
 {
 "platform": "YouTube",
@@ -1398,14 +1408,14 @@
 "time": "2026-12-25T18:10:00+00:00",
 "news": [
 {
-"title": "Victor Wembanyama Injured on Karl-Anthony Towns Flagrant Foul, Returns for Spurs vs. Knicks",
-"source": "Bleacher Report",
-"link": "https://bleacherreport.com/articles/25537098-victor-wembanyama-injured-karl-anthony-towns-flagrant-foul-returns-spurs-vs-knicks"
+"title": "Victor Wembanyama plays Grinch as Spurs send Knicks below .500 in NBA Finals rematch on Christmas",
+"source": "New York Post",
+"link": "https://nypost.com/2026/12/25/sports/victor-wembanyama-plays-grinch-as-spurs-send-knicks-below-500/"
 },
 {
-"title": "Spurs hold off Knicks to win NBA Finals rematch",
-"source": "Reuters",
-"link": "https://www.reuters.com/sports/basketball/spurs-hold-off-knicks-win-nba-finals-rematch--flm-2026-12-25/"
+"title": "The San Antonio Spurs held off New York's fourth-quarter surge",
+"source": "NBA.com",
+"link": "https://www.nba.com/inside-the-game/blueprint/0022600010/postgame"
 }
 ],
 "new": true
