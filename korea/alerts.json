@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T06:21:05.642514+00:00",
+"updated": "2026-12-25T06:23:20.194877+00:00",
 "errors": [],
 "events": [
 {
@@ -3177,8 +3177,8 @@
 "spike": false
 },
 "화재": {
-"n30": 2,
-"base": 0.8,
+"n30": 3,
+"base": 0.7,
 "spike": false
 },
 "불났": {
@@ -3188,12 +3188,12 @@
 },
 "정전": {
 "n30": 4,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "폭발": {
-"n30": 1,
-"base": 1.8,
+"n30": 2,
+"base": 1.7,
 "spike": false
 },
 "붕괴": {
@@ -3212,8 +3212,8 @@
 "spike": false
 },
 "속보": {
-"n30": 8,
-"base": 1.4,
+"n30": 10,
+"base": 1.2,
 "spike": true
 },
 "지하철": {
@@ -3253,6 +3253,26 @@
 }
 },
 "posts": [
+{
+"text": "📰 [재난 속보 · 화재·폭발]\n\n장흥의 오래된 목조주택에서 발생한 화재로 어린 세 남매가 희생되었으며, 주택 구조로 인해 피해가 커졌다.\n📍 장흥\n\n(AI 요약 · 원문은 아래 기사)",
+"handle": "bsky.korea-alert.co.kr",
+"name": "bsky.korea-alert.co.kr",
+"time": "2026-12-25T06:20:57.349Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/bsky.korea-alert.co.kr/post/3n5hxduttkayw",
+"term": "화재"
+},
+{
+"text": "📰 [재난 속보 · 기상재해]\n\n제주 동부 앞바다에 풍랑경보, 제주 남부 앞바다에 풍랑주의보가 발효되었다.\n📍 제주\n\n(AI 요약 · 원문은 아래 기사)",
+"handle": "bsky.korea-alert.co.kr",
+"name": "bsky.korea-alert.co.kr",
+"time": "2026-12-25T06:20:57.346Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/bsky.korea-alert.co.kr/post/3n5hxduttiiyw",
+"term": "속보"
+},
 {
 "text": "사고 원인 제공자 를 용서를 어떻게 해야하나 진짜 복잡미묘.",
 "handle": "y0502b.bsky.social",
@@ -3298,7 +3318,7 @@
 "handle": "omija.bsky.social",
 "name": "OMIJA",
 "time": "2026-12-25T06:04:05.943Z",
-"likes": 5,
+"likes": 6,
 "reposts": 2,
 "url": "https://bsky.app/profile/omija.bsky.social/post/3n5hwfqg7nk22",
 "term": "지하철"
@@ -3515,25 +3535,25 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 8,
-"base": 1.4,
+"n30": 10,
+"base": 1.2,
 "spike": true,
-"since": "2026-12-25T06:21:05.642514+00:00"
+"since": "2026-12-25T06:23:20.194877+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 0.68,
+"화재": 0.71,
 "불났": 0.05,
-"정전": 0.56,
-"폭발": 1.72,
-"붕괴": 0.09,
+"정전": 0.6,
+"폭발": 1.75,
+"붕괴": 0.08,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 1.22,
-"지하철": 1.77,
-"사고": 1.1,
-"실종": 1.29,
+"속보": 1.3,
+"지하철": 1.79,
+"사고": 1.09,
+"실종": 1.26,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
