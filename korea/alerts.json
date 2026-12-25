@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T16:28:00.079871+00:00",
+"updated": "2026-12-25T16:30:16.732490+00:00",
 "errors": [],
 "events": [
 {
@@ -2625,7 +2625,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -2645,9 +2645,9 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 1,
 "base": 0.8,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 0,
@@ -2655,8 +2655,8 @@
 "spike": false
 },
 "사고": {
-"n30": 0,
-"base": 1.7,
+"n30": 1,
+"base": 1.5,
 "spike": false
 },
 "실종": {
@@ -2686,6 +2686,16 @@
 }
 },
 "posts": [
+{
+"text": "다 사고 싶어 그냥 미쳣어",
+"handle": "mo0nlights.bsky.social",
+"name": "달",
+"time": "2026-12-25T16:28:51.055Z",
+"likes": 1,
+"reposts": 0,
+"url": "https://bsky.app/profile/mo0nlights.bsky.social/post/3n5izcsxerk2z",
+"term": "사고"
+},
 {
 "platform": "YouTube",
 "text": "원익홀딩스 연휴속보! 2:1 무상증자 충격발표!! 진짜 미쳤네요!! 주주님들 필수 시청!! #원익홀딩스",
@@ -2721,16 +2731,6 @@
 "time": "2026-12-25T16:00:01Z",
 "term": "속보",
 "url": "https://www.youtube.com/watch?v=7VGmMPbfFog"
-},
-{
-"text": "이제 미츄에 뜬건가봄\n\n두목 술취했다고 속보 뜸\nㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
-"handle": "zeri2020.bsky.social",
-"name": "🎀🍒제리앵두😎",
-"time": "2026-12-25T15:59:19.354Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/zeri2020.bsky.social/post/3n5ixomhpps2g",
-"term": "속보"
 },
 {
 "platform": "YouTube",
@@ -2886,15 +2886,7 @@
 "url": "https://www.youtube.com/watch?v=H5DgX2CJ0xM"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 0.8,
-"spike": true,
-"since": "2026-12-25T16:28:00.079871+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
@@ -2903,10 +2895,10 @@
 "폭발": 0.05,
 "붕괴": 0.05,
 "대피": 0.05,
-"미사일": 0.2,
-"속보": 0.79,
+"미사일": 0.18,
+"속보": 0.71,
 "지하철": 0.05,
-"사고": 1.53,
+"사고": 1.48,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
