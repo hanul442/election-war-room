@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-25T08:33:31.346752+00:00",
+"updated": "2026-12-25T08:35:47.102763+00:00",
 "errors": [],
 "events": [
 {
 "id": "JYUHhncmFWS1FsSDdfcGkoc50819",
 "first": "2026-12-25T08:19:34+00:00",
-"last": "2026-12-25T08:30:21+00:00",
-"updated": "2026-12-25T08:33:31.346752+00:00",
+"last": "2026-12-25T08:33:00+00:00",
+"updated": "2026-12-25T08:35:47.102763+00:00",
 "headline": "송파구 다세대주택서 불…\"다량 연기 발생\"",
 "cat": "기타",
 "regions": [
@@ -99,10 +99,17 @@
 "link": "https://www.newsis.com/view/NISX20261225_0003924076",
 "time": "2026-12-25T08:30:21+00:00",
 "stage": "후속"
+},
+{
+"title": "[속보] 한 총리, 송파구 삼전동 화재 긴급 지시",
+"source": "연합뉴스TV",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWNU9FTGswQjhqZjlDREVsdkRtTjJoU3NnN2phS25Udm0tLVU0M3NENEVSMmdTMjJoczlsV3Y2VW01LUxDWDNsVFR5OW5paUxNMmNXWmpfOFE1cW5VWmFOUlBoV29nalk?oc=5",
+"time": "2026-12-25T08:33:00+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
-"latest": "서울 송파구 삼전동 다세대주택서 불…대응 1단계",
+"latest": "한 총리, 송파구 삼전동 화재 긴급 지시",
 "tok": [
 "1단계",
 "검은",
@@ -120,6 +127,8 @@
 "솟구쳐",
 "송파구",
 "연기",
+"지시",
+"총리",
 "화재"
 ]
 },
@@ -1622,7 +1631,7 @@
 "id": "kXzZXUE9BcVZSWS16YkU4oc50217",
 "first": "2026-12-25T02:17:29+00:00",
 "last": "2026-12-25T07:33:51+00:00",
-"updated": "2026-12-25T07:39:31.406280+00:00",
+"updated": "2026-12-25T08:35:47.102763+00:00",
 "headline": "중고생까지 거리로…‘曺 탄핵 반대’ 교복 입고 국회 간다",
 "cat": "정치",
 "regions": [],
@@ -1632,7 +1641,8 @@
 "매일신문",
 "문화일보",
 "연합뉴스",
-"인벤"
+"인벤",
+"한겨레"
 ],
 "updates": [
 {
@@ -1655,6 +1665,13 @@
 "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdlllWVpOdkxnWXNuZUVMbF9PZTdGTENwMWoyRVVlYl92UnhENk9XMEpCeEJUOGlKaC1MMXY0bWtveWVGaEhvdU1TV0FtMFI2Y2l0bzBZMWpFdngwQVR5NEwzZHdiN2tDVHFJQ0oySU9xZTVmYVRCMVJWYnYxNFhsSHpYUWZ1V2tWamFjMFRn?oc=5",
 "time": "2026-12-25T06:18:00+00:00",
 "stage": "속보"
+},
+{
+"title": "청소년들도 27일 교복 입고 국회로…“정치인은 사양”",
+"source": "한겨레",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmM0p3dDA1anNPUWZQSngtRk5mQUctSzZDLXlaWnRza0hnVUVaRXNnVk51SVVPM1lmeGY2Z3ByNDMyV3EtV2VyYWFJMzczTmRQSWl3NXUyOVE4Sk13NklUWVpsSUkyQjYwbWcyM3pOLXR2UQ?oc=5",
+"time": "2026-12-25T06:49:00+00:00",
+"stage": "후속"
 },
 {
 "title": "[속보]중고생 400여명 국회 앞 교복행진…조희대 대법원장 탄핵 반대",
@@ -1694,15 +1711,18 @@
 "대법원장",
 "대학생",
 "반대",
+"사양",
 "예고",
 "이슈",
 "이어",
 "입고",
+"정치인",
 "조희대",
 "중고생",
 "중고생까지",
 "중고생들",
 "집결",
+"청소년들",
 "탄핵",
 "탄핵반대",
 "행진"
@@ -3390,7 +3410,7 @@
 },
 "폭발": {
 "n30": 2,
-"base": 1.3,
+"base": 1.4,
 "spike": false
 },
 "붕괴": {
@@ -3409,23 +3429,23 @@
 "spike": false
 },
 "속보": {
-"n30": 2,
+"n30": 1,
 "base": 1.5,
 "spike": false
 },
 "지하철": {
-"n30": 2,
-"base": 0.2,
+"n30": 1,
+"base": 0.3,
 "spike": false
 },
 "사고": {
-"n30": 1,
-"base": 2.3,
+"n30": 0,
+"base": 2.1,
 "spike": false
 },
 "실종": {
 "n30": 0,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "단수": {
@@ -3509,16 +3529,6 @@
 "reposts": 0,
 "url": "https://bsky.app/profile/darkarin1.bsky.social/post/3n5i5cuu47c2o",
 "term": "폭발"
-},
-{
-"text": "📰 [재난 속보 · 해양사고]\n\n진도 해상에서 대형 화물선 2척이 충돌하여 벙커C유가 해상으로 누출되었습니다.\n📍 진도 해상\n\n(AI 요약 · 원문은 아래 기사)",
-"handle": "bsky.korea-alert.co.kr",
-"name": "bsky.korea-alert.co.kr",
-"time": "2026-12-25T08:05:37.247Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/bsky.korea-alert.co.kr/post/3n5i56zaxbsze",
-"term": "속보"
 },
 {
 "platform": "YouTube",
@@ -3676,21 +3686,21 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.06,
-"화재": 0.72,
+"지진": 0.05,
+"화재": 0.75,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.38,
-"붕괴": 0.14,
+"폭발": 1.44,
+"붕괴": 0.13,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 1.51,
-"지하철": 0.33,
-"사고": 2.14,
-"실종": 0.69,
+"속보": 1.46,
+"지하철": 0.4,
+"사고": 1.93,
+"실종": 0.62,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.71,
+"먹통": 0.74,
 "산불": 0.05
 },
 "errors": [],
@@ -3871,19 +3881,37 @@
 "new": true
 },
 {
+"term": "관세청",
+"traffic": "100+",
+"time": "2026-12-25T07:20:00+00:00",
+"news": [
+{
+"title": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\"",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261225038000002"
+},
+{
+"title": "여행자 세관신고 웹 뚫렸다…86만명 이름·여권번호 유출 추정(종합)",
+"source": "매일경제 마켓",
+"link": "https://stock.mk.co.kr/news/view/1223679"
+}
+],
+"new": true
+},
+{
 "term": "세종역",
 "traffic": "200+",
 "time": "2026-12-25T06:40:00+00:00",
 "news": [
 {
+"title": "[간추린 단신] 청주 오송 주민 “고속철도 세종 연결선 철회해야” 외",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8744527"
+},
+{
 "title": "“세종연결선 평택~오송 2복선화 공사 개통 전 시공해야”",
 "source": "뉴데일리 충청세종",
 "link": "https://cc.newdaily.co.kr/site/data/html/2026/12/24/2026122450096.html"
-},
-{
-"title": "\"국토부, KTX 세종역 불가 원칙을 밝혀라\"",
-"source": "충청매일",
-"link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119748"
 }
 ],
 "new": true
@@ -3912,9 +3940,9 @@
 "time": "2026-12-25T06:40:00+00:00",
 "news": [
 {
-"title": "14차 석유 최고가격 동결…정유사 3분기 손실보전 1조78억",
-"source": "전기신문",
-"link": "https://www.electimes.com/news/articleView.html?idxno=376638"
+"title": "석유 최고가, 2주 더 동결…국제유가 보며 단계적 종료 수순",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261224116100003"
 },
 {
 "title": "기름값 다시 ‘동결’…최고가격제 해제시 물가 괜찮나?",
@@ -3926,18 +3954,18 @@
 },
 {
 "term": "조희대 대법원장 탄핵소추",
-"traffic": "2000+",
+"traffic": "200+",
 "time": "2026-12-25T06:30:00+00:00",
 "news": [
 {
-"title": "“서로 포기하지 말자”, ‘부산갈매기’부터 ‘여수 밤바다’까지···‘탄핵 광장’ 가득 메운 대학생들 말말말",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202612251614001"
+"title": "'범여' 曺탄핵소추단, 헌재에 '주 2~3회 집중심리' 요청키로(종합)",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261225026051001"
 },
 {
-"title": "중고등생도 국회 앞 교복행진…\"교실서 배운 삼권분립 지켜야\"",
-"source": "JTBC",
-"link": "https://news.jtbc.co.kr/article/NB12334823"
+"title": "[사설]헌재는 대법원장 탄핵 심판 집중심리로 신속·충실하게 결론내야",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612251609001"
 }
 ],
 "new": true
@@ -4002,32 +4030,14 @@
 "time": "2026-12-25T05:50:00+00:00",
 "news": [
 {
-"title": "\"금리 0.75%P 오를땐 서울 집값 11% 뚝\"",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/economy/12241478"
+"title": "고정형보다 비싸진 변동형 주담대, 갈아타려면 ‘재산정일·수수료’ 따져야",
+"source": "Chosunbiz",
+"link": "https://biz.chosun.com/stock/finance/2026/12/25/XGAAJX7W7NCM7CSG6RMLM4QKMI/"
 },
 {
-"title": "주택 하락거래 속출 속 '아직 덜 왔다'는 한은…통화정책 변수 될까",
-"source": "연합인포맥스",
-"link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451214"
-}
-],
-"new": true
-},
-{
-"term": "진중권",
-"traffic": "500+",
-"time": "2026-12-25T05:50:00+00:00",
-"news": [
-{
-"title": "아이유 이어 유리도 ’선결제’ 악플 몸살…“선처·합의 없다“",
-"source": "연합뉴스TV",
-"link": "https://www.yonhapnewstv.co.kr/news/AKR20261225145349VY8"
-},
-{
-"title": "“대법원장 탄핵엔 왜 아무것도 안 해!” 유리 인스타 몰려가 시비···‘무관용 원칙’ 대응 예고",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202612251426001"
+"title": "주담대 금리, 14년 8개월 만에 5%대 진입할까",
+"source": "마켓인",
+"link": "https://marketin.edaily.co.kr/News/ReadE?newsId=01321846645682128"
 }
 ],
 "new": true
