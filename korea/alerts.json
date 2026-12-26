@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T20:17:21.178111+00:00",
+"updated": "2026-12-26T20:19:37.655597+00:00",
 "errors": [],
 "events": [
 {
@@ -1179,12 +1179,12 @@
 "spike": false
 },
 "정전": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "폭발": {
-"n30": 1,
+"n30": 0,
 "base": 0.7,
 "spike": false
 },
@@ -1204,9 +1204,9 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
-"base": 0.8,
-"spike": true
+"n30": 3,
+"base": 0.9,
+"spike": false
 },
 "지하철": {
 "n30": 1,
@@ -1491,27 +1491,19 @@
 "url": "https://www.youtube.com/watch?v=zCDUeUZtoj0"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 0.8,
-"spike": true,
-"since": "2026-12-26T20:17:21.178111+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.66,
+"폭발": 0.59,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.91,
+"속보": 1.02,
 "지하철": 0.05,
-"사고": 0.64,
+"사고": 0.68,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -1760,9 +1752,9 @@
 "link": "https://www.espn.com/soccer/story/_/id/50885646/alvaro-arbeloa-fulham-sacking"
 },
 {
-"title": "Fulham 0-4 Brighton: What Arbeloa said",
+"title": "Fulham 0-4 Brighton: What Hurzeler and Hinshelwood said",
 "source": "BBC",
-"link": "https://www.bbc.com/sport/football/articles/crz66lv8y228o"
+"link": "https://www.bbc.com/sport/football/articles/cxj00rg1geqlo"
 }
 ],
 "new": true
