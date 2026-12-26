@@ -1,16 +1,17 @@
 {
-"updated": "2026-12-26T11:49:17.848059+00:00",
+"updated": "2026-12-26T11:51:30.257973+00:00",
 "errors": [],
 "events": [
 {
 "id": "WZDN01td1ZidXpkUkRaZwoc51140",
 "first": "2026-12-26T11:40:53+00:00",
-"last": "2026-12-26T11:45:00+00:00",
-"updated": "2026-12-26T11:47:03.970472+00:00",
+"last": "2026-12-26T11:45:48+00:00",
+"updated": "2026-12-26T11:51:30.257973+00:00",
 "headline": "로또 1256회 당첨번호, '21·10·23·40·15·9'...보너스 '28'",
 "cat": "기타",
 "regions": [],
 "sources": [
+"경기일보",
 "경향신문",
 "스페셜타임스",
 "이데일리"
@@ -36,15 +37,23 @@
 "link": "https://www.khan.co.kr/article/202612262045001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
 "time": "2026-12-26T11:45:00+00:00",
 "stage": "후속"
+},
+{
+"title": "[속보] 올해 마지막 로또 1등은 ‘9, 10, 15, 21, 23, 40’",
+"source": "경기일보",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nMWJyLUhmSFJXbkZTS1UyNDZQbHpURk5ySzNVVVBINWlDRkc0RGl4YWp1aHgtdEVhZk5VYUhLSzgzZkljQ1dHdXpTTXpjTlp0YUhGelRBMmdyeDQ?oc=5",
+"time": "2026-12-26T11:45:48+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
-"latest": "로또 1등 당첨번호 ‘9, 10, 15, 21, 23, 40’…보너스 ‘28’",
+"latest": "올해 마지막 로또 1등은 ‘9, 10, 15, 21, 23, 40’",
 "tok": [
 "1256회",
 "1등",
 "당첨번호",
 "로또",
+"마지막",
 "보너스"
 ]
 },
@@ -4086,7 +4095,7 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -4107,7 +4116,7 @@
 },
 "폭발": {
 "n30": 0,
-"base": 1.0,
+"base": 0.9,
 "spike": false
 },
 "붕괴": {
@@ -4126,22 +4135,22 @@
 "spike": false
 },
 "속보": {
-"n30": 2,
+"n30": 0,
 "base": 0.5,
 "spike": false
 },
 "지하철": {
 "n30": 0,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "사고": {
 "n30": 1,
-"base": 2.2,
+"base": 2.1,
 "spike": false
 },
 "실종": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -4167,6 +4176,16 @@
 }
 },
 "posts": [
+{
+"text": "2026년 사자성어 무치지치(無恥之恥). 부끄러움이 없음을 부끄러워해야 한다. 도덕과 관련된 부끄러움이란 감정이 실종되었다. 지방이전에 관해 시위랍시고 하는 공기업 사람들과 투쟁의 외면만 본따서 자기 정의에 취해버린 학생들, 선결제 왜 우리는 안 해주냐며 연예인에게 따지는 것들 등등등등등등.",
+"handle": "stardust57393.bsky.social",
+"name": "구름만두☁️ 🥟",
+"time": "2026-12-26T11:50:52.942Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/stardust57393.bsky.social/post/3n5l2araiac2z",
+"term": "실종"
+},
 {
 "text": "하잌귀여워 \n스킨도 사고 아껴놨던 자원도 다써서 스펙업시켜줄게내새끼",
 "handle": "tinageneviev.bsky.social",
@@ -4292,14 +4311,14 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.9,
+"폭발": 0.81,
 "붕괴": 0.05,
 "대피": 0.05,
-"미사일": 0.37,
-"속보": 0.47,
-"지하철": 0.59,
-"사고": 2.11,
-"실종": 0.05,
+"미사일": 0.33,
+"속보": 0.42,
+"지하철": 0.53,
+"사고": 2.0,
+"실종": 0.15,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -4438,24 +4457,6 @@
 "new": true
 },
 {
-"term": "로이킴",
-"traffic": "100+",
-"time": "2026-12-26T10:20:00+00:00",
-"news": [
-{
-"title": "“대상, 연출된 거잖아” 정일영 장난에 로이킴 “저 아세요?” 분노 (‘놀면뭐하니’)",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/broadcasting-service/12243231"
-},
-{
-"title": "‘놀면 뭐하니’ 유노윤호·도훈의 체력 전쟁…이소라 상금 봉투에 당황한 사연",
-"source": "제민일보",
-"link": "https://www.jemin.com/news/articleView.html?idxno=855130"
-}
-],
-"new": true
-},
-{
 "term": "스피드",
 "traffic": "100+",
 "time": "2026-12-26T10:20:00+00:00",
@@ -4469,6 +4470,24 @@
 "title": "[포토] 열정 넘치는 최윤아 감독",
 "source": "폴리뉴스 Polinews",
 "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751689"
+}
+],
+"new": true
+},
+{
+"term": "로이킴",
+"traffic": "100+",
+"time": "2026-12-26T10:20:00+00:00",
+"news": [
+{
+"title": "“대상, 연출된 거잖아” 정일영 장난에 로이킴 “저 아세요?” 분노 (‘놀면뭐하니’)",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/broadcasting-service/12243231"
+},
+{
+"title": "‘놀면 뭐하니’ 유노윤호·도훈의 체력 전쟁…이소라 상금 봉투에 당황한 사연",
+"source": "제민일보",
+"link": "https://www.jemin.com/news/articleView.html?idxno=855130"
 }
 ],
 "new": true
