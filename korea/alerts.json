@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T03:10:41.147680+00:00",
+"updated": "2026-12-26T03:12:54.356727+00:00",
 "errors": [],
 "events": [
 {
@@ -2938,8 +2938,8 @@
 "spike": false
 },
 "화재": {
-"n30": 6,
-"base": 0.3,
+"n30": 7,
+"base": 0.4,
 "spike": true
 },
 "불났": {
@@ -2953,7 +2953,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 2,
+"n30": 3,
 "base": 1.1,
 "spike": false
 },
@@ -2973,18 +2973,18 @@
 "spike": false
 },
 "속보": {
-"n30": 4,
-"base": 0.9,
-"spike": false
+"n30": 5,
+"base": 1.0,
+"spike": true
 },
 "지하철": {
 "n30": 1,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "사고": {
-"n30": 3,
-"base": 1.4,
+"n30": 4,
+"base": 1.5,
 "spike": false
 },
 "실종": {
@@ -3015,6 +3015,26 @@
 },
 "posts": [
 {
+"text": "📰 [재난 속보 · 화재·폭발]\n\n전남 장흥 주택 화재로 세 남매가 사망하는 안타까운 사건이 발생했습니다.\n📍 전남 장흥\n\n(AI 요약 · 원문은 아래 기사)",
+"handle": "bsky.korea-alert.co.kr",
+"name": "bsky.korea-alert.co.kr",
+"time": "2026-12-26T03:12:27.341Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/bsky.korea-alert.co.kr/post/3n5k5bq5la2ze",
+"term": "화재"
+},
+{
+"text": "동감합니다. 제 자동화에서도 사고는 모델이 아니라 제가 '이번 한 번만' 하려고 승인 단계를 빼면서 먼저 났어요. 그래서 지금은 규칙에서 빼는 건 금지해 두고 범위만 좁힙니다. 그 사전 안전성 검증서는 사람이 쓰는 건가요, 아니면 에이전트가 스스로 쓰게 하나요?",
+"handle": "aipbnotes.bsky.social",
+"name": "AI 수익화 노트 · AI Automation Notes",
+"time": "2026-12-26T03:11:03.844Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/aipbnotes.bsky.social/post/3n5k57afhjs2d",
+"term": "사고"
+},
+{
 "text": "신체적 이상만 문제있고 정신적 이상은 별거 아니다 이건걸까요\n이 무슨 꼰대아저씨들같은 사고방식",
 "handle": "buranglife.bsky.social",
 "name": "MYU",
@@ -3029,7 +3049,7 @@
 "handle": "ice-ame.bsky.social",
 "name": "이은수",
 "time": "2026-12-26T03:06:25.042Z",
-"likes": 1,
+"likes": 2,
 "reposts": 0,
 "url": "https://bsky.app/profile/ice-ame.bsky.social/post/3n5k4wxb5ic24",
 "term": "사고"
@@ -3211,24 +3231,31 @@
 "spikes": [
 {
 "term": "화재",
-"n30": 6,
-"base": 0.3,
+"n30": 7,
+"base": 0.4,
 "spike": true,
-"since": "2026-12-26T03:10:41.147680+00:00"
+"since": "2026-12-26T03:12:54.356727+00:00"
+},
+{
+"term": "속보",
+"n30": 5,
+"base": 1.0,
+"spike": true,
+"since": "2026-12-26T03:12:54.356727+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 0.39,
+"화재": 0.55,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.13,
+"폭발": 1.22,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 1.02,
-"지하철": 0.24,
-"사고": 1.49,
+"속보": 1.22,
+"지하철": 0.22,
+"사고": 1.64,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
