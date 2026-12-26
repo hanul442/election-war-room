@@ -1,19 +1,27 @@
 {
-"updated": "2026-12-26T13:12:55.977925+00:00",
+"updated": "2026-12-26T13:15:11.664906+00:00",
 "errors": [],
 "events": [
 {
 "id": "wNISX20261226_00039244911309",
 "first": "2026-12-26T13:09:25+00:00",
 "last": "2026-12-26T13:09:25+00:00",
-"updated": "2026-12-26T13:12:55.977925+00:00",
+"updated": "2026-12-26T13:15:11.664906+00:00",
 "headline": "이란군 \"호르무즈 해협서 유조선 4척 기뢰 충돌…화재 발생\"",
 "cat": "재난",
 "regions": [],
 "sources": [
-"뉴시스"
+"뉴시스",
+"연합뉴스"
 ],
 "updates": [
+{
+"title": "이란 매체 \"호르무즈 인근서 유조선 4척 기뢰와 충돌\"",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261226051100109",
+"time": "2026-12-26T12:33:05+00:00",
+"stage": "후속"
+},
 {
 "title": "이란군 \"호르무즈 해협서 유조선 4척 기뢰 충돌…화재 발생\"",
 "source": "뉴시스",
@@ -27,9 +35,12 @@
 "tok": [
 "4척",
 "기뢰",
+"매체",
 "발생",
 "유조선",
+"이란",
 "이란군",
+"인근서",
 "충돌",
 "해협서",
 "호르무즈",
@@ -3701,7 +3712,7 @@
 },
 "화재": {
 "n30": 1,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "불났": {
@@ -3716,7 +3727,7 @@
 },
 "폭발": {
 "n30": 8,
-"base": 0.8,
+"base": 1.0,
 "spike": true
 },
 "붕괴": {
@@ -3726,7 +3737,7 @@
 },
 "대피": {
 "n30": 1,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "미사일": {
@@ -3745,8 +3756,8 @@
 "spike": true
 },
 "사고": {
-"n30": 1,
-"base": 2.2,
+"n30": 0,
+"base": 2.0,
 "spike": false
 },
 "실종": {
@@ -3967,47 +3978,37 @@
 "reposts": 0,
 "url": "https://bsky.app/profile/songyj.bsky.social/post/3n5l5ckb7es2v",
 "term": "지하철"
-},
-{
-"text": "그래 내가 니들이 말하는 소위 몬땐 이기적인 머리에 뿔달린 여자들이랑 다르다 치자.. 이런 내가 니들을 위한 존재임? 이 쓰레기 새기들의 사고방식을 견딜 수가 없어... 니가 미혼남성이었으면 내가 결혼을 해줬겠니 이 머저리 새기들아... 내가 잘못 살았지....",
-"handle": "sinuosamente.bsky.social",
-"name": "바차",
-"time": "2026-12-26T12:45:01.743Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/sinuosamente.bsky.social/post/3n5l5bldpcs2t",
-"term": "사고"
 }
 ],
 "spikes": [
 {
 "term": "폭발",
 "n30": 8,
-"base": 0.8,
+"base": 1.0,
 "spike": true,
-"since": "2026-12-26T13:12:55.977925+00:00"
+"since": "2026-12-26T13:15:11.664906+00:00"
 },
 {
 "term": "지하철",
 "n30": 5,
 "base": 0.7,
 "spike": true,
-"since": "2026-12-26T13:12:55.977925+00:00"
+"since": "2026-12-26T13:15:11.664906+00:00"
 }
 ],
 "baseline": {
-"지진": 0.31,
-"화재": 0.6,
+"지진": 0.28,
+"화재": 0.54,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.97,
+"폭발": 1.07,
 "붕괴": 0.05,
-"대피": 0.5,
+"대피": 0.45,
 "미사일": 0.05,
-"속보": 0.77,
-"지하철": 0.71,
-"사고": 2.04,
-"실종": 0.1,
+"속보": 0.69,
+"지하철": 0.74,
+"사고": 1.84,
+"실종": 0.09,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -4183,7 +4184,7 @@
 "trends": [
 {
 "term": "aston villa vs leeds",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-26T12:00:00+00:00",
 "news": [
 {
@@ -4201,18 +4202,18 @@
 },
 {
 "term": "사고",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-26T12:00:00+00:00",
 "news": [
 {
-"title": "군산서 추돌 후 도주…차량 주인 '현직 경감' 입건",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261226042300055"
+"title": "진도해상 선박 사고‥60대 선장 등 2명 입건",
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/news/2026/society/article/10003291_36918.html"
 },
 {
-"title": "성탄절 밤 화물차 추돌 후 사라진 운전자…차량 주인은 현직 경찰관",
-"source": "경기일보",
-"link": "https://www.kyeonggi.com/article/20261226580098"
+"title": "진도 해상서 화물선끼리 충돌, 벙커C유 유출",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Society/article/all/20261225/135268361/2"
 }
 ],
 "new": true
@@ -4259,14 +4260,14 @@
 "time": "2026-12-26T11:40:00+00:00",
 "news": [
 {
-"title": "What's the weather today on Boxing Day? Showers in Sydney and Melbourne, storms in Canberra, sun in Perth",
-"source": "Nacionale",
-"link": "https://www.nacionale.com/en/articles/weather-today-australia-boxing-day-saturday-26-december-sydney-rain-warnings"
+"title": "Another Special Train To Run From Srinagar To Katra Amid Highway Closure",
+"source": "Kashmir Life",
+"link": "https://kashmirlife.net/another-special-train-to-run-from-srinagar-to-katra-amid-highway-closure-467227/"
 },
 {
-"title": "Australia Weather Tomorrow, December 27, 2026: Heat and Showers",
-"source": "Aktualita.co",
-"link": "https://aktualita.co/en/weather/australia-weather-tomorrow-december-27-2026"
+"title": "Vaishno Devi Shrine Board steps up security, crowd control ahead of New Year 2027 rush",
+"source": "The Tribune",
+"link": "https://www.tribuneindia.com/news/j-k/vaishno-devi-shrine-board-steps-up-security-crowd-control-ahead-of-new-year-2027-rush/"
 }
 ],
 "new": true
