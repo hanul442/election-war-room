@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T09:03:55.537508+00:00",
+"updated": "2026-12-26T09:06:08.543258+00:00",
 "errors": [],
 "events": [
 {
@@ -3891,11 +3891,6 @@
 "base": 0.1,
 "spike": false
 },
-"정전": {
-"n30": 0,
-"base": 0.1,
-"spike": false
-},
 "폭발": {
 "n30": 0,
 "base": 0.1,
@@ -3903,7 +3898,7 @@
 },
 "붕괴": {
 "n30": 1,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "대피": {
@@ -3922,18 +3917,18 @@
 "spike": true
 },
 "지하철": {
-"n30": 3,
+"n30": 2,
 "base": 0.4,
 "spike": false
 },
 "사고": {
 "n30": 0,
-"base": 2.6,
+"base": 2.3,
 "spike": false
 },
 "실종": {
 "n30": 0,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "단수": {
@@ -3948,7 +3943,7 @@
 },
 "먹통": {
 "n30": 1,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "산불": {
@@ -4157,7 +4152,7 @@
 "n30": 5,
 "base": 0.6,
 "spike": true,
-"since": "2026-12-26T09:03:55.537508+00:00"
+"since": "2026-12-26T09:06:08.543258+00:00"
 }
 ],
 "baseline": {
@@ -4166,19 +4161,21 @@
 "불났": 0.05,
 "정전": 0.09,
 "폭발": 0.05,
-"붕괴": 0.56,
+"붕괴": 0.6,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.64,
-"지하철": 0.38,
-"사고": 2.3,
-"실종": 0.71,
+"속보": 0.68,
+"지하철": 0.34,
+"사고": 2.07,
+"실종": 0.64,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.45,
+"먹통": 0.51,
 "산불": 0.05
 },
-"errors": [],
+"errors": [
+"정전: HTTPError"
+],
 "ytPosts": [
 {
 "platform": "YouTube",
@@ -4401,6 +4398,19 @@
 "new": true
 },
 {
+"term": "jyp 엔터테인먼트",
+"traffic": "500+",
+"time": "2026-12-26T07:30:00+00:00",
+"news": [
+{
+"title": "JYP, 연말 따뜻한 나눔…스키즈·다현·박진영, 기부 릴레이",
+"source": "디스패치",
+"link": "https://www.dispatch.co.kr/2352621"
+}
+],
+"new": true
+},
+{
 "term": "고우림",
 "traffic": "500+",
 "time": "2026-12-26T07:30:00+00:00",
@@ -4414,24 +4424,6 @@
 "title": "“♥김연아에겐 비밀” 고우림, ‘우림찡’ 전격 변신 (불후)",
 "source": "iMBC 연예",
 "link": "https://enews.imbc.com/News/RetrieveNewsInfo/529424"
-}
-],
-"new": true
-},
-{
-"term": "jyp 엔터테인먼트",
-"traffic": "500+",
-"time": "2026-12-26T07:30:00+00:00",
-"news": [
-{
-"title": "스트레이 키즈, 첫 솔로 앨범 트랙리스트 공개..‘궁’ 원작자와 협업",
-"source": "Chosunbiz",
-"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/25/GYZDOOJRGZQWKYJQMQZTMZLCG4/"
-},
-{
-"title": "스트레이 키즈 리노, 입대 앞두고 내달 첫 솔로 앨범",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/view.do?ncd=8746242"
 }
 ],
 "new": true
@@ -4491,24 +4483,6 @@
 "new": true
 },
 {
-"term": "미확인비행체",
-"traffic": "1000+",
-"time": "2026-12-26T06:50:00+00:00",
-"news": [
-{
-"title": "한반도 서해상에 UFO?···미군이 포착한 의문의 15초",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202612261007001"
-},
-{
-"title": "한반도 서해 '별 모양' 미확인 이상현상…기밀 깜짝 공개",
-"source": "SBS 뉴스",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910507"
-}
-],
-"new": true
-},
-{
 "term": "필리버스터",
 "traffic": "500+",
 "time": "2026-12-26T06:50:00+00:00",
@@ -4522,6 +4496,24 @@
 "title": "정점식, 이 대통령 '필버 중단 요청'에 \"탄핵 입장부터 표명하라\"",
 "source": "m.news.sbs.co.kr",
 "link": "https://m.news.sbs.co.kr/news/endPage.do?newsId=N1008910528&oaid=N1008892060&plink=ISSUE&cooper=SBSNEWSMOBEND"
+}
+],
+"new": true
+},
+{
+"term": "미확인비행체",
+"traffic": "1000+",
+"time": "2026-12-26T06:50:00+00:00",
+"news": [
+{
+"title": "한반도 서해상에 UFO?···미군이 포착한 의문의 15초",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612261007001"
+},
+{
+"title": "한반도 서해상 '미확인 이상현상', 美국방부 UFO 사이트에 공개",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261226002300071"
 }
 ],
 "new": true
