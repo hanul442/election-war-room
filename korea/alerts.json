@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T13:08:23.918584+00:00",
+"updated": "2026-12-26T13:10:38.941059+00:00",
 "errors": [],
 "events": [
 {
@@ -3694,7 +3694,7 @@
 "spike": false
 },
 "화재": {
-"n30": 2,
+"n30": 1,
 "base": 0.7,
 "spike": false
 },
@@ -3710,7 +3710,7 @@
 },
 "폭발": {
 "n30": 8,
-"base": 0.6,
+"base": 0.7,
 "spike": true
 },
 "붕괴": {
@@ -3720,7 +3720,7 @@
 },
 "대피": {
 "n30": 1,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "미사일": {
@@ -3729,7 +3729,7 @@
 "spike": false
 },
 "속보": {
-"n30": 4,
+"n30": 3,
 "base": 0.9,
 "spike": false
 },
@@ -3739,7 +3739,7 @@
 "spike": true
 },
 "사고": {
-"n30": 2,
+"n30": 1,
 "base": 2.3,
 "spike": false
 },
@@ -3857,7 +3857,7 @@
 "handle": "samseon.bsky.social",
 "name": "삼선",
 "time": "2026-12-26T12:58:11.449Z",
-"likes": 2,
+"likes": 3,
 "reposts": 0,
 "url": "https://bsky.app/profile/samseon.bsky.social/post/3n5l5z3idm22w",
 "term": "폭발"
@@ -3971,47 +3971,37 @@
 "reposts": 0,
 "url": "https://bsky.app/profile/sinuosamente.bsky.social/post/3n5l5bldpcs2t",
 "term": "사고"
-},
-{
-"text": "📰 [재난 속보 · 해양사고]\n\n이란 국영 TV는 호르무즈 해협 인근에서 유조선 4척이 기뢰와 충돌해 화재가 발생했다고 보도했다.\n📍 호르무즈 해협\n\n(AI 요약 · 원문은 아래 기사)",
-"handle": "bsky.korea-alert.co.kr",
-"name": "bsky.korea-alert.co.kr",
-"time": "2026-12-26T12:38:51.741Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/bsky.korea-alert.co.kr/post/3n5l4wkg2hsze",
-"term": "화재"
 }
 ],
 "spikes": [
 {
 "term": "폭발",
 "n30": 8,
-"base": 0.6,
+"base": 0.7,
 "spike": true,
-"since": "2026-12-26T13:08:23.918584+00:00"
+"since": "2026-12-26T13:10:38.941059+00:00"
 },
 {
 "term": "지하철",
 "n30": 5,
 "base": 0.6,
 "spike": true,
-"since": "2026-12-26T13:08:23.918584+00:00"
+"since": "2026-12-26T13:10:38.941059+00:00"
 }
 ],
 "baseline": {
-"지진": 0.38,
-"화재": 0.74,
+"지진": 0.34,
+"화재": 0.67,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.72,
+"폭발": 0.85,
 "붕괴": 0.05,
-"대피": 0.62,
+"대피": 0.56,
 "미사일": 0.05,
-"속보": 0.95,
-"지하철": 0.64,
-"사고": 2.29,
-"실종": 0.12,
+"속보": 0.85,
+"지하철": 0.68,
+"사고": 2.16,
+"실종": 0.11,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
