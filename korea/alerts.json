@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T20:33:01.880904+00:00",
+"updated": "2026-12-26T20:35:14.878442+00:00",
 "errors": [],
 "events": [
 {
@@ -1164,12 +1164,12 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "화재": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -1204,7 +1204,7 @@
 "spike": false
 },
 "속보": {
-"n30": 9,
+"n30": 8,
 "base": 1.2,
 "spike": true
 },
@@ -1448,10 +1448,10 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 9,
+"n30": 8,
 "base": 1.2,
 "spike": true,
-"since": "2026-12-26T20:33:01.880904+00:00"
+"since": "2026-12-26T20:35:14.878442+00:00"
 }
 ],
 "baseline": {
@@ -1459,13 +1459,13 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.32,
+"폭발": 0.29,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 1.21,
+"속보": 1.19,
 "지하철": 0.05,
-"사고": 0.56,
+"사고": 0.5,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -1686,24 +1686,6 @@
 "new": true
 },
 {
-"term": "hull vs liverpool",
-"traffic": "100+",
-"time": "2026-12-26T18:20:00+00:00",
-"news": [
-{
-"title": "Premier League LIVE: Fulham vs Brighton, Tottenham vs Bournemouth, Everton vs Sunderland and Ipswich vs Brentford",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/cw33gzx0yv51t"
-},
-{
-"title": "Hull City v Liverpool: Premier League – live",
-"source": "The Guardian",
-"link": "https://www.theguardian.com/football/live/2026/dec/26/hull-city-v-liverpool-premier-league-live"
-}
-],
-"new": true
-},
-{
 "term": "미오탱",
 "traffic": "200+",
 "time": "2026-12-26T18:20:00+00:00",
@@ -1717,6 +1699,24 @@
 "title": "[사진]감스트, 여자친구 기래민과 함께",
 "source": "조선일보",
 "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/26/MVSGEZLEG4ZDAZBXGJQTCY3FGE/"
+}
+],
+"new": true
+},
+{
+"term": "hull vs liverpool",
+"traffic": "100+",
+"time": "2026-12-26T18:20:00+00:00",
+"news": [
+{
+"title": "Premier League LIVE: Fulham vs Brighton, Tottenham vs Bournemouth, Everton vs Sunderland and Ipswich vs Brentford",
+"source": "BBC",
+"link": "https://www.bbc.com/sport/football/live/cw33gzx0yv51t"
+},
+{
+"title": "Hull City v Liverpool: Premier League – live",
+"source": "The Guardian",
+"link": "https://www.theguardian.com/football/live/2026/dec/26/hull-city-v-liverpool-premier-league-live"
 }
 ],
 "new": true
