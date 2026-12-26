@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-26T16:34:09.775240+00:00",
+"updated": "2026-12-26T16:36:26.324305+00:00",
 "errors": [],
 "events": [
 {
 "id": "wNISX20261226_00039244131321",
 "first": "2026-12-26T13:21:39+00:00",
-"last": "2026-12-26T16:00:33+00:00",
-"updated": "2026-12-26T16:29:34.708767+00:00",
+"last": "2026-12-26T16:27:54+00:00",
+"updated": "2026-12-26T16:36:26.324305+00:00",
 "headline": "동국대 '曺탄핵 규탄' 학생총회 정족수 충족…개회 선언",
 "cat": "정치",
 "regions": [],
@@ -16,6 +16,7 @@
 "www.dt.co.kr",
 "뉴시스",
 "데일리안",
+"매일신문",
 "서울경제"
 ],
 "updates": [
@@ -60,17 +61,26 @@
 "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE94UmFvSGpkOVNzR3NUaENQOENEZEhwQ0Q3OTdCRkN2b01NeGJhSXlZU3Q2ZXZJM3ZCQVYxcUcwQU5Zb29MY0ZYeFhzbTdoX3Y4UGpLbm52eENPbzFfTUE4MUdB?oc=5",
 "time": "2026-12-26T16:00:33+00:00",
 "stage": "속보"
+},
+{
+"title": "[속보] 디지스트 학생총회 정족수 충족…曺대법원장 탄핵 규탄 논의",
+"source": "매일신문",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xUTNQbEVwU2YweEo2ZzEzaWZUNUJXeVpERFFDNzMtT2NwTWFieGFIWl9DTFd6cGFPQ3FIVDc1MjU2WDFaSDBUNzUtSDdxd2FDUVVNaVFPZllOMDVQcFJsQU53?oc=5",
+"time": "2026-12-26T16:27:54+00:00",
+"stage": "속보"
 }
 ],
 "level": "BULLETIN",
-"latest": "디지스트, 대법원장 탄핵 규탄 학생총회 정족수 충족",
+"latest": "디지스트 학생총회 정족수 충족…曺대법원장 탄핵 규탄 논의",
 "tok": [
 "22大째",
+"曺대법원장",
 "曺탄핵",
 "개회",
 "결의",
 "고교생",
 "규탄",
+"논의",
 "대법원장",
 "대오",
 "동국대",
@@ -2292,9 +2302,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
-"base": 1.2,
-"spike": true
+"n30": 3,
+"base": 1.3,
+"spike": false
 },
 "붕괴": {
 "n30": 1,
@@ -2307,13 +2317,13 @@
 "spike": false
 },
 "미사일": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "속보": {
 "n30": 1,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "지하철": {
@@ -2323,12 +2333,12 @@
 },
 "사고": {
 "n30": 1,
-"base": 1.9,
+"base": 1.8,
 "spike": false
 },
 "실종": {
 "n30": 1,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "단수": {
@@ -2438,16 +2448,6 @@
 "url": "https://www.youtube.com/watch?v=FmW_52f5nQM"
 },
 {
-"text": "아무리봐도 저기 스샷 중앙에서 토르가 폭발한것같은디",
-"handle": "marapapiyas.bsky.social",
-"name": "장수말벌",
-"time": "2026-12-26T16:06:06.653Z",
-"likes": 1,
-"reposts": 0,
-"url": "https://bsky.app/profile/marapapiyas.bsky.social/post/3n5lij4t6kc2x",
-"term": "폭발"
-},
-{
 "platform": "YouTube",
 "text": "KF-21 초음속 미사일 부활, 정말일까? 공대함유도탄-Ⅱ가 탈락했던 진짜 이유",
 "handle": "UC1uDSd75DfTMWSobUpB7pQA",
@@ -2538,28 +2538,20 @@
 "url": "https://www.youtube.com/watch?v=qcAvb2qH4Ro"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 5,
-"base": 1.2,
-"spike": true,
-"since": "2026-12-26T16:34:09.775240+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.18,
+"지진": 0.16,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.31,
+"폭발": 1.28,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.41,
-"지하철": 0.2,
-"사고": 1.84,
-"실종": 0.24,
+"속보": 0.37,
+"지하철": 0.18,
+"사고": 1.76,
+"실종": 0.32,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
