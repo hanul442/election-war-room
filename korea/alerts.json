@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T20:12:55.684609+00:00",
+"updated": "2026-12-26T20:15:09.707229+00:00",
 "errors": [],
 "events": [
 {
@@ -1185,12 +1185,7 @@
 },
 "폭발": {
 "n30": 1,
-"base": 0.9,
-"spike": false
-},
-"붕괴": {
-"n30": 0,
-"base": 0.1,
+"base": 0.8,
 "spike": false
 },
 "대피": {
@@ -1199,13 +1194,13 @@
 "spike": false
 },
 "미사일": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 6,
-"base": 0.5,
+"n30": 5,
+"base": 0.7,
 "spike": true
 },
 "지하철": {
@@ -1215,7 +1210,7 @@
 },
 "사고": {
 "n30": 1,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "실종": {
@@ -1494,10 +1489,10 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 6,
-"base": 0.5,
+"n30": 5,
+"base": 0.7,
 "spike": true,
-"since": "2026-12-26T20:12:55.684609+00:00"
+"since": "2026-12-26T20:15:09.707229+00:00"
 }
 ],
 "baseline": {
@@ -1505,20 +1500,22 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.81,
+"폭발": 0.73,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.66,
+"속보": 0.79,
 "지하철": 0.05,
-"사고": 0.56,
+"사고": 0.6,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
 },
-"errors": [],
+"errors": [
+"붕괴: HTTPError"
+],
 "ytPosts": [
 {
 "platform": "YouTube",
@@ -1760,9 +1757,9 @@
 "link": "https://www.espn.com/soccer/story/_/id/50885646/alvaro-arbeloa-fulham-sacking"
 },
 {
-"title": "Fulham 0-4 Brighton: What Hurzeler and Hinshelwood said",
+"title": "Fulham 0-4 Brighton: What Arbeloa said",
 "source": "BBC",
-"link": "https://www.bbc.com/sport/football/articles/cxj00rg1geqlo"
+"link": "https://www.bbc.com/sport/football/articles/crz66lv8y228o"
 }
 ],
 "new": true
@@ -1809,14 +1806,14 @@
 "time": "2026-12-26T17:10:00+00:00",
 "news": [
 {
-"title": "데이비드 모예스, 에버턴 최다 경기 감독에게 아직 없는 트로피",
-"source": "Martin Cid Magazine",
-"link": "https://ko.martincid.com/people/%EB%8D%B0%EC%9D%B4%EB%B9%84%EB%93%9C-%EB%AA%A8%EC%98%88%EC%8A%A4-%EC%97%90%EB%B2%84%ED%84%B4-%EC%B5%9C%EB%8B%A4-%EA%B2%BD%EA%B8%B0-%EA%B0%90%EB%8F%85%EC%97%90%EA%B2%8C/"
+"title": "'꼴찌' 맨유, 선덜랜드 핵심 없다고 안심할 수 없다...브로비-자카 빠졌는데, 에버턴 상대로 완승! 사령탑 \"공 잘 소유했고, 조직적으로 움직였어\" 칭찬",
+"source": "인터풋볼",
+"link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701530"
 },
 {
-"title": "선덜랜드, 에버턴 원정서 2-0 승리…17라운드 무패 이어가",
-"source": "재경일보",
-"link": "https://news.jkn.co.kr/post/1199221"
+"title": "프리미어리그: 에버튼, 데이비드 모예스 체제 첫 3연패…2011년 이후 처음",
+"source": "懂球帝",
+"link": "https://m.dongqiudi.com/ko/article/100106637"
 }
 ],
 "new": true
@@ -1827,14 +1824,14 @@
 "time": "2026-12-26T17:10:00+00:00",
 "news": [
 {
+"title": "'백승호 후반 교체' 버밍엄시티, 블랙번 원정 2-0 승리…챔피언십 승점 39·캔트웰 퇴장",
+"source": "제민일보",
+"link": "https://www.jemin.com/news/articleView.html?idxno=855376"
+},
+{
 "title": "'엄지성 시즌 5호 도움' 스완지시티, 울버햄프턴 원정 2-2 무승부…오포쿠 후반 추가시간 동점골",
 "source": "제민일보",
 "link": "https://www.jemin.com/news/articleView.html?idxno=855368"
-},
-{
-"title": "EPL, 5대 축구 리그 중 유일하게 크리스마스에도 쉬지 않는다?",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Inter/article/all/20261225/135266433/1"
 }
 ],
 "new": true
