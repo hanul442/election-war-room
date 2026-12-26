@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T16:31:52.493404+00:00",
+"updated": "2026-12-26T16:34:09.775240+00:00",
 "errors": [],
 "events": [
 {
@@ -2292,8 +2292,8 @@
 "spike": false
 },
 "폭발": {
-"n30": 6,
-"base": 1.1,
+"n30": 5,
+"base": 1.2,
 "spike": true
 },
 "붕괴": {
@@ -2323,7 +2323,7 @@
 },
 "사고": {
 "n30": 1,
-"base": 2.0,
+"base": 1.9,
 "spike": false
 },
 "실종": {
@@ -2541,25 +2541,25 @@
 "spikes": [
 {
 "term": "폭발",
-"n30": 6,
-"base": 1.1,
+"n30": 5,
+"base": 1.2,
 "spike": true,
-"since": "2026-12-26T16:31:52.493404+00:00"
+"since": "2026-12-26T16:34:09.775240+00:00"
 }
 ],
 "baseline": {
-"지진": 0.2,
+"지진": 0.18,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.23,
+"폭발": 1.31,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.46,
-"지하철": 0.22,
-"사고": 1.93,
-"실종": 0.15,
+"속보": 0.41,
+"지하철": 0.2,
+"사고": 1.84,
+"실종": 0.24,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -2716,6 +2716,24 @@
 },
 "trends": [
 {
+"term": "군함",
+"traffic": "200+",
+"time": "2026-12-26T15:30:00+00:00",
+"news": [
+{
+"title": "현재 미국과 쿠바 사이의 긴장이 고조된 이유는?",
+"source": "BBC",
+"link": "https://www.bbc.com/korean/articles/c9p88njjy7dvo"
+},
+{
+"title": "헬기 탑재 美군함, 쿠바 앞바다 접근…군사공격 우려 고조",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261226047500009"
+}
+],
+"new": true
+},
+{
 "term": "임종훈",
 "traffic": "100+",
 "time": "2026-12-26T15:10:00+00:00",
@@ -2775,9 +2793,9 @@
 "time": "2026-12-26T14:20:00+00:00",
 "news": [
 {
-"title": "Fulham vs Brighton & Hove Albion: Premier League preview, team news, stats & head-to-head",
+"title": "Tottenham Hotspur vs Bournemouth: Premier League preview, team news, stats & head-to-head",
 "source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/cmx22kxzd1z9t"
+"link": "https://www.bbc.com/sport/football/live/cm3vvkx4l22xt"
 },
 {
 "title": "Ipswich vs Brentford LIVE! Premier League match updates, team news and score",
@@ -2875,13 +2893,6 @@
 "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793352"
 }
 ],
-"new": true
-},
-{
-"term": "pss vs persija jakarta",
-"traffic": "100+",
-"time": "2026-12-26T13:20:00+00:00",
-"news": [],
 "new": true
 }
 ],
