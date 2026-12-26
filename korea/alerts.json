@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T07:40:56.203403+00:00",
+"updated": "2026-12-26T07:43:09.289428+00:00",
 "errors": [],
 "events": [
 {
@@ -3891,16 +3891,6 @@
 ],
 "sns": {
 "terms": {
-"지진": {
-"n30": 2,
-"base": 0.1,
-"spike": false
-},
-"화재": {
-"n30": 3,
-"base": 0.1,
-"spike": false
-},
 "불났": {
 "n30": 0,
 "base": 0.1,
@@ -3912,13 +3902,13 @@
 "spike": false
 },
 "폭발": {
-"n30": 2,
+"n30": 1,
 "base": 0.2,
 "spike": false
 },
 "붕괴": {
 "n30": 1,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "대피": {
@@ -3938,12 +3928,7 @@
 },
 "지하철": {
 "n30": 1,
-"base": 0.6,
-"spike": false
-},
-"사고": {
-"n30": 5,
-"base": 2.6,
+"base": 0.7,
 "spike": false
 },
 "실종": {
@@ -3973,46 +3958,6 @@
 }
 },
 "posts": [
-{
-"text": "책을 사고 읽지 않는 자",
-"handle": "huoguoparty.bsky.social",
-"name": "🌷🌸마라젤리티🌼🌷",
-"time": "2026-12-26T07:37:54.245Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/huoguoparty.bsky.social/post/3n5km4fhuqc2o",
-"term": "사고"
-},
-{
-"text": "키노 하얀 거 사고 싶네. 근데 예약 받으면서 왜 수량이 정해져 있는지 매번 궁금하다. 예약 받은 만큼 다 뽑으면 안 되는 거신가. 배송 늦는 건 1차, 2차로 좀 늦추고 해서 하면... 뭐 이유가 있으시것지. 여튼 캡에 눈송이 떠오르는 거는 품절이더라고 ㅋㅋ",
-"handle": "seura.bsky.social",
-"name": "잔다🎗",
-"time": "2026-12-26T07:37:26.845Z",
-"likes": 2,
-"reposts": 0,
-"url": "https://bsky.app/profile/seura.bsky.social/post/3n5km3lvwvs24",
-"term": "사고"
-},
-{
-"text": "그건 아주 맞말 같다.\n그, 8w7 종특으로 좀만 긁히는 게 아니라 뚜껑 열릴 정도로 열이 뻗치는 게 문제긴 하지만,\n나 그 화를 이제 빠른 사고 전환으로 죽여 내. 안 8식 코스프레를 한단 말이지. 이만하면 영악하고도 썩어 넘치지 않냐?",
-"handle": "nova0219.bsky.social",
-"name": "노바",
-"time": "2026-12-26T07:35:40.944Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/nova0219.bsky.social/post/3n5klyfesss2q",
-"term": "사고"
-},
-{
-"text": "이제와서는 맥락이 다 잊혀졌지만 마틴 스코세지의 테마파크/시네마 발언도 이런 배경에서 나온 말이었다. 인간의 상황과 조건에 관심을 갖지 않는 히어로 영화가 “테마파크”고 “시네마”라면 결국 인간에 대해 관심을 가져야 한다는 말은, 결국 단순히 영화에서 영화로 이야기가 이어진다는 이유만으로 그 잘난 “서사”가 만들어지는게 아니라는 뜻이다.\n\n영화라면 단순한 “뽕차오르는” 장면에서 장면으로 오가",
-"handle": "archwizardsnim.bsky.social",
-"name": "snim",
-"time": "2026-12-26T07:27:36.351Z",
-"likes": 1,
-"reposts": 0,
-"url": "https://bsky.app/profile/archwizardsnim.bsky.social/post/3n5kljxkhlk2k",
-"term": "사고"
-},
 {
 "text": "나도 수도권 살고 친구들 볼때 지하철만 타도 되면 기차 막 안 끊어놓지...",
 "handle": "yoaya.bsky.social",
@@ -4184,12 +4129,12 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.17,
-"붕괴": 0.14,
+"폭발": 0.15,
+"붕괴": 0.13,
 "대피": 0.05,
-"미사일": 0.71,
+"미사일": 0.74,
 "속보": 0.05,
-"지하철": 0.68,
+"지하철": 0.71,
 "사고": 2.83,
 "실종": 0.05,
 "단수": 0.05,
@@ -4197,7 +4142,11 @@
 "먹통": 0.05,
 "산불": 0.05
 },
-"errors": [],
+"errors": [
+"지진: HTTPError",
+"화재: HTTPError",
+"사고: HTTPError"
+],
 "ytPosts": [
 {
 "platform": "YouTube",
@@ -4348,6 +4297,24 @@
 },
 "trends": [
 {
+"term": "스테픈 커리",
+"traffic": "100+",
+"time": "2026-12-26T06:40:00+00:00",
+"news": [
+{
+"title": "'커리 통산 2만7000점·32점' 골든스테이트, 클리퍼스에 109-114 패배…NBA 역대 15번째 대기록 빛바랬다",
+"source": "제민일보",
+"link": "https://www.jemin.com/news/articleView.html?idxno=854904"
+},
+{
+"title": "‘오른쪽 팔꿈치 통증’ 스테픈 커리, 덴버와의 크리스마스 경기 출전 불투명",
+"source": "루키",
+"link": "https://www.rookie.co.kr/news/articleView.html?idxno=133204"
+}
+],
+"new": true
+},
+{
 "term": "소비",
 "traffic": "100+",
 "time": "2026-12-26T06:30:00+00:00",
@@ -4403,7 +4370,7 @@
 },
 {
 "term": "kbl",
-"traffic": "200+",
+"traffic": "100+",
 "time": "2026-12-26T05:50:00+00:00",
 "news": [],
 "new": true
@@ -4494,24 +4461,6 @@
 "title": "\"올림픽 2회 출전\" 남아공 육상 스타, 28세에 돌연 사망",
 "source": "스포츠조선",
 "link": "https://www.sportschosun.com/sports-news/2026-12-26/202612260100149200011230"
-}
-],
-"new": true
-},
-{
-"term": "원주 db 대 안양 정관장",
-"traffic": "1000+",
-"time": "2026-12-26T04:50:00+00:00",
-"news": [
-{
-"title": "[AI프리뷰] 26일 KBL 원주 DB-정관장전, 친정팀 만나는 정관장 에르난데스",
-"source": "뉴스핌",
-"link": "https://www.newspim.com/news/view/20261225000066"
-},
-{
-"title": "[스경X현장]‘포워드 줄부상’ 정관장, 유도훈 감독 “양희종 코치가 대신 뛰어야 하는 거 아닌지···”",
-"source": "스포츠경향",
-"link": "https://sports.khan.co.kr/article/202612261351003"
 }
 ],
 "new": true
