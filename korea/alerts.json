@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T13:26:35.232915+00:00",
+"updated": "2026-12-26T13:28:55.727083+00:00",
 "errors": [],
 "events": [
 {
@@ -833,8 +833,8 @@
 {
 "id": "R75PO76NBERCW6UAB5IT5SFU1151",
 "first": "2026-12-26T11:51:49+00:00",
-"last": "2026-12-26T11:51:49+00:00",
-"updated": "2026-12-26T11:58:10.307546+00:00",
+"last": "2026-12-26T11:55:46+00:00",
+"updated": "2026-12-26T13:28:55.727083+00:00",
 "headline": "영하 9도 한파 뚫고... 동국대, ‘대법원장 탄핵 규탄’ 학생총회 소집",
 "cat": "재난",
 "regions": [],
@@ -848,6 +848,13 @@
 "link": "https://www.chosun.com/national/national_general/2026/12/26/UGR75PO76NBERCW6UAB5IT5SFU/",
 "time": "2026-12-26T11:51:49+00:00",
 "stage": "1보"
+},
+{
+"title": "영하 9도 한파 뚫고... 동국대, ‘대법원장 탄핵 규탄’ 학생총회 소집",
+"source": "조선일보",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWUNFU3ktNFhNRnhzZXBnMmtQRVNJUHBRVlV1d1oydkR0Y3g0ZEdXbWRVUUJ4cjc2QTF1OEU0TDRYT1VMQ2NGdEc5N3Rib1k2OFdoaWlleE9mVnlkb3VXTk45U0VWUl9WeDdHdl9hYWdleUM4LXlibmlYV0xqZnppbjRfdFJvRmR4U0ZxVXUyVXk?oc=5",
+"time": "2026-12-26T11:55:46+00:00",
+"stage": "후속"
 }
 ],
 "level": "ALERT",
@@ -3619,7 +3626,7 @@
 },
 "화재": {
 "n30": 0,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "불났": {
@@ -3633,7 +3640,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 7,
+"n30": 6,
 "base": 1.4,
 "spike": true
 },
@@ -3648,22 +3655,22 @@
 "spike": false
 },
 "미사일": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "속보": {
 "n30": 1,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "지하철": {
 "n30": 1,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "사고": {
-"n30": 1,
+"n30": 2,
 "base": 1.2,
 "spike": false
 },
@@ -3694,6 +3701,16 @@
 }
 },
 "posts": [
+{
+"text": "헉 아뇨 명동역 만쥬 요거인가요? 담에 기회되면 먹어보고싶네요 델리만쥬는 먹기 전부터 냄새에 홀려서 저절로 사고 싶어지더라구요ㅌㅋㅋㅋㅋ",
+"handle": "iridde.bsky.social",
+"name": "iridde",
+"time": "2026-12-26T13:28:12.447Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/iridde.bsky.social/post/3n5l7orsdec2l",
+"term": "사고"
+},
 {
 "text": "음……\n이건 한국이랑 중국이 오히려 가까운 사고방식 같아요.\n\n그러니까 일본은 앙시앙 레짐이 존재하지 않는 국가니까요…….\n←결국 모든 것이 이쪽으로 수렴함.\n\n구체제가 존재하지 않으므로 모든 순간이 그 체제인 국가니까……, 신분이란 건 늘 존재합니다.",
 "handle": "tsuta.bsky.social",
@@ -3785,16 +3802,6 @@
 "time": "2026-12-26T13:00:05Z",
 "term": "속보",
 "url": "https://www.youtube.com/watch?v=gAFcjoCoEdU"
-},
-{
-"text": "받아라\n온 발더스게이트의 폭발물을 박박 긁어모아서 가지고 왔다",
-"handle": "samseon.bsky.social",
-"name": "삼선",
-"time": "2026-12-26T12:58:11.449Z",
-"likes": 4,
-"reposts": 0,
-"url": "https://bsky.app/profile/samseon.bsky.social/post/3n5l5z3idm22w",
-"term": "폭발"
 },
 {
 "platform": "YouTube",
@@ -3890,24 +3897,24 @@
 "spikes": [
 {
 "term": "폭발",
-"n30": 7,
+"n30": 6,
 "base": 1.4,
 "spike": true,
-"since": "2026-12-26T13:26:35.232915+00:00"
+"since": "2026-12-26T13:28:55.727083+00:00"
 }
 ],
 "baseline": {
-"지진": 0.17,
-"화재": 0.32,
+"지진": 0.15,
+"화재": 0.29,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.45,
+"폭발": 1.41,
 "붕괴": 0.05,
-"대피": 0.27,
+"대피": 0.24,
 "미사일": 0.05,
-"속보": 0.41,
-"지하철": 0.44,
-"사고": 1.19,
+"속보": 0.37,
+"지하철": 0.4,
+"사고": 1.27,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4129,9 +4136,9 @@
 "link": "https://www.sportsmole.co.uk/football/aston-villa/preview/aston-villa-vs-leeds-prediction-team-news-lineups_611728.html"
 },
 {
-"title": "Aston Villa vs Leeds Confirmed Lineups",
-"source": "WhoScored.com",
-"link": "https://www.whoscored.com/news/X03p5zwxwECE1-SzGnn6-g/show/cng112-20261226-aston-villa-vs-leeds-confirmed-lineup-1798284393"
+"title": "WATCH Ipswich Town vs Brentford Live Free Score Updates, Stats and EPL Play-by-Play 2026",
+"source": "Steady",
+"link": "https://steady.page/en/live-score-updates/posts/8cb5192d-9a01-481d-8c97-c7a1bec62438"
 }
 ],
 "new": true
@@ -4165,9 +4172,9 @@
 "link": "https://www.yna.co.kr/view/AKR20261226048600017"
 },
 {
-"title": "[사진]하루비-차쯔키, '이세계 강림상' 수상",
+"title": "[사진]김민교-미오탱, 설렘 가득 '베스트 케미상'",
 "source": "Chosunbiz",
-"link": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/26/MJRTMNBSHE2WGMLGMUZTEMBVHE/"
+"link": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/26/GZSWGM3BGRRGKNRSGA3DCM3GHA/"
 }
 ],
 "new": false
