@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T21:35:46.008605+00:00",
+"updated": "2026-12-26T21:37:58.543345+00:00",
 "errors": [],
 "events": [
 {
@@ -1127,8 +1127,8 @@
 ],
 "sns": {
 "terms": {
-"지진": {
-"n30": 0,
+"화재": {
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
@@ -1147,27 +1147,27 @@
 "base": 0.1,
 "spike": false
 },
-"붕괴": {
-"n30": 1,
-"base": 0.1,
-"spike": false
-},
 "대피": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "미사일": {
+"n30": 2,
+"base": 0.1,
+"spike": false
+},
+"속보": {
+"n30": 3,
+"base": 0.6,
+"spike": false
+},
+"지하철": {
 "n30": 3,
 "base": 0.1,
 "spike": false
 },
 "사고": {
-"n30": 0,
-"base": 0.1,
-"spike": false
-},
-"실종": {
 "n30": 0,
 "base": 0.1,
 "spike": false
@@ -1416,7 +1416,7 @@
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.56,
+"속보": 0.5,
 "지하철": 0.05,
 "사고": 0.05,
 "실종": 0.05,
@@ -1426,9 +1426,9 @@
 "산불": 0.05
 },
 "errors": [
-"화재: HTTPError",
-"속보: HTTPError",
-"지하철: HTTPError",
+"지진: HTTPError",
+"붕괴: HTTPError",
+"실종: HTTPError",
 "먹통: HTTPError"
 ],
 "ytPosts": [
@@ -1699,9 +1699,9 @@
 "link": "https://www.bbc.com/sport/football/live/cmx22kxzd1z9t"
 },
 {
-"title": "Alvaro Arbeloa insists 'that's not my team' after Fulham thrashed 4-0 by Brighton as fans call for his sacking",
-"source": "Sky Sports",
-"link": "https://www.skysports.com/football/news/13627669/alvaro-arbeloa-insists-thats-not-my-team-after-fulham-thrashed-4-0-by-brighton-as-fans-call-for-his-sacking"
+"title": "Álvaro Arbeloa says he feels Fulham owners' backing despite latest defeat",
+"source": "ESPN",
+"link": "https://www.espn.com/soccer/story/_/id/50885646/alvaro-arbeloa-fulham-sacking"
 }
 ],
 "new": true
