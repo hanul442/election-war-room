@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T08:12:13.452865+00:00",
+"updated": "2026-12-26T08:14:35.920179+00:00",
 "errors": [],
 "events": [
 {
@@ -703,7 +703,7 @@
 "id": "DdaT1JNV0l2SDBpcC1PZwoc50717",
 "first": "2026-12-26T07:17:36+00:00",
 "last": "2026-12-26T07:43:00+00:00",
-"updated": "2026-12-26T07:58:51.918372+00:00",
+"updated": "2026-12-26T08:14:35.920179+00:00",
 "headline": "이 대통령 “한은 춘천은 되고, 세종은 왜 안 되나”",
 "cat": "정치",
 "regions": [
@@ -716,6 +716,7 @@
 "뉴시스",
 "세계일보",
 "연합뉴스",
+"연합뉴스TV",
 "한겨레"
 ],
 "updates": [
@@ -724,6 +725,13 @@
 "source": "뉴시스",
 "link": "https://www.newsis.com/view/NISX20261226_0003924365",
 "time": "2026-12-26T06:16:08+00:00",
+"stage": "후속"
+},
+{
+"title": "이 대통령 \"춘천은 되고 세종은 안 되나\"…국힘에 공개질의",
+"source": "연합뉴스TV",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBybmJCTXFaZ0RqbDNpMnNvdkxTRXdkaGhES2tjMGxiaHVMbldVbnJqVTE3X1I3aWQ5SUotdEFYN25GNnBzRWFFT0s4WlhZTUxlMXNiYm8xYUpQTEJZNmI1Q0gzcWtOd2M?oc=5",
+"time": "2026-12-26T06:47:00+00:00",
 "stage": "후속"
 },
 {
@@ -3935,9 +3943,19 @@
 "base": 0.1,
 "spike": false
 },
+"불났": {
+"n30": 0,
+"base": 0.1,
+"spike": false
+},
 "정전": {
 "n30": 1,
 "base": 0.7,
+"spike": false
+},
+"폭발": {
+"n30": 0,
+"base": 0.1,
 "spike": false
 },
 "붕괴": {
@@ -3950,6 +3968,11 @@
 "base": 0.1,
 "spike": false
 },
+"미사일": {
+"n30": 0,
+"base": 0.3,
+"spike": false
+},
 "속보": {
 "n30": 0,
 "base": 0.1,
@@ -3957,12 +3980,12 @@
 },
 "지하철": {
 "n30": 0,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "사고": {
 "n30": 6,
-"base": 6.2,
+"base": 6.1,
 "spike": false
 },
 "실종": {
@@ -4192,25 +4215,21 @@
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.71,
+"정전": 0.74,
 "폭발": 0.05,
 "붕괴": 0.05,
 "대피": 0.05,
-"미사일": 0.28,
+"미사일": 0.25,
 "속보": 0.05,
-"지하철": 0.24,
-"사고": 6.14,
+"지하철": 0.22,
+"사고": 6.13,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
 },
-"errors": [
-"불났: HTTPError",
-"폭발: HTTPError",
-"미사일: HTTPError"
-],
+"errors": [],
 "ytPosts": [
 {
 "platform": "YouTube",
@@ -4361,8 +4380,26 @@
 },
 "trends": [
 {
+"term": "수원 kt 대 부산 kcc",
+"traffic": "1000+",
+"time": "2026-12-26T07:10:00+00:00",
+"news": [
+{
+"title": "‘햄스트링 미세 파열’ 허훈, 2주간 못 나온다…이상민 감독 “허웅에게 볼 핸들러 역할도 해달라고 부탁”",
+"source": "스포츠경향",
+"link": "https://sports.khan.co.kr/article/202612261624003"
+},
+{
+"title": "[수원 토크박스] “배스로 시작해 배스로 끝난다” 상대도 안다… 문경은 감독의 고민",
+"source": "스포츠월드",
+"link": "https://www.sportsworldi.com/newsView/20261226503640"
+}
+],
+"new": true
+},
+{
 "term": "성리",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-26T07:00:00+00:00",
 "news": [
 {
@@ -4398,7 +4435,7 @@
 },
 {
 "term": "필리버스터",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-26T06:50:00+00:00",
 "news": [
 {
@@ -4484,13 +4521,6 @@
 "link": "https://www.chosun.com/entertainments/broadcast/2026/12/25/MZRTSYLBGVQTKOLGHAZWGMTGMY/"
 }
 ],
-"new": true
-},
-{
-"term": "kbl",
-"traffic": "100+",
-"time": "2026-12-26T05:50:00+00:00",
-"news": [],
 "new": true
 },
 {
