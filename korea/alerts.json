@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T00:12:09.485847+00:00",
+"updated": "2026-12-26T00:14:22.561015+00:00",
 "errors": [],
 "events": [
 {
@@ -1825,13 +1825,13 @@
 "spike": false
 },
 "정전": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "폭발": {
-"n30": 4,
-"base": 0.1,
+"n30": 3,
+"base": 0.2,
 "spike": false
 },
 "붕괴": {
@@ -1851,18 +1851,18 @@
 },
 "속보": {
 "n30": 4,
-"base": 1.6,
+"base": 1.9,
 "spike": false
 },
 "지하철": {
 "n30": 1,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "사고": {
 "n30": 6,
-"base": 1.7,
-"spike": true
+"base": 2.1,
+"spike": false
 },
 "실종": {
 "n30": 0,
@@ -2145,31 +2145,23 @@
 "url": "https://www.youtube.com/watch?v=OV4JWyyGB-c"
 }
 ],
-"spikes": [
-{
-"term": "사고",
-"n30": 6,
-"base": 1.7,
-"spike": true,
-"since": "2026-12-26T00:12:09.485847+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.25,
+"폭발": 0.43,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 1.88,
-"지하철": 0.56,
-"사고": 2.12,
+"속보": 2.09,
+"지하철": 0.6,
+"사고": 2.51,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.37,
+"먹통": 0.33,
 "산불": 0.05
 },
 "errors": [],
@@ -2332,6 +2324,67 @@
 },
 "trends": [
 {
+"term": "도널드 j. 트럼프",
+"traffic": "200+",
+"time": "2026-12-25T23:10:00+00:00",
+"news": [],
+"new": true
+},
+{
+"term": "매일경제신문",
+"traffic": "500+",
+"time": "2026-12-25T23:10:00+00:00",
+"news": [
+{
+"title": "최고 5,500 예상했지만…'올해 코스피 전망치' 성적표는 \"낙제점\"",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261224134200008"
+},
+{
+"title": "외국인 14조 순매도에 사라진 ‘산타 랠리’… 내년 불확실성 이어질듯",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Economy/article/all/20261225/135268424/2"
+}
+],
+"new": true
+},
+{
+"term": "안유진",
+"traffic": "500+",
+"time": "2026-12-25T23:10:00+00:00",
+"news": [
+{
+"title": "아이브 안유진, 생방송 중 눈에 ‘레이저 테러’ 의혹…팬들 분노",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/hot-issues/12242829"
+},
+{
+"title": "안유진 눈가에 선명한 붉은 점…축구장서도 징계받은 '레이저 테러' 의혹",
+"source": "Chosunbiz",
+"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/25/GE2TSYTGMZTDCZTCMEZTMYJRGY/"
+}
+],
+"new": true
+},
+{
+"term": "적금",
+"traffic": "100+",
+"time": "2026-12-25T23:10:00+00:00",
+"news": [
+{
+"title": "진짜 연 8% 맞나?…예·적금 금리조건 이곳에서 한눈에",
+"source": "한국경제",
+"link": "https://www.hankyung.com/article/202612241095i"
+},
+{
+"title": "생애주기 맞춤형 상품 쉽게 찾는다…상품공시시스템 개선",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261223072200002"
+}
+],
+"new": true
+},
+{
 "term": "sk하이닉스",
 "traffic": "2000+",
 "time": "2026-12-25T23:00:00+00:00",
@@ -2351,7 +2404,7 @@
 },
 {
 "term": "육군",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-25T23:00:00+00:00",
 "news": [
 {
@@ -2387,18 +2440,18 @@
 },
 {
 "term": "도로",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-25T22:50:00+00:00",
 "news": [
 {
-"title": "이천시, 이황~나래간 도로 확포장…나래초 학생들 통학길 안전해진다",
-"source": "아시아경제",
-"link": "https://view.asiae.co.kr/article/2026122518050690160"
+"title": "제주, 강풍 피해 속출...'간판 떨어지고, 중앙분리대 쓰러지고'",
+"source": "헤드라인제주",
+"link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604442"
 },
 {
-"title": "이천시, 이황~나래간 농어촌도로 확포장공사 준공",
-"source": "새한일보",
-"link": "https://www.shilbo.kr/news/articleView.html?idxno=273478"
+"title": "한라산에 13.2㎝ 폭설…산간도로·한라산 탐방로 ‘전면통제’",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Society/article/all/20261226/135268673/1"
 }
 ],
 "new": true
@@ -2414,9 +2467,9 @@
 "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003252_37012.html"
 },
 {
-"title": "서울 체감 -20도 올겨울 최강 추위…한낮도 '영하'에 강풍까지",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261226017200530"
+"title": "[토요와이드] 성탄절 연휴에 전국이 ’꽁꽁’…’냉동고 추위’ 이유는?",
+"source": "연합뉴스TV",
+"link": "https://www.yonhapnewstv.co.kr/news/MYH20261226090009zkz"
 }
 ],
 "new": true
@@ -2438,78 +2491,6 @@
 }
 ],
 "new": false
-},
-{
-"term": "트럭",
-"traffic": "2000+",
-"time": "2026-12-25T22:30:00+00:00",
-"news": [
-{
-"title": "덤프트럭 9개월간 2,381대 말소…10대 중 8대는 폐기",
-"source": "상용차매거진",
-"link": "https://www.cvinfo.com/news/articleView.html?idxno=32273"
-},
-{
-"title": "수도권2순환고속도로서 레미콘차 추돌한 트럭 운전자 숨져",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261225011700065"
-}
-],
-"new": true
-},
-{
-"term": "이혜영",
-"traffic": "2000+",
-"time": "2026-12-25T22:20:00+00:00",
-"news": [
-{
-"title": "최고의 생일 보낸 이혜영, 최악의 크리스마스..침묵은 ‘금’ 아닌 ‘독’",
-"source": "조선일보",
-"link": "https://www.chosun.com/entertainments/broadcast/2026/12/25/HA2DSYTGMUZGGYLFMNSTGMRYMU/"
-},
-{
-"title": "이상민·이혜영 공방, 법조계 \"20년 전 합의 끝난 사안…재거론 이례적\"",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261224_0003922318"
-}
-],
-"new": true
-},
-{
-"term": "혁신도시",
-"traffic": "200+",
-"time": "2026-12-25T22:20:00+00:00",
-"news": [
-{
-"title": "주민 설득해 1630억 청사 지었는데… 5년 만에 지방행",
-"source": "조선일보",
-"link": "https://www.chosun.com/national/welfare-medical/2026/12/26/6IIK5SVQ55ANVLCOPR5AIBGB2Q/"
-},
-{
-"title": "[지방이전의 그늘⑥] 일자리 5만개의 착시…금융도시 키울 전문인력은",
-"source": "뉴스웍스",
-"link": "https://www.newsworks.co.kr/news/articleView.html?idxno=908043"
-}
-],
-"new": false
-},
-{
-"term": "에코프로",
-"traffic": "100+",
-"time": "2026-12-25T22:20:00+00:00",
-"news": [
-{
-"title": "에코프로, 1조 조달 효과 반년뿐…순차입 전환에 신용도 하락",
-"source": "Daum",
-"link": "https://v.daum.net/v/5jtGoDrNSJ"
-},
-{
-"title": "에코프로 신용등급 'A-'서 'BBB+'로 강등…계열사 지원 부담",
-"source": "연합인포맥스",
-"link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451235"
-}
-],
-"new": true
 }
 ],
 "trendSeen": [
