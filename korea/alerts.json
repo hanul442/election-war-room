@@ -1,18 +1,19 @@
 {
-"updated": "2026-12-26T13:01:20.950596+00:00",
+"updated": "2026-12-26T13:03:35.921300+00:00",
 "errors": [],
 "events": [
 {
 "id": "1TamJTUUxJTnk4OFBzd2coc51243",
 "first": "2026-12-26T12:43:00+00:00",
-"last": "2026-12-26T12:47:15+00:00",
-"updated": "2026-12-26T12:53:18.853001+00:00",
+"last": "2026-12-26T12:59:40+00:00",
+"updated": "2026-12-26T13:03:35.921300+00:00",
 "headline": "\"펑 소리 났다\" 경기 시흥 신천동 아파트서 화재…1명 사망",
 "cat": "재난",
 "regions": [
 "경기"
 ],
 "sources": [
+"SBS",
 "데일리안",
 "연합뉴스"
 ],
@@ -30,12 +31,21 @@
 "link": "https://www.yna.co.kr/view/AKR20261226051400061",
 "time": "2026-12-26T12:47:15+00:00",
 "stage": "후속"
+},
+{
+"title": "경기 시흥 아파트 6층서 불…10대 여학생 1명 사망",
+"source": "SBS",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910682&plink=RSSLINK&cooper=RSSREADER",
+"time": "2026-12-26T12:59:40+00:00",
+"stage": "후속"
 }
 ],
 "level": "BULLETIN",
-"latest": "경기 시흥서 아파트 화재…여고생 1명 사망",
+"latest": "경기 시흥 아파트 6층서 불…10대 여학생 1명 사망",
 "tok": [
+"10대",
 "1명",
+"6층서",
 "경기",
 "났다",
 "사망",
@@ -46,6 +56,7 @@
 "아파트",
 "아파트서",
 "여고생",
+"여학생",
 "화재"
 ]
 },
@@ -3678,7 +3689,7 @@
 "terms": {
 "지진": {
 "n30": 0,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "화재": {
@@ -3697,8 +3708,8 @@
 "spike": false
 },
 "폭발": {
-"n30": 7,
-"base": 0.1,
+"n30": 8,
+"base": 0.2,
 "spike": true
 },
 "붕괴": {
@@ -3708,7 +3719,7 @@
 },
 "대피": {
 "n30": 1,
-"base": 0.9,
+"base": 0.8,
 "spike": false
 },
 "미사일": {
@@ -3728,12 +3739,12 @@
 },
 "사고": {
 "n30": 3,
-"base": 2.2,
+"base": 2.3,
 "spike": false
 },
 "실종": {
 "n30": 0,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "단수": {
@@ -3758,6 +3769,16 @@
 }
 },
 "posts": [
+{
+"text": "인도 북동부 불법 탄광서 폭발…노동자 최소 8명 사망\n\n주님, 세상을 떠난 이들에게 영원한 안식을 주소서.\n위령기도 전문은 아래 글에서 함께 기도하실 수 있습니다.",
+"handle": "jspenzer14.bsky.social",
+"name": "jspenzer14.bsky.social",
+"time": "2026-12-26T13:02:17.846Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/jspenzer14.bsky.social/post/3n5l6agwdgr32",
+"term": "폭발"
+},
 {
 "platform": "YouTube",
 "text": "엄마 선물에 설렘 폭발💥 순수한 하루의 반응 #심형탁 #심하루 #형탁사야 #하루 #사야",
@@ -3835,7 +3856,7 @@
 "handle": "samseon.bsky.social",
 "name": "삼선",
 "time": "2026-12-26T12:58:11.449Z",
-"likes": 0,
+"likes": 1,
 "reposts": 0,
 "url": "https://bsky.app/profile/samseon.bsky.social/post/3n5l5z3idm22w",
 "term": "폭발"
@@ -3974,32 +3995,32 @@
 "spikes": [
 {
 "term": "폭발",
-"n30": 7,
-"base": 0.1,
+"n30": 8,
+"base": 0.2,
 "spike": true,
-"since": "2026-12-26T13:01:20.950596+00:00"
+"since": "2026-12-26T13:03:35.921300+00:00"
 },
 {
 "term": "지하철",
 "n30": 5,
 "base": 0.5,
 "spike": true,
-"since": "2026-12-26T13:01:20.950596+00:00"
+"since": "2026-12-26T13:03:35.921300+00:00"
 }
 ],
 "baseline": {
-"지진": 0.52,
-"화재": 0.64,
+"지진": 0.47,
+"화재": 0.68,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.24,
+"폭발": 0.42,
 "붕괴": 0.05,
-"대피": 0.85,
+"대피": 0.77,
 "미사일": 0.05,
-"속보": 0.92,
-"지하철": 0.51,
-"사고": 2.28,
-"실종": 0.15,
+"속보": 0.93,
+"지하철": 0.56,
+"사고": 2.35,
+"실종": 0.14,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -4174,6 +4195,42 @@
 },
 "trends": [
 {
+"term": "aston villa vs leeds",
+"traffic": "200+",
+"time": "2026-12-26T12:00:00+00:00",
+"news": [
+{
+"title": "Preview: Aston Villa vs Leeds United - prediction, team news, lineups",
+"source": "Sports Mole",
+"link": "https://www.sportsmole.co.uk/football/aston-villa/preview/aston-villa-vs-leeds-prediction-team-news-lineups_611728.html"
+},
+{
+"title": "Aston Villa vs Leeds Confirmed Lineups",
+"source": "WhoScored.com",
+"link": "https://www.whoscored.com/news/X03p5zwxwECE1-SzGnn6-g/show/cng112-20261226-aston-villa-vs-leeds-confirmed-lineup-1798284393"
+}
+],
+"new": true
+},
+{
+"term": "사고",
+"traffic": "200+",
+"time": "2026-12-26T12:00:00+00:00",
+"news": [
+{
+"title": "군산서 추돌 후 도주…차량 주인 '현직 경감' 입건",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261226042300055"
+},
+{
+"title": "성탄절 밤 화물차 추돌 후 사라진 운전자…차량 주인은 현직 경찰관",
+"source": "경기일보",
+"link": "https://www.kyeonggi.com/article/20261226580098"
+}
+],
+"new": true
+},
+{
 "term": "애스턴 빌라 대 리즈 유나이티드",
 "traffic": "2000+",
 "time": "2026-12-26T11:40:00+00:00",
@@ -4313,42 +4370,6 @@
 "title": "Apple Stock: 2027 Will Be a Product-Heavy Year",
 "source": "Barron's",
 "link": "https://www.barrons.com/articles/apple-stock-iphone-tech-ai-consumer-329d0bd1"
-}
-],
-"new": true
-},
-{
-"term": "미미미누",
-"traffic": "200+",
-"time": "2026-12-26T10:50:00+00:00",
-"news": [
-{
-"title": "승제T가 호출한 수학반 재수생 부모님!? “다 제 탓이에요”",
-"source": "채널A",
-"link": "https://ichannela.com/program/clip/000000566150.do"
-},
-{
-"title": "전현무, \"내 딸은 사교육 없이 전교 1등 해야\"라는 정승제에 \"결혼도 안 해놓고\" (티처스3)",
-"source": "Chosunbiz",
-"link": "https://biz.chosun.com/entertainment/tv/2026/12/24/G44TGYRUMRRTOZBQMQYDMMZWMM/"
-}
-],
-"new": true
-},
-{
-"term": "김주애",
-"traffic": "100+",
-"time": "2026-12-26T10:50:00+00:00",
-"news": [
-{
-"title": "스키복은 어디에?…가죽 코트 입고 슬로프 누빈 김주애",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202612260912001"
-},
-{
-"title": "김정은, 백두산 스키휴양지 준공식…주애, 가죽코트입고 활강(종합)",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261226008451504"
 }
 ],
 "new": true
