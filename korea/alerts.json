@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T14:46:37.348272+00:00",
+"updated": "2026-12-26T14:48:53.612198+00:00",
 "errors": [],
 "events": [
 {
@@ -2766,60 +2766,6 @@
 "카카오",
 "해킹"
 ]
-},
-{
-"id": "1liRDNBeWJFMENtYzJFUQoc50813",
-"first": "2026-12-26T08:13:59+00:00",
-"last": "2026-12-26T08:47:55+00:00",
-"updated": "2026-12-26T08:57:17.991203+00:00",
-"headline": "남해고속도로(영암-순천) 승용차 관련 사고처리중",
-"cat": "교통",
-"regions": [
-"전남"
-],
-"sources": [
-"스페셜타임스"
-],
-"updates": [
-{
-"title": "[속보] 남해고속도로(영암-순천) 승용차 관련 사고처리중",
-"source": "스페셜타임스",
-"link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBaNzZORjFDUzB6clZvM1docWNhQ3puQWU0Rk02aFBrNW1sOTlwZXBYbjlfZnd4TmhsdTk2M0xyb281Zm1ZVTY0OElLRE1IZGVEYU5pa1pZZFp5VG9mZ0JjWEx5R1liRDNBeWJFMENtYzJFUQ?oc=5",
-"time": "2026-12-26T08:13:59+00:00",
-"stage": "얼럿"
-},
-{
-"title": "[속보] 남해고속도로(영암-순천) 승용차 관련 사고처리중",
-"source": "스페셜타임스",
-"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzUzh1OHRVTF9jaE1JZU94QnV0ZC1BNXdnakpuM2V1Q0NSd0lxQ0hyN1ZoUnprU2o0NjNYX0YxcGRIOGxER3FTbmE0SW5BSzhxNVNDLXJpN1huQkl3TzJBOVRmVmw0bGtIbExQVE9fTFJNZU0?oc=5",
-"time": "2026-12-26T08:13:59+00:00",
-"stage": "속보"
-},
-{
-"title": "[속보] 호남고속도로 승용차 관련 사고처리중",
-"source": "스페셜타임스",
-"link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5VEVkVUF3c2VhdWFwQUFISzNrNzNSbFRBTW05UjlhTGdzX0F5cGthNGgtc1hoYzMzNWpiZ19CU21CR3hDMmxyZ1BqcW5xSFI0cURWaVB0cnU5ZjFkaDZ3c0g1LWlvY3Z1TU9yYlRnbF9lZw?oc=5",
-"time": "2026-12-26T08:47:55+00:00",
-"stage": "속보"
-},
-{
-"title": "[속보] 호남고속도로 승용차 관련 사고처리중",
-"source": "스페셜타임스",
-"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TdnhFWHZfcWRGdGthaGlqRFpYQ3Q4bHBEaHdnNjZpZVBQQjhMMjlENi1KcUFaQS04TDl3SDNKMjJxVXRnZjQtVDctajAwa1FFYW1qb0lwT05pTTJCSUZHS09wckIzYU50aVc4elJoTmNjb3c?oc=5",
-"time": "2026-12-26T08:47:55+00:00",
-"stage": "속보"
-}
-],
-"level": "URGENT",
-"latest": "호남고속도로 승용차 관련 사고처리중",
-"tok": [
-"남해고속도",
-"사고처리중",
-"순천",
-"승용차",
-"영암",
-"호남고속도"
-]
 }
 ],
 "sns": {
@@ -2845,13 +2791,13 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 4,
 "base": 0.2,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 1,
-"base": 1.2,
+"base": 1.1,
 "spike": false
 },
 "대피": {
@@ -2871,12 +2817,12 @@
 },
 "지하철": {
 "n30": 3,
-"base": 0.9,
+"base": 0.8,
 "spike": false
 },
 "사고": {
 "n30": 4,
-"base": 2.5,
+"base": 2.6,
 "spike": false
 },
 "실종": {
@@ -2911,7 +2857,7 @@
 "handle": "neistisot.bsky.social",
 "name": "이디트/쏫",
 "time": "2026-12-26T14:42:34.243Z",
-"likes": 0,
+"likes": 1,
 "reposts": 0,
 "url": "https://bsky.app/profile/neistisot.bsky.social/post/3n5ldtrga7223",
 "term": "사고"
@@ -3145,29 +3091,21 @@
 "url": "https://www.youtube.com/watch?v=y09PbsA7QY0"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 5,
-"base": 0.2,
-"spike": true,
-"since": "2026-12-26T14:46:37.348272+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.22,
-"붕괴": 1.08,
+"폭발": 0.2,
+"붕괴": 0.97,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.61,
-"지하철": 0.83,
-"사고": 2.61,
+"속보": 0.65,
+"지하철": 0.75,
+"사고": 2.75,
 "실종": 0.05,
-"단수": 0.48,
+"단수": 0.43,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
