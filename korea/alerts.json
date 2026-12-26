@@ -1,7 +1,53 @@
 {
-"updated": "2026-12-26T03:44:34.489529+00:00",
+"updated": "2026-12-26T03:46:49.179094+00:00",
 "errors": [],
 "events": [
+{
+"id": "FwSTJvbTlyM1lqaEZYNDAoc50325",
+"first": "2026-12-26T03:25:29+00:00",
+"last": "2026-12-26T03:42:24+00:00",
+"updated": "2026-12-26T03:46:49.179094+00:00",
+"headline": "성남 여수터널서 1시간 새 잇단 추돌사고…4명 부상",
+"cat": "교통",
+"regions": [
+"경기",
+"전남"
+],
+"sources": [
+"경기일보",
+"뉴시스"
+],
+"updates": [
+{
+"title": "[속보] 성남 여수터널서 1시간 새 잇단 추돌사고…4명 부상",
+"source": "경기일보",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZUGVjc1c4dmk5Vk1PRDJ1UEhVZU1FeUhDRkluMW1WUTJnTlc3SW9VWDRKVGJpd091NnhWcldqY1NfZTNycF9zVS1IUkFwSTJvbTlyM1lqaEZYNDA?oc=5",
+"time": "2026-12-26T03:25:29+00:00",
+"stage": "얼럿"
+},
+{
+"title": "성남 여수터널서 1시간 새 잇따라 다중 추돌…4명 부상",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261226_0003924316",
+"time": "2026-12-26T03:42:24+00:00",
+"stage": "후속"
+}
+],
+"level": "URGENT",
+"latest": "성남 여수터널서 1시간 새 잇따라 다중 추돌…4명 부상",
+"tok": [
+"1시간",
+"4명",
+"다중",
+"부상",
+"성남",
+"여수터널서",
+"잇단",
+"잇따라",
+"추돌",
+"추돌사고"
+]
+},
 {
 "id": "wNISX20261226_00039243040234",
 "first": "2026-12-26T02:34:00+00:00",
@@ -319,41 +365,6 @@
 "숭용차",
 "승용차",
 "영동고속도"
-]
-},
-{
-"id": "FwSTJvbTlyM1lqaEZYNDAoc50325",
-"first": "2026-12-26T03:25:29+00:00",
-"last": "2026-12-26T03:25:29+00:00",
-"updated": "2026-12-26T03:31:10.119631+00:00",
-"headline": "성남 여수터널서 1시간 새 잇단 추돌사고…4명 부상",
-"cat": "교통",
-"regions": [
-"경기",
-"전남"
-],
-"sources": [
-"경기일보"
-],
-"updates": [
-{
-"title": "[속보] 성남 여수터널서 1시간 새 잇단 추돌사고…4명 부상",
-"source": "경기일보",
-"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZUGVjc1c4dmk5Vk1PRDJ1UEhVZU1FeUhDRkluMW1WUTJnTlc3SW9VWDRKVGJpd091NnhWcldqY1NfZTNycF9zVS1IUkFwSTJvbTlyM1lqaEZYNDA?oc=5",
-"time": "2026-12-26T03:25:29+00:00",
-"stage": "얼럿"
-}
-],
-"level": "URGENT",
-"latest": "성남 여수터널서 1시간 새 잇단 추돌사고…4명 부상",
-"tok": [
-"1시간",
-"4명",
-"부상",
-"성남",
-"여수터널서",
-"잇단",
-"추돌사고"
 ]
 },
 {
@@ -3032,7 +3043,7 @@
 },
 "화재": {
 "n30": 0,
-"base": 1.2,
+"base": 1.1,
 "spike": false
 },
 "불났": {
@@ -3047,11 +3058,11 @@
 },
 "폭발": {
 "n30": 0,
-"base": 1.4,
+"base": 1.3,
 "spike": false
 },
 "붕괴": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -3061,23 +3072,23 @@
 "spike": false
 },
 "미사일": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "속보": {
 "n30": 1,
-"base": 1.7,
+"base": 1.5,
 "spike": false
 },
 "지하철": {
 "n30": 4,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "사고": {
 "n30": 1,
-"base": 2.4,
+"base": 2.3,
 "spike": false
 },
 "실종": {
@@ -3275,16 +3286,16 @@
 "spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 1.11,
+"화재": 1.0,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.26,
+"폭발": 1.13,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 1.51,
-"지하철": 0.24,
-"사고": 2.28,
+"속보": 1.36,
+"지하철": 0.32,
+"사고": 2.15,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
