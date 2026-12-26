@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T04:40:49.516967+00:00",
+"updated": "2026-12-26T04:43:03.805946+00:00",
 "errors": [],
 "events": [
 {
@@ -338,7 +338,7 @@
 "id": "BBZW5MQmdheGJKZEhoVGMoc50257",
 "first": "2026-12-26T02:57:14+00:00",
 "last": "2026-12-26T04:16:39+00:00",
-"updated": "2026-12-26T04:38:34.071746+00:00",
+"updated": "2026-12-26T04:43:03.805946+00:00",
 "headline": "이 대통령 “부부싸움 해도 살림은 부수지 말아야”…국힘 필리버스터 철회 요청",
 "cat": "정치",
 "regions": [],
@@ -352,7 +352,8 @@
 "뉴시스",
 "미디어오늘",
 "세계일보",
-"연합뉴스"
+"연합뉴스",
+"한겨레"
 ],
 "updates": [
 {
@@ -410,6 +411,13 @@
 "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yUXpnNy1DOElBMXdNWnlVU1lVMEc2UEk4Wi00QjkwOUpzRG5VNmRQZUVoUzlvNEl6cUJnM3ZmWXZwX0hHRHFFNG1TM05RMGhVTGd2b3l3ZDZNQUxRY1NSM1BVa29KZURMTWJCUmdxTmM?oc=5",
 "time": "2026-12-26T03:42:45+00:00",
 "stage": "속보"
+},
+{
+"title": "이 대통령, 국힘에 “청년고용촉진법 등 일몰법안 필리버스터 철회해달라”",
+"source": "한겨레",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFYkVXTEs1bElTVGxOV2RPOUlVUGg3UVpubU5oRXAxdGplNi1GVEZ3U1dXVmZNOEx3Q2VsZzlzMU56Y0hHWnNrY0tIRXpmWmEwcWRGbllycVdIU2xCZnp5MEc2ZDVVLWJjT0dr?oc=5",
+"time": "2026-12-26T03:46:00+00:00",
+"stage": "후속"
 },
 {
 "title": "[속보] 李대통령, 국힘에 “부부싸움 해도 아이 때리지 말아야…필버 철회 간절히 요청”",
@@ -3317,7 +3325,7 @@
 "spike": false
 },
 "화재": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -3342,8 +3350,8 @@
 "spike": false
 },
 "대피": {
-"n30": 1,
-"base": 0.3,
+"n30": 0,
+"base": 0.2,
 "spike": false
 },
 "미사일": {
@@ -3358,16 +3366,16 @@
 },
 "지하철": {
 "n30": 3,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "사고": {
 "n30": 2,
-"base": 1.4,
+"base": 1.5,
 "spike": false
 },
 "실종": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -3383,7 +3391,7 @@
 },
 "먹통": {
 "n30": 0,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "산불": {
@@ -3393,6 +3401,16 @@
 }
 },
 "posts": [
+{
+"text": "#glidf14 마무쟈 마을에서 실종된 동료가 푸른잎 어쩌고로 변신했을지도 모른다는 풍맥퀘 보고 지금 마음이 안좋음 ㅆㅂ 왜 자꾸 이런거 주냐 이 가면라이더 가이무, 마법소녀 마도카 마기카의 나라야",
+"handle": "glid.bsky.social",
+"name": "제발",
+"time": "2026-12-26T04:41:55.041Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/glid.bsky.social/post/3n5kcbpb5a22g",
+"term": "실종"
+},
 {
 "text": "솔직히 내가 사치부린 게 맞긴 한데\n진로 관련된 스터디하려고 책 사고 다이어리 하나 사고 배달음식 1번 시켜먹었다고 돈이 심각하게 간당간당해지는 게 그냥... 맘이 너무 안좋아",
 "handle": "vanhalf.bsky.social",
@@ -3616,20 +3634,20 @@
 "spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.1,
+"화재": 0.09,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.1,
+"폭발": 0.09,
 "붕괴": 0.05,
-"대피": 0.24,
+"대피": 0.22,
 "미사일": 0.05,
-"속보": 0.69,
-"지하철": 0.45,
-"사고": 1.5,
-"실종": 0.05,
+"속보": 0.72,
+"지하철": 0.51,
+"사고": 1.55,
+"실종": 0.15,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.41,
+"먹통": 0.37,
 "산불": 0.05
 },
 "errors": [],
