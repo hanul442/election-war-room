@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T04:49:52.168324+00:00",
+"updated": "2026-12-27T04:52:58.739964+00:00",
 "errors": [],
 "events": [
 {
@@ -2388,7 +2388,7 @@
 "spike": false
 },
 "화재": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -2404,7 +2404,7 @@
 },
 "폭발": {
 "n30": 1,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "붕괴": {
@@ -2414,27 +2414,27 @@
 },
 "대피": {
 "n30": 2,
-"base": 0.3,
+"base": 0.5,
 "spike": false
 },
 "미사일": {
-"n30": 2,
-"base": 1.3,
+"n30": 0,
+"base": 1.4,
 "spike": false
 },
 "속보": {
-"n30": 5,
-"base": 0.7,
-"spike": true
+"n30": 4,
+"base": 0.8,
+"spike": false
 },
 "지하철": {
-"n30": 3,
+"n30": 2,
 "base": 0.2,
 "spike": false
 },
 "사고": {
-"n30": 1,
-"base": 0.9,
+"n30": 2,
+"base": 0.8,
 "spike": false
 },
 "실종": {
@@ -2464,6 +2464,16 @@
 }
 },
 "posts": [
+{
+"text": "카를라크가 고타쉬랑 같이 일하던 시절, 자리엘 아래에서 유능한 군인으로 일하던 시절에 했을 일만 생각하면 너무 흥분되는(?) 오타쿠\n\n어쩌면 카를라크가 그런 좀 어둡고 수상쩍은 과거를 가지고 있으면서 겜 본편에서는 빛나는 선성향으로 행동할 수 있는 것도 그 회피성향 때문일지도 모르구요... 전에는 참 이런저런 많은 일이 있었지만... 지금은 착하게 살면 돼!!! (약간 바바리안식 사고인 것 ",
+"handle": "mongmongwal.bsky.social",
+"name": "🐕[더11a]몽몽(선입금 ~12/27)",
+"time": "2026-12-27T04:51:07.644Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/mongmongwal.bsky.social/post/3n5mtb3qbf22b",
+"term": "사고"
+},
 {
 "text": "속보: 캐나다 통신 기업 로저스가 사이버 공격을 받았다고 발표했으며, 고객의 이름, 주소, 이메일 주소, 전화번호 및 계좌 번호가 유출되었을 가능성이 있다고 경고했습니다.\n\n@insiderpaper",
 "handle": "newsky144th.bsky.social",
@@ -2578,16 +2588,6 @@
 "url": "https://www.youtube.com/watch?v=hysOQDeQzys"
 },
 {
-"text": "아공간에서 미사일을 소환해서 무한히 쏴댐.\n근데 에컴8에서 노말모드에서 통상미사일 다써도 시간지나면 두발씩? 보충해주더라. 친절해....",
-"handle": "otbal.bsky.social",
-"name": "誤打發프스가필요해",
-"time": "2026-12-27T04:22:09.653Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/otbal.bsky.social/post/3n5mrncsack2p",
-"term": "미사일"
-},
-{
 "platform": "YouTube",
 "text": "경기 시흥 아파트서 화재…여고생 1명 숨져 / 연합뉴스TV (YonhapnewsTV)",
 "handle": "UCTHCOPwqNfZ0uiKOvFyhGwg",
@@ -2604,16 +2604,6 @@
 "time": "2026-12-27T04:21:01Z",
 "term": "지하철",
 "url": "https://www.youtube.com/watch?v=0YJyZ9HkCtg"
-},
-{
-"text": "애초에 현실 전투기면 공격 한번하고 다시돌아가서 미사일 챙겨와야해서 이렇게 못싸운다.",
-"handle": "otbal.bsky.social",
-"name": "誤打發프스가필요해",
-"time": "2026-12-27T04:20:16.543Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/otbal.bsky.social/post/3n5mrjwu3422p",
-"term": "미사일"
 },
 {
 "platform": "YouTube",
@@ -2679,27 +2669,19 @@
 "url": "https://www.youtube.com/watch?v=XYY0v69mIiM"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 0.7,
-"spike": true,
-"since": "2026-12-27T04:49:52.168324+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.25,
-"붕괴": 0.64,
-"대피": 0.51,
-"미사일": 1.36,
-"속보": 0.83,
-"지하철": 0.21,
-"사고": 0.84,
+"폭발": 0.23,
+"붕괴": 0.68,
+"대피": 0.66,
+"미사일": 1.22,
+"속보": 0.95,
+"지하철": 0.19,
+"사고": 0.86,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2857,6 +2839,42 @@
 },
 "trends": [
 {
+"term": "강원랜드",
+"traffic": "100+",
+"time": "2026-12-27T03:50:00+00:00",
+"news": [
+{
+"title": "강원랜드, 하이원 승강기에 ‘디지털 안전망’…AIoT 장치 50대 도입[PS]",
+"source": "스포츠동아",
+"link": "https://sports.donga.com/economy/article/all/20261226/135268924/1"
+},
+{
+"title": "승강기안전공단, 하이원리조트 승강기 원격 관리",
+"source": "메트로신문",
+"link": "https://www.metroseoul.co.kr/article/20261224500421"
+}
+],
+"new": true
+},
+{
+"term": "난방",
+"traffic": "500+",
+"time": "2026-12-27T03:50:00+00:00",
+"news": [
+{
+"title": "삼성전자, 고효율 가정용 히트펌프 EHS 올인원 국내 출시",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261227015300003"
+},
+{
+"title": "삼성전자 'EHS 올인원' 히트펌프 국내 출시…실외기 한 대로 에어컨·보일러·급탕까지",
+"source": "제민일보",
+"link": "https://www.jemin.com/news/articleView.html?idxno=855456"
+}
+],
+"new": true
+},
+{
 "term": "lng선",
 "traffic": "200+",
 "time": "2026-12-27T03:20:00+00:00",
@@ -2917,13 +2935,13 @@
 "news": [
 {
 "title": "“멀쩡한 내 차가 사고차라네요”…AI로 파손사진 ‘뚝딱’ 보험금 청구",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/society/12243454"
+"source": "매일경제 마켓",
+"link": "https://stock.mk.co.kr/news/view/1223862"
 },
 {
 "title": "“멀쩡한 내 차가 사고차라네요”…AI로 파손사진 ‘뚝딱’ 보험금 청구",
-"source": "매일경제 마켓",
-"link": "https://stock.mk.co.kr/news/view/1223862"
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/society/12243454"
 }
 ],
 "new": true
@@ -2996,42 +3014,6 @@
 "title": "가수 서인영, 6세 연상 사업가와 재혼 … 교회서 소박한 예식",
 "source": "경향신문",
 "link": "https://www.khan.co.kr/article/202612261420001"
-}
-],
-"new": true
-},
-{
-"term": "새해",
-"traffic": "1000+",
-"time": "2026-12-27T02:20:00+00:00",
-"news": [
-{
-"title": "31일 보신각 ‘제야의 종’ 타종…지하철·버스 새벽 2시까지 연장",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/view.do?ncd=8748996"
-},
-{
-"title": "보신각서 2027년 새해맞이…지하철·버스 새벽 2시까지 연장 운행",
-"source": "서울경제",
-"link": "https://www.sedaily.com/article/20131218"
-}
-],
-"new": true
-},
-{
-"term": "이투스교육",
-"traffic": "500+",
-"time": "2026-12-27T02:20:00+00:00",
-"news": [
-{
-"title": "'일타강사' 이지영 \"더는 못하겠다\" 최후통첩…대체 무슨 일",
-"source": "한국경제",
-"link": "https://www.hankyung.com/article/2026122518407"
-},
-{
-"title": "이지영 `인강 중단` 예고에 이투스 긴급 사과…그런데 수강료는?",
-"source": "매일신문",
-"link": "https://www.imaeil.com/page/view/2026122519103706004"
 }
 ],
 "new": true
