@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T23:50:25.193474+00:00",
+"updated": "2026-12-27T23:52:42.084256+00:00",
 "errors": [],
 "events": [
 {
@@ -423,7 +423,7 @@
 "id": "zakxDMkpIUjhOUHQyZW1Boc52301",
 "first": "2026-12-27T23:01:10+00:00",
 "last": "2026-12-27T23:41:00+00:00",
-"updated": "2026-12-27T23:45:48.598346+00:00",
+"updated": "2026-12-27T23:52:42.084256+00:00",
 "headline": "이 대통령 지지율 5주 만에 반등…다시 30%대로 [리얼미터]",
 "cat": "정치",
 "regions": [],
@@ -435,6 +435,7 @@
 "매일경제",
 "문화일보",
 "이데일리",
+"조선일보",
 "파이낸셜뉴스",
 "헤럴드경제"
 ],
@@ -489,6 +490,13 @@
 "stage": "속보"
 },
 {
+"title": "李 지지율 5주 만에 반등…국힘 45.7%·민주 31.7%[리얼미터]",
+"source": "조선일보",
+"link": "https://www.chosun.com/economy/economy_general/2026/12/28/MI4TOZTEME4WIZJTMEYDIODCMU/",
+"time": "2026-12-27T23:38:12+00:00",
+"stage": "후속"
+},
+{
 "title": "[속보]李대통령 지지율 31.6%…5주 만에 반등 30%대 회복",
 "source": "KBC광주방송",
 "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DOFVuRzFoMVpzQjZqZVVFQkVSM2lWaDlBdi1HVElfM3FQdFNOeXZEcmhNUk11Nkg1N0VqU3BKdE1pOFNNc3FmZGZDNXZveFA0TEJMYjVHSWcxWHJhcHhKWA?oc=5",
@@ -509,12 +517,14 @@
 "5주",
 "李대통령",
 "국정",
+"국힘",
 "기록",
 "다시",
 "대로",
 "대통령",
 "리얼미터",
 "만에",
+"민주",
 "반등",
 "올라",
 "지지율",
@@ -2786,12 +2796,12 @@
 },
 "붕괴": {
 "n30": 0,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "대피": {
 "n30": 1,
-"base": 0.6,
+"base": 0.7,
 "spike": false
 },
 "미사일": {
@@ -2801,17 +2811,17 @@
 },
 "속보": {
 "n30": 2,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "지하철": {
-"n30": 3,
-"base": 2.1,
+"n30": 2,
+"base": 2.2,
 "spike": false
 },
 "사고": {
 "n30": 2,
-"base": 1.1,
+"base": 1.2,
 "spike": false
 },
 "실종": {
@@ -2957,16 +2967,6 @@
 "url": "https://www.youtube.com/watch?v=fnzIlTIntCA"
 },
 {
-"text": "눈와서 울며 기어내려오는 시간+지하철 몇 대 더 보내는 시간 쳐서 20분 가량 일찍 나왔는데 (울며 기어내려오는 건 어쩔 수 없었지만) 지하철 바로 탔고 심지어 앉았다 이것이 연말인가…",
-"handle": "cojette.bsky.social",
-"name": "꼬젯",
-"time": "2026-12-27T23:22:34.254Z",
-"likes": 1,
-"reposts": 0,
-"url": "https://bsky.app/profile/cojette.bsky.social/post/3n5orejjvt22t",
-"term": "지하철"
-},
-{
 "platform": "YouTube",
 "text": "45억 아파트 자리, 알고 계셨나요? 삼풍백화점 붕괴 502명",
 "handle": "UC9kkQQU9HEfDnPuxlab6baw",
@@ -3096,16 +3096,16 @@
 "spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.15,
+"화재": 0.24,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.15,
-"붕괴": 0.14,
-"대피": 0.68,
+"폭발": 0.24,
+"붕괴": 0.13,
+"대피": 0.71,
 "미사일": 0.05,
-"속보": 0.25,
-"지하철": 2.23,
-"사고": 1.23,
+"속보": 0.43,
+"지하철": 2.21,
+"사고": 1.31,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
