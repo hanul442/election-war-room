@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-27T06:35:34.281166+00:00",
+"updated": "2026-12-27T06:37:45.503670+00:00",
 "errors": [],
 "events": [
 {
 "id": "DFfVVpBQlBfSnVLanZkVwoc50533",
 "first": "2026-12-27T05:33:50+00:00",
 "last": "2026-12-27T06:33:56+00:00",
-"updated": "2026-12-27T06:35:34.281166+00:00",
+"updated": "2026-12-27T06:37:45.503670+00:00",
 "headline": "\"'조희대 탄핵규탄' 중고생 3000여명 추산\"…여야 당사로 행진 시작",
 "cat": "정치",
 "regions": [
@@ -43,6 +43,13 @@
 "source": "대전일보",
 "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QNUtCSnpHd3pyU2dyX183R1hMVWRnQ3pLNFlfQVBNODVnQUkxRFItTHZNRlNkZG5WZHFsWXFqcmdvSHZTRzQtbVBTLTVoTWlQeXJBZUNGUU01eU9Fd2xjU05IajRqNC1PYVRkSTRtZ9IBc0FVX3lxTE9XeWVuSDdzdTNGMWlQand2bUVwNUlUZDYxUXQ0WXJiMENsYWlrdzRLVlJiWEFVdVpybDRtU1FXVjJ6ZG9yWGxhQkpSRU1HenJZazdNMkdnaTJnUUNZWkpwaC0wRDMyMURMNmg1UnllMXdhNzQ?oc=5",
 "time": "2026-12-27T05:47:00+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보] '曺 탄핵규탄' 중고생 2100명, 여야 당사로 행진 시작",
+"source": "더팩트",
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAwRVBrdXJHS3BIRzYydjYwVFVjT2Y0cDlkUk5xQm9xOTM2QzI1V1RxTGVGcmZLajRhZC1JUDZETXc0enA3R0dHNXluMmg4aHJs0gFQQVVfeXFMUDBFUGt1ckdLcEhHNjJ2NjBUVWNPZjRwOWRSTnFCb3E5MzZDMjVXVHFMZUZyZktqNGFkLUlQNkRNdzR6cDdHR0c1eW4yaDhocmw?oc=5",
+"time": "2026-12-27T05:51:00+00:00",
 "stage": "속보"
 },
 {
@@ -1891,12 +1898,12 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "화재": {
-"n30": 1,
+"n30": 0,
 "base": 0.2,
 "spike": false
 },
@@ -1932,17 +1939,17 @@
 },
 "속보": {
 "n30": 1,
-"base": 0.9,
+"base": 0.8,
 "spike": false
 },
 "지하철": {
-"n30": 2,
+"n30": 1,
 "base": 1.0,
 "spike": false
 },
 "사고": {
-"n30": 5,
-"base": 3.2,
+"n30": 4,
+"base": 3.3,
 "spike": false
 },
 "실종": {
@@ -1951,8 +1958,8 @@
 "spike": false
 },
 "단수": {
-"n30": 1,
-"base": 0.1,
+"n30": 2,
+"base": 0.2,
 "spike": false
 },
 "통신 장애": {
@@ -1972,6 +1979,16 @@
 }
 },
 "posts": [
+{
+"text": "bsky.app/profile/join...\n단수는 모르겠고 비슷한 내용 뉴스 있어요",
+"handle": "joinful.bsky.social",
+"name": "𝔏𝔢𝔞𝔣 🐱",
+"time": "2026-12-27T06:36:12.549Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/joinful.bsky.social/post/3n5mz4z3jb22y",
+"term": "단수"
+},
 {
 "text": "혹시 뉴스에 ai로 인한 사이버테러가 일어나서 단수된다 이런 내용 나온 적 있나요? 부모님이 자꾸 유튜브에도 나오고 뉴스에도 나온다는데 검색해도 유엔뉴스기사밖에 안 보여서요",
 "handle": "mowoch.bsky.social",
@@ -1998,7 +2015,7 @@
 "name": "𝑴𝒂𝒚𝒂",
 "time": "2026-12-27T06:18:48.249Z",
 "likes": 1,
-"reposts": 0,
+"reposts": 1,
 "url": "https://bsky.app/profile/mamoyaed.bsky.social/post/3n5my5ucj5s2h",
 "term": "사고"
 },
@@ -2189,18 +2206,18 @@
 "spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.23,
+"화재": 0.21,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.16,
+"폭발": 0.14,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.83,
+"속보": 0.75,
 "지하철": 1.04,
-"사고": 3.29,
-"실종": 0.12,
-"단수": 0.24,
+"사고": 3.36,
+"실종": 0.11,
+"단수": 0.42,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
