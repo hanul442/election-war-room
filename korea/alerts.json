@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T17:52:22.572986+00:00",
+"updated": "2026-12-27T17:54:40.728683+00:00",
 "errors": [],
 "events": [
 {
@@ -2089,7 +2089,7 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -2109,13 +2109,13 @@
 "spike": false
 },
 "폭발": {
-"n30": 9,
-"base": 0.9,
+"n30": 8,
+"base": 1.0,
 "spike": true
 },
 "붕괴": {
-"n30": 1,
-"base": 0.6,
+"n30": 0,
+"base": 0.5,
 "spike": false
 },
 "대피": {
@@ -2129,9 +2129,9 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 1,
@@ -2140,7 +2140,7 @@
 },
 "사고": {
 "n30": 0,
-"base": 1.3,
+"base": 1.1,
 "spike": false
 },
 "실종": {
@@ -2401,31 +2401,24 @@
 "spikes": [
 {
 "term": "폭발",
-"n30": 9,
-"base": 0.9,
+"n30": 8,
+"base": 1.0,
 "spike": true,
-"since": "2026-12-27T17:52:22.572986+00:00"
-},
-{
-"term": "속보",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-27T17:52:22.572986+00:00"
+"since": "2026-12-27T17:54:40.728683+00:00"
 }
 ],
 "baseline": {
-"지진": 0.12,
+"지진": 0.11,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.01,
-"붕괴": 0.5,
+"폭발": 1.11,
+"붕괴": 0.45,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 1.14,
+"사고": 1.03,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2646,6 +2639,24 @@
 },
 "trends": [
 {
+"term": "แมนยู พบ ฟอเรสต์",
+"traffic": "100+",
+"time": "2026-12-27T16:50:00+00:00",
+"news": [
+{
+"title": "Pochettino ยืนยัน Lisandro Martinez และ Matthijs de Ligt พลาดเกมแมนฯ ยูไนเต็ดพบ Nottingham Forest",
+"source": "懂球帝",
+"link": "https://m.dongqiudi.com/th/news/524437"
+},
+{
+"title": "แมนฯ ยูไนเต็ด มีโอกาสที่จะหนีพ้นโซนตกชั้นได้",
+"source": "Vietnam.vn",
+"link": "https://www.vietnam.vn/th/man-utd-truoc-co-hoi-thoat-nhom-xuong-hang"
+}
+],
+"new": true
+},
+{
 "term": "알나스르",
 "traffic": "100+",
 "time": "2026-12-27T16:20:00+00:00",
@@ -2700,24 +2711,6 @@
 "new": true
 },
 {
-"term": "al-nassr vs al wasl",
-"traffic": "200+",
-"time": "2026-12-27T16:00:00+00:00",
-"news": [
-{
-"title": "Kingsley Coman leads Al Nassr's reserves against Al Wasl",
-"source": "jadwallive.com",
-"link": "https://jadwallive.com/en/news/22048"
-},
-{
-"title": "Why isn’t Cristiano Ronaldo playing today for Al Nassr vs Al Wasl in AFC Champions League Matchday 6?",
-"source": "Bolavip US",
-"link": "https://bolavip.com/en/soccer/why-isnt-cristiano-ronaldo-playing-today-for-al-nassr-vs-al-wasl-in-afc-champions-league-matchday-6"
-}
-],
-"new": true
-},
-{
 "term": "man utd vs nottm forest",
 "traffic": "500+",
 "time": "2026-12-27T15:50:00+00:00",
@@ -2759,14 +2752,14 @@
 "time": "2026-12-27T15:20:00+00:00",
 "news": [
 {
-"title": "Israel targets senior Hezbollah commander in strike on Beirut suburb",
-"source": "The Washington Post",
-"link": "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/"
+"title": "Kingsley Coman leads Al Nassr's reserves against Al Wasl",
+"source": "jadwallive.com",
+"link": "https://jadwallive.com/en/news/22048"
 },
 {
-"title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
-"source": "BBC",
-"link": "https://www.bbc.com/news/videos/cmjrr8nyyrjyo"
+"title": "Why isn’t Cristiano Ronaldo playing today for Al Nassr vs Al Wasl in AFC Champions League Matchday 6?",
+"source": "Bolavip US",
+"link": "https://bolavip.com/en/soccer/why-isnt-cristiano-ronaldo-playing-today-for-al-nassr-vs-al-wasl-in-afc-champions-league-matchday-6"
 }
 ],
 "new": true
@@ -2790,6 +2783,24 @@
 "new": true
 },
 {
+"term": "coventry city vs chelsea",
+"traffic": "100+",
+"time": "2026-12-27T14:50:00+00:00",
+"news": [
+{
+"title": "Gruev own goal helps Aston Villa beat Leeds 2-0 and extend unbeaten run",
+"source": "Chosunbiz",
+"link": "https://biz.chosun.com/en/en-sports/2026/12/27/4XWGHL467ZE3FPPVW3TCTF6INU/"
+},
+{
+"title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
+"source": "BBC",
+"link": "https://www.bbc.com/sport/football/articles/cmvggpk43q1vo"
+}
+],
+"new": true
+},
+{
 "term": "제니",
 "traffic": "1000+",
 "time": "2026-12-27T14:30:00+00:00",
@@ -2803,24 +2814,6 @@
 "title": "제니, ’250억’ 현금으로 용산 집중 투자..부동산 전문가도 “잘 샀다” 평가 [Oh!쎈 이슈]",
 "source": "Chosunbiz",
 "link": "https://biz.chosun.com/entertainment/enter_general/2026/12/27/HE2GIMZQMY2DCYTDMU2GGYRVGU/"
-}
-],
-"new": true
-},
-{
-"term": "원더독스",
-"traffic": "200+",
-"time": "2026-12-27T14:00:00+00:00",
-"news": [
-{
-"title": "7점 차에도 포기 없었다…김연경 원더독스 악착 수비, 수퍼스전 끝까지 물고 늘어졌다",
-"source": "제민일보",
-"link": "https://www.jemin.com/news/articleView.html?idxno=855601"
-},
-{
-"title": "황연주, 이대로 은퇴하나…'신인감독 김연경', 대망의 마지막 경기",
-"source": "이데일리",
-"link": "https://www.edaily.co.kr/News/Read?newsId=01518646645682128&mediaCodeNo=257"
 }
 ],
 "new": true
