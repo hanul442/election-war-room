@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T00:31:50.170587+00:00",
+"updated": "2026-12-27T00:34:33.161739+00:00",
 "errors": [],
 "events": [
 {
@@ -1931,7 +1931,7 @@
 "spike": false
 },
 "화재": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -1946,18 +1946,18 @@
 "spike": false
 },
 "폭발": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "붕괴": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "대피": {
 "n30": 1,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "미사일": {
@@ -1977,7 +1977,7 @@
 },
 "사고": {
 "n30": 3,
-"base": 1.0,
+"base": 1.2,
 "spike": false
 },
 "실종": {
@@ -2219,11 +2219,11 @@
 "정전": 0.05,
 "폭발": 0.05,
 "붕괴": 0.05,
-"대피": 0.45,
+"대피": 0.51,
 "미사일": 0.05,
-"속보": 0.71,
+"속보": 0.74,
 "지하철": 0.05,
-"사고": 1.17,
+"사고": 1.35,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2390,6 +2390,42 @@
 },
 "trends": [
 {
+"term": "부동산",
+"traffic": "2000+",
+"time": "2026-12-26T23:30:00+00:00",
+"news": [
+{
+"title": "부동산 상위 1% 되려면 34억원…1년 새 문턱 4억 높아져",
+"source": "매일경제 마켓",
+"link": "https://stock.mk.co.kr/news/view/1223777"
+},
+{
+"title": "부동산 34억 있어야 상위 1%…중간 가구와 20배 격차",
+"source": "파이낸셜뉴스",
+"link": "https://www.fnnews.com/news/202612270841398399"
+}
+],
+"new": true
+},
+{
+"term": "kia 타이거즈",
+"traffic": "1000+",
+"time": "2026-12-26T23:30:00+00:00",
+"news": [
+{
+"title": "'전 KIA 거포' 위즈덤, 일본프로야구 한신 입단",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261227011900007"
+},
+{
+"title": "[분석] 35 홈런 위즈덤은 일본으로…KIA는 왜 카스트로를 택했나 | 스탠딩아웃 STANDING OUT",
+"source": "Daum",
+"link": "https://v.daum.net/v/8n74Pwmj34"
+}
+],
+"new": true
+},
+{
 "term": "이재명",
 "traffic": "1000+",
 "time": "2026-12-26T23:20:00+00:00",
@@ -2408,26 +2444,8 @@
 "new": true
 },
 {
-"term": "xrp 레저",
-"traffic": "500+",
-"time": "2026-12-26T22:20:00+00:00",
-"news": [
-{
-"title": "XRP 레저, 두 풀에 수수료 37% 집중",
-"source": "토큰포스트",
-"link": "https://www.tokenpost.kr/news/cryptocurrency/460726"
-},
-{
-"title": "[시세] 리플(XRP) 양자보안 호재…0.7568달러 지킬까",
-"source": "코인리더스",
-"link": "https://www.coinreaders.com/280983"
-}
-],
-"new": true
-},
-{
 "term": "증여",
-"traffic": "500+",
+"traffic": "1000+",
 "time": "2026-12-26T22:20:00+00:00",
 "news": [
 {
@@ -2444,19 +2462,37 @@
 "new": true
 },
 {
+"term": "xrp 레저",
+"traffic": "1000+",
+"time": "2026-12-26T22:20:00+00:00",
+"news": [
+{
+"title": "XRP 레저, 두 풀에 수수료 37% 집중",
+"source": "토큰포스트",
+"link": "https://www.tokenpost.kr/news/cryptocurrency/460726"
+},
+{
+"title": "[시세] 리플(XRP) 양자보안 호재…0.7568달러 지킬까",
+"source": "코인리더스",
+"link": "https://www.coinreaders.com/280983"
+}
+],
+"new": true
+},
+{
 "term": "天气",
 "traffic": "500+",
 "time": "2026-12-26T22:20:00+00:00",
 "news": [
 {
-"title": "布宜诺斯艾利斯天气：雨后周末晴朗，最高气温30°C，适合户外活动",
-"source": "Noticias Ambientales",
-"link": "https://noticiasambientales.com/environment-zh/%E5%B8%83%E5%AE%9C%E8%AF%BA%E6%96%AF%E8%89%BE%E5%88%A9%E6%96%AF%E5%A4%A9%E6%B0%94%EF%BC%9A%E9%9B%A8%E5%90%8E%E5%91%A8%E6%9C%AB%E6%99%B4%E6%9C%97%EF%BC%8C%E6%9C%80%E9%AB%98%E6%B0%94%E6%B8%A930c/"
+"title": "12 度以下的高地寒风，推婴儿车的家长都裹紧了外套|天文台|冬季季候风|香港|结冰_新浪新闻",
+"source": "新浪网",
+"link": "https://www.sina.cn/news/detail/5380325317285339.html"
 },
 {
-"title": "2026年12月25日布宜诺斯艾利斯黄色警报：强风暴伴有每小时90公里的阵风和可能的冰雹",
-"source": "Noticias Ambientales",
-"link": "https://noticiasambientales.com/environment-zh/2026%E5%B9%B412%E6%9C%8825%E6%97%A5%E5%B8%83%E5%AE%9C%E8%AF%BA%E6%96%AF%E8%89%BE%E5%88%A9%E6%96%AF%E9%BB%84%E8%89%B2%E8%AD%A6%E6%8A%A5%EF%BC%9A%E5%BC%BA%E9%A3%8E%E6%9A%B4%E4%BC%B4%E6%9C%89%E6%AF%8F/"
+"title": "寒冷霜冻警告双生效 大帽山最低跌至-0.2度 市民凌晨冒寒追冰",
+"source": "HK01",
+"link": "https://global.hk01.com/%E7%AA%81%E5%8F%91/60426138/%E5%AF%92%E5%86%B7%E9%9C%9C%E5%86%BB%E8%AD%A6%E5%91%8A%E5%8F%8C%E7%94%9F%E6%95%88-%E5%A4%A7%E5%B8%BD%E5%B1%B1%E6%9C%80%E4%BD%8E%E8%B7%8C%E8%87%B3-0-2%E5%BA%A6-%E5%B8%82%E6%B0%91%E5%87%8C%E6%99%A8%E5%86%92%E5%AF%92%E8%BF%BD%E5%86%B0"
 }
 ],
 "new": true
@@ -2529,42 +2565,6 @@
 "title": "ถ่ายทอดสดฟุตบอล 'นิวคาสเซิ่ล พบ แมนซิตี้' ดูบอลสด พรีเมียร์ลีก อังกฤษ",
 "source": "bangkokbiznews",
 "link": "https://www.bangkokbiznews.com/news/sport/1266406"
-}
-],
-"new": true
-},
-{
-"term": "newcastle đấu với man city",
-"traffic": "100+",
-"time": "2026-12-26T21:50:00+00:00",
-"news": [
-{
-"title": "Video bóng đá Newcastle - Man City: Chữa ngượng kịp thời (Ngoại hạng Anh)",
-"source": "Tin tức 24h",
-"link": "https://www.24h.com.vn/bong-da/video-bong-da-newcastle-man-city-chua-nguong-kip-thoi-ngoai-hang-anh-c48a1822489.html"
-},
-{
-"title": "ΖΩΝΤΑΝΑ Νιούκαστλ εναντίον Μάντσεστερ Σίτι: Η Νιούκαστλ έχει το προβάδισμα σε ισοπαλία χωρίς γκολ.",
-"source": "Vietnam.vn",
-"link": "https://www.vietnam.vn/el/truc-tieptruc-tiep-newcastle-vs-manchester-city-newcastle-nhinh-hon-trong-the-tran-hoa-chua-co-ban-thang"
-}
-],
-"new": true
-},
-{
-"term": "인도",
-"traffic": "1000+",
-"time": "2026-12-26T21:40:00+00:00",
-"news": [
-{
-"title": "Bangladesh’s ousted leader Hasina plans to end exile in India and return home Saturday, aide says",
-"source": "NBC News",
-"link": "https://www.nbcnews.com/world/bangladesh/bangladeshs-ousted-leader-hasina-plans-end-exile-india-return-home-sat-rcna616421"
-},
-{
-"title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
-"source": "Al Jazeera",
-"link": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return"
 }
 ],
 "new": true
