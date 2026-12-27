@@ -1,12 +1,44 @@
 {
-"updated": "2026-12-27T06:44:24.446024+00:00",
+"updated": "2026-12-27T06:46:39.944388+00:00",
 "errors": [],
 "events": [
+{
+"id": "ZLFV5GSNCBVC3OHZYXRECTFQ0641",
+"first": "2026-12-27T06:41:51+00:00",
+"last": "2026-12-27T06:41:51+00:00",
+"updated": "2026-12-27T06:46:39.944388+00:00",
+"headline": "폭설 오기 전 챙기세요, 착 붙이면 스노우 타이어로 변신",
+"cat": "재난",
+"regions": [],
+"sources": [
+"조선일보"
+],
+"updates": [
+{
+"title": "폭설 오기 전 챙기세요, 착 붙이면 스노우 타이어로 변신",
+"source": "조선일보",
+"link": "https://www.chosun.com/economy/startup_story/2026/11/21/IPZLFV5GSNCBVC3OHZYXRECTFQ/",
+"time": "2026-12-27T06:41:51+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "폭설 오기 전 챙기세요, 착 붙이면 스노우 타이어로 변신",
+"tok": [
+"변신",
+"붙이면",
+"스노우",
+"오기",
+"챙기세요",
+"타이어",
+"폭설"
+]
+},
 {
 "id": "VdRWEdiRV9FZlZNQ1Jxdwoc50636",
 "first": "2026-12-27T06:36:50+00:00",
 "last": "2026-12-27T06:36:50+00:00",
-"updated": "2026-12-27T06:40:01.016348+00:00",
+"updated": "2026-12-27T06:46:39.944388+00:00",
 "headline": "평택화성고속도로 [13K] 전방 4KM 1차로 사고발생(평택화성)",
 "cat": "교통",
 "regions": [
@@ -22,6 +54,13 @@
 "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OTGFRam1hZVRKQlNjNS0tbnRDYXFiMTJ1a0I5dWJVamdrcHRuTjdNZVdFVDdIWWtiRUxhWkpRcTlORVI2OTcySmNTVkkwanBKT2VJWTBjd0gzdkY1aE9VRGdGSVdRWEdiRV9FZlZNQ1Jxdw?oc=5",
 "time": "2026-12-27T06:36:50+00:00",
 "stage": "얼럿"
+},
+{
+"title": "[속보] 평택화성고속도로 [13K] 전방 4KM 1차로 사고발생(평택화성)",
+"source": "스페셜타임스",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wQkZ1VU5mQ3NzS2FwZnpNSVJHSHJpenB3bEVnUm9mQjJhM2pRdUE1R3I4a3ZaOENmQW9XR0ZNaURBSnlBLVlIdllrYVNsNEVNTDVIb2JxTjM1eGpZYnhBQzZvRnVQMG9DR1M2RDJTM1dlVTg?oc=5",
+"time": "2026-12-27T06:36:50+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
@@ -2022,7 +2061,7 @@
 },
 "화재": {
 "n30": 0,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "불났": {
@@ -2062,12 +2101,12 @@
 },
 "지하철": {
 "n30": 4,
-"base": 1.1,
+"base": 1.2,
 "spike": false
 },
 "사고": {
 "n30": 3,
-"base": 3.4,
+"base": 3.3,
 "spike": false
 },
 "실종": {
@@ -2077,7 +2116,7 @@
 },
 "단수": {
 "n30": 3,
-"base": 0.7,
+"base": 0.9,
 "spike": false
 },
 "통신 장애": {
@@ -2320,23 +2359,23 @@
 "n30": 6,
 "base": 0.7,
 "spike": true,
-"since": "2026-12-27T06:44:24.446024+00:00"
+"since": "2026-12-27T06:46:39.944388+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 0.15,
+"화재": 0.14,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.11,
+"폭발": 0.1,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.74,
-"지하철": 1.23,
-"사고": 3.34,
-"실종": 0.08,
-"단수": 0.95,
+"속보": 0.77,
+"지하철": 1.31,
+"사고": 3.31,
+"실종": 0.07,
+"단수": 1.16,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
