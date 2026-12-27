@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T22:38:40.684930+00:00",
+"updated": "2026-12-27T22:40:56.575897+00:00",
 "errors": [],
 "events": [
 {
@@ -2093,7 +2093,7 @@
 },
 "화재": {
 "n30": 0,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "불났": {
@@ -2108,12 +2108,12 @@
 },
 "폭발": {
 "n30": 2,
-"base": 0.7,
+"base": 0.8,
 "spike": false
 },
 "붕괴": {
 "n30": 2,
-"base": 0.7,
+"base": 0.8,
 "spike": false
 },
 "대피": {
@@ -2128,13 +2128,13 @@
 },
 "속보": {
 "n30": 8,
-"base": 1.0,
+"base": 0.9,
 "spike": true
 },
 "지하철": {
-"n30": 4,
+"n30": 6,
 "base": 0.6,
-"spike": false
+"spike": true
 },
 "사고": {
 "n30": 0,
@@ -2168,6 +2168,26 @@
 }
 },
 "posts": [
+{
+"text": "지하철에서 당해보고싶엉 ㅎ",
+"handle": "yuz261213.bsky.social",
+"name": "유즈",
+"time": "2026-12-27T22:40:22.642Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/yuz261213.bsky.social/post/3n5ooz22nlc2z",
+"term": "지하철"
+},
+{
+"text": "지하철 같은곳에서 좆비비고싶네",
+"handle": "wjd6458.bsky.social",
+"name": "blue",
+"time": "2026-12-27T22:39:56.250Z",
+"likes": 1,
+"reposts": 0,
+"url": "https://bsky.app/profile/wjd6458.bsky.social/post/3n5ooybqpzk2q",
+"term": "지하철"
+},
 {
 "text": "지하철에 사람이 무시무시하구만..",
 "handle": "sinyuja.bsky.social",
@@ -2366,23 +2386,30 @@
 {
 "term": "속보",
 "n30": 8,
-"base": 1.0,
+"base": 0.9,
 "spike": true,
-"since": "2026-12-27T22:38:40.684930+00:00"
+"since": "2026-12-27T22:40:56.575897+00:00"
+},
+{
+"term": "지하철",
+"n30": 6,
+"base": 0.6,
+"spike": true,
+"since": "2026-12-27T22:40:56.575897+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 0.5,
+"화재": 0.45,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.77,
-"붕괴": 0.85,
+"폭발": 0.79,
+"붕괴": 0.97,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.86,
-"지하철": 0.61,
-"사고": 0.11,
+"속보": 0.77,
+"지하철": 0.85,
+"사고": 0.1,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2602,9 +2629,9 @@
 "link": "http://www.jemin.com/news/articleView.html?idxno=855589"
 },
 {
-"title": "황연주, 이대로 은퇴하나…'신인감독 김연경', 대망의 마지막 경기",
-"source": "이데일리",
-"link": "https://www.edaily.co.kr/News/Read?newsId=01518646645682128&mediaCodeNo=257"
+"title": "김연경·필승 원더독스, 77일간의 도전 마침표…프로 구단 창단 꿈 이룰까(‘신인감독2’)",
+"source": "Chosunbiz",
+"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/27/HEZDENJRG5RDAMZWGQ4TKNZVG4/"
 }
 ],
 "new": true
@@ -2651,9 +2678,9 @@
 "time": "2026-12-27T20:20:00+00:00",
 "news": [
 {
-"title": "Ngoại hạng Anh: Sân nhà là chốn bình yên: Toàn bộ 5 chiến thắng của Man Utd mùa này đều đến tại Old Trafford",
+"title": "Oliver Glasner: Tôi ghét chính mình vì không sửa được khâu phòng ngự phạt góc, tôi chịu hoàn toàn trách nhiệm",
 "source": "懂球帝",
-"link": "https://m.dongqiudi.com/vi/article/100107965"
+"link": "https://m.dongqiudi.com/vi/article/100108027"
 },
 {
 "title": "Pochettino không muốn nhìn bảng xếp hạng dù MU thắng Forest",
