@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T19:53:49.700956+00:00",
+"updated": "2026-12-27T19:56:16.816979+00:00",
 "errors": [],
 "events": [
 {
@@ -1686,11 +1686,11 @@
 },
 "속보": {
 "n30": 6,
-"base": 2.1,
-"spike": false
+"base": 1.9,
+"spike": true
 },
 "지하철": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -1943,7 +1943,15 @@
 "url": "https://www.youtube.com/watch?v=kD5AnCN4RWo"
 }
 ],
-"spikes": [],
+"spikes": [
+{
+"term": "속보",
+"n30": 6,
+"base": 1.9,
+"spike": true,
+"since": "2026-12-27T19:56:16.816979+00:00"
+}
+],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
@@ -1953,9 +1961,9 @@
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 1.91,
+"속보": 1.72,
 "지하철": 0.05,
-"사고": 0.3,
+"사고": 0.27,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2239,24 +2247,6 @@
 "new": true
 },
 {
-"term": "man utd vs nottingham forest",
-"traffic": "200+",
-"time": "2026-12-27T17:30:00+00:00",
-"news": [
-{
-"title": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t"
-},
-{
-"title": "Crystal Palace vs Arsenal Confirmed Lineups",
-"source": "WhoScored.com",
-"link": "https://www.whoscored.com/news/Q_fRTiWzWE-W-YzQcxADmg/show/cng112-20261227-crystal-palace-vs-arsenal-confirmed-lineup-1798394167"
-}
-],
-"new": true
-},
-{
 "term": "맨유",
 "traffic": "2000+",
 "time": "2026-12-27T17:00:00+00:00",
@@ -2360,6 +2350,24 @@
 "title": "경남 양식업 기후변화 대응…거제 개조개·멍게 시험연구 성과",
 "source": "GIB 거제인터넷방송",
 "link": "https://www.gibnews.kr/news/articleView.html?idxno=61868"
+}
+],
+"new": true
+},
+{
+"term": "man utd đấu với nottm forest",
+"traffic": "500+",
+"time": "2026-12-27T16:10:00+00:00",
+"news": [
+{
+"title": "Man Utd đến Old Trafford sớm hơn 4 tiếng trước trận gặp Nottingham Forest vì lo ngại biểu tình của CĐV",
+"source": "懂球帝",
+"link": "https://m.dongqiudi.com/vi/news/532076"
+},
+{
+"title": "Cunha lỡ trận MU gặp Nottingham Forest vì chấn thương và ốm",
+"source": "yeuthethao.net.vn",
+"link": "https://yeuthethao.net.vn/cunha-lo-tran-mu-gap-nottingham-forest-vi-chan-thuong-va-om-d907837.html"
 }
 ],
 "new": true
