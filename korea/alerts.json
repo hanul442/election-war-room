@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T22:52:27.614059+00:00",
+"updated": "2026-12-27T22:54:44.242422+00:00",
 "errors": [],
 "events": [
 {
@@ -2251,7 +2251,7 @@
 },
 "붕괴": {
 "n30": 2,
-"base": 1.3,
+"base": 1.4,
 "spike": false
 },
 "대피": {
@@ -2265,13 +2265,13 @@
 "spike": false
 },
 "속보": {
-"n30": 2,
+"n30": 1,
 "base": 0.5,
 "spike": false
 },
 "지하철": {
 "n30": 7,
-"base": 1.9,
+"base": 2.1,
 "spike": true
 },
 "사고": {
@@ -2524,22 +2524,22 @@
 {
 "term": "지하철",
 "n30": 7,
-"base": 1.9,
+"base": 2.1,
 "spike": true,
-"since": "2026-12-27T22:52:27.614059+00:00"
+"since": "2026-12-27T22:54:44.242422+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 0.27,
+"화재": 0.24,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.47,
-"붕괴": 1.39,
+"폭발": 0.42,
+"붕괴": 1.45,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.45,
-"지하철": 2.15,
+"속보": 0.41,
+"지하철": 2.33,
 "사고": 0.05,
 "실종": 0.05,
 "단수": 0.05,
@@ -2707,8 +2707,26 @@
 },
 "trends": [
 {
+"term": "조세",
+"traffic": "500+",
+"time": "2026-12-27T21:50:00+00:00",
+"news": [
+{
+"title": "다국적기업, 법정세율 하락했는데 실효세율은 상승 [글로벌 TAX]",
+"source": "조세일보",
+"link": "https://m.joseilbo.com/news/view.htm?newsid=582647"
+},
+{
+"title": "세금에도 글로벌 국룰이 있다?! 디지털세와 글로벌 최저한세 15% - 영상 | 멀티미디어",
+"source": "대한민국 정책브리핑",
+"link": "https://www.korea.kr/multi/mediaNewsView.do?newsId=148978360"
+}
+],
+"new": true
+},
+{
 "term": "날씨",
-"traffic": "200000+",
+"traffic": "500000+",
 "time": "2026-12-27T21:40:00+00:00",
 "news": [
 {
@@ -2717,9 +2735,9 @@
 "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003476_37012.html"
 },
 {
-"title": "경기 포천·가평에 대설주의보 해제",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261228007400527"
+"title": "얼굴까지 꽁꽁 싸맨 출근길…빙판길 주의",
+"source": "연합뉴스TV",
+"link": "https://www.yonhapnewstv.co.kr/news/MYH20261228072930DZC"
 }
 ],
 "new": true
@@ -2768,24 +2786,6 @@
 "new": true
 },
 {
-"term": "김다현",
-"traffic": "100+",
-"time": "2026-12-27T21:00:00+00:00",
-"news": [
-{
-"title": "\"재능 없이 노력하면 시간 낭비?\"---열일곱 가수 김다현 “시간이 늦는 거죠”",
-"source": "하이테크정보",
-"link": "https://www.hitech.co.kr/news/articleView.html?idxno=64345"
-},
-{
-"title": "진안군, 김다현 자작곡 ‘마이산’으로 전국에 알린다",
-"source": "동방일보",
-"link": "https://www.dongbangilbo.co.kr/news/articleView.html?idxno=119670"
-}
-],
-"new": true
-},
-{
 "term": "소득세",
 "traffic": "100+",
 "time": "2026-12-27T21:00:00+00:00",
@@ -2799,6 +2799,24 @@
 "title": "(보도설명) 근로소득세 과세 체계 개편, 소득세 물가연동제 도입, 상속세 개편은 결정된 바 없습니다.",
 "source": "대한민국 정책브리핑",
 "link": "https://m.korea.kr/briefing/actuallyView.do?newsId=148978793&pWise=mSub&pWiseSub=C1"
+}
+],
+"new": true
+},
+{
+"term": "김다현",
+"traffic": "100+",
+"time": "2026-12-27T21:00:00+00:00",
+"news": [
+{
+"title": "\"재능 없이 노력하면 시간 낭비?\"---열일곱 가수 김다현 “시간이 늦는 거죠”",
+"source": "하이테크정보",
+"link": "https://www.hitech.co.kr/news/articleView.html?idxno=64345"
+},
+{
+"title": "진안군, 김다현 자작곡 ‘마이산’으로 전국에 알린다",
+"source": "동방일보",
+"link": "https://www.dongbangilbo.co.kr/news/articleView.html?idxno=119670"
 }
 ],
 "new": true
@@ -2823,7 +2841,7 @@
 },
 {
 "term": "thứ hạng của man utd gặp nottingham forest",
-"traffic": "500+",
+"traffic": "1000+",
 "time": "2026-12-27T20:20:00+00:00",
 "news": [
 {
@@ -2853,24 +2871,6 @@
 "title": "พรีเมียร์ลีก: แมนฯ ยูไนเต็ด ชนะ 2 นัดในเดือนเดียวเป็นครั้งแรกของฤดูกาล",
 "source": "懂球帝",
 "link": "https://m.dongqiudi.com/th/article/100107963"
-}
-],
-"new": true
-},
-{
-"term": "palace vs arsenal",
-"traffic": "500+",
-"time": "2026-12-27T20:00:00+00:00",
-"news": [
-{
-"title": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t"
-},
-{
-"title": "Crystal Palace vs Bournemouth Premier League Match Centre",
-"source": "Dave.Sport",
-"link": "https://dave.sport/football/premier-league/2026-27/match/crystal-palace-vs-bournemouth/"
 }
 ],
 "new": true
