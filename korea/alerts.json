@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T05:30:57.740809+00:00",
+"updated": "2026-12-27T05:33:37.772449+00:00",
 "errors": [],
 "events": [
 {
@@ -2355,18 +2355,18 @@
 "spike": false
 },
 "폭발": {
-"n30": 3,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "붕괴": {
 "n30": 1,
-"base": 1.4,
+"base": 1.3,
 "spike": false
 },
 "대피": {
 "n30": 0,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "미사일": {
@@ -2375,8 +2375,8 @@
 "spike": false
 },
 "속보": {
-"n30": 4,
-"base": 1.7,
+"n30": 3,
+"base": 1.6,
 "spike": false
 },
 "지하철": {
@@ -2386,7 +2386,7 @@
 },
 "사고": {
 "n30": 0,
-"base": 2.5,
+"base": 2.2,
 "spike": false
 },
 "실종": {
@@ -2606,12 +2606,12 @@
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 1.33,
-"대피": 0.69,
-"미사일": 0.29,
-"속보": 1.59,
+"붕괴": 1.3,
+"대피": 0.62,
+"미사일": 0.26,
+"속보": 1.53,
 "지하철": 0.05,
-"사고": 2.24,
+"사고": 2.02,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2787,6 +2787,60 @@
 },
 "trends": [
 {
+"term": "고속철도",
+"traffic": "200+",
+"time": "2026-12-27T04:30:00+00:00",
+"news": [
+{
+"title": "수색~광명 고속철도 기본설계 착수 철도망 확충 ‘속도’",
+"source": "기호일보",
+"link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045245"
+},
+{
+"title": "광명시 철도망 확충 가시화…GTX-D·광명시흥선 국가철도망",
+"source": "국제뉴스",
+"link": "https://www.gukjenews.com/news/articleView.html?idxno=3793611"
+}
+],
+"new": true
+},
+{
+"term": "주식시장",
+"traffic": "100+",
+"time": "2026-12-27T04:30:00+00:00",
+"news": [
+{
+"title": "주가가 큰 폭으로 하락한 이후 주식시장 움직임은 어떠했을까? [도와줘요 자산관리]",
+"source": "서울경제",
+"link": "https://www.sedaily.com/article/20130866"
+},
+{
+"title": "주식에도 때가 있다",
+"source": "이코노믹포스트",
+"link": "http://www.economicpost.co.kr/187576"
+}
+],
+"new": true
+},
+{
+"term": "자녀",
+"traffic": "100+",
+"time": "2026-12-27T04:30:00+00:00",
+"news": [
+{
+"title": "5억 있어도 74세에 빈털터리 된다?…\"자녀 지원에 선 그어야\"",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261226_0003924276"
+},
+{
+"title": "5억 갖고 은퇴해도 74세엔 무일푼 \"자녀 지원 선 그어라\" 경고",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/society/2026/12/27/2026122710335910987"
+}
+],
+"new": true
+},
+{
 "term": "퇴직",
 "traffic": "2000+",
 "time": "2026-12-27T04:00:00+00:00",
@@ -2911,60 +2965,6 @@
 }
 ],
 "new": true
-},
-{
-"term": "계엄",
-"traffic": "500+",
-"time": "2026-12-27T02:50:00+00:00",
-"news": [
-{
-"title": "전국 법원 2주 휴정…윤석열 등 계엄 재판은 계속",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261226048300004"
-},
-{
-"title": "전국 법원, 2주간 휴정기…내란 혐의 재판은 계속",
-"source": "아시아투데이",
-"link": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010457"
-}
-],
-"new": true
-},
-{
-"term": "12월 27일",
-"traffic": "100+",
-"time": "2026-12-27T02:50:00+00:00",
-"news": [
-{
-"title": "[오늘의 운세] 2026년 12월 26일 띠별 운세",
-"source": "이데일리",
-"link": "https://www.edaily.co.kr/News/Read?newsId=01108646645682456&mediaCodeNo=257"
-},
-{
-"title": "[오늘의 운세] 12월 27일 띠별-별자리 운세",
-"source": "남도일보",
-"link": "https://www.namdonews.com/news/articleView.html?idxno=933048"
-}
-],
-"new": true
-},
-{
-"term": "한국경제",
-"traffic": "200+",
-"time": "2026-12-27T02:30:00+00:00",
-"news": [
-{
-"title": "\"AI 거품 터지면 韓·대만 최대 피해…세계 경제 1조7000억달러 증발\"",
-"source": "한국경제",
-"link": "https://www.hankyung.com/article/202612273498i"
-},
-{
-"title": "AI 데이터센터 투자 경쟁의 그늘…S&P 신용평가에 기업 부채 부담 부각",
-"source": "제민일보",
-"link": "https://www.jemin.com/news/articleView.html?idxno=855306"
-}
-],
-"new": false
 }
 ],
 "trendSeen": [
