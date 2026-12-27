@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T08:15:33.031600+00:00",
+"updated": "2026-12-27T08:17:44.831516+00:00",
 "errors": [],
 "events": [
 {
@@ -516,8 +516,8 @@
 {
 "id": "pQcXVwdFdObFNmalNMLUkoc50519",
 "first": "2026-12-27T05:19:22+00:00",
-"last": "2026-12-27T08:01:04+00:00",
-"updated": "2026-12-27T08:06:39.647873+00:00",
+"last": "2026-12-27T08:01:18+00:00",
+"updated": "2026-12-27T08:17:44.831516+00:00",
 "headline": "서해안고속도로 승용차 사고 처리중",
 "cat": "교통",
 "regions": [
@@ -596,15 +596,23 @@
 "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qem9aczVWYmZSQ3FPTVFLaVJNNmdVZi15WTRURGVBN1ZDRXkxWHBYWW9hWVdEaXZ3M1N3S3Jxb2JWb0JaYlpSN1IyZktTTXFjekZZWG1MQ1Rpd19pb2RMdmxRMWgyS1lzVUl5ckhYbllndw?oc=5",
 "time": "2026-12-27T08:01:04+00:00",
 "stage": "속보"
+},
+{
+"title": "[속보] 영동고속도로 승용차관련 사고처리중",
+"source": "스페셜타임스",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBnUzZZNkpiVEhmOVdNdVJNWjRLOUVLUVJfUDZ3NzJzUmhxMy0wUnduZk1CQnF2bUpTNXkxVC1za2dtNEhSTlBaNXBsTnBDbUptZE5UT2V4U0lMZnhQRzhwLTBmXzExOTNCTGp0SEthMmlqUQ?oc=5",
+"time": "2026-12-27T08:01:18+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
-"latest": "영동고속도로 사고처리중",
+"latest": "영동고속도로 승용차관련 사고처리중",
 "tok": [
 "사고",
 "사고처리중",
 "서해안고속도",
 "승용차",
+"승용차관련",
 "영동고속도",
 "중부내륙고속도",
 "처리중",
@@ -3186,17 +3194,17 @@
 },
 "속보": {
 "n30": 6,
-"base": 0.2,
+"base": 0.4,
 "spike": true
 },
 "지하철": {
 "n30": 5,
-"base": 0.7,
+"base": 0.6,
 "spike": true
 },
 "사고": {
 "n30": 2,
-"base": 2.9,
+"base": 2.8,
 "spike": false
 },
 "실종": {
@@ -3408,20 +3416,20 @@
 {
 "term": "속보",
 "n30": 6,
-"base": 0.2,
+"base": 0.4,
 "spike": true,
-"since": "2026-12-27T08:15:33.031600+00:00"
+"since": "2026-12-27T08:17:44.831516+00:00"
 },
 {
 "term": "지하철",
 "n30": 5,
-"base": 0.7,
+"base": 0.6,
 "spike": true,
-"since": "2026-12-27T08:15:33.031600+00:00"
+"since": "2026-12-27T08:17:44.831516+00:00"
 }
 ],
 "baseline": {
-"지진": 0.64,
+"지진": 0.68,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
@@ -3429,11 +3437,11 @@
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.43,
-"지하철": 0.62,
-"사고": 2.77,
+"속보": 0.59,
+"지하철": 0.56,
+"사고": 2.69,
 "실종": 0.05,
-"단수": 0.37,
+"단수": 0.33,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
