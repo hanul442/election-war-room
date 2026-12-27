@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T21:34:41.845986+00:00",
+"updated": "2026-12-27T21:37:02.953876+00:00",
 "errors": [],
 "events": [
 {
@@ -250,6 +250,43 @@
 "조희대",
 "종합2보",
 "주말"
+]
+},
+{
+"id": "U9RWEctUER1MUw3VXk3SAoc52129",
+"first": "2026-12-27T21:29:20+00:00",
+"last": "2026-12-27T21:29:20+00:00",
+"updated": "2026-12-27T21:37:02.953876+00:00",
+"headline": "게임사 웹젠, ‘뮤 모나크’ 이어 글로벌 ‘뮤 온라인’도 해킹…계정 아이디·이메일 유출 확인",
+"cat": "기타",
+"regions": [],
+"sources": [
+"데일리시큐"
+],
+"updates": [
+{
+"title": "[단독] 게임사 웹젠, ‘뮤 모나크’ 이어 글로벌 ‘뮤 온라인’도 해킹…계정 아이디·이메일 유출 확인",
+"source": "데일리시큐",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqQWxMYk1TVW9DakFxSDlWVEtraUM2V3lCS3ViZ1BLWTJxNWZzdk9PQkl0eV83dXh3T2o1SVcxMVBlYzdHYVp2TEJpOWlFc1VmS0JmQ2tfN25RSUs1ZU9RWEctUER1MUw3VXk3SA?oc=5",
+"time": "2026-12-27T21:29:20+00:00",
+"stage": "단독"
+}
+],
+"level": "URGENT",
+"latest": "게임사 웹젠, ‘뮤 모나크’ 이어 글로벌 ‘뮤 온라인’도 해킹…계정 아이디·이메일 유출 확인",
+"tok": [
+"게임사",
+"계정",
+"글로벌",
+"모나크",
+"아이디",
+"온라인",
+"웹젠",
+"유출",
+"이메일",
+"이어",
+"해킹",
+"확인"
 ]
 },
 {
@@ -1725,42 +1762,12 @@
 "학생총회",
 "학생총회서"
 ]
-},
-{
-"id": "SN4BU5DVBY3EJ3F2Q4BZ4C7M1536",
-"first": "2026-12-27T15:36:00+00:00",
-"last": "2026-12-27T15:36:00+00:00",
-"updated": "2026-12-27T15:45:45.560826+00:00",
-"headline": "종신보험이 저축? 과장 판매 주의보",
-"cat": "재난",
-"regions": [],
-"sources": [
-"조선일보"
-],
-"updates": [
-{
-"title": "종신보험이 저축? 과장 판매 주의보",
-"source": "조선일보",
-"link": "https://www.chosun.com/economy/economy_general/2026/12/28/DASN4BU5DVBY3EJ3F2Q4BZ4C7M/",
-"time": "2026-12-27T15:36:00+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "종신보험이 저축? 과장 판매 주의보",
-"tok": [
-"과장",
-"저축",
-"종신보험",
-"주의보",
-"판매"
-]
 }
 ],
 "sns": {
 "terms": {
 "지진": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -1780,13 +1787,13 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 3,
-"base": 0.3,
+"base": 0.4,
 "spike": false
 },
 "대피": {
@@ -1801,17 +1808,17 @@
 },
 "속보": {
 "n30": 5,
-"base": 1.9,
+"base": 2.0,
 "spike": false
 },
 "지하철": {
-"n30": 1,
+"n30": 0,
 "base": 0.4,
 "spike": false
 },
 "사고": {
 "n30": 2,
-"base": 1.3,
+"base": 1.4,
 "spike": false
 },
 "실종": {
@@ -2082,27 +2089,19 @@
 "url": "https://www.youtube.com/watch?v=jNLLb5FnYgg"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-27T21:34:41.845986+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.39,
+"붕괴": 0.45,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 2.02,
-"지하철": 0.37,
-"사고": 1.39,
+"속보": 2.12,
+"지하철": 0.33,
+"사고": 1.45,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2319,14 +2318,14 @@
 "time": "2026-12-27T20:20:00+00:00",
 "news": [
 {
-"title": "[잇슈#태그] ‘말자 할매’ 통했다…김영희, 첫 KBS 연예대상",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/view.do?ncd=8749055"
+"title": "‘생애 첫 대상’ 김영희, “긴 터널 속, 지독히 외롭게 힘들었다”",
+"source": "문화일보",
+"link": "https://www.munhwa.com/article/11641380"
 },
 {
-"title": "김영희, 데뷔 후 첫 대상에 “마음에 품지도 못했던 상”",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Culture/article/all/20261228/135273586/1"
+"title": "[ET포토] 김종민, '올해의 예능인상 수상'",
+"source": "전자신문",
+"link": "https://www.etnews.com/20261227000162"
 }
 ],
 "new": true
@@ -2391,14 +2390,14 @@
 "time": "2026-12-27T19:30:00+00:00",
 "news": [
 {
-"title": "법관 기피신청 불복 중 재판 진행은 위법… 대법 “절차 효력 없어”",
-"source": "Chosunbiz",
-"link": "https://biz.chosun.com/topics/law_firm/2026/12/28/6MM2QNO2MFGNBLFBGTNNCMAZHM/"
-},
-{
 "title": "대법 \"법관 기피신청 기각 결정 전 재판절차 진행하면 무효\"",
 "source": "연합뉴스",
 "link": "https://www.yna.co.kr/view/AKR20261226043300004"
+},
+{
+"title": "법관 기피신청 불복 중 재판 진행은 위법… 대법 “절차 효력 없어”",
+"source": "Chosunbiz",
+"link": "https://biz.chosun.com/topics/law_firm/2026/12/28/6MM2QNO2MFGNBLFBGTNNCMAZHM/"
 }
 ],
 "new": true
