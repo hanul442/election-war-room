@@ -1,7 +1,8 @@
 {
-"updated": "2026-12-28T16:09:09.078380+00:00",
+"updated": "2026-12-28T16:11:24.412217+00:00",
 "errors": [
-"연합뉴스: ParseError"
+"연합뉴스: ParseError",
+"구글뉴스: HTTPError"
 ],
 "news": [
 {
@@ -85,6 +86,16 @@
 "time": "2026-12-28T15:59:00+00:00",
 "regions": [],
 "cat": "국제",
+"breaking": false,
+"warn": null
+},
+{
+"title": "ZachXBT, 랜섬웨어 관련 지급 1604 BTC 추적",
+"source": "토큰포스트",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YU1pUbFN5bW5GZFdBM1paVm1lWTZuSC1XNUVONTZqNS1hUjZ1NDhUdDZVRmZ3NjFodDFTZE82bkJjNmwweU9HaEs4azA3TGZOX0JvRDNaUkTSAV5BVV95cUxQNUJTSlFhemE3RngweDI2bVlmVXlUTmlWdnNFa3pnYTFBMk03bURVMUIxU0Vjb2JLWEpJSFZvT1ZrRHZXTzJvVHE5ekRMakpUV1V1S0FwODI2Ukl6OWtn?oc=5",
+"time": "2026-12-28T15:58:09+00:00",
+"regions": [],
+"cat": "기타",
 "breaking": false,
 "warn": null
 },
@@ -1401,26 +1412,6 @@
 "warn": null
 },
 {
-"title": "[속보] 트럼프 \"쿠바, 美에 반격은 어리석은 짓… 압도적인 공격 마주할 것\"",
-"source": "파이낸셜뉴스",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50Nk93cXFhSzJCTEJYVXpqSVpVaGtrcXZOakdGTG9aZ2dJRlp4NHlaaUg5MjB5ZXlpMC13emlyUjJVLVlUVEdhdTNYa3p3T2MtZTM5R0UxRHllQQ?oc=5",
-"time": "2026-12-28T15:10:31+00:00",
-"regions": [],
-"cat": "국제",
-"breaking": true,
-"warn": null
-},
-{
-"title": "[속보] 뉴욕증시, 3대 지수 일제히 하락…나스닥 1%대 내림세",
-"source": "CBC뉴스",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fMy1WdldBQW5SOW52Z3BTdzFDV1c2emJqUExqQmlINDY4SjdFamxIRFh0VnZsYmRESFJKdHZtRW44X1RCS0xrc2ZrbGE5VDZDRzdORDh6ZkZYdkhiOWdKVk8xaHljZkNv?oc=5",
-"time": "2026-12-28T15:10:00+00:00",
-"regions": [],
-"cat": "경제",
-"breaking": true,
-"warn": null
-},
-{
 "title": "정면돌파 나선 김민석…'청년 일자리'로 전환 시도",
 "source": "SBS",
 "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913420&plink=RSSLINK&cooper=RSSREADER",
@@ -1500,16 +1491,6 @@
 "regions": [
 "경북"
 ],
-"cat": "기타",
-"breaking": false,
-"warn": null
-},
-{
-"title": "[김용언의 건강강좌(24)]복식호흡과 치매예방",
-"source": "경상일보",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82dkNmSlFGV3YyNXBGYkJvMUxyMG05LU1iYl81NFZHa0QtRGdMN2JWMjh2bWU2aVc5SGZrZEREbW1VRGd6R01qQWp3V05jUXVLaUw3ekptTldZVkljWDJ5ckpkMzVZS1lOcXlsUQ?oc=5",
-"time": "2026-12-28T15:00:02+00:00",
-"regions": [],
 "cat": "기타",
 "breaking": false,
 "warn": null
@@ -1876,16 +1857,6 @@
 "warn": null
 },
 {
-"title": "이 대통령 “독재 비난 전 반성부터”…‘야당 공격’ 국면전환 나서",
-"source": "한겨레",
-"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oOFFxdzNpSlpNUjRIa0h2bkZGdXA2WWRYN2syZmxPb1lZSUdXc2taQng2Q2FqcW9YUFkxU2pLMEE2Njh3ZWprSGZjdkZoYVFEZmJtTmxieGg5QjR4bW1mUHpCOWVwc1JIYWxj?oc=5",
-"time": "2026-12-28T14:07:00+00:00",
-"regions": [],
-"cat": "정치",
-"breaking": false,
-"warn": null
-},
-{
 "title": "가상자산 하락장, 자산 이전 기회…자녀에게 코인 증여하는 이유",
 "source": "뉴시스",
 "link": "https://www.newsis.com/view/NISX20261228_0003926190",
@@ -2016,16 +1987,6 @@
 "warn": null
 },
 {
-"title": "카이스트, 조희대 탄핵 규탄 결의안 가결... 846명 중 94.2% 찬성",
-"source": "조선일보",
-"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUHltcmZNVHlOcS0yV3hURkQtRWpBMWR3Zm9qRFRjVklpUzBmY2R5cVZ1b2VLOEt3bFN2Q1pBQVFrRjR2R3hCMllxQUszOWFLcEVseE5lT0FuUlpPbHF5ZU5STGdzRFlQN0RFZlZrWkIzWi1jR2xlSHBpcEcwN1RPZTdGTm4tZw?oc=5",
-"time": "2026-12-28T13:42:04+00:00",
-"regions": [],
-"cat": "정치",
-"breaking": false,
-"warn": null
-},
-{
 "title": "KT, 전반에만 69점 폭발…공동 7위 도약",
 "source": "SBS",
 "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913372&plink=RSSLINK&cooper=RSSREADER",
@@ -2082,26 +2043,6 @@
 "time": "2026-12-28T13:22:00+00:00",
 "regions": [],
 "cat": "기타",
-"breaking": false,
-"warn": null
-},
-{
-"title": "미 “F-35 등 폭탄 32발 투하”…쿠바 봉쇄 11개월 만에 공습",
-"source": "한겨레",
-"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xOXVxR3VDYk0xaEh5cGQxeGwzbGlCNHJlOTZaU1ZQejN4T01QVzMyeEltaER3TzZWdnktWlpIbE5JM05PZFdRRVhiTWVLUjFXc1BiVWNhWUdHZllWekVRQWx2TUtyNUd2MUdrVWExaw?oc=5",
-"time": "2026-12-28T13:21:00+00:00",
-"regions": [],
-"cat": "기타",
-"breaking": false,
-"warn": null
-},
-{
-"title": "헌재, ‘조희대 탄핵’ 재판관 회피없이 진행키로",
-"source": "한겨레",
-"link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBjNlNBZGJlYXgzdGp4RGNxSWJDNFJhaE1RRzJsQXJlbWNHdkpPVDBxRDJid0xQTk93NmJlMEMtV1NNS01uU2NkaF9KRG9BRkNfaVh0RVZzb0x4cW1GT0JldjN2eHNGaFpoZzhWeXo1d0R0dw?oc=5",
-"time": "2026-12-28T13:20:00+00:00",
-"regions": [],
-"cat": "정치",
 "breaking": false,
 "warn": null
 },
@@ -2243,6 +2184,66 @@
 "regions": [],
 "cat": "재난",
 "breaking": false,
+"warn": null
+},
+{
+"title": "\"보낼 수 없어\" 2년째 공항에…진상 규명은 '제자리걸음'",
+"source": "SBS",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913180&plink=RSSLINK&cooper=RSSREADER",
+"time": "2026-12-28T13:17:46+00:00",
+"regions": [],
+"cat": "기타",
+"breaking": false,
+"warn": null
+},
+{
+"title": "코로나 때보다 더해…'나 홀로' 버티는 벼랑 끝 자영업",
+"source": "SBS",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913181&plink=RSSLINK&cooper=RSSREADER",
+"time": "2026-12-28T13:17:43+00:00",
+"regions": [],
+"cat": "기타",
+"breaking": false,
+"warn": null
+},
+{
+"title": "한은 이전은 보복 조치? 정부 '강력 대응' 경고",
+"source": "SBS",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913182&plink=RSSLINK&cooper=RSSREADER",
+"time": "2026-12-28T13:17:39+00:00",
+"regions": [],
+"cat": "정치",
+"breaking": false,
+"warn": null
+},
+{
+"title": "'국평' 분양가가 30억…내 집 마련은 '그림의 떡'?",
+"source": "SBS",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913183&plink=RSSLINK&cooper=RSSREADER",
+"time": "2026-12-28T13:17:36+00:00",
+"regions": [],
+"cat": "기타",
+"breaking": false,
+"warn": null
+},
+{
+"title": "\"법당 나와\" 스토킹 끝 흉기까지…'접근 금지' 어겼다",
+"source": "SBS",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913184&plink=RSSLINK&cooper=RSSREADER",
+"time": "2026-12-28T13:17:33+00:00",
+"regions": [],
+"cat": "기타",
+"breaking": false,
+"warn": null
+},
+{
+"title": "[단독] 생존확률 0.1% 현실로…'255g' 기적의 아기 다온이",
+"source": "SBS",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913185&plink=RSSLINK&cooper=RSSREADER",
+"time": "2026-12-28T13:17:30+00:00",
+"regions": [],
+"cat": "기타",
+"breaking": true,
 "warn": null
 }
 ],
