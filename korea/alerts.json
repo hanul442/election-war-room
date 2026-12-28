@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T05:29:14.677267+00:00",
+"updated": "2026-12-28T05:31:30.954702+00:00",
 "errors": [],
 "events": [
 {
@@ -35,6 +35,41 @@
 "총수",
 "친형",
 "탄핵"
+]
+},
+{
+"id": "iZmgyX0gzOVJFX0Q5N3BRoc50525",
+"first": "2026-12-28T05:25:01+00:00",
+"last": "2026-12-28T05:25:01+00:00",
+"updated": "2026-12-28T05:31:30.954702+00:00",
+"headline": "영남대 학생총회, 입장 시작 1시간 18분 만에 개회 정족수 50% 돌파",
+"cat": "기타",
+"regions": [],
+"sources": [
+"매일신문"
+],
+"updates": [
+{
+"title": "[속보] 영남대 학생총회, 입장 시작 1시간 18분 만에 개회 정족수 50% 돌파",
+"source": "매일신문",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE52RjFVWlB6bHY3UHdtVzFCZWswWEY1UExEc2FwVVc0QWZzQndqbXlvVU0wWk5yR2p1dkZJazJESm5mT3NsRWFsREJIZ1RHV25Cb1BiZmgyX0gzOVJFX0Q5N3BR?oc=5",
+"time": "2026-12-28T05:25:01+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "영남대 학생총회, 입장 시작 1시간 18분 만에 개회 정족수 50% 돌파",
+"tok": [
+"18분",
+"1시간",
+"개회",
+"돌파",
+"만에",
+"시작",
+"영남대",
+"입장",
+"정족수",
+"학생총회"
 ]
 },
 {
@@ -3251,54 +3286,17 @@
 "폭설",
 "피해"
 ]
-},
-{
-"id": "mS0kyT1hMdFJFOHRtcUxzoc50118",
-"first": "2026-12-28T01:18:17+00:00",
-"last": "2026-12-28T01:18:17+00:00",
-"updated": "2026-12-28T01:24:52.065372+00:00",
-"headline": "경주시, 캄보디아 공무원 구금 16일 파악…오늘 오후 4시30분 시장 기자회견",
-"cat": "기타",
-"regions": [
-"경북"
-],
-"sources": [
-"경주포커스"
-],
-"updates": [
-{
-"title": "[속보] 경주시, 캄보디아 공무원 구금 16일 파악…오늘 오후 4시30분 시장 기자회견",
-"source": "경주포커스",
-"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZaXVFQ0VRckJIOHBJU2JZRG5jdWI5X2J5OHpueTF0bV9rTWRxLXpyR00wblZURWJZYlFvaHk4SndHQ2Q2QWlUS2pLTnFPcEVXbVdsR0pjdktaSk5mS0kyT1hMdFJFOHRtcUxz?oc=5",
-"time": "2026-12-28T01:18:17+00:00",
-"stage": "얼럿"
-}
-],
-"level": "URGENT",
-"latest": "경주시, 캄보디아 공무원 구금 16일 파악…오늘 오후 4시30분 시장 기자회견",
-"tok": [
-"16일",
-"4시30분",
-"경주시",
-"공무원",
-"구금",
-"기자회견",
-"시장",
-"오후",
-"캄보디아",
-"파악"
-]
 }
 ],
 "sns": {
 "terms": {
 "지진": {
-"n30": 2,
+"n30": 1,
 "base": 0.7,
 "spike": false
 },
 "화재": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -3308,17 +3306,17 @@
 "spike": false
 },
 "정전": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 2,
 "base": 0.6,
-"spike": true
+"spike": false
 },
 "붕괴": {
-"n30": 1,
+"n30": 0,
 "base": 0.2,
 "spike": false
 },
@@ -3328,23 +3326,23 @@
 "spike": false
 },
 "미사일": {
-"n30": 3,
-"base": 0.2,
-"spike": false
-},
-"속보": {
-"n30": 4,
-"base": 0.6,
-"spike": false
-},
-"지하철": {
 "n30": 2,
 "base": 0.3,
 "spike": false
 },
+"속보": {
+"n30": 2,
+"base": 0.7,
+"spike": false
+},
+"지하철": {
+"n30": 0,
+"base": 0.2,
+"spike": false
+},
 "사고": {
 "n30": 3,
-"base": 2.5,
+"base": 2.6,
 "spike": false
 },
 "실종": {
@@ -3570,27 +3568,19 @@
 "url": "https://www.youtube.com/watch?v=zYGMVy0cdjE"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 5,
-"base": 0.6,
-"spike": true,
-"since": "2026-12-28T05:29:14.677267+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.72,
+"지진": 0.75,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.64,
-"붕괴": 0.18,
-"대피": 0.11,
-"미사일": 0.32,
-"속보": 0.68,
-"지하철": 0.24,
-"사고": 2.56,
+"폭발": 0.68,
+"붕괴": 0.16,
+"대피": 0.1,
+"미사일": 0.39,
+"속보": 0.71,
+"지하철": 0.22,
+"사고": 2.6,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
