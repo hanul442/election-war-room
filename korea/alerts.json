@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T23:11:38.179257+00:00",
+"updated": "2026-12-28T23:13:52.603439+00:00",
 "errors": [],
 "events": [
 {
@@ -2789,7 +2789,7 @@
 },
 "사고": {
 "n30": 0,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "실종": {
@@ -2998,21 +2998,21 @@
 "n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-28T23:11:38.179257+00:00"
+"since": "2026-12-28T23:13:52.603439+00:00"
 },
 {
 "term": "속보",
 "n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-28T23:11:38.179257+00:00"
+"since": "2026-12-28T23:13:52.603439+00:00"
 },
 {
 "term": "지하철",
 "n30": 6,
 "base": 0.7,
 "spike": true,
-"since": "2026-12-28T23:11:38.179257+00:00"
+"since": "2026-12-28T23:13:52.603439+00:00"
 }
 ],
 "baseline": {
@@ -3025,8 +3025,8 @@
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.7,
-"사고": 0.5,
+"지하철": 0.73,
+"사고": 0.45,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3202,6 +3202,24 @@
 },
 "trends": [
 {
+"term": "skhy",
+"traffic": "500+",
+"time": "2026-12-28T22:10:00+00:00",
+"news": [
+{
+"title": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund",
+"source": "Bloomberg.com",
+"link": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund"
+},
+{
+"title": "The Quarterly Tap",
+"source": "Quantisnow",
+"link": "https://www.quantisnow.com/desk/robert-sims/robert-the-quarterly-tap-2026-12-28"
+}
+],
+"new": true
+},
+{
 "term": "광주경찰청",
 "traffic": "200+",
 "time": "2026-12-28T21:40:00+00:00",
@@ -3351,24 +3369,6 @@
 }
 ],
 "new": false
-},
-{
-"term": "축구 선수",
-"traffic": "100+",
-"time": "2026-12-28T20:40:00+00:00",
-"news": [
-{
-"title": "파주시, 파주프런티어FC 재심의 요청 전면 기각…감사 처분 유지",
-"source": "경기일보",
-"link": "https://www.kyeonggi.com/article/20261228580403"
-},
-{
-"title": "[2026 올해의 민낯] '프로' 축구선수가 월급을 못 받는 시대...파주 사태로 드러난 '29개 구단' 몸집 불린 K리그의 그늘",
-"source": "조선일보",
-"link": "https://www.chosun.com/sports/football/2026/12/29/G4YWKNBQGBQTKMLBHE2TIOJTGE/"
-}
-],
-"new": true
 }
 ],
 "trendSeen": [
