@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T04:18:02.917410+00:00",
+"updated": "2026-12-28T04:20:24.176266+00:00",
 "errors": [],
 "events": [
 {
@@ -292,7 +292,7 @@
 "id": "h2c3pkVl90MjQ4Q3IzTmcoc50323",
 "first": "2026-12-28T03:23:00+00:00",
 "last": "2026-12-28T03:23:00+00:00",
-"updated": "2026-12-28T03:43:20.107521+00:00",
+"updated": "2026-12-28T04:20:24.176266+00:00",
 "headline": "속보 조희대 측, '소추단 주장 반박' 의견서 헌재 제출...\"재판 독립 침해\"",
 "cat": "사회",
 "regions": [],
@@ -306,10 +306,17 @@
 "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wNC1VZjFFU0lCMDZxczFmbHlVdTFOb1NGa3FNNm9NdE1zcENvZVRpLWpWX2NRTWxtdDdtTkEyMy1GSkxUZm1sUk1TamVNcnh2c3pkVl90MjQ4Q3IzTmc?oc=5",
 "time": "2026-12-28T03:23:00+00:00",
 "stage": "1보"
+},
+{
+"title": "[속보] 조희대 측, '소추단 주장 반박' 의견서 헌재 제출...\"재판 독립 침해\"",
+"source": "YTN",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9paF80RXFNTExreUg2cVpNUmZCWUxGTjcwN3pUS2JwWmdtSzU2bHR5WTkxR2xObnRCM3JLbGhHamRuOUNSVkQxSEtvWnF5RGVkSGtIajZBaHVWSE5qbTQ0bDZncndDTVRIRFZhd2RNcw?oc=5",
+"time": "2026-12-28T03:23:00+00:00",
+"stage": "속보"
 }
 ],
-"level": "ALERT",
-"latest": "속보 조희대 측, '소추단 주장 반박' 의견서 헌재 제출...\"재판 독립 침해\"",
+"level": "URGENT",
+"latest": "조희대 측, '소추단 주장 반박' 의견서 헌재 제출...\"재판 독립 침해\"",
 "tok": [
 "독립",
 "반박",
@@ -3496,17 +3503,17 @@
 "spike": false
 },
 "폭발": {
-"n30": 4,
-"base": 0.8,
+"n30": 3,
+"base": 0.7,
 "spike": false
 },
 "붕괴": {
 "n30": 0,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "대피": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -3517,7 +3524,7 @@
 },
 "속보": {
 "n30": 8,
-"base": 0.8,
+"base": 0.7,
 "spike": true
 },
 "지하철": {
@@ -3526,8 +3533,8 @@
 "spike": false
 },
 "사고": {
-"n30": 5,
-"base": 8.2,
+"n30": 4,
+"base": 7.9,
 "spike": false
 },
 "실종": {
@@ -3558,6 +3565,16 @@
 },
 "posts": [
 {
+"text": "대피왔엉 여기로는 영상올릴수있다길래",
+"handle": "aee865864.bsky.social",
+"name": "앨리스",
+"time": "2026-12-28T04:17:51.645Z",
+"likes": 1,
+"reposts": 0,
+"url": "https://bsky.app/profile/aee865864.bsky.social/post/3n5pbukaal524",
+"term": "대피"
+},
+{
 "platform": "YouTube",
 "text": "화재감시자는 용접 옆에서 일하니까 따뜻할까?",
 "handle": "UCIbSb9HAHAcm7QYVSDmdgSQ",
@@ -3572,7 +3589,7 @@
 "name": "[랜선효도] 제주감귤🍊",
 "time": "2026-12-28T04:12:26.249Z",
 "likes": 0,
-"reposts": 0,
+"reposts": 1,
 "url": "https://bsky.app/profile/jejuorange.bsky.social/post/3n5pbktbwg22t",
 "term": "사고"
 },
@@ -3773,9 +3790,9 @@
 {
 "term": "속보",
 "n30": 8,
-"base": 0.8,
+"base": 0.7,
 "spike": true,
-"since": "2026-12-28T04:18:02.917410+00:00"
+"since": "2026-12-28T04:20:24.176266+00:00"
 }
 ],
 "baseline": {
@@ -3783,13 +3800,13 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.72,
-"붕괴": 0.62,
-"대피": 0.05,
+"폭발": 0.65,
+"붕괴": 0.56,
+"대피": 0.15,
 "미사일": 0.05,
-"속보": 0.71,
-"지하철": 0.06,
-"사고": 7.88,
+"속보": 0.64,
+"지하철": 0.05,
+"사고": 7.49,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
