@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T00:31:54.091161+00:00",
+"updated": "2026-12-28T00:34:12.267025+00:00",
 "errors": [],
 "events": [
 {
@@ -715,7 +715,7 @@
 "id": "GFFWUQyb2JzMmJudTRsZwoc52355",
 "first": "2026-12-27T23:55:03+00:00",
 "last": "2026-12-28T00:13:40+00:00",
-"updated": "2026-12-28T00:18:02.620054+00:00",
+"updated": "2026-12-28T00:34:12.267025+00:00",
 "headline": "의정부 상가건물서 화재... 대응 1단계 발령, 진화 중",
 "cat": "재난",
 "regions": [
@@ -726,6 +726,7 @@
 "경기일보",
 "뉴시스",
 "연합뉴스",
+"연합뉴스TV",
 "인사이트"
 ],
 "updates": [
@@ -751,6 +752,13 @@
 "stage": "얼럿"
 },
 {
+"title": "[속보] 경기 의정부 장암동 상가에서 큰불...대응 1단계 발령",
+"source": "연합뉴스TV",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEaWdLTmxPSDhrb2hjZGUtWUhMV0UwdWFITW91djNUaTBmSnVPYWsyaW1OTGhBQVp6NGlYUEpGMnFYek5nTlBFZXV4TDdTT1JzbUFYMTlTS0pZSjVxVWxwbEh2bFVRSnM?oc=5",
+"time": "2026-12-27T23:57:00+00:00",
+"stage": "속보"
+},
+{
 "title": "[속보] 의정부 장암동 상가에 화재...대응 1단계 발령",
 "source": "경기일보",
 "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1bjZiZTBseTdBcXM0d2ZrTlVpRnU1SFZVblFDZ2lYR0tCWFBtMXNXLUUtMEtHNHB3a0FyWmNOcHVfMFppZU5tY0RTM3VkX2pNbG9YbmpYRFRQV0U?oc=5",
@@ -769,15 +777,18 @@
 "latest": "의정부 상가건물 화재로 대응 1단계 발령…\"진화 중\"",
 "tok": [
 "1단계",
+"경기",
 "대응",
 "발령",
 "상가",
 "상가건물",
 "상가건물서",
 "상가서",
+"상가에서",
 "의정부",
 "장암동",
 "진화",
+"큰불",
 "화재"
 ]
 },
@@ -3743,7 +3754,7 @@
 },
 "화재": {
 "n30": 0,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "불났": {
@@ -3758,12 +3769,12 @@
 },
 "폭발": {
 "n30": 0,
-"base": 1.2,
+"base": 1.1,
 "spike": false
 },
 "붕괴": {
 "n30": 0,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "대피": {
@@ -3778,17 +3789,17 @@
 },
 "속보": {
 "n30": 0,
-"base": 1.4,
+"base": 1.3,
 "spike": false
 },
 "지하철": {
 "n30": 1,
-"base": 1.5,
+"base": 1.4,
 "spike": false
 },
 "사고": {
 "n30": 1,
-"base": 1.6,
+"base": 1.5,
 "spike": false
 },
 "실종": {
@@ -3819,6 +3830,16 @@
 },
 "posts": [
 {
+"text": "”인간이면 당연히 이 정도의 사고는 할 수 있지 않나요?”\n\n땡! 아직 인간을 덜 겪으셨군요!",
+"handle": "sp-alcoholfree.bsky.social",
+"name": "sp-alcoholfree",
+"time": "2026-12-28T00:33:02.243Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/sp-alcoholfree.bsky.social/post/3n5ovch6dgk2s",
+"term": "사고"
+},
+{
 "text": "한국에 사람 많은 곳만 가면 기분이 더러움\n출퇴근 지하철이나 버스라던가\n쇼핑몰이라던가\n회사라던가\n새치기에 몸통박치기나하고 짐승떼같음",
 "handle": "puddingkr.bsky.social",
 "name": "푸딩 🎅",
@@ -3837,16 +3858,6 @@
 "reposts": 0,
 "url": "https://bsky.app/profile/ppdy.bsky.social/post/3n5otw4jj6s23",
 "term": "정전"
-},
-{
-"text": "156㎞ 던진 MLB 마이애미 19세 유망주, 교통사고로 사망\n\n주님, 세상을 떠난 이들에게 영원한 안식을 주소서.\n위령기도 전문은 아래 글에서 함께 기도하실 수 있습니다.",
-"handle": "jspenzer14.bsky.social",
-"name": "jspenzer14.bsky.social",
-"time": "2026-12-28T00:02:18.652Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/jspenzer14.bsky.social/post/3n5otljp2feky",
-"term": "사고"
 },
 {
 "platform": "YouTube",
@@ -4014,18 +4025,18 @@
 "spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.41,
+"화재": 0.37,
 "불났": 0.05,
-"정전": 0.71,
-"폭발": 1.05,
-"붕괴": 0.51,
-"대피": 0.3,
+"정전": 0.74,
+"폭발": 0.95,
+"붕괴": 0.46,
+"대피": 0.27,
 "미사일": 0.05,
-"속보": 1.29,
-"지하철": 1.45,
-"사고": 1.52,
+"속보": 1.16,
+"지하철": 1.41,
+"사고": 1.47,
 "실종": 0.05,
-"단수": 0.56,
+"단수": 0.5,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
@@ -4199,8 +4210,26 @@
 },
 "trends": [
 {
+"term": "투자",
+"traffic": "2000+",
+"time": "2026-12-27T23:30:00+00:00",
+"news": [
+{
+"title": "한화증권 \"현대차·기아, 내년 하반기부터 수익성 개선 기대\"",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261228023300008"
+},
+{
+"title": "기아, 내년 SDV·로봇 상용화 가시성 주목…'매수'-한화",
+"source": "마켓인",
+"link": "https://marketin.edaily.co.kr/News/ReadE?newsId=01925366645683112"
+}
+],
+"new": true
+},
+{
 "term": "갑질",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-27T23:20:00+00:00",
 "news": [
 {
@@ -4330,39 +4359,32 @@
 "time": "2026-12-27T22:30:00+00:00",
 "news": [
 {
-"title": "Brock Purdy and 49ers have their worst day of the season as Chiefs bounce back with a big win",
-"source": "Yahoo Sports",
-"link": "https://sports.yahoo.com/nfl/live/49ers-chiefs-score-live-updates-highlights-stats-week-16-201134561.html"
+"title": "49ers versus Chiefs live discussion: Expecting a slugfest at Arrowhead",
+"source": "Niners Nation",
+"link": "https://www.ninersnation.com/san-francisco-49ers-discussion/167831/49ers-versus-chiefs-live-discussion-expecting-a-slugfest-at-arrowhead"
 },
 {
-"title": "Warner and Greenlaw Active vs. Chiefs; Week 16 Inactives #SFvsKC",
-"source": "San Francisco 49ers",
-"link": "https://www.49ers.com/news/warner-and-greenlaw-active-vs-chiefs-week-16-inactives-sfvskc"
+"title": "San Francisco 49ers kicker Eddy Piñeiro’s 41-yard FG trims Kansas City Chiefs’ lead to 13-9 in fourth quarter",
+"source": "NFL.com",
+"link": "https://www.nfl.com/videos/eddy-pineiro-s-41-yard-fg-trims-chiefs-lead-to-13-9-in-fourth-quarter"
 }
 ],
 "new": true
 },
 {
 "term": "klasemen crystal palace vs arsenal",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-27T22:30:00+00:00",
-"news": [],
-"new": true
-},
-{
-"term": "머니투데이",
-"traffic": "500+",
-"time": "2026-12-27T22:20:00+00:00",
 "news": [
 {
-"title": "숙행, 상간 소송 패소 후 SNS 재개…\"용기 내서\"",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261227_0003925007"
+"title": "Arsenal Ditahan Crystal Palace 1-1 di Selhurst Park",
+"source": "cwibc.co.id",
+"link": "https://cwibc.co.id/arsenal-ditahan-crystal-palace"
 },
 {
-"title": "'불륜 위자료 3000만원' 숙행, 1년 만에 SNS…\"용기 내서 올려\"",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/entertainment/2026/12/28/2026122806042231999"
+"title": "Hasil Pertandingan Liga Inggris: Arsenal Ditahan Imbang Crystal Palace dan Chelsea Menang",
+"source": "penasultra.com",
+"link": "https://penasultra.com/hasil-pertandingan-liga-inggris-arsenal-dan-chelsea/"
 }
 ],
 "new": true
