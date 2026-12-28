@@ -1,7 +1,43 @@
 {
-"updated": "2026-12-28T04:55:05.273049+00:00",
+"updated": "2026-12-28T04:57:48.759781+00:00",
 "errors": [],
 "events": [
+{
+"id": "wNISX20261228_00039258840454",
+"first": "2026-12-28T04:54:27+00:00",
+"last": "2026-12-28T04:54:27+00:00",
+"updated": "2026-12-28T04:57:48.759781+00:00",
+"headline": "이 대통령 \"재난피해 사망자 최소 1000명 줄어…여러 실적 중 가장 보람 느껴\"",
+"cat": "재난",
+"regions": [],
+"sources": [
+"뉴시스"
+],
+"updates": [
+{
+"title": "이 대통령 \"재난피해 사망자 최소 1000명 줄어…여러 실적 중 가장 보람 느껴\"",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261228_0003925884",
+"time": "2026-12-28T04:54:27+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "이 대통령 \"재난피해 사망자 최소 1000명 줄어…여러 실적 중 가장 보람 느껴\"",
+"tok": [
+"1000명",
+"가장",
+"느껴",
+"대통령",
+"보람",
+"사망자",
+"실적",
+"여러",
+"재난피해",
+"줄어",
+"최소"
+]
+},
 {
 "id": "wNISX20261228_00039258880452",
 "first": "2026-12-28T04:52:43+00:00",
@@ -130,7 +166,7 @@
 "id": "5R0V3VWVMUXp1WEVmNnpRoc50439",
 "first": "2026-12-28T04:39:00+00:00",
 "last": "2026-12-28T04:39:00+00:00",
-"updated": "2026-12-28T04:43:31.684862+00:00",
+"updated": "2026-12-28T04:57:48.759781+00:00",
 "headline": "강변북로 일산방향 추돌사고…영동대교 진입램프 전면 통제",
 "cat": "교통",
 "regions": [
@@ -147,6 +183,13 @@
 "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PdDQ3cS1wd2lDUkwzVU5sWFNzV3VaM0t4S1ZuVjFZdnhtd2R0TlFuMm9qeXNpdEw4U05hcWZPa0xER2pQQ0hLeVc1U2J5YUpDdjQ2SFF1MzhCQmNaV3R5R0V3VWVMUXp1WEVmNnpR?oc=5",
 "time": "2026-12-28T04:39:00+00:00",
 "stage": "얼럿"
+},
+{
+"title": "[속보] 강변북로 일산방향 추돌사고…영동대교 진입램프 전면 통제",
+"source": "이투데이",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GNnJIcU1hbEhZaklaUUQ4ZmszUUxuT241c2V4Q003R0h5anluRzdOU3Z5V2JyYTJJQThZZTlHekFkMEpRbG1tOTN4THF5NWFTMDFCMQ?oc=5",
+"time": "2026-12-28T04:39:00+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
@@ -3456,48 +3499,13 @@
 "제설제",
 "해제"
 ]
-},
-{
-"id": "viewAKR202612280477000620050",
-"first": "2026-12-28T00:50:03+00:00",
-"last": "2026-12-28T00:50:03+00:00",
-"updated": "2026-12-28T00:57:14.605066+00:00",
-"headline": "원주시, 공무원 사칭 환경설비 설치 요구 사기 주의보",
-"cat": "재난",
-"regions": [
-"강원"
-],
-"sources": [
-"연합뉴스"
-],
-"updates": [
-{
-"title": "원주시, 공무원 사칭 환경설비 설치 요구 사기 주의보",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261228047700062",
-"time": "2026-12-28T00:50:03+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "원주시, 공무원 사칭 환경설비 설치 요구 사기 주의보",
-"tok": [
-"공무원",
-"사기",
-"사칭",
-"설치",
-"요구",
-"원주시",
-"주의보",
-"환경설비"
-]
 }
 ],
 "sns": {
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.2,
+"base": 0.3,
 "spike": false
 },
 "화재": {
@@ -3521,8 +3529,8 @@
 "spike": false
 },
 "붕괴": {
-"n30": 2,
-"base": 0.8,
+"n30": 0,
+"base": 0.9,
 "spike": false
 },
 "대피": {
@@ -3536,7 +3544,7 @@
 "spike": false
 },
 "속보": {
-"n30": 4,
+"n30": 3,
 "base": 0.1,
 "spike": false
 },
@@ -3547,7 +3555,7 @@
 },
 "사고": {
 "n30": 0,
-"base": 2.4,
+"base": 2.1,
 "spike": false
 },
 "실종": {
@@ -3632,16 +3640,6 @@
 "time": "2026-12-28T04:28:14Z",
 "term": "속보",
 "url": "https://www.youtube.com/watch?v=M7XWnLSLQNM"
-},
-{
-"text": "그시절 내 마음을 불태웠던 엔딩\n이상하네 댕댕이인줄 알았는데 지옥 왔더니 케로베로스로 진화했어요\n이거 때문에 인생 완전히붕괴되고 아직까지도 발더게에 몸담고있습니다 실화입니다",
-"handle": "dawnhauz.bsky.social",
-"name": "노트",
-"time": "2026-12-28T04:26:49.941Z",
-"likes": 4,
-"reposts": 0,
-"url": "https://bsky.app/profile/dawnhauz.bsky.social/post/3n5pcejjpxc24",
-"term": "붕괴"
 },
 {
 "platform": "YouTube",
@@ -3763,17 +3761,17 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.32,
+"지진": 0.39,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.14,
-"붕괴": 0.86,
-"대피": 0.49,
+"폭발": 0.13,
+"붕괴": 0.77,
+"대피": 0.44,
 "미사일": 0.05,
-"속보": 0.14,
-"지하철": 0.64,
-"사고": 2.15,
+"속보": 0.13,
+"지하철": 0.68,
+"사고": 1.94,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
