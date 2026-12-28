@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-28T16:16:02.967710+00:00",
+"updated": "2026-12-28T16:18:34.255152+00:00",
 "errors": [],
 "events": [
 {
 "id": "3FyczN3dTB4Wl9IbWREdAoc51302",
 "first": "2026-12-28T13:02:37+00:00",
 "last": "2026-12-28T16:12:41+00:00",
-"updated": "2026-12-28T16:16:02.967710+00:00",
+"updated": "2026-12-28T16:18:34.255152+00:00",
 "headline": "광주교대, '조희대 탄핵소추' 규탄 결의 채택 후 폐회…광주·전남서 두 번째",
 "cat": "정치",
 "regions": [
@@ -23,6 +23,7 @@
 "경향신문",
 "뉴스1",
 "뉴시스",
+"대구신문",
 "데일리안",
 "매일신문",
 "부산일보"
@@ -99,6 +100,13 @@
 "stage": "속보"
 },
 {
+"title": "[속보] 경북대 학생총회, 대법원장 탄핵소추 규탄 안건 가결...99.4% 찬성",
+"source": "대구신문",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DcE1oWV9ZSTBKZjk5ampXUVRfbnRyRm5xbWNYOWJTSFZYaWQwdG1HY2pIbVZjbG12QjUzNmhZN3ZndmdheDkxbWZpMzhLOG9qZ0I5cjBkaGVPMTBuQ2QyM0pVakVlenZ6Xy1z?oc=5",
+"time": "2026-12-28T16:00:26+00:00",
+"stage": "속보"
+},
+{
 "title": "[속보]`찬성 4844표` 경북대 학생총회 `曺탄핵소추 규탄` 압도적 가결",
 "source": "매일신문",
 "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5am53NGd4VXE5ZE1QV0x6bjZsU1FFYUNPcDhBNzRBYVVtUTl2ek9FTlVHbGlBUFpGTF8wOHRMcjN1b0NuSzJycGQ0X01qNVpJLXFHeWxBTVdJSFNXbHBQbURn?oc=5",
@@ -149,6 +157,7 @@
 "번지",
 "번째",
 "부경대",
+"안건",
 "압도적",
 "전남서",
 "조희대",
@@ -4787,7 +4796,7 @@
 },
 "폭발": {
 "n30": 5,
-"base": 0.6,
+"base": 0.5,
 "spike": true
 },
 "붕괴": {
@@ -4806,7 +4815,7 @@
 "spike": false
 },
 "속보": {
-"n30": 7,
+"n30": 6,
 "base": 0.1,
 "spike": true
 },
@@ -5017,32 +5026,32 @@
 {
 "term": "폭발",
 "n30": 5,
-"base": 0.6,
+"base": 0.5,
 "spike": true,
-"since": "2026-12-28T16:16:02.967710+00:00"
+"since": "2026-12-28T16:18:34.255152+00:00"
 },
 {
 "term": "속보",
-"n30": 7,
+"n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-28T16:16:02.967710+00:00"
+"since": "2026-12-28T16:18:34.255152+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.71,
-"폭발": 0.5,
+"정전": 0.74,
+"폭발": 0.45,
 "붕괴": 0.05,
 "대피": 0.05,
-"미사일": 0.71,
+"미사일": 0.74,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 1.73,
+"사고": 1.76,
 "실종": 0.05,
-"단수": 0.45,
+"단수": 0.41,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
