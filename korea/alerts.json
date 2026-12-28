@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T06:58:34.874065+00:00",
+"updated": "2026-12-28T07:00:48.680716+00:00",
 "errors": [],
 "events": [
 {
@@ -190,6 +190,40 @@
 "폄훼",
 "폭풍",
 "후설득"
+]
+},
+{
+"id": "tyamtnRDVWa0l1V3hUamcoc50645",
+"first": "2026-12-28T06:45:00+00:00",
+"last": "2026-12-28T06:45:00+00:00",
+"updated": "2026-12-28T07:00:48.680716+00:00",
+"headline": "속보 국회, 헌재에 조희대 측 반박 서면 제출...\"절차 준수한 소추\"",
+"cat": "정치",
+"regions": [],
+"sources": [
+"YTN"
+],
+"updates": [
+{
+"title": "속보 국회, 헌재에 조희대 측 반박 서면 제출...\"절차 준수한 소추\"",
+"source": "YTN",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jN1pNUldpVnRCS0V5aExWeEViYy1OejB1d1JaRXd1aXZLRGtjTjl2SUlzbUMtcWh2eDc2alRWaVFROWt5YTR2YzJUVC1CaGtyamtnRDVWa0l1V3hUamc?oc=5",
+"time": "2026-12-28T06:45:00+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "속보 국회, 헌재에 조희대 측 반박 서면 제출...\"절차 준수한 소추\"",
+"tok": [
+"국회",
+"반박",
+"서면",
+"소추",
+"절차",
+"제출",
+"조희대",
+"준수한",
+"헌재"
 ]
 },
 {
@@ -3103,61 +3137,6 @@
 "12뉴스",
 "주요뉴스"
 ]
-},
-{
-"id": "FJTRVZZcDFrdzFPMkpxUQoc50238",
-"first": "2026-12-28T02:38:12+00:00",
-"last": "2026-12-28T03:01:07+00:00",
-"updated": "2026-12-28T03:15:45.221420+00:00",
-"headline": "靑 \"연말연시 인파 밀집 예상 390개소, 경찰 등 4.69만명 투입\"",
-"cat": "사회",
-"regions": [],
-"sources": [
-"뉴시스",
-"머니투데이",
-"조선일보"
-],
-"updates": [
-{
-"title": "[속보]靑 \"연말연시 인파 밀집 예상 390개소, 경찰 등 4.69만명 투입\"",
-"source": "머니투데이",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sOTJLTjdfSG4tdkpWWm9id1BkX1RkMVpPbTJmZ01VeTlnSGhxSExFOG8wLVZtRXduX1ZHQzN5LXNjTlpKdE44Y2J2Y2pqZFR4TVc4Y2V5RS01OW02UnZ1NDVXc21zY0hCNHY0RNIBckFVX3lxTE5uOUZ1TEJJRnhFU0dQbmtuU3pRQmprMFBkckpMaHZUMFB0b0Q5RVJ3NU5lem5tTEY0TDNLdjBZMXVjQ3NjY2Iydk00QkRORDVpZWpSUTRrQjZRUTlzdWI5SExqeFJTRVZZcDFrdzFPMkpxUQ?oc=5",
-"time": "2026-12-28T02:38:12+00:00",
-"stage": "얼럿"
-},
-{
-"title": "靑 \"연말연시 390곳에 4만6900명 투입…인파 안전 최우선\"",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261228_0003925741",
-"time": "2026-12-28T02:50:46+00:00",
-"stage": "후속"
-},
-{
-"title": "靑 “‘인파 밀집’ 예상 390곳에 4만6900명 투입... 신속 대응”",
-"source": "조선일보",
-"link": "https://www.chosun.com/economy/economy_general/2026/12/28/GNSTCMJQGI4DCMZUHEZTEZJZHA/",
-"time": "2026-12-28T03:01:07+00:00",
-"stage": "후속"
-}
-],
-"level": "URGENT",
-"latest": "靑 “‘인파 밀집’ 예상 390곳에 4만6900명 투입... 신속 대응”",
-"tok": [
-"390개소",
-"390곳",
-"4만6900명",
-"69만명",
-"경찰",
-"대응",
-"밀집",
-"신속",
-"안전",
-"연말연시",
-"예상",
-"인파",
-"최우선",
-"투입"
-]
 }
 ],
 "sns": {
@@ -3169,7 +3148,7 @@
 },
 "화재": {
 "n30": 1,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "불났": {
@@ -3179,17 +3158,17 @@
 },
 "정전": {
 "n30": 1,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "폭발": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "붕괴": {
 "n30": 0,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "대피": {
@@ -3198,23 +3177,23 @@
 "spike": false
 },
 "미사일": {
-"n30": 3,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 7,
+"n30": 5,
 "base": 0.2,
 "spike": true
 },
 "지하철": {
-"n30": 2,
+"n30": 1,
 "base": 0.7,
 "spike": false
 },
 "사고": {
 "n30": 3,
-"base": 3.6,
+"base": 3.5,
 "spike": false
 },
 "실종": {
@@ -3424,24 +3403,24 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 7,
+"n30": 5,
 "base": 0.2,
 "spike": true,
-"since": "2026-12-28T06:58:34.874065+00:00"
+"since": "2026-12-28T07:00:48.680716+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 0.56,
+"화재": 0.6,
 "불났": 0.05,
-"정전": 0.56,
+"정전": 0.6,
 "폭발": 0.05,
-"붕괴": 0.41,
-"대피": 0.31,
+"붕괴": 0.37,
+"대피": 0.28,
 "미사일": 0.05,
-"속보": 0.19,
-"지하철": 0.74,
-"사고": 3.49,
+"속보": 0.17,
+"지하철": 0.77,
+"사고": 3.34,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
