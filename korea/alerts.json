@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T22:11:18.240525+00:00",
+"updated": "2026-12-28T22:13:31.982950+00:00",
 "errors": [],
 "events": [
 {
@@ -2673,7 +2673,7 @@
 },
 "지하철": {
 "n30": 4,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "사고": {
@@ -2906,14 +2906,14 @@
 "n30": 7,
 "base": 0.2,
 "spike": true,
-"since": "2026-12-28T22:11:18.240525+00:00"
+"since": "2026-12-28T22:13:31.982950+00:00"
 },
 {
 "term": "속보",
 "n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-28T22:11:18.240525+00:00"
+"since": "2026-12-28T22:13:31.982950+00:00"
 }
 ],
 "baseline": {
@@ -2921,13 +2921,13 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.18,
+"폭발": 0.16,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.55,
-"사고": 0.62,
+"지하철": 0.6,
+"사고": 0.66,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3112,6 +3112,24 @@
 },
 "trends": [
 {
+"term": "kbo 리그",
+"traffic": "200+",
+"time": "2026-12-28T21:10:00+00:00",
+"news": [
+{
+"title": "CJ ENM, KBO리그 유무선 중계권 2031년까지 독점 연장…5년 계약 체결",
+"source": "제민일보",
+"link": "https://www.jemin.com/news/articleView.html?idxno=855868"
+},
+{
+"title": "공식 발표 임박! 프로야구, 티빙으로 5년 더 봐야한다…핵심 궁금증은?",
+"source": "조선일보",
+"link": "https://www.chosun.com/sports/baseball/2026/12/29/G5SGKMBSGBSWIMRTMI2DEOLBGQ/"
+}
+],
+"new": true
+},
+{
 "term": "한화오션",
 "traffic": "100+",
 "time": "2026-12-28T21:00:00+00:00",
@@ -3269,24 +3287,6 @@
 "title": "이효리→성유리, 22년 만 '핑클' 컴백에 진심..멤버들 나란히 '열혈' 홍보",
 "source": "Chosunbiz",
 "link": "https://biz.chosun.com/entertainment/enter_general/2026/12/29/MM4GIMBSG5TGCYZZMEZTGMDBG4/"
-}
-],
-"new": true
-},
-{
-"term": "달 착륙",
-"traffic": "500+",
-"time": "2026-12-28T14:00:00+00:00",
-"news": [
-{
-"title": "달 착륙 영상은 조작됐을까…AI가 찾아낸 또 하나의 증거",
-"source": "주간경향",
-"link": "https://weekly.khan.co.kr/article/202612281611001"
-},
-{
-"title": "달 착륙 조작설, AI가 54년 전 영상을 분석했더니…중력가속도 1.75의 의미는? > 뉴스",
-"source": "진해신문",
-"link": "https://www.xn--z92b13lg5f73m.com/bbs/board.php?bo_table=news&wr_id=3625"
 }
 ],
 "new": true
