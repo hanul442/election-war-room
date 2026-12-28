@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T01:22:34.145893+00:00",
+"updated": "2026-12-28T01:24:52.065372+00:00",
 "errors": [],
 "events": [
 {
@@ -32,6 +32,43 @@
 "차량",
 "폭설",
 "피해"
+]
+},
+{
+"id": "mS0kyT1hMdFJFOHRtcUxzoc50118",
+"first": "2026-12-28T01:18:17+00:00",
+"last": "2026-12-28T01:18:17+00:00",
+"updated": "2026-12-28T01:24:52.065372+00:00",
+"headline": "경주시, 캄보디아 공무원 구금 16일 파악…오늘 오후 4시30분 시장 기자회견",
+"cat": "기타",
+"regions": [
+"경북"
+],
+"sources": [
+"경주포커스"
+],
+"updates": [
+{
+"title": "[속보] 경주시, 캄보디아 공무원 구금 16일 파악…오늘 오후 4시30분 시장 기자회견",
+"source": "경주포커스",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZaXVFQ0VRckJIOHBJU2JZRG5jdWI5X2J5OHpueTF0bV9rTWRxLXpyR00wblZURWJZYlFvaHk4SndHQ2Q2QWlUS2pLTnFPcEVXbVdsR0pjdktaSk5mS0kyT1hMdFJFOHRtcUxz?oc=5",
+"time": "2026-12-28T01:18:17+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "경주시, 캄보디아 공무원 구금 16일 파악…오늘 오후 4시30분 시장 기자회견",
+"tok": [
+"16일",
+"4시30분",
+"경주시",
+"공무원",
+"구금",
+"기자회견",
+"시장",
+"오후",
+"캄보디아",
+"파악"
 ]
 },
 {
@@ -3892,37 +3929,6 @@
 "체감온",
 "출근길"
 ]
-},
-{
-"id": "nkRSSLINKcooperRSSREADER2119",
-"first": "2026-12-27T21:19:15+00:00",
-"last": "2026-12-27T21:19:15+00:00",
-"updated": "2026-12-27T21:20:57.073119+00:00",
-"headline": "가구공장 큰불…고시원 화재 20명 대피",
-"cat": "재난",
-"regions": [],
-"sources": [
-"SBS"
-],
-"updates": [
-{
-"title": "가구공장 큰불…고시원 화재 20명 대피",
-"source": "SBS",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911660&plink=RSSLINK&cooper=RSSREADER",
-"time": "2026-12-27T21:19:15+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "가구공장 큰불…고시원 화재 20명 대피",
-"tok": [
-"20명",
-"가구공장",
-"고시원",
-"대피",
-"큰불",
-"화재"
-]
 }
 ],
 "sns": {
@@ -3949,7 +3955,7 @@
 },
 "폭발": {
 "n30": 2,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "붕괴": {
@@ -3968,13 +3974,13 @@
 "spike": false
 },
 "속보": {
-"n30": 6,
+"n30": 5,
 "base": 0.6,
 "spike": true
 },
 "지하철": {
 "n30": 5,
-"base": 0.8,
+"base": 0.9,
 "spike": true
 },
 "사고": {
@@ -4014,7 +4020,7 @@
 "handle": "saickho.bsky.social",
 "name": "DAIN_邪翼狐",
 "time": "2026-12-28T01:10:15.349Z",
-"likes": 2,
+"likes": 3,
 "reposts": 0,
 "url": "https://bsky.app/profile/saickho.bsky.social/post/3n5oxf37boc2o",
 "term": "속보"
@@ -4195,31 +4201,31 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 6,
+"n30": 5,
 "base": 0.6,
 "spike": true,
-"since": "2026-12-28T01:22:34.145893+00:00"
+"since": "2026-12-28T01:24:52.065372+00:00"
 },
 {
 "term": "지하철",
 "n30": 5,
-"base": 0.8,
+"base": 0.9,
 "spike": true,
-"since": "2026-12-28T01:22:34.145893+00:00"
+"since": "2026-12-28T01:24:52.065372+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.1,
-"폭발": 0.7,
+"정전": 0.09,
+"폭발": 0.63,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.6,
-"지하철": 0.86,
-"사고": 0.45,
+"속보": 0.64,
+"지하철": 0.87,
+"사고": 0.41,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4395,19 +4401,55 @@
 },
 "trends": [
 {
+"term": "뉴데일리",
+"traffic": "200+",
+"time": "2026-12-28T00:20:00+00:00",
+"news": [
+{
+"title": "\"현실판 K드라마\" 美·中 달군 탄핵 규탄 학생총회",
+"source": "조선일보",
+"link": "https://www.chosun.com/national/national_general/2026/12/28/6VSMCHC56JED3DM4A4ULBN5L7I/"
+},
+{
+"title": "'과잠' 이어 '교복' 행진‥대학총회 줄이어",
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/replay/2026/nw930/article/10003538_36996.html"
+}
+],
+"new": true
+},
+{
 "term": "장례",
 "traffic": "2000+",
 "time": "2026-12-27T23:50:00+00:00",
 "news": [
 {
-"title": "LG전자 라이프스굿 봉사단, 올해 4천500여 시간 나눔",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261228023000003"
+"title": "3일장 치르는데 1700만원… 유족들은 장례 영수증에 한숨",
+"source": "조선일보",
+"link": "https://www.chosun.com/national/welfare-medical/2026/12/28/FWYONVQ2MNBB5JXUXCNBQIKLVA/"
 },
 {
-"title": "LG전자 라이프스굿 봉사단, 올해 4544시간 봉사",
-"source": "지디넷코리아",
-"link": "https://zdnet.co.kr/view/?no=20261228094050"
+"title": "[장례식장의 경영학 1] 사망자 늘어도 장례식장 경영환경은 제각각",
+"source": "상조장례뉴스",
+"link": "http://www.sjnews.co.kr/news/articleView.html?idxno=76097"
+}
+],
+"new": true
+},
+{
+"term": "구제역",
+"traffic": "100+",
+"time": "2026-12-27T23:40:00+00:00",
+"news": [
+{
+"title": "청주·충주 농장 5곳서 구제역 추가 발생…가축 151마리 처분",
+"source": "충청매일",
+"link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1120071"
+},
+{
+"title": "충북도, 구제역 추가 확산 차단 총력…긴급백신·이동 제한",
+"source": "뉴스핌",
+"link": "https://www.newspim.com/news/view/20261228000210"
 }
 ],
 "new": true
@@ -4515,7 +4557,7 @@
 {
 "title": "미끄러울라, 골목 눈 치우는 주민",
 "source": "뉴시스",
-"link": "https://mobile.newsis.com/photo_view.html?pict_id=NISI20261228_0021580802&provider_id=&cID=&type=Main&catg=&idx=2"
+"link": "https://mobile.newsis.com/photo_view.html?pict_id=NISI20261228_0021580802&pID=1&cID=&sID=1&type=photoMain&idx=3"
 }
 ],
 "new": true
@@ -4534,42 +4576,6 @@
 "title": "권상우, 아내 손태영 부탁에…430억 성수동 건물 공짜로 빌려줬다",
 "source": "매일경제",
 "link": "https://www.mk.co.kr/news/society/12243881"
-}
-],
-"new": true
-},
-{
-"term": "주민등록증",
-"traffic": "100+",
-"time": "2026-12-27T23:00:00+00:00",
-"news": [
-{
-"title": "유효기간 없는 '평생 신분증'…도용·위조 막을 근본 해법은 [주민등록증도 유효기간 생기나]",
-"source": "파이낸셜뉴스",
-"link": "https://www.fnnews.com/news/202612270200071488"
-},
-{
-"title": "타인 신분증으로 진료·경찰 조사까지… 신원인증 개선 시급",
-"source": "파이낸셜뉴스",
-"link": "https://www.fnnews.com/news/202612271827365315"
-}
-],
-"new": true
-},
-{
-"term": "도로시 갓 데스",
-"traffic": "100+",
-"time": "2026-12-27T23:00:00+00:00",
-"news": [
-{
-"title": "승리의 여신: 니케, 2027년 신년 업데이트 내용 발표",
-"source": "디스이즈게임",
-"link": "https://www.thisisgame.com/articles/434782"
-},
-{
-"title": "니케, 27일 신년 방송 연다…새해 첫날 글로벌 일매출 313% 뛴 흥행 공식 이어갈까",
-"source": "위키트리",
-"link": "https://www.wikitree.co.kr/articles/1186706"
 }
 ],
 "new": true
