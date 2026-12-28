@@ -1,7 +1,8 @@
 {
-"updated": "2026-12-28T12:29:10.384122+00:00",
+"updated": "2026-12-28T12:31:27.641116+00:00",
 "errors": [
-"연합뉴스: ParseError"
+"연합뉴스: ParseError",
+"구글뉴스: HTTPError"
 ],
 "news": [
 {
@@ -24,6 +25,16 @@
 ],
 "cat": "정치",
 "breaking": false,
+"warn": null
+},
+{
+"title": "[속보] 광주교대 학생총회, 8시간 만에 개회…조희대 탄핵안 입장 논의",
+"source": "뉴스1",
+"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xZS01NmkySmg1Y1BOVDJjbDJRd0FPcjFCOXdtQUJ3bTZKOUp2UjhMcGxyY2Z1ay1BQXJpR3JZREIzT1hybGU2RHcyM3J1TmpLaVAwa2tqeTN0Q0tyVkIw?oc=5",
+"time": "2026-12-28T12:26:33+00:00",
+"regions": [],
+"cat": "정치",
+"breaking": true,
 "warn": null
 },
 {
@@ -1901,38 +1912,6 @@
 "warn": null
 },
 {
-"title": "[속보] 인천대 ‘대법원장 탄핵·유담 교수 채용 규탄’ 학생총회 정족수 충족",
-"source": "매일경제",
-"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52bzNnRkxpeFNZNWhKNU5jVkpJdTBqRHhjd1l6WXlRVlRVaW9LNHZ4Nnptd1VHUklWeXpUOWRUM2ZhWjRiVDdRWlU5YVp0QmhNLXpZVA?oc=5",
-"time": "2026-12-28T11:30:46+00:00",
-"regions": [
-"인천"
-],
-"cat": "정치",
-"breaking": true,
-"warn": null
-},
-{
-"title": "[속보] 쿠바 대통령 “확전 피하기 위해 가능한 모든 노력할 것”",
-"source": "서울경제",
-"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtQVdlUVpEZW9xV1RWajZnOG1jakFIbWdlajJ1UHo5eGhXVHFQeG9VR1ozamVjV1ZaQndpOWlmS0g4VHpQdGVWeEdiTS1abkhRLUk4VER1ZU5LbENWUnZB0gFTQVVfeXFMUFFkMHJZOXBHUHNxM2pVVG5zX3AycXpwUzFjVWt1SG5ta0tIUUJta0NXNHBmV0E2N0Rrd1FnZFg1ZDQ5QjkyeEI1aXRqcGhRTGhSVk0?oc=5",
-"time": "2026-12-28T11:30:42+00:00",
-"regions": [],
-"cat": "정치",
-"breaking": true,
-"warn": null
-},
-{
-"title": "12월 28일 축구 속보: 맨유, 승리 갈증 해소",
-"source": "Laodong.vn",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVk53YV9Va1FCVXpmS3daZGN3QmFramFYLXNhLXJKQ0QtU0Q1VlRqT0JrZ2E5eFhVMkYybGozb3o0RGdodnpKc0VfT05rV2QtOW9Id2NNa2xUaWxja29wRTRpT3BSR29KeFVaTEtkb05hMjVzNjNWMVhsMElKSTlvanRWdGZRTlJCLXRiQ3VSN2tKWDh3VkhKU0VYNVhhNUxrV1prckw4NXRmbVU?oc=5",
-"time": "2026-12-28T11:30:00+00:00",
-"regions": [],
-"cat": "기타",
-"breaking": true,
-"warn": null
-},
-{
 "title": "국회 찾은 대학생들 \"선 탄핵, 후 설득 안돼\"",
 "source": "SBS",
 "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913172&plink=RSSLINK&cooper=RSSREADER",
@@ -2257,13 +2236,33 @@
 "cat": "기타",
 "breaking": false,
 "warn": null
+},
+{
+"title": "チュ・ヨンフン、キム・ジョングク第一印象回想『けんかも歌もうまい…どうしよう』",
+"source": "조선일보",
+"link": "https://www.chosun.com/jp-entame/entame-topics/2026/12/28/7SBIVS3PIVCEZDJP7CAA666QT4/",
+"time": "2026-12-28T11:14:00+00:00",
+"regions": [],
+"cat": "기타",
+"breaking": false,
+"warn": null
+},
+{
+"title": "대동 계열사 대동모빌리티, 어음 부도…회생절차 따른 지급제한 영향",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261228_0003926608",
+"time": "2026-12-28T11:13:18+00:00",
+"regions": [],
+"cat": "기타",
+"breaking": false,
+"warn": null
 }
 ],
 "regionCounts": {
 "서울": 4,
 "부산": 0,
 "대구": 1,
-"인천": 3,
+"인천": 2,
 "광주": 2,
 "대전": 1,
 "울산": 0,
@@ -2349,11 +2348,11 @@
 ],
 "weather": {
 "서울": {
-"temp": -0.5,
-"feels": -4.6,
-"hum": 48,
+"temp": -0.7,
+"feels": -4.9,
+"hum": 45,
 "rain": 0.0,
-"wind": 6.1,
+"wind": 5.8,
 "code": 1,
 "sky": "대체로 맑음",
 "max": 2.9,
@@ -2365,11 +2364,11 @@
 "pm25g": "나쁨"
 },
 "부산": {
-"temp": 3.3,
-"feels": -0.1,
+"temp": 3.2,
+"feels": -0.3,
 "hum": 66,
 "rain": 0.0,
-"wind": 6.8,
+"wind": 6.9,
 "code": 0,
 "sky": "맑음",
 "max": 7.5,
@@ -2381,7 +2380,7 @@
 "pm25g": "나쁨"
 },
 "대구": {
-"temp": 1.7,
+"temp": 1.6,
 "feels": -1.5,
 "hum": 74,
 "rain": 0.0,
@@ -2397,11 +2396,11 @@
 "pm25g": "보통"
 },
 "인천": {
-"temp": -0.3,
-"feels": -5.8,
-"hum": 58,
+"temp": -0.6,
+"feels": -6.1,
+"hum": 57,
 "rain": 0.0,
-"wind": 17.0,
+"wind": 16.7,
 "code": 1,
 "sky": "대체로 맑음",
 "max": 3.2,
@@ -2413,13 +2412,13 @@
 "pm25g": "나쁨"
 },
 "광주": {
-"temp": 2.1,
+"temp": 2.0,
 "feels": -0.6,
-"hum": 76,
+"hum": 75,
 "rain": 0.0,
-"wind": 1.8,
-"code": 1,
-"sky": "대체로 맑음",
+"wind": 1.6,
+"code": 0,
+"sky": "맑음",
 "max": 7.0,
 "min": 0.1,
 "pop": 87,
@@ -2429,11 +2428,11 @@
 "pm25g": "보통"
 },
 "대전": {
-"temp": -0.0,
-"feels": -3.3,
+"temp": 0.0,
+"feels": -3.2,
 "hum": 87,
 "rain": 0.0,
-"wind": 5.8,
+"wind": 5.2,
 "code": 3,
 "sky": "흐림",
 "max": 5.2,
@@ -2445,11 +2444,11 @@
 "pm25g": "나쁨"
 },
 "울산": {
-"temp": 0.0,
-"feels": -3.5,
-"hum": 80,
+"temp": -0.2,
+"feels": -3.8,
+"hum": 81,
 "rain": 0.0,
-"wind": 7.0,
+"wind": 7.2,
 "code": 0,
 "sky": "맑음",
 "max": 7.4,
@@ -2462,10 +2461,10 @@
 },
 "세종": {
 "temp": 0.4,
-"feels": -2.8,
-"hum": 88,
+"feels": -2.7,
+"hum": 87,
 "rain": 0.0,
-"wind": 5.9,
+"wind": 5.0,
 "code": 3,
 "sky": "흐림",
 "max": 4.1,
@@ -2477,11 +2476,11 @@
 "pm25g": "나쁨"
 },
 "경기": {
-"temp": -0.8,
-"feels": -4.0,
-"hum": 73,
+"temp": -1.1,
+"feels": -4.7,
+"hum": 75,
 "rain": 0.0,
-"wind": 3.3,
+"wind": 5.2,
 "code": 2,
 "sky": "구름 조금",
 "max": 3.2,
@@ -2493,8 +2492,8 @@
 "pm25g": "나쁨"
 },
 "강원": {
-"temp": -4.3,
-"feels": -8.2,
+"temp": -4.4,
+"feels": -8.3,
 "hum": 57,
 "rain": 0.0,
 "wind": 3.4,
@@ -2511,9 +2510,9 @@
 "충북": {
 "temp": -0.3,
 "feels": -3.8,
-"hum": 76,
+"hum": 77,
 "rain": 0.0,
-"wind": 5.7,
+"wind": 5.5,
 "code": 2,
 "sky": "구름 조금",
 "max": 2.0,
@@ -2526,10 +2525,10 @@
 },
 "충남": {
 "temp": -0.1,
-"feels": -3.3,
-"hum": 87,
+"feels": -3.5,
+"hum": 85,
 "rain": 0.0,
-"wind": 5.7,
+"wind": 6.5,
 "code": 1,
 "sky": "대체로 맑음",
 "max": 3.1,
@@ -2541,11 +2540,11 @@
 "pm25g": "나쁨"
 },
 "전북": {
-"temp": 1.0,
-"feels": -2.4,
-"hum": 81,
+"temp": 0.9,
+"feels": -2.5,
+"hum": 82,
 "rain": 0.0,
-"wind": 7.0,
+"wind": 6.9,
 "code": 0,
 "sky": "맑음",
 "max": 6.5,
@@ -2561,9 +2560,9 @@
 "feels": 1.5,
 "hum": 64,
 "rain": 0.0,
-"wind": 18.4,
-"code": 1,
-"sky": "대체로 맑음",
+"wind": 18.1,
+"code": 0,
+"sky": "맑음",
 "max": 7.7,
 "min": 5.6,
 "pop": 24,
@@ -2573,11 +2572,11 @@
 "pm25g": "좋음"
 },
 "경북": {
-"temp": -2.1,
-"feels": -5.9,
-"hum": 80,
+"temp": -2.2,
+"feels": -6.1,
+"hum": 81,
 "rain": 0.0,
-"wind": 7.3,
+"wind": 7.5,
 "code": 1,
 "sky": "대체로 맑음",
 "max": 3.6,
@@ -2589,8 +2588,8 @@
 "pm25g": "보통"
 },
 "경남": {
-"temp": 0.4,
-"feels": -3.4,
+"temp": 0.3,
+"feels": -3.5,
 "hum": 77,
 "rain": 0.0,
 "wind": 8.7,
