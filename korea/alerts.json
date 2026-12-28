@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T08:30:20.746705+00:00",
+"updated": "2026-12-28T08:32:36.215772+00:00",
 "errors": [],
 "events": [
 {
@@ -114,7 +114,7 @@
 "id": "viewAKR202612281402000040814",
 "first": "2026-12-28T08:14:11+00:00",
 "last": "2026-12-28T08:26:16+00:00",
-"updated": "2026-12-28T08:30:20.746705+00:00",
+"updated": "2026-12-28T08:32:36.215772+00:00",
 "headline": "검찰총장 후보에 이정현·박철우·여운국·성창익",
 "cat": "사회",
 "regions": [
@@ -122,11 +122,13 @@
 ],
 "sources": [
 "경향신문",
+"국민일보",
 "뉴스1",
 "뉴스웍스",
 "뉴스핌",
 "뉴시스",
 "매일신문",
+"시사저널",
 "연합뉴스",
 "연합뉴스TV",
 "이데일리",
@@ -216,6 +218,13 @@
 "stage": "2보"
 },
 {
+"title": "[속보] 이재명 정부 초대 검찰총장 후보자 이정현·박철우·성창익·여운국",
+"source": "시사저널",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWTXRBNWM0MEVOQXdUaXZXY0tkcFNvcVZUa2NVNjI3cVhyenFheGFYYUdXQ0JiRVJYYnduM2V6d0dZQkdGR1pteS1CMm1WdGVQdWF4OFVBbHhXc0NnWUV5YWdIMERnM1JfQnVZOHF2WdIBc0FVX3lxTE9Rb1ZWQjZRRzVHS3BwSEl3aFlad3dxRjYwZTVUU0ZId2JEUHB1NTVIdWlJay1TUXhsQkhzVE1CbWNNTkktVFJOSE5PR1FjVkdsMHF6TnU5NXllNzJmYW1jbGdaaUF3NFUtbkx4V2FNd2lJSE0?oc=5",
+"time": "2026-12-28T08:17:51+00:00",
+"stage": "속보"
+},
+{
 "title": "[속보]검찰총장 후보에 이정현·박철우·성창익·여운국",
 "source": "채널A",
 "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11dlJReTk1d3VhMVg3a0l5OWdEN2ItcjlfdW1zaTRUdE5mbHpnU25CU3FFS3hTQ1ZnbGl5SHU2MWE2OHdrSHRFX1lyU0U1RHU0WVkycE1mWXBqQzFOa3fSAWNBVV95cUxPT2ZhSWhCMDZ5TjU2VG9BMGw3djdDdjdwR3FNZ2pWeG52TlFFUV9QQlNHNERpa3lpMkwzUE43eGJNOVdYYTZ6U2FoVnVRbkF6a295bENvUXBoOUZWUURiY19WNmc?oc=5",
@@ -251,6 +260,13 @@
 "stage": "속보"
 },
 {
+"title": "[속보] 李정부 첫 검찰총장 후보⋯박철우·성창익·여운국·이정현",
+"source": "국민일보",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tRmlpNTRhaV9SSkdmV2dUSTdUUHRlaUhRQVdDUGIzWml5V2NLTklYa011OGl3M3BLQ0Q0UTlmMFVvd3dUVzNOcFVPTzhsZ1lOUHdiYkdYLUk?oc=5",
+"time": "2026-12-28T08:25:30+00:00",
+"stage": "속보"
+},
+{
 "title": "李정부 첫 검찰총장 후보 압축…이정현·박철우·성창익·여운국",
 "source": "뉴시스",
 "link": "https://www.newsis.com/view/NISX20261228_0003926248",
@@ -273,6 +289,7 @@
 "여운국",
 "이재명",
 "이정현",
+"초대",
 "추천",
 "후보",
 "후보자",
@@ -3594,7 +3611,7 @@
 },
 "화재": {
 "n30": 0,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "불났": {
@@ -3623,22 +3640,22 @@
 "spike": false
 },
 "미사일": {
-"n30": 6,
-"base": 2.1,
+"n30": 5,
+"base": 2.2,
 "spike": false
 },
 "속보": {
-"n30": 9,
-"base": 1.2,
+"n30": 8,
+"base": 1.0,
 "spike": true
 },
 "지하철": {
 "n30": 3,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "사고": {
-"n30": 3,
+"n30": 4,
 "base": 2.9,
 "spike": false
 },
@@ -3663,12 +3680,22 @@
 "spike": false
 },
 "산불": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 }
 },
 "posts": [
+{
+"text": "李 “취임후 ‘불의의 사망’ 감축에 총력…1000명 이상 목숨 구해”\n\n이 대통령은 이날 자신의 X(엑스·옛 트위터)에 “우리 정부 출범 후 산업재해 사망자, 자살자, 안전사고 사망자, 산불 등 재난피해 사망자가 최소 1000명 이상 줄었다”며 이 같이 올렸다. \n\n이어 “통계숫자로만 확인될 뿐 체감되지는 않는다”며 “그럼에도 이 정부는 출범 직후부터 천수를 못 누린 불의의 사망을 줄이는 데",
+"handle": "leejaemyung-news.bsky.social",
+"name": "이재명 정부 뉴스",
+"time": "2026-12-28T08:30:33.643Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/leejaemyung-news.bsky.social/post/3n5ppydgglk2p",
+"term": "사고"
+},
 {
 "text": "결국 또 전쟁이야? 우익들의 사고방식이란",
 "handle": "penett.bsky.social",
@@ -3885,16 +3912,6 @@
 "url": "https://www.youtube.com/watch?v=e29_Mju7EZw"
 },
 {
-"text": "지금 쿠바에 쏠 미사일이 남아있나?",
-"handle": "dsscrolls.bsky.social",
-"name": "사해문서",
-"time": "2026-12-28T08:00:38.846Z",
-"likes": 1,
-"reposts": 0,
-"url": "https://bsky.app/profile/dsscrolls.bsky.social/post/3n5pocvnj4c25",
-"term": "미사일"
-},
-{
 "platform": "YouTube",
 "text": "\"우리 물건 아닙니다\" 북한 미사일 칩 81개 중 42개가 짝퉁 의심… 회사들이 보낸 뜻밖의 답장 북한이 러시아에 준 미사일을 뜯어보니 답이 온 칩 절반이 짝퉁 의심",
 "handle": "UC7nLPeI_D_LSRGfBu9eCQtQ",
@@ -3925,29 +3942,29 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 9,
-"base": 1.2,
+"n30": 8,
+"base": 1.0,
 "spike": true,
-"since": "2026-12-28T08:30:20.746705+00:00"
+"since": "2026-12-28T08:32:36.215772+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 0.23,
+"화재": 0.21,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.72,
-"붕괴": 0.74,
+"폭발": 0.75,
+"붕괴": 0.77,
 "대피": 0.05,
-"미사일": 2.24,
-"속보": 1.04,
-"지하철": 0.59,
-"사고": 2.93,
+"미사일": 2.22,
+"속보": 0.94,
+"지하철": 0.63,
+"사고": 3.04,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.15,
-"산불": 0.05
+"먹통": 0.24,
+"산불": 0.15
 },
 "errors": [],
 "ytPosts": [
