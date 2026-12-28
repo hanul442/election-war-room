@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T15:19:07.577828+00:00",
+"updated": "2026-12-28T15:21:23.506269+00:00",
 "errors": [],
 "events": [
 {
@@ -440,7 +440,7 @@
 "id": "wNISX20261228_00039266991435",
 "first": "2026-12-28T14:35:42+00:00",
 "last": "2026-12-28T15:10:00+00:00",
-"updated": "2026-12-28T15:14:35.406747+00:00",
+"updated": "2026-12-28T15:21:23.506269+00:00",
 "headline": "뉴욕증시, '美 쿠바 공습'에 하락 출발…나스닥, 0.7%↓",
 "cat": "경제",
 "regions": [],
@@ -460,6 +460,13 @@
 "title": "[속보] 뉴욕증시, 3대 지수 일제히 하락…나스닥 1%대 내림세",
 "source": "CBC뉴스",
 "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBacm1FdnYxWk5iYU9Cd2NHQ0d6bzhnVFlCUGtOdWM2VXVTTTd1azNXWk5Ea2dyRWYyWUxBYWNTUGFlWkp2cUV5a09kSVppZGl1Mi1IOHMyMWNTS0VsbS1ZVjMzSzFUVHM?oc=5",
+"time": "2026-12-28T15:10:00+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보] 뉴욕증시, 3대 지수 일제히 하락…나스닥 1%대 내림세",
+"source": "CBC뉴스",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fMy1WdldBQW5SOW52Z3BTdzFDV1c2emJqUExqQmlINDY4SjdFamxIRFh0VnZsYmRESFJKdHZtRW44X1RCS0xrc2ZrbGE5VDZDRzdORDh6ZkZYdkhiOWdKVk8xaHljZkNv?oc=5",
 "time": "2026-12-28T15:10:00+00:00",
 "stage": "속보"
 }
@@ -4690,11 +4697,6 @@
 "base": 0.1,
 "spike": false
 },
-"폭발": {
-"n30": 3,
-"base": 0.1,
-"spike": false
-},
 "붕괴": {
 "n30": 1,
 "base": 0.1,
@@ -4717,12 +4719,12 @@
 },
 "지하철": {
 "n30": 4,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "사고": {
-"n30": 2,
-"base": 3.9,
+"n30": 1,
+"base": 3.7,
 "spike": false
 },
 "실종": {
@@ -4905,16 +4907,6 @@
 "time": "2026-12-28T14:57:18Z",
 "term": "폭발",
 "url": "https://www.youtube.com/watch?v=wxdDTacqcC8"
-},
-{
-"text": "아니 먀 ㅇ야 버스 타년서 ㄱ보내서 자란데아니 그 뭐지?\n저는 사고 십어서 갖고십어서 산다는 으미엿더야ㅏ ㅁ아시죠",
-"handle": "somegreatday.bsky.social",
-"name": "누룽지우개",
-"time": "2026-12-28T14:49:14.754Z",
-"likes": 1,
-"reposts": 0,
-"url": "https://bsky.app/profile/somegreatday.bsky.social/post/3n5qf5jox4s2w",
-"term": "사고"
 }
 ],
 "spikes": [],
@@ -4928,15 +4920,17 @@
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.54,
-"사고": 3.67,
-"실종": 0.08,
+"지하철": 0.49,
+"사고": 3.4,
+"실종": 0.07,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
 },
-"errors": [],
+"errors": [
+"폭발: HTTPError"
+],
 "ytPosts": [
 {
 "platform": "YouTube",
