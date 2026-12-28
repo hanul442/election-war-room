@@ -1,7 +1,39 @@
 {
-"updated": "2026-12-28T23:54:21.811931+00:00",
+"updated": "2026-12-28T23:56:39.376272+00:00",
 "errors": [],
 "events": [
+{
+"id": "wNISX20261229_00039269532353",
+"first": "2026-12-28T23:53:28+00:00",
+"last": "2026-12-28T23:53:28+00:00",
+"updated": "2026-12-28T23:56:39.376272+00:00",
+"headline": "고령 단독주택서 화재, 1시간 30여분 만에 진화",
+"cat": "재난",
+"regions": [],
+"sources": [
+"뉴시스"
+],
+"updates": [
+{
+"title": "고령 단독주택서 화재, 1시간 30여분 만에 진화",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261229_0003926953",
+"time": "2026-12-28T23:53:28+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "고령 단독주택서 화재, 1시간 30여분 만에 진화",
+"tok": [
+"1시간",
+"30여분",
+"고령",
+"단독주택서",
+"만에",
+"진화",
+"화재"
+]
+},
 {
 "id": "3FyczN3dTB4Wl9IbWREdAoc51302",
 "first": "2026-12-28T13:02:37+00:00",
@@ -3004,17 +3036,17 @@
 },
 "정전": {
 "n30": 2,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "폭발": {
-"n30": 1,
-"base": 1.5,
+"n30": 0,
+"base": 1.4,
 "spike": false
 },
 "붕괴": {
 "n30": 1,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "대피": {
@@ -3028,14 +3060,14 @@
 "spike": false
 },
 "속보": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "지하철": {
 "n30": 7,
-"base": 2.2,
-"spike": true
+"base": 2.6,
+"spike": false
 },
 "사고": {
 "n30": 1,
@@ -3084,7 +3116,7 @@
 "handle": "bbobbos2.bsky.social",
 "name": "뽀뽀",
 "time": "2026-12-28T23:52:14.446Z",
-"likes": 9,
+"likes": 14,
 "reposts": 0,
 "url": "https://bsky.app/profile/bbobbos2.bsky.social/post/3n5rdidhdx22b",
 "term": "지하철"
@@ -3164,16 +3196,6 @@
 "time": "2026-12-28T23:25:35Z",
 "term": "속보",
 "url": "https://www.youtube.com/watch?v=4OvTEB5gPbQ"
-},
-{
-"text": "내가 공사장에 폭발물을 던쟈도 이쯤되면 내 탓이 아니지 않을까?",
-"handle": "qwari.bsky.social",
-"name": "꽈리",
-"time": "2026-12-28T23:25:03.248Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/qwari.bsky.social/post/3n5rbxuzkds22",
-"term": "폭발"
 },
 {
 "platform": "YouTube",
@@ -3266,27 +3288,19 @@
 "url": "https://www.youtube.com/watch?v=-ezU9YmReek"
 }
 ],
-"spikes": [
-{
-"term": "지하철",
-"n30": 7,
-"base": 2.2,
-"spike": true,
-"since": "2026-12-28T23:54:21.811931+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.24,
-"폭발": 1.45,
-"붕괴": 0.24,
+"정전": 0.32,
+"폭발": 1.3,
+"붕괴": 0.32,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 2.61,
-"사고": 0.64,
+"지하철": 2.95,
+"사고": 0.68,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
