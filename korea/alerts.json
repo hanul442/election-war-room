@@ -1,21 +1,30 @@
 {
-"updated": "2026-12-28T07:05:15.063879+00:00",
+"updated": "2026-12-28T07:07:30.881100+00:00",
 "errors": [],
 "events": [
 {
 "id": "mdIeWpEVzNkMzNfOTJ4dwoc50701",
 "first": "2026-12-28T07:01:04+00:00",
-"last": "2026-12-28T07:02:00+00:00",
-"updated": "2026-12-28T07:05:15.063879+00:00",
+"last": "2026-12-28T07:04:10+00:00",
+"updated": "2026-12-28T07:07:30.881100+00:00",
 "headline": "특검, 선관위 직원 2명 구속영장 청구…전산 보안 부실 은폐·조작 의혹",
 "cat": "기타",
 "regions": [],
 "sources": [
 "경향신문",
+"뉴시스",
+"머니투데이",
 "연합뉴스",
 "한국경제"
 ],
 "updates": [
+{
+"title": "특검, 선관위 직원 2명 구속영장 청구…보안관리 부실 은폐 의혹",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261228_0003926120",
+"time": "2026-12-28T07:00:00+00:00",
+"stage": "후속"
+},
 {
 "title": "[속보] 특검, 선관위 직원 2명 구속영장 청구…전산 보안 부실 은폐·조작 의혹",
 "source": "한국경제",
@@ -36,10 +45,17 @@
 "link": "https://www.khan.co.kr/article/202612281602001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
 "time": "2026-12-28T07:02:00+00:00",
 "stage": "속보"
+},
+{
+"title": "[속보]선관위 특검, '직권남용 등 혐의' 선관위 직원 2명 구속영장 청구",
+"source": "머니투데이",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxOUJXdUo2ZE5fTEt4MlF4MjdDNnpZanczb0pjSzVIR3NJUmhpSkJqbm9qSVJSSDA2SnJFV0tZUVpzb0JIUGhEOHZabS1qcnBVOUdpTUxTVTlLWHZ0YkM2N18xd1Mzc1ZzbUdN0gFwQVVfeXFMTmxJMTFSM3lpYjc2MlIxWGxFNnliZy0ta2hhZ0JuWXVpNTVROUpWNlR1Rm81ZkVnYkZlSDBteHMtOHM3QVhyUHFQODlGUXY1Slk1eFNOY1Z4VC1PWjBpZEs1ZHUwZENzVXZmVFVscVJjQw?oc=5",
+"time": "2026-12-28T07:04:10+00:00",
+"stage": "속보"
 }
 ],
 "level": "BULLETIN",
-"latest": "선관위특검, ‘보안관리 부실 은폐·허위보고 의혹’ 선관위 2명 구속영장 청구",
+"latest": "선관위 특검, '직권남용 등 혐의' 선관위 직원 2명 구속영장 청구",
 "tok": [
 "2명",
 "공무원",
@@ -52,10 +68,12 @@
 "은폐",
 "전산",
 "조작",
+"직권남용",
 "직원",
 "청구",
 "특검",
-"허위보고"
+"허위보고",
+"혐의"
 ]
 },
 {
@@ -3112,7 +3130,7 @@
 },
 "화재": {
 "n30": 1,
-"base": 0.6,
+"base": 0.7,
 "spike": false
 },
 "불났": {
@@ -3122,12 +3140,12 @@
 },
 "정전": {
 "n30": 1,
-"base": 0.6,
+"base": 0.7,
 "spike": false
 },
 "폭발": {
 "n30": 1,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "붕괴": {
@@ -3141,7 +3159,7 @@
 "spike": false
 },
 "미사일": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -3152,12 +3170,12 @@
 },
 "지하철": {
 "n30": 0,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "사고": {
 "n30": 0,
-"base": 3.1,
+"base": 2.8,
 "spike": false
 },
 "실종": {
@@ -3347,16 +3365,16 @@
 "spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.68,
+"화재": 0.71,
 "불났": 0.05,
-"정전": 0.68,
-"폭발": 0.24,
-"붕괴": 0.3,
-"대피": 0.23,
+"정전": 0.71,
+"폭발": 0.32,
+"붕괴": 0.27,
+"대피": 0.21,
 "미사일": 0.05,
-"속보": 0.14,
-"지하철": 0.71,
-"사고": 2.8,
+"속보": 0.13,
+"지하철": 0.64,
+"사고": 2.52,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
