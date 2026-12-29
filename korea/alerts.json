@@ -1,7 +1,39 @@
 {
-"updated": "2026-12-29T04:49:52.070625+00:00",
+"updated": "2026-12-29T04:52:06.912189+00:00",
 "errors": [],
 "events": [
+{
+"id": "wNISX20261229_00039273180448",
+"first": "2026-12-29T04:48:32+00:00",
+"last": "2026-12-29T04:48:32+00:00",
+"updated": "2026-12-29T04:52:06.912189+00:00",
+"headline": "산타 카리나 다음은 산타 박해일…알고보니 10년 경력자",
+"cat": "재난",
+"regions": [],
+"sources": [
+"뉴시스"
+],
+"updates": [
+{
+"title": "산타 카리나 다음은 산타 박해일…알고보니 10년 경력자",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261229_0003927318",
+"time": "2026-12-29T04:48:32+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "산타 카리나 다음은 산타 박해일…알고보니 10년 경력자",
+"tok": [
+"10년",
+"경력자",
+"다음",
+"박해일",
+"산타",
+"알고보니",
+"카리나"
+]
+},
 {
 "id": "icW5OeTlyY2ZaS1h5bFNnoc50158",
 "first": "2026-12-29T01:58:00+00:00",
@@ -3549,38 +3581,6 @@
 "아무",
 "장동혁"
 ]
-},
-{
-"id": "WQydXRIUFcyTTVSMGVvZwoc50109",
-"first": "2026-12-29T01:09:09+00:00",
-"last": "2026-12-29T01:09:09+00:00",
-"updated": "2026-12-29T01:15:37.324255+00:00",
-"headline": "李대통령 \"과도한 조직이기주의·억지주장…흔들림 있어선 안돼\"",
-"cat": "정치",
-"regions": [],
-"sources": [
-"머니투데이"
-],
-"updates": [
-{
-"title": "[속보]李대통령 \"과도한 조직이기주의·억지주장…흔들림 있어선 안돼\"",
-"source": "머니투데이",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8weGlEOHI4ZEVQb0lpQ3I5V3VqM09LMEVyLWVpOTVsZUMwb3FMWGp5ZlIzTk5TM1VDcXl5SUFXbVN6alc0bV9OSXpSdXJ3RS1KVWc0V3lZSG4yS09nYW1JWUNTd1RnUHZwUld2UdIBckFVX3lxTE1aZzdNRlZ4MEs2dnhBLXlCb0pDOTg3Vl9QSnd4d1NlcWM2NFdlWmg0VzhkcWFKVTJpN3NLRnpJdFhQWjZ3bWdLNVF2QTlkZzBDbWtlcEJrNUtjOVNBTmFiY0FtdWQydXRIUFcyTTVSMGVvZw?oc=5",
-"time": "2026-12-29T01:09:09+00:00",
-"stage": "얼럿"
-}
-],
-"level": "URGENT",
-"latest": "李대통령 \"과도한 조직이기주의·억지주장…흔들림 있어선 안돼\"",
-"tok": [
-"李대통령",
-"과도한",
-"안돼",
-"억지주장",
-"있어선",
-"조직이기주",
-"흔들림"
-]
 }
 ],
 "sns": {
@@ -3591,7 +3591,7 @@
 "spike": false
 },
 "화재": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -3607,12 +3607,12 @@
 },
 "폭발": {
 "n30": 1,
-"base": 0.7,
+"base": 0.8,
 "spike": false
 },
 "붕괴": {
 "n30": 2,
-"base": 0.7,
+"base": 0.9,
 "spike": false
 },
 "대피": {
@@ -3631,18 +3631,18 @@
 "spike": false
 },
 "지하철": {
-"n30": 0,
-"base": 0.8,
+"n30": 1,
+"base": 0.7,
 "spike": false
 },
 "사고": {
 "n30": 0,
-"base": 0.9,
+"base": 0.8,
 "spike": false
 },
 "실종": {
 "n30": 0,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "단수": {
@@ -3667,6 +3667,16 @@
 }
 },
 "posts": [
+{
+"text": "주변에 지하철 없음... 나도 지하철에서 해보고 싶은데ㅠㅠ 아쉽다\n#섹블 #섹트",
+"handle": "jjjjjjj73.bsky.social",
+"name": "sslo",
+"time": "2026-12-29T04:51:05.340Z",
+"likes": 1,
+"reposts": 0,
+"url": "https://bsky.app/profile/jjjjjjj73.bsky.social/post/3n5ru6uxwq22j",
+"term": "지하철"
+},
 {
 "text": "나진짜 헤바론같이 남자한테 인기많은 남성호르몬 폭발하는 타입 좋아하는듯\n\n남자들이 형 ㅋㅋ 할 인상들이 기여워 저진짜 헤바론이 너무 기여워요 ㅋㅋㅋ",
 "handle": "otakupang.bsky.social",
@@ -3890,18 +3900,18 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.87,
+"지진": 0.88,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.77,
-"붕괴": 0.87,
+"폭발": 0.79,
+"붕괴": 0.98,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.72,
-"사고": 0.84,
-"실종": 0.69,
+"지하철": 0.75,
+"사고": 0.76,
+"실종": 0.62,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
