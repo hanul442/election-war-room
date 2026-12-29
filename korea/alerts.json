@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T10:13:16.941071+00:00",
+"updated": "2026-12-29T10:15:32.110630+00:00",
 "errors": [],
 "events": [
 {
@@ -4388,7 +4388,7 @@
 "spike": false
 },
 "화재": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -4419,7 +4419,7 @@
 },
 "미사일": {
 "n30": 4,
-"base": 0.8,
+"base": 0.9,
 "spike": false
 },
 "속보": {
@@ -4429,12 +4429,12 @@
 },
 "지하철": {
 "n30": 7,
-"base": 0.7,
+"base": 0.6,
 "spike": true
 },
 "사고": {
 "n30": 3,
-"base": 1.9,
+"base": 2.0,
 "spike": false
 },
 "실종": {
@@ -4454,7 +4454,7 @@
 },
 "먹통": {
 "n30": 0,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "산불": {
@@ -4465,11 +4465,21 @@
 },
 "posts": [
 {
+"text": "그런데 생각해보니 죽음 태세까지 있는 사자무에게 화염 태세가 없는 걸 보면...뿔인간들은 평소에 화재 대책을 안 세워서 메스메르에게 진 게 아닌지(설마",
+"handle": "ndnightdweller.bsky.social",
+"name": "ND",
+"time": "2026-12-29T10:13:53.946Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/ndnightdweller.bsky.social/post/3n5sga4cjck25",
+"term": "화재"
+},
+{
 "text": "팬픽 쓸 때 필요한 것\n머슬메모리(현재 전량 실종됨)",
 "handle": "within-crystal.bsky.social",
 "name": "미저씨",
 "time": "2026-12-29T10:11:27.950Z",
-"likes": 0,
+"likes": 1,
 "reposts": 0,
 "url": "https://bsky.app/profile/within-crystal.bsky.social/post/3n5sg35rw2s2p",
 "term": "실종"
@@ -4690,27 +4700,27 @@
 {
 "term": "지하철",
 "n30": 7,
-"base": 0.7,
+"base": 0.6,
 "spike": true,
-"since": "2026-12-29T10:13:16.941071+00:00"
+"since": "2026-12-29T10:15:32.110630+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 0.05,
+"화재": 0.15,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.27,
+"붕괴": 0.24,
 "대피": 0.05,
-"미사일": 0.86,
-"속보": 0.06,
-"지하철": 0.62,
-"사고": 1.97,
-"실종": 0.15,
+"미사일": 0.87,
+"속보": 0.05,
+"지하철": 0.56,
+"사고": 2.07,
+"실종": 0.24,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.69,
+"먹통": 0.62,
 "산불": 0.05
 },
 "errors": [],
@@ -4945,6 +4955,24 @@
 "new": true
 },
 {
+"term": "탄핵",
+"traffic": "5000+",
+"time": "2026-12-29T08:30:00+00:00",
+"news": [
+{
+"title": "[속보] 헌재 \"대법관 격려금, 대법원장의 사실상 관여 여부가 쟁점\"",
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/news/2026/society/article/10003947_36918.html"
+},
+{
+"title": "[속보] 헌재, 국회 측에 6개 曺 탄핵소추 사유별 보완 요구",
+"source": "조선일보",
+"link": "https://www.chosun.com/national/court_law/2026/12/29/JFAEMFF4N5D5FICYKUDAFGEYTU/"
+}
+],
+"new": true
+},
+{
 "term": "대한민국 청와대",
 "traffic": "1000+",
 "time": "2026-12-29T08:30:00+00:00",
@@ -4958,24 +4986,6 @@
 "title": "김혜경 여사, 서울대학교어린이병원 크리스마스 희망나눔 행사 - 사진 | 멀티미디어",
 "source": "대한민국 정책브리핑",
 "link": "https://www.korea.kr/multi/policyPhotoView.do?bbsKey=74996&pageIndex=1"
-}
-],
-"new": true
-},
-{
-"term": "탄핵",
-"traffic": "5000+",
-"time": "2026-12-29T08:30:00+00:00",
-"news": [
-{
-"title": "[속보]헌재, 조희대 측에 “이재명 사건 예외적 신속 기일지정 이유 밝혀달라”",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202612291636001"
-},
-{
-"title": "[속보] 헌재, 국회 측에 6개 曺 탄핵소추 사유별 보완 요구",
-"source": "조선일보",
-"link": "https://www.chosun.com/national/court_law/2026/12/29/JFAEMFF4N5D5FICYKUDAFGEYTU/"
 }
 ],
 "new": true
