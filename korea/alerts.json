@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T18:49:10.784428+00:00",
+"updated": "2026-12-29T18:51:29.275544+00:00",
 "errors": [],
 "events": [
 {
@@ -139,7 +139,7 @@
 "id": "dUYVBIQS1oUDBQWm9Fa3coc51827",
 "first": "2026-12-29T18:27:34+00:00",
 "last": "2026-12-29T18:27:34+00:00",
-"updated": "2026-12-29T18:33:11.074087+00:00",
+"updated": "2026-12-29T18:51:29.275544+00:00",
 "headline": "NBA 역대급 초대형 빅딜 탄생! GSW 커리-갈매기 듀오 만났다→'충격 결단' 우승 위해 왕조 주역도 내보냈다",
 "cat": "기타",
 "regions": [],
@@ -153,10 +153,17 @@
 "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5abDU2MDdYRnAtSFNEdVoyT2RsVlB4bk1CNDFFZnNXRkN5YkZ0Q1czS0VBSmdPd3Z0MFFPMndSYnZla3d2bzhlTXZJSnE3Z1Q3blN5Z2FvVkhsZ1dUYVBIQS1oUDBQWm9Fa3c?oc=5",
 "time": "2026-12-29T18:27:34+00:00",
 "stage": "얼럿"
+},
+{
+"title": "[속보] NBA 역대급 초대형 빅딜 탄생! GSW 충격 결단→커리-갈매기 듀오 뜬다... 우승 위해 왕조 주역마저 포기",
+"source": "루키",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DbjBNdngxSGZXSVpWdHVRNnAwYnNxNXNiRklQb01SZExSaE5yelJZTWctOFg4MU81Y0RpNHkzZzdsSzdtYzFDdUJGalBPYm1nby1JekE3Y0EwS0lCYzE4M2FjUlNmemozTVhJ?oc=5",
+"time": "2026-12-29T18:27:34+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
-"latest": "NBA 역대급 초대형 빅딜 탄생! GSW 커리-갈매기 듀오 만났다→'충격 결단' 우승 위해 왕조 주역도 내보냈다",
+"latest": "NBA 역대급 초대형 빅딜 탄생! GSW 충격 결단→커리-갈매기 듀오 뜬다... 우승 위해 왕조 주역마저 포기",
 "tok": [
 "GSW",
 "NBA",
@@ -164,6 +171,7 @@
 "결단",
 "내보냈다",
 "듀오",
+"뜬다",
 "만났다",
 "빅딜",
 "역대급",
@@ -171,10 +179,12 @@
 "우승",
 "위해",
 "주역",
+"주역마저",
 "초대형",
 "충격",
 "커리",
-"탄생"
+"탄생",
+"포기"
 ]
 },
 {
@@ -1798,7 +1808,7 @@
 "spike": false
 },
 "붕괴": {
-"n30": 1,
+"n30": 0,
 "base": 0.5,
 "spike": false
 },
@@ -1813,9 +1823,9 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 2,
@@ -1824,12 +1834,7 @@
 },
 "사고": {
 "n30": 0,
-"base": 1.1,
-"spike": false
-},
-"실종": {
-"n30": 0,
-"base": 0.1,
+"base": 0.9,
 "spike": false
 },
 "단수": {
@@ -2044,34 +2049,28 @@
 "url": "https://www.youtube.com/watch?v=LJ6o0b354x4"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-29T18:49:10.784428+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.12,
+"화재": 0.11,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.45,
+"붕괴": 0.41,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 0.95,
+"사고": 0.85,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
 },
-"errors": [],
+"errors": [
+"실종: HTTPError"
+],
 "ytPosts": [
 {
 "platform": "YouTube",
