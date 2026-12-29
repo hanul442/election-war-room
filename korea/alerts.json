@@ -1,18 +1,19 @@
 {
-"updated": "2026-12-29T01:37:57.406388+00:00",
+"updated": "2026-12-29T01:40:15.459253+00:00",
 "errors": [],
 "events": [
 {
 "id": "wNISX20261229_00039271710108",
 "first": "2026-12-29T01:08:42+00:00",
 "last": "2026-12-29T01:34:04+00:00",
-"updated": "2026-12-29T01:37:57.406388+00:00",
+"updated": "2026-12-29T01:40:15.459253+00:00",
 "headline": "이 대통령 \"공공기관 이전 시대적 과업…과도한 조직 이기주의에 한치의 흔들림 없어야\"",
 "cat": "정치",
 "regions": [],
 "sources": [
 "경향신문",
-"뉴시스"
+"뉴시스",
+"대전일보"
 ],
 "updates": [
 {
@@ -27,6 +28,13 @@
 "source": "경향신문",
 "link": "https://www.khan.co.kr/article/202612291021001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
 "time": "2026-12-29T01:21:00+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보] 이 대통령 \"공공기관 이전, 과도한 조직 이기주의에 흔들려선 안 돼\"",
+"source": "대전일보",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZS0x6RUJIU3BHdkoyYUpmV2RtZ01FZzdReVRSaW16LW9jZ0ZpLWt5V2dQb0VBQ0E5eUp5ZEZ2cHFWeDJnQm81MldUQmIyV2ZQdk9UV2t2aVAtVjBhWlAtMnNUWHFaQ3FiaVR0UVBfNA?oc=5",
+"time": "2026-12-29T01:32:00+00:00",
 "stage": "속보"
 },
 {
@@ -59,6 +67,7 @@
 "주장엔",
 "총집중",
 "한치",
+"흔들려선",
 "흔들림"
 ]
 },
@@ -3884,11 +3893,11 @@
 },
 "정전": {
 "n30": 0,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "폭발": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -3908,9 +3917,9 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
-"base": 0.5,
-"spike": true
+"n30": 4,
+"base": 0.4,
+"spike": false
 },
 "지하철": {
 "n30": 1,
@@ -4124,27 +4133,19 @@
 "url": "https://www.youtube.com/watch?v=cLfNNbgjris"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 0.5,
-"spike": true,
-"since": "2026-12-29T01:37:57.406388+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.71,
+"화재": 0.74,
 "불났": 0.05,
-"정전": 0.23,
+"정전": 0.21,
 "폭발": 0.05,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.41,
-"지하철": 1.06,
-"사고": 0.43,
+"속보": 0.37,
+"지하철": 1.05,
+"사고": 0.49,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
