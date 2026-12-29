@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T10:33:54.772623+00:00",
+"updated": "2026-12-29T10:36:11.348694+00:00",
 "errors": [],
 "events": [
 {
@@ -4359,13 +4359,13 @@
 "spike": false
 },
 "정전": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "폭발": {
 "n30": 1,
-"base": 0.2,
+"base": 0.3,
 "spike": false
 },
 "붕괴": {
@@ -4374,12 +4374,12 @@
 "spike": false
 },
 "대피": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "미사일": {
-"n30": 2,
+"n30": 1,
 "base": 0.9,
 "spike": false
 },
@@ -4390,17 +4390,17 @@
 },
 "지하철": {
 "n30": 1,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "사고": {
-"n30": 2,
+"n30": 0,
 "base": 2.1,
 "spike": false
 },
 "실종": {
 "n30": 1,
-"base": 0.6,
+"base": 0.7,
 "spike": false
 },
 "단수": {
@@ -4426,6 +4426,16 @@
 },
 "posts": [
 {
+"text": "대피 계정 첫 사진은 이걸로 ✌️",
+"handle": "ryu-theo.bsky.social",
+"name": "류테오",
+"time": "2026-12-29T10:35:16.642Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/ryu-theo.bsky.social/post/3n5shgahkpk2e",
+"term": "대피"
+},
+{
 "text": "오래된 파일이 대충 14년도이네 클라우드에 올렸던 기준이겠거니 싶음 자ㅈ글의 경우 10년도인데 실제로 홈에 이어 카페까지 폭발했던 때를 생각하면 실제로는 00년대일 거고",
 "handle": "dksusxke.bsky.social",
 "name": "xtrkw🔒t",
@@ -4440,7 +4450,7 @@
 "handle": "lilybellstar.bsky.social",
 "name": "은방울별",
 "time": "2026-12-29T10:26:29.347Z",
-"likes": 1,
+"likes": 2,
 "reposts": 0,
 "url": "https://bsky.app/profile/lilybellstar.bsky.social/post/3n5sgwmrd7k23",
 "term": "지하철"
@@ -4485,16 +4495,6 @@
 "url": "https://www.youtube.com/watch?v=AS8t1ZXuYfM"
 },
 {
-"text": "ㅈㅅ사고 심해서 별 생각을 다함\n버지니아 울프는 익사를 택했는데 인류는 불보다는 물에 의해 훨씬 더 많이 죽었겠지\n인간은 너무 많고 그 중 별로 살고 싶지 않은 개체도 있을 거 아니냐 도중에 그만두고 싶어졌을수도 있고\n그렇게 힘껏 표현하고 사유하고 살아가던 사람들도 삶의 무게에 짓눌리는데 나 따위가 버틸리가 없다 하필 이렇게 태어나야했을까",
-"handle": "astroager.bsky.social",
-"name": "만리",
-"time": "2026-12-29T10:05:15.951Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/astroager.bsky.social/post/3n5sfqnhgnk2x",
-"term": "사고"
-},
-{
 "platform": "YouTube",
 "text": "푸틴 \"우리 미사일 맞다\" 사과…핀란드 영공 35분 [글로벌 뉴스]",
 "handle": "UC0wWsHLPTNBr-xIjqjUwnRw",
@@ -4502,16 +4502,6 @@
 "time": "2026-12-29T10:04:19Z",
 "term": "미사일",
 "url": "https://www.youtube.com/watch?v=-YZ0tSSk6gI"
-},
-{
-"text": "교통사고 당했어영 걸어가는데 뒤에서 전조등도 안키고 부웅하고 와서",
-"handle": "fd-mina.bsky.social",
-"name": "fd-mina.bsky.social",
-"time": "2026-12-29T10:04:03.840Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/fd-mina.bsky.social/post/3n5sfoiywx22u",
-"term": "사고"
 },
 {
 "platform": "YouTube",
@@ -4670,20 +4660,20 @@
 "spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.64,
+"화재": 0.68,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.32,
-"붕괴": 0.11,
-"대피": 0.05,
+"폭발": 0.39,
+"붕괴": 0.1,
+"대피": 0.15,
 "미사일": 0.95,
 "속보": 0.05,
-"지하철": 0.59,
-"사고": 2.08,
-"실종": 0.68,
+"지하철": 0.63,
+"사고": 1.87,
+"실종": 0.71,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.27,
+"먹통": 0.24,
 "산불": 0.05
 },
 "errors": [],
