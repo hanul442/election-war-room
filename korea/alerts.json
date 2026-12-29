@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T09:02:07.646707+00:00",
+"updated": "2026-12-29T09:04:21.954463+00:00",
 "errors": [],
 "events": [
 {
@@ -93,7 +93,7 @@
 "id": "SDAYLFGY2WEZBRGZSDMZRRMQ0836",
 "first": "2026-12-29T08:36:00+00:00",
 "last": "2026-12-29T08:57:00+00:00",
-"updated": "2026-12-29T09:02:07.646707+00:00",
+"updated": "2026-12-29T09:04:21.954463+00:00",
 "headline": "[사진]박해일, '멋진 미소 선물'",
 "cat": "재난",
 "regions": [],
@@ -179,6 +179,13 @@
 "stage": "후속"
 },
 {
+"title": "[사진]최명길, '우아한 손인사'",
+"source": "조선일보",
+"link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/29/MNQTKZBXGMZTSZBWGBTDQYJQGE/",
+"time": "2026-12-29T08:50:00+00:00",
+"stage": "후속"
+},
+{
 "title": "[사진]조인성, '손인사도 멋지게'",
 "source": "조선일보",
 "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/29/GUYTSZJYMIZDINBSMFQTCN3GHA/",
@@ -204,12 +211,14 @@
 "스윗한",
 "싱그러운",
 "예쁜",
+"우아한",
 "음문석",
 "임시완",
 "정호연",
 "젠틀한",
 "젠틀함",
 "조인성",
+"최명길",
 "팬들",
 "하트",
 "향한"
@@ -4110,7 +4119,7 @@
 },
 "붕괴": {
 "n30": 1,
-"base": 0.6,
+"base": 0.7,
 "spike": false
 },
 "대피": {
@@ -4130,7 +4139,7 @@
 },
 "지하철": {
 "n30": 1,
-"base": 1.3,
+"base": 1.2,
 "spike": false
 },
 "사고": {
@@ -4362,16 +4371,16 @@
 "spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.3,
+"화재": 0.27,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.48,
-"붕괴": 0.68,
+"폭발": 0.43,
+"붕괴": 0.71,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 1.4,
-"지하철": 1.23,
-"사고": 2.65,
+"속보": 1.36,
+"지하철": 1.21,
+"사고": 2.68,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4538,6 +4547,24 @@
 },
 "trends": [
 {
+"term": "은행",
+"traffic": "500+",
+"time": "2026-12-29T08:00:00+00:00",
+"news": [
+{
+"title": "신한은행 올해 성과급 350%+α…최대 520% 전망",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261229135800002"
+},
+{
+"title": "농협 성과급 '200%+500만원'…작년보다 500만원 '더'",
+"source": "연합인포맥스",
+"link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451749"
+}
+],
+"new": true
+},
+{
 "term": "코스피",
 "traffic": "5000+",
 "time": "2026-12-29T07:50:00+00:00",
@@ -4647,7 +4674,7 @@
 },
 {
 "term": "김병주",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-29T06:50:00+00:00",
 "news": [
 {
@@ -4687,32 +4714,14 @@
 "time": "2026-12-29T06:50:00+00:00",
 "news": [
 {
-"title": "국립한밭대 박병용 교수, 건물에너지 절약 기술혁신 공로로 대전시장 표창",
-"source": "충청매일",
-"link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1120465"
+"title": "백신 설계 묻자 ‘작업 중단’… 서울대 교수가 클로드 끊은 이유",
+"source": "조선일보",
+"link": "https://www.chosun.com/economy/science/2026/12/28/G6EWBHAUJJC6HEV3RHSS5CDOOY/"
 },
 {
-"title": "국립한밭대 박병용 교수, 대전시장 표창 … 건물에너지 절약 기술혁신 공로",
-"source": "금강일보",
-"link": "https://www.ggilbo.com/news/articleView.html?idxno=1202275"
-}
-],
-"new": true
-},
-{
-"term": "주가조작",
-"traffic": "200+",
-"time": "2026-12-29T06:40:00+00:00",
-"news": [
-{
-"title": "유명 주식투자 강사, 8년간 주가조작으로 94억 챙겨‥3명 기소",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/news/2026/society/article/10003852_36918.html"
-},
-{
-"title": "“믿었는데…” 베스트셀러 주식강사 ‘184종목 주가조작’ 재판행 [지금뉴스]",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/view.do?ncd=8750754"
+"title": "중국 개발자들, 앤트로픽에 집단 반격...'클로드 금지' 라이선스 잇따라",
+"source": "AI타임스",
+"link": "https://www.aitimes.com/news/articleView.html?idxno=218909"
 }
 ],
 "new": true
