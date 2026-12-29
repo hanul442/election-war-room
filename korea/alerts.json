@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T00:32:48.630298+00:00",
+"updated": "2026-12-29T00:35:06.115430+00:00",
 "errors": [],
 "events": [
 {
@@ -3561,17 +3561,17 @@
 },
 "정전": {
 "n30": 0,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "폭발": {
 "n30": 0,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "붕괴": {
 "n30": 0,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "대피": {
@@ -3585,18 +3585,18 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
-"base": 1.4,
-"spike": true
+"n30": 4,
+"base": 1.5,
+"spike": false
 },
 "지하철": {
 "n30": 5,
-"base": 3.3,
+"base": 3.2,
 "spike": false
 },
 "사고": {
 "n30": 3,
-"base": 1.6,
+"base": 1.8,
 "spike": false
 },
 "실종": {
@@ -3869,27 +3869,19 @@
 "url": "https://www.youtube.com/watch?v=H49iq1ifM8U"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 1.4,
-"spike": true,
-"since": "2026-12-29T00:32:48.630298+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.41,
-"폭발": 0.24,
-"붕괴": 0.41,
+"정전": 0.37,
+"폭발": 0.22,
+"붕괴": 0.37,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 1.52,
-"지하철": 3.2,
-"사고": 1.75,
+"속보": 1.67,
+"지하철": 3.08,
+"사고": 1.88,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4065,6 +4057,24 @@
 },
 "trends": [
 {
+"term": "공무원 노동조합",
+"traffic": "100+",
+"time": "2026-12-28T23:20:00+00:00",
+"news": [
+{
+"title": "파주시공무원노조, 최병갑 부시장에 공로패 전달",
+"source": "파주타임스",
+"link": "https://www.pajutimes.com/news/articleView.html?idxno=51981"
+},
+{
+"title": "파주시통합공무원노동조합, 최병갑 부시장에 공로패 전달",
+"source": "한국시사경제",
+"link": "https://www.hksisaeconomy.com/news/article.html?no=1334575"
+}
+],
+"new": true
+},
+{
 "term": "고향사랑기부제",
 "traffic": "200+",
 "time": "2026-12-28T23:10:00+00:00",
@@ -4199,7 +4209,7 @@
 },
 {
 "term": "대중교통",
-"traffic": "500+",
+"traffic": "1000+",
 "time": "2026-12-28T22:20:00+00:00",
 "news": [
 {
@@ -4211,24 +4221,6 @@
 "title": "순천시, 지속가능 교통도시 우수상…공영자전거 ‘온누리’는 최우수정책상",
 "source": "뉴데일리",
 "link": "https://gj.newdaily.co.kr/site/data/html/2026/12/28/2026122850334.html"
-}
-],
-"new": true
-},
-{
-"term": "skhy",
-"traffic": "500+",
-"time": "2026-12-28T22:10:00+00:00",
-"news": [
-{
-"title": "Samsung, SK Hynix Ignite HBM4E AI Memory Battle",
-"source": "동아비즈니스리뷰",
-"link": "https://dbr.donga.com/kfocus/view/en/article_no/4244"
-},
-{
-"title": "SK hynix boosts HBM output 50% with eight-layer chips",
-"source": "매일경제",
-"link": "https://pulse.mk.co.kr/news/english/12243949"
 }
 ],
 "new": true
