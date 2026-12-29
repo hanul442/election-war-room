@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T10:29:21.168854+00:00",
+"updated": "2026-12-29T10:31:36.631655+00:00",
 "errors": [],
 "events": [
 {
@@ -4344,13 +4344,13 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "화재": {
 "n30": 1,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "불났": {
@@ -4359,17 +4359,17 @@
 "spike": false
 },
 "정전": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "폭발": {
-"n30": 3,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "붕괴": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -4379,7 +4379,7 @@
 "spike": false
 },
 "미사일": {
-"n30": 4,
+"n30": 2,
 "base": 0.9,
 "spike": false
 },
@@ -4389,9 +4389,9 @@
 "spike": false
 },
 "지하철": {
-"n30": 6,
-"base": 0.4,
-"spike": true
+"n30": 1,
+"base": 0.5,
+"spike": false
 },
 "사고": {
 "n30": 2,
@@ -4415,7 +4415,7 @@
 },
 "먹통": {
 "n30": 0,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "산불": {
@@ -4440,7 +4440,7 @@
 "handle": "lilybellstar.bsky.social",
 "name": "은방울별",
 "time": "2026-12-29T10:26:29.347Z",
-"likes": 0,
+"likes": 1,
 "reposts": 0,
 "url": "https://bsky.app/profile/lilybellstar.bsky.social/post/3n5sgwmrd7k23",
 "term": "지하철"
@@ -4667,31 +4667,23 @@
 "url": "https://www.youtube.com/watch?v=mVb-_eu9dls"
 }
 ],
-"spikes": [
-{
-"term": "지하철",
-"n30": 6,
-"base": 0.4,
-"spike": true,
-"since": "2026-12-29T10:29:21.168854+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.56,
+"화재": 0.6,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.15,
-"붕괴": 0.13,
+"폭발": 0.24,
+"붕괴": 0.12,
 "대피": 0.05,
-"미사일": 0.93,
+"미사일": 0.94,
 "속보": 0.05,
-"지하철": 0.49,
-"사고": 2.1,
-"실종": 0.6,
+"지하철": 0.54,
+"사고": 2.09,
+"실종": 0.64,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.33,
+"먹통": 0.3,
 "산불": 0.05
 },
 "errors": [],
@@ -4936,9 +4928,9 @@
 "link": "https://imnews.imbc.com/news/2026/society/article/10003947_36918.html"
 },
 {
-"title": "헌재, 국회 측에 6개 曺 탄핵소추 사유별 보완 요구",
-"source": "조선일보",
-"link": "https://www.chosun.com/national/court_law/2026/12/29/JFAEMFF4N5D5FICYKUDAFGEYTU/"
+"title": "헌재, 국회엔 “소추사유 보완”…曺측엔 “李 신속심리 소명”",
+"source": "에너지경제신문",
+"link": "http://www.ekn.kr/web/view.php?key=20261229028419351"
 }
 ],
 "new": true
@@ -5021,14 +5013,14 @@
 "time": "2026-12-29T07:40:00+00:00",
 "news": [
 {
-"title": "5·6급 직원을 4급으로 둔갑… 건보공단, 인건비 5192억원 과다 집행",
-"source": "Chosunbiz",
-"link": "https://biz.chosun.com/policy/policy_sub/2026/12/29/VHSUYAFV5NBDBBD4IMDCSIBM7Q/"
+"title": "건보공단 직급 부풀려... 8년간 5192억 빼먹었다",
+"source": "조선일보",
+"link": "https://www.chosun.com/national/welfare-medical/2026/12/29/3UY4GUSLY5F3LBWMK6FHLYEHPY/"
 },
 {
-"title": "“내 건보료로 월급 올렸나”…5·6급을 4급으로 계산해 인건비 5192억 더 쓴 건보공단",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/economy/12245155"
+"title": "\"건보공단, 5·6급을 4급으로 계산해 인건비 5천192억 과다집행\"",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261229077800001"
 }
 ],
 "new": true
