@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-29T10:52:12.063246+00:00",
+"updated": "2026-12-29T10:54:29.481368+00:00",
 "errors": [],
 "events": [
 {
 "id": "NZOTZQNUlXM25lRXZRcXUoc50902",
 "first": "2026-12-29T09:02:45+00:00",
 "last": "2026-12-29T10:49:05+00:00",
-"updated": "2026-12-29T10:52:12.063246+00:00",
+"updated": "2026-12-29T10:54:29.481368+00:00",
 "headline": "광주FC, ‘K리그1 잔류’ 이끈 이정규 감독 경질",
 "cat": "기타",
 "regions": [
@@ -15,6 +15,7 @@
 ],
 "sources": [
 "남도일보",
+"뉴시스",
 "연합뉴스"
 ],
 "updates": [
@@ -24,6 +25,13 @@
 "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PNGY5bURxTF9zc0d4ODdLSmVIVzdjNFVwaVdTaENSSlFiRDRWTmE2ZGM4VXRHU1BPSG1QY0FBNUhFZF9VSnJxLURNcjVPaHhhUWVwcno5VjZHLWMtNGJNbzJhcjJDN2M3cWpiZtIBcEFVX3lxTE9zM1ZiaVF4SmZBZTFsUzhocWVqb3lHUkZ4WXBHcmJ1QmlqYWNQSUl0VUtrVmJacTZXZHVIRC1Eb05pUmN5UHZKYmpWaFp5NWlPVUpNbVAxTklpNHRFR0VBYnNZOTZQNUlXM25lRXZRcXU?oc=5",
 "time": "2026-12-29T09:02:45+00:00",
 "stage": "얼럿"
+},
+{
+"title": "연 100억 지원에도 빚더미…광주FC 감사 착수·감독 경질(종합)",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261229_0003928398",
+"time": "2026-12-29T10:36:50+00:00",
+"stage": "종합"
 },
 {
 "title": "광주FC 이정규 감독 전격 경질…전남광주시, 구단 고강도 감사",
@@ -36,6 +44,7 @@
 "level": "URGENT",
 "latest": "광주FC 이정규 감독 전격 경질…전남광주시, 구단 고강도 감사",
 "tok": [
+"100억",
 "K리그1",
 "감독",
 "감사",
@@ -43,11 +52,14 @@
 "고강",
 "광주FC",
 "구단",
+"빚더미",
 "이끈",
 "이정규",
 "잔류",
 "전격",
-"전남광주시"
+"전남광주시",
+"지원에",
+"착수"
 ]
 },
 {
@@ -4264,7 +4276,7 @@
 },
 "화재": {
 "n30": 0,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "불났": {
@@ -4289,7 +4301,7 @@
 },
 "대피": {
 "n30": 2,
-"base": 0.8,
+"base": 0.9,
 "spike": false
 },
 "미사일": {
@@ -4308,7 +4320,7 @@
 "spike": true
 },
 "사고": {
-"n30": 3,
+"n30": 4,
 "base": 2.1,
 "spike": false
 },
@@ -4319,7 +4331,7 @@
 },
 "단수": {
 "n30": 1,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "통신 장애": {
@@ -4340,11 +4352,21 @@
 },
 "posts": [
 {
+"text": "오배송사고도 너무 잦고 진짜 안 쓰고 싶은데 ㄹㅈ으로 많이 와서 속상해 ㅠㅠㅠㅠㅜ",
+"handle": "mandarinnyang.bsky.social",
+"name": "NeCo 🕯",
+"time": "2026-12-29T10:52:46.945Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/mandarinnyang.bsky.social/post/3n5sifmubnc22",
+"term": "사고"
+},
+{
 "text": "햄스터가 원래 벌레를 먹어요...? 동공지진",
 "handle": "susu1x11.bsky.social",
 "name": "수수🐌",
 "time": "2026-12-29T10:51:57.142Z",
-"likes": 0,
+"likes": 2,
 "reposts": 0,
 "url": "https://bsky.app/profile/susu1x11.bsky.social/post/3n5sie4zgdk22",
 "term": "지진"
@@ -4580,25 +4602,25 @@
 "n30": 5,
 "base": 0.8,
 "spike": true,
-"since": "2026-12-29T10:52:12.063246+00:00"
+"since": "2026-12-29T10:54:29.481368+00:00"
 }
 ],
 "baseline": {
-"지진": 0.15,
-"화재": 0.5,
+"지진": 0.24,
+"화재": 0.45,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.71,
+"폭발": 0.74,
 "붕괴": 0.05,
-"대피": 0.95,
-"미사일": 0.56,
+"대피": 1.05,
+"미사일": 0.5,
 "속보": 0.05,
-"지하철": 0.82,
-"사고": 2.15,
-"실종": 0.45,
-"단수": 0.56,
+"지하철": 0.84,
+"사고": 2.33,
+"실종": 0.41,
+"단수": 0.6,
 "통신 장애": 0.05,
-"먹통": 0.12,
+"먹통": 0.11,
 "산불": 0.05
 },
 "errors": [],
@@ -4751,6 +4773,13 @@
 "ytAt": "2026-12-29T10:40:48.775652+00:00"
 },
 "trends": [
+{
+"term": "안양 정관장 대 창원 lg",
+"traffic": "500+",
+"time": "2026-12-29T09:50:00+00:00",
+"news": [],
+"new": true
+},
 {
 "term": "김민경",
 "traffic": "100+",
@@ -4909,24 +4938,6 @@
 "title": "미 쿠바 공습, 시장 충격은 제한적…장기화 여부 주목",
 "source": "매일경제 마켓",
 "link": "https://stock.mk.co.kr/news/view/1225135"
-}
-],
-"new": true
-},
-{
-"term": "국민건강보험공단",
-"traffic": "500+",
-"time": "2026-12-29T07:40:00+00:00",
-"news": [
-{
-"title": "건보공단 직급 부풀려... 8년간 5192억 빼먹었다",
-"source": "조선일보",
-"link": "https://www.chosun.com/national/welfare-medical/2026/12/29/3UY4GUSLY5F3LBWMK6FHLYEHPY/"
-},
-{
-"title": "\"건보공단, 5·6급을 4급으로 계산해 인건비 5천192억 과다집행\"",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261229077800001"
 }
 ],
 "new": true
