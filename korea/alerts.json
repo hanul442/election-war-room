@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T22:41:39.671063+00:00",
+"updated": "2026-12-29T22:43:54.490875+00:00",
 "errors": [],
 "events": [
 {
@@ -2527,12 +2527,12 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 3,
 "base": 1.0,
-"spike": true
+"spike": false
 },
 "지하철": {
-"n30": 2,
+"n30": 1,
 "base": 1.4,
 "spike": false
 },
@@ -2751,15 +2751,7 @@
 "url": "https://www.youtube.com/watch?v=MvPse_atxCM"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 1.0,
-"spike": true,
-"since": "2026-12-29T22:41:39.671063+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
@@ -2770,8 +2762,8 @@
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.96,
-"지하철": 1.36,
-"사고": 0.47,
+"지하철": 1.32,
+"사고": 0.42,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2947,6 +2939,24 @@
 },
 "trends": [
 {
+"term": "เอฟเวอร์ตัน พบ แมนซิตี",
+"traffic": "100+",
+"time": "2026-12-29T21:40:00+00:00",
+"news": [
+{
+"title": "การคาดการณ์ผลการแข่งขันระหว่างเอฟเวอร์ตันกับแมนเชสเตอร์ซิตี้: โอกาสในการไล่ล่าตำแหน่งสูงสุด",
+"source": "Vietnam.vn",
+"link": "https://www.vietnam.vn/th/nhan-dinh-everton-vs-manchester-city-co-hoi-bam-duoi-ngoi-dau"
+},
+{
+"title": "เดวิด มอยส์: เราโชว์ฟอร์มระดับสูงกับลิเวอร์พูล และอยากทำแบบนั้นอีกกับแมนเชสเตอร์ ซิตี้",
+"source": "懂球帝",
+"link": "https://m.dongqiudi.com/th/article/100109161"
+}
+],
+"new": true
+},
+{
 "term": "최불암",
 "traffic": "200+",
 "time": "2026-12-29T21:30:00+00:00",
@@ -3104,24 +3114,6 @@
 "title": "Trio restored for Ashton Gate encounter",
 "source": "Stoke City FC",
 "link": "https://www.stokecityfc.com/news/2026/december/29/trio-restored-for-ashton-gate-encounter/"
-}
-],
-"new": true
-},
-{
-"term": "everton vs man city",
-"traffic": "1000+",
-"time": "2026-12-29T20:30:00+00:00",
-"news": [
-{
-"title": "Everton earn hard-fought draw against Man City",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/cm6224946ln6t"
-},
-{
-"title": "Premier League LIVE: Match stats, reaction & live text commentary from across the Premier League",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/c6n90j2req39t"
 }
 ],
 "new": true
