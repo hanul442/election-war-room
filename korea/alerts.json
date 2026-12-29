@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T16:43:56.183195+00:00",
+"updated": "2026-12-29T16:46:11.806036+00:00",
 "errors": [],
 "events": [
 {
@@ -2680,13 +2680,13 @@
 "spike": false
 },
 "폭발": {
-"n30": 3,
+"n30": 1,
 "base": 0.3,
 "spike": false
 },
 "붕괴": {
 "n30": 1,
-"base": 0.3,
+"base": 0.4,
 "spike": false
 },
 "대피": {
@@ -2695,28 +2695,28 @@
 "spike": false
 },
 "미사일": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
-"n30": 5,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "사고": {
-"n30": 4,
-"base": 2.6,
+"n30": 3,
+"base": 2.7,
 "spike": false
 },
 "실종": {
-"n30": 1,
-"base": 0.7,
+"n30": 0,
+"base": 0.8,
 "spike": false
 },
 "단수": {
@@ -2908,16 +2908,6 @@
 "url": "https://www.youtube.com/watch?v=6z3TpmSOmYQ"
 },
 {
-"text": "아니 평범하게 인셀 사고 같아서 싫음",
-"handle": "kzsmhr.bsky.social",
-"name": "kzsmhr.bsky.social",
-"time": "2026-12-29T16:15:33.453Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/kzsmhr.bsky.social/post/3n5t2grxc6k2h",
-"term": "사고"
-},
-{
 "platform": "YouTube",
 "text": "\"내란땐 뭐하고 지금 집회?\" 보수 원로 정규재 분노 폭발! 조희대 탄핵 실체 다 밝혀졌다",
 "handle": "UCP5If8ll18OzgVYi6xAaPJg",
@@ -2943,16 +2933,6 @@
 "time": "2026-12-29T16:15:10Z",
 "term": "속보",
 "url": "https://www.youtube.com/watch?v=eYgbH5FLDy8"
-},
-{
-"text": "변옥 끝내고 천옥 밀러왔더니\n제 클로D엥이 실종됐다는 거에요\n이런 ㅁㅊ\n왜자꾸내가좋아하는금발들을없애고그래\n\nbsky.app/profile/bbul...",
-"handle": "bbul05.bsky.social",
-"name": "염소뿔",
-"time": "2026-12-29T16:14:25.558Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/bbul05.bsky.social/post/3n5t2glq27c2p",
-"term": "실종"
 },
 {
 "platform": "YouTube",
@@ -2982,35 +2962,20 @@
 "url": "https://www.youtube.com/watch?v=kH_JS6nVfyk"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-29T16:43:56.183195+00:00"
-},
-{
-"term": "지하철",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-29T16:43:56.183195+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.3,
-"붕괴": 0.39,
+"폭발": 0.27,
+"붕괴": 0.45,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 2.71,
-"실종": 0.77,
+"사고": 2.74,
+"실종": 0.69,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -3294,7 +3259,7 @@
 },
 {
 "term": "방송",
-"traffic": "500+",
+"traffic": "200+",
 "time": "2026-12-29T13:50:00+00:00",
 "news": [
 {
