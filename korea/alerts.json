@@ -1,7 +1,52 @@
 {
-"updated": "2026-12-29T23:33:47.253060+00:00",
+"updated": "2026-12-29T23:36:03.769520+00:00",
 "errors": [],
 "events": [
+{
+"id": "viewAKR202612300167000642230",
+"first": "2026-12-29T22:30:45+00:00",
+"last": "2026-12-29T23:33:14+00:00",
+"updated": "2026-12-29T23:36:03.769520+00:00",
+"headline": "영동서 음주운전 차량이 변압기 들이받아…일대 정전",
+"cat": "재난",
+"regions": [
+"충북"
+],
+"sources": [
+"뉴시스",
+"연합뉴스"
+],
+"updates": [
+{
+"title": "영동서 음주운전 차량이 변압기 들이받아…일대 정전",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261230016700064",
+"time": "2026-12-29T22:30:45+00:00",
+"stage": "1보"
+},
+{
+"title": "음주운전 차량 변압기 들이받아…영동 180여 가구 정전",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261230_0003928659",
+"time": "2026-12-29T23:33:14+00:00",
+"stage": "후속"
+}
+],
+"level": "ALERT",
+"latest": "음주운전 차량 변압기 들이받아…영동 180여 가구 정전",
+"tok": [
+"180여",
+"가구",
+"들이받아",
+"변압기",
+"영동",
+"영동서",
+"음주운전",
+"일대",
+"정전",
+"차량"
+]
+},
 {
 "id": "UV0Z4OWhacG4zSnhxNUEwoc52116",
 "first": "2026-12-29T21:16:15+00:00",
@@ -463,7 +508,7 @@
 "id": "wNISX20261230_00039285802300",
 "first": "2026-12-29T23:00:00+00:00",
 "last": "2026-12-29T23:10:37+00:00",
-"updated": "2026-12-29T23:15:39.633375+00:00",
+"updated": "2026-12-29T23:36:03.769520+00:00",
 "headline": "11월 소매판매 1.8%↓…내구재·준내구재·비내구재 동반 감소",
 "cat": "기타",
 "regions": [],
@@ -477,6 +522,7 @@
 "뉴시스",
 "데일리안",
 "머니투데이",
+"서울경제",
 "아시아경제",
 "아주경제",
 "연합뉴스",
@@ -575,6 +621,13 @@
 "source": "m.edaily.co.kr",
 "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRXd0dXE3c2Q5VFJLUlBITzlDZ3pocTc4d1Q3RkFNVGhxTkxwSno5ZmZXU1hIb1ZUTWE0djd2dlg0R21YTFZoMHRURW9qQUt2YmZXMWdaRTRnSmpody1zel9mejVKcGdHcXE0RjVXX0JPTlh0MVRXWnRMaV80MGJkRQ?oc=5",
 "time": "2026-12-29T23:00:04+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보] 11월 생산 0.6% 반등…소비·설비투자 두 달 연속 감소",
+"source": "서울경제",
+"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QUG1mSXdmS2NBNXN1UmpuUHNKQVFJaElEMjRYSmJoSm9hRmFidlkxSHdRcC00dS1xNWlBbndBRkFjcWlqeEhiNktYSmt6Y2tRcnfSAVNBVV95cUxOUUhQaTRUNG54R0dHLXZycDdISFZPMWo0bENTZndaazM0ZzhaUThBM1ZsV0xFUC1aeUw4WXV3bG1sZi0yRGNrRWNJbjBNdXNIVVN0Yw?oc=5",
+"time": "2026-12-29T23:00:05+00:00",
 "stage": "속보"
 },
 {
@@ -1668,40 +1721,6 @@
 "취미용",
 "쿠바",
 "트럼프"
-]
-},
-{
-"id": "viewAKR202612300167000642230",
-"first": "2026-12-29T22:30:45+00:00",
-"last": "2026-12-29T22:30:45+00:00",
-"updated": "2026-12-29T22:34:49.640658+00:00",
-"headline": "영동서 음주운전 차량이 변압기 들이받아…일대 정전",
-"cat": "재난",
-"regions": [
-"충북"
-],
-"sources": [
-"연합뉴스"
-],
-"updates": [
-{
-"title": "영동서 음주운전 차량이 변압기 들이받아…일대 정전",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261230016700064",
-"time": "2026-12-29T22:30:45+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "영동서 음주운전 차량이 변압기 들이받아…일대 정전",
-"tok": [
-"들이받아",
-"변압기",
-"영동서",
-"음주운전",
-"일대",
-"정전",
-"차량"
 ]
 },
 {
@@ -3125,17 +3144,17 @@
 },
 "속보": {
 "n30": 5,
-"base": 0.3,
+"base": 0.2,
 "spike": true
 },
 "지하철": {
 "n30": 2,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "사고": {
 "n30": 1,
-"base": 1.4,
+"base": 1.3,
 "spike": false
 },
 "실종": {
@@ -3154,8 +3173,8 @@
 "spike": false
 },
 "먹통": {
-"n30": 1,
-"base": 0.7,
+"n30": 0,
+"base": 0.8,
 "spike": false
 },
 "산불": {
@@ -3215,7 +3234,7 @@
 "handle": "dooree.bsky.social",
 "name": "두리😉",
 "time": "2026-12-29T23:24:30.145Z",
-"likes": 1,
+"likes": 2,
 "reposts": 0,
 "url": "https://bsky.app/profile/dooree.bsky.social/post/3n5tsfspib222",
 "term": "지하철"
@@ -3301,25 +3320,15 @@
 "time": "2026-12-29T23:15:09Z",
 "term": "속보",
 "url": "https://www.youtube.com/watch?v=ASd_MKl86lQ"
-},
-{
-"text": "오하아사 페이지도 먹통야ㅜㅜㅜㅜ",
-"handle": "bowzz.bsky.social",
-"name": "단",
-"time": "2026-12-29T23:05:56.941Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/bowzz.bsky.social/post/3n5tren42d22k",
-"term": "먹통"
 }
 ],
 "spikes": [
 {
 "term": "속보",
 "n30": 5,
-"base": 0.3,
+"base": 0.2,
 "spike": true,
-"since": "2026-12-29T23:33:47.253060+00:00"
+"since": "2026-12-29T23:36:03.769520+00:00"
 }
 ],
 "baseline": {
@@ -3328,16 +3337,16 @@
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.45,
+"붕괴": 0.41,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.24,
-"지하철": 0.56,
-"사고": 1.33,
+"속보": 0.22,
+"지하철": 0.6,
+"사고": 1.3,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.77,
+"먹통": 0.69,
 "산불": 0.05
 },
 "errors": [],
@@ -3465,7 +3474,7 @@
 "trends": [
 {
 "term": "간호사",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-29T22:30:00+00:00",
 "news": [
 {
@@ -3519,7 +3528,7 @@
 },
 {
 "term": "출연료",
-"traffic": "1000+",
+"traffic": "2000+",
 "time": "2026-12-29T22:20:00+00:00",
 "news": [
 {
@@ -3536,6 +3545,24 @@
 "new": true
 },
 {
+"term": "sbs 연예대상",
+"traffic": "100+",
+"time": "2026-12-29T22:20:00+00:00",
+"news": [
+{
+"title": "“길어서 욕 나올 뻔” 이서진, 올해 ‘SBS 연예대상’ 불참 선언했는데…대상 후보됐다[Oh!쎈 이슈]",
+"source": "미주중앙일보",
+"link": "https://www.koreadaily.com/article/20261228163602446"
+},
+{
+"title": "'2026 SBS 연예대상' 오늘 밤 생방송…베스티·리센느 축하무대, 송지효·김도현 시상",
+"source": "제민일보",
+"link": "http://www.jemin.com/news/articleView.html?idxno=856170"
+}
+],
+"new": true
+},
+{
 "term": "필라델피아 반도체 지수",
 "traffic": "500+",
 "time": "2026-12-29T22:20:00+00:00",
@@ -3546,9 +3573,9 @@
 "link": "https://www.edaily.co.kr/News/Read?newsId=01981126645683768&mediaCodeNo=257"
 },
 {
-"title": "美증시 덮친 S&P 데드크로스…흔들리는 산타랠리",
+"title": "美국채금리 상승·AI 규제 우려에 산타랠리 흔들…나스닥 0.6%↓(종합)",
 "source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261230014000009"
+"link": "https://www.yna.co.kr/view/AKR20261230009651072"
 }
 ],
 "new": true
@@ -3621,24 +3648,6 @@
 "title": "Lee Mu-jin Sets Jan. 12 Release for First Full-Length Album, Led by Existentialism",
 "source": "매일경제",
 "link": "https://www.mk.co.kr/en/musics/12244732"
-}
-],
-"new": true
-},
-{
-"term": "보안뉴스",
-"traffic": "100+",
-"time": "2026-12-29T22:10:00+00:00",
-"news": [
-{
-"title": "카카오클라우드도 뚫렸다‥개인·접속인증 정보 유출",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/news/2026/econo/article/10003892_36932.html"
-},
-{
-"title": "정부, 잇단 해킹에 클라우드 업계 긴급소집…\"보안 점검 강화\"(종합)",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261229073351017"
 }
 ],
 "new": true
