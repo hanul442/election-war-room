@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T05:22:13.473210+00:00",
+"updated": "2026-12-30T05:24:27.706556+00:00",
 "errors": [],
 "events": [
 {
@@ -172,13 +172,14 @@
 {
 "id": "lucE9sbWgtcE81UmFNTzAoc50445",
 "first": "2026-12-30T04:45:23+00:00",
-"last": "2026-12-30T05:13:35+00:00",
-"updated": "2026-12-30T05:20:00.892036+00:00",
+"last": "2026-12-30T05:15:00+00:00",
+"updated": "2026-12-30T05:24:27.706556+00:00",
 "headline": "李대통령 “소득세 과표 찔끔 조정? 2조6000억원이 찔끔은 아닐 것”",
 "cat": "정치",
 "regions": [],
 "sources": [
 "뉴시스",
+"대전일보",
 "세계일보",
 "연합뉴스"
 ],
@@ -203,10 +204,17 @@
 "link": "https://www.yna.co.kr/view/AKR20261230109400001",
 "time": "2026-12-30T05:13:35+00:00",
 "stage": "후속"
+},
+{
+"title": "[속보] 이 대통령, 소득세 조정 '찔끔' 지적에 \"그 찔끔으로 세금 2.6조 감면\"",
+"source": "대전일보",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Yc1NkbVdPWmF5dXlYeVc4bU9LaGVJVENCQ3NxV19SX2tEOWwxeThsN2ZiWW5sOGtkQXRRdkhTWWtCU3ltMGlCV0RoazlneWlkWGhMOFBYR2pRS0llc2N2cjlXZTRYdkxHWTlwUDgwYw?oc=5",
+"time": "2026-12-30T05:15:00+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
-"latest": "李대통령, 과표구간 '찔끔조정' 비판에 \"2.6조 감면…찔끔 아냐\"",
+"latest": "이 대통령, 소득세 조정 '찔끔' 지적에 \"그 찔끔으로 세금 2.6조 감면\"",
 "tok": [
 "2조6000억원",
 "6조",
@@ -220,6 +228,7 @@
 "아냐",
 "아닐",
 "조정",
+"지적",
 "찔끔",
 "찔끔으",
 "찔끔조정",
@@ -3864,7 +3873,7 @@
 },
 "폭발": {
 "n30": 5,
-"base": 0.4,
+"base": 0.3,
 "spike": true
 },
 "붕괴": {
@@ -3894,7 +3903,7 @@
 },
 "사고": {
 "n30": 3,
-"base": 2.4,
+"base": 2.5,
 "spike": false
 },
 "실종": {
@@ -4148,16 +4157,16 @@
 {
 "term": "폭발",
 "n30": 5,
-"base": 0.4,
+"base": 0.3,
 "spike": true,
-"since": "2026-12-30T05:22:13.473210+00:00"
+"since": "2026-12-30T05:24:27.706556+00:00"
 },
 {
 "term": "속보",
 "n30": 6,
 "base": 0.2,
 "spike": true,
-"since": "2026-12-30T05:22:13.473210+00:00"
+"since": "2026-12-30T05:24:27.706556+00:00"
 }
 ],
 "baseline": {
@@ -4165,17 +4174,17 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.33,
+"폭발": 0.3,
 "붕괴": 0.05,
-"대피": 0.27,
+"대피": 0.24,
 "미사일": 0.05,
-"속보": 0.18,
+"속보": 0.16,
 "지하철": 0.05,
-"사고": 2.49,
+"사고": 2.54,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.22,
+"먹통": 0.2,
 "산불": 0.05
 },
 "errors": [],
@@ -4374,8 +4383,44 @@
 },
 "trends": [
 {
+"term": "추미애",
+"traffic": "1000+",
+"time": "2026-12-30T04:20:00+00:00",
+"news": [
+{
+"title": "[속보]공소청, 추미애 아들 ‘군복무 특혜 휴가 의혹’ 무혐의 처분",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612301144001"
+},
+{
+"title": "공소청, '군 복무 특혜 의혹' 추미애·아들 모두 무혐의",
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/news/2026/society/article/10004190_36918.html"
+}
+],
+"new": true
+},
+{
+"term": "김설현",
+"traffic": "200+",
+"time": "2026-12-30T04:20:00+00:00",
+"news": [
+{
+"title": "김설현, 6개월간 발성부터 다시 배웠다…‘별이 떨어지네’ 멜론 톱100 14위",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Culture/article/all/20261230/135289357/2"
+},
+{
+"title": "드라마 속 가수가 현실 차트 14위 터뜨렸다…설현 ‘민희 제1집’ 3곡 전곡 멜론 핫100 진입",
+"source": "제민일보",
+"link": "http://www.jemin.com/news/articleView.html?idxno=855992"
+}
+],
+"new": true
+},
+{
 "term": "서인영",
-"traffic": "5000+",
+"traffic": "10000+",
 "time": "2026-12-30T04:10:00+00:00",
 "news": [
 {
@@ -4393,7 +4438,7 @@
 },
 {
 "term": "메가프로젝트",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-30T04:10:00+00:00",
 "news": [
 {
@@ -4411,7 +4456,7 @@
 },
 {
 "term": "추신수",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-30T04:10:00+00:00",
 "news": [
 {
@@ -4423,6 +4468,24 @@
 "title": "'누적 기부액만 30억 이상' 추신수-하원미 부부, 한부모가정 위해 5000만원 쾌척 '따뜻한 나눔 실천'",
 "source": "Chosunbiz",
 "link": "https://biz.chosun.com/sports/baseball/2026/12/30/MNSDKMJZHE2WMMTDG43GIYJYGQ/"
+}
+],
+"new": true
+},
+{
+"term": "귀금속",
+"traffic": "100+",
+"time": "2026-12-30T04:10:00+00:00",
+"news": [
+{
+"title": "금 하락세, 반등의 실마리가 될 4가지 요인",
+"source": "네이버페이 머니스토리",
+"link": "https://story.pay.naver.com/content/4339_33_C1"
+},
+{
+"title": "“한 돈 100만원일 때 팔걸”…68만원대로 밀린 金 내년엔 오를까",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Economy/article/all/20261229/135282412/1"
 }
 ],
 "new": true
@@ -4451,14 +4514,14 @@
 "time": "2026-12-30T03:50:00+00:00",
 "news": [
 {
-"title": "[스포츠 영상] 상대 위로 날아오른 덩크슛‥'이게 진짜 하이라이트!'",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003737_37004.html"
+"title": "플래그, NBA 최연소 ‘40점·15어시스트’…댈러스 4연승",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8749020"
 },
 {
-"title": "‘MVP 0순위’ 웸반야마, 올스타 1차 팬 투표 전체 1위 ‘르브론 동부 5위’",
-"source": "스포츠동아",
-"link": "https://sports.donga.com/sports/article/all/20261230/135289408/1"
+"title": "이제 막 약관, 플래그의 놀라운 12월…NBA 기록 제조기로",
+"source": "아시아투데이",
+"link": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011568"
 }
 ],
 "new": true
@@ -4487,68 +4550,14 @@
 "time": "2026-12-30T03:40:00+00:00",
 "news": [
 {
-"title": "양자내성암호 전환 더 서두를까…류제명 \"일정 추가 점검\"",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261229091400017"
+"title": "리게티 108큐비트 납품 완료, 2,000만 달러 매출 전망의 다음 조건은?",
+"source": "네이버 프리미엄콘텐츠",
+"link": "https://contents.premium.naver.com/onedollardive/corporation/contents/261230133332694od"
 },
 {
-"title": "크립토랩, 양자내성암호 전환 서비스 출시…무료 진단부터 전환까지",
-"source": "전자신문",
-"link": "https://www.etnews.com/20261230000209"
-}
-],
-"new": true
-},
-{
-"term": "해병대",
-"traffic": "200+",
-"time": "2026-12-30T03:40:00+00:00",
-"news": [
-{
-"title": "해병대, 창설 이후 첫 함정 갖는다…고속전투주정 ‘청새치’ 인도",
-"source": "이데일리",
-"link": "https://www.edaily.co.kr/News/Read?newsId=02666646645683768&mediaCodeNo=257"
-},
-{
-"title": "방사청, 최신예 3600톤급 호위함 '전남함' 해군에 인도",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261230_0003929074"
-}
-],
-"new": false
-},
-{
-"term": "박병은",
-"traffic": "500+",
-"time": "2026-12-30T03:30:00+00:00",
-"news": [
-{
-"title": "49세 박병은, 내년 3월 결혼…“오래 교제한 비연예인”",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Culture/article/all/20261230/135289657/2"
-},
-{
-"title": "'50세에 품절남' 박병은, 오래 교제한 연인과 내년 3월 결혼",
-"source": "파이낸셜뉴스",
-"link": "https://www.fnnews.com/news/202612301331459154"
-}
-],
-"new": true
-},
-{
-"term": "이수정",
-"traffic": "200+",
-"time": "2026-12-30T03:30:00+00:00",
-"news": [
-{
-"title": "경기대, '이재명 아들 군면제' 허위 게시 혐의 이수정 교수 해임",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/news/2026/society/article/10004144_36918.html"
-},
-{
-"title": "‘이재명 아들 군면제’ 허위 글…이수정 경기대 교수 해임",
-"source": "JTBC",
-"link": "https://news.jtbc.co.kr/article/NB12335476"
+"title": "기대감으로 오르던 양자컴퓨터株…이제는 매출도 뛴다",
+"source": "한국경제",
+"link": "https://www.hankyung.com/article/202612309805i"
 }
 ],
 "new": true
