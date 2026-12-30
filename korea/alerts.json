@@ -1,7 +1,38 @@
 {
-"updated": "2026-12-30T02:00:05.622457+00:00",
+"updated": "2026-12-30T02:02:21.427198+00:00",
 "errors": [],
 "events": [
+{
+"id": "wNISX20261230_00039285710200",
+"first": "2026-12-30T02:00:00+00:00",
+"last": "2026-12-30T02:00:00+00:00",
+"updated": "2026-12-30T02:02:21.427198+00:00",
+"headline": "공항에선 로봇이 주차, 재난현장엔 병원이 찾아간다",
+"cat": "재난",
+"regions": [],
+"sources": [
+"뉴시스"
+],
+"updates": [
+{
+"title": "공항에선 로봇이 주차, 재난현장엔 병원이 찾아간다",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261230_0003928571",
+"time": "2026-12-30T02:00:00+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "공항에선 로봇이 주차, 재난현장엔 병원이 찾아간다",
+"tok": [
+"공항에선",
+"로봇",
+"병원",
+"재난현장엔",
+"주차",
+"찾아간다"
+]
+},
 {
 "id": "FfZXRITDgxc3k3ZGFJMGcoc50108",
 "first": "2026-12-30T01:08:40+00:00",
@@ -121,14 +152,24 @@
 "id": "ZBN295RzNPNkhnc3JUSFUoc50153",
 "first": "2026-12-30T01:53:14+00:00",
 "last": "2026-12-30T01:53:14+00:00",
-"updated": "2026-12-30T02:00:05.622457+00:00",
+"updated": "2026-12-30T02:02:21.427198+00:00",
 "headline": "‘李대통령 아들 군면제’ 허위글 올린 이수정 경기대 교수 해임",
 "cat": "정치",
-"regions": [],
+"regions": [
+"경기"
+],
 "sources": [
-"세계일보"
+"세계일보",
+"연합뉴스"
 ],
 "updates": [
+{
+"title": "'이재명 아들 군면제' 허위글 올린 이수정 경기대 교수 해임",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261230068800061",
+"time": "2026-12-30T01:37:16+00:00",
+"stage": "후속"
+},
 {
 "title": "[속보] ‘李대통령 아들 군면제’ 허위글 올린 이수정 경기대 교수 해임",
 "source": "세계일보",
@@ -146,6 +187,7 @@
 "아들",
 "올린",
 "이수정",
+"이재명",
 "해임",
 "허위글",
 "李대통령"
@@ -3740,51 +3782,17 @@
 "하락",
 "하반기"
 ]
-},
-{
-"id": "l1dVFSRjhMZGN6M3A0bnMoc52248",
-"first": "2026-12-29T22:48:21+00:00",
-"last": "2026-12-29T22:48:21+00:00",
-"updated": "2026-12-29T23:06:37.412859+00:00",
-"headline": "김정은 “트럼프와 개인적 관계 훌륭, 관계 개선 가능”…남한은 철저히 배척",
-"cat": "국제",
-"regions": [],
-"sources": [
-"www.dt.co.kr"
-],
-"updates": [
-{
-"title": "[속보] 김정은 “트럼프와 개인적 관계 훌륭, 관계 개선 가능”…남한은 철저히 배척",
-"source": "www.dt.co.kr",
-"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyaFNKLWxmUlFqbnZ3ZWE3S1ppUHFkb0RtM253WTRLVDFMNGEycXExbW1RclUtOUNiVjdqQnZrT1dad2x1Ujc4cXhmd3l1dVFSRjhMZGN6M3A0bnM?oc=5",
-"time": "2026-12-29T22:48:21+00:00",
-"stage": "얼럿"
-}
-],
-"level": "URGENT",
-"latest": "김정은 “트럼프와 개인적 관계 훌륭, 관계 개선 가능”…남한은 철저히 배척",
-"tok": [
-"개선",
-"개인적",
-"관계",
-"김정",
-"남한",
-"배척",
-"철저히",
-"트럼프",
-"훌륭"
-]
 }
 ],
 "sns": {
 "terms": {
 "지진": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "화재": {
-"n30": 3,
+"n30": 1,
 "base": 1.6,
 "spike": false
 },
@@ -3799,12 +3807,12 @@
 "spike": false
 },
 "폭발": {
-"n30": 3,
+"n30": 2,
 "base": 3.1,
 "spike": false
 },
 "붕괴": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -3814,13 +3822,13 @@
 "spike": false
 },
 "미사일": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 5,
-"base": 2.6,
+"n30": 4,
+"base": 2.8,
 "spike": false
 },
 "지하철": {
@@ -3829,7 +3837,7 @@
 "spike": false
 },
 "사고": {
-"n30": 3,
+"n30": 4,
 "base": 2.5,
 "spike": false
 },
@@ -3860,6 +3868,26 @@
 }
 },
 "posts": [
+{
+"text": "미사일 발사 합니다?ㅋㅋ",
+"handle": "9lung2.bsky.social",
+"name": "비단 ♡ 9lung2  ☆부부☆",
+"time": "2026-12-30T02:00:24.741Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/9lung2.bsky.social/post/3n5u34lw2pk2s",
+"term": "미사일"
+},
+{
+"text": "오 그거 다른 사람 시장 가면 뭐 더 싸게 사고 이런게 있어서 요청하시는거에용. 전 걍 받아주는편인ㅋㅋ",
+"handle": "donkeytonkey.bsky.social",
+"name": "도로동_동키통키🇰🇷🇨🇦",
+"time": "2026-12-30T02:00:21.245Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/donkeytonkey.bsky.social/post/3n5u34inouk25",
+"term": "사고"
+},
 {
 "text": "질보단 양이라서 스케일 하나 살 돈으로 예쁜 경피 여러개 사고 싶은 것도 있고 미쿠쨩은 경피도 탈경피급이라 그런 것도 있어서 경피만 사게 되는 듯",
 "handle": "dkandldirlsk123.bsky.social",
@@ -3946,16 +3974,6 @@
 "time": "2026-12-30T01:31:35Z",
 "term": "붕괴",
 "url": "https://www.youtube.com/watch?v=OK0d1D3lmKQ"
-},
-{
-"text": "📰 [재난 속보 · 화재·폭발]\n\n청주시 상당구 아파트 신축 공사 현장에서 화재 발생, 진화 중.\n📍 청주시\n\n(AI 요약 · 원문은 아래 기사)",
-"handle": "bsky.korea-alert.co.kr",
-"name": "bsky.korea-alert.co.kr",
-"time": "2026-12-30T01:31:31.443Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/bsky.korea-alert.co.kr/post/3n5tziwttf2ze",
-"term": "화재"
 },
 {
 "platform": "YouTube",
@@ -4105,16 +4123,16 @@
 "spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 1.59,
+"화재": 1.53,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 3.1,
+"폭발": 2.99,
 "붕괴": 0.05,
-"대피": 0.56,
-"미사일": 0.13,
-"속보": 2.75,
+"대피": 0.5,
+"미사일": 0.22,
+"속보": 2.78,
 "지하철": 0.05,
-"사고": 2.55,
+"사고": 2.69,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4340,14 +4358,14 @@
 "time": "2026-12-30T00:10:00+00:00",
 "news": [
 {
-"title": "이란, 한국 콕 집어 “근시안적 결정, 책임지게 될 것”···청해부대 작전구역 확대에 반발",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202612300821001"
-},
-{
 "title": "국회 문턱넘은 청해부대 확대안…軍, 현지협조단 파견 등 준비",
 "source": "연합뉴스",
 "link": "https://www.yna.co.kr/view/AKR20261229178100504"
+},
+{
+"title": "이란, 한국 콕 집어 “근시안적 결정, 책임지게 될 것”···청해부대 작전구역 확대에 반발",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612300821001"
 }
 ],
 "new": true
