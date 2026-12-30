@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T00:37:24.925244+00:00",
+"updated": "2026-12-30T00:39:40.502555+00:00",
 "errors": [],
 "events": [
 {
@@ -178,13 +178,14 @@
 "id": "3JYZ3VoeEJ2YmgzdU5DZwoc50004",
 "first": "2026-12-30T00:04:10+00:00",
 "last": "2026-12-30T00:28:02+00:00",
-"updated": "2026-12-30T00:35:10.319012+00:00",
+"updated": "2026-12-30T00:39:40.502555+00:00",
 "headline": "코스피, 다시 5100선으로...1% 하락 출발",
 "cat": "경제",
 "regions": [],
 "sources": [
 "뉴시스",
 "연합뉴스",
+"연합인포맥스",
 "파이낸셜뉴스"
 ],
 "updates": [
@@ -200,6 +201,13 @@
 "source": "연합뉴스",
 "link": "https://www.yna.co.kr/view/AKR20261230035700008",
 "time": "2026-12-30T00:06:11+00:00",
+"stage": "후속"
+},
+{
+"title": "코스피, 美 증시 약보합에 1%대 하락 출발",
+"source": "연합인포맥스",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFeUE2VE1ScUlWazVSLXZwTWFkZlFJbTFmb1h2a3B0RUJKTGpHeTZrUHJKU3FkV3pPcE1kQjN3R3phZ1p5R0t6LU4ySHptSGM2SHFReGx5a0ZMLUpqaERlVHFoX3N1VWtIZmZlUTRpd0XSAXRBVV95cUxPcFhGU2lfT3cwYjlxNFlacVBMUWE0MEtubk04ZG0yREtIb3NLYWlsc0VVcFduSWlJbGFTRjJibGhLbjFGM08wWXYxbzEtcVRKbEkwNzBZMlFrd1dHdE5BemxYV25KN0VWem9PZlBUVmFUUzR4NA?oc=5",
+"time": "2026-12-30T00:07:11+00:00",
 "stage": "후속"
 },
 {
@@ -229,6 +237,8 @@
 "반도체",
 "보합",
 "악재",
+"약보합",
+"증시",
 "초반",
 "출발",
 "코스닥",
@@ -3770,9 +3780,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 0,
@@ -3781,16 +3791,16 @@
 },
 "대피": {
 "n30": 2,
-"base": 1.5,
+"base": 1.6,
 "spike": false
 },
 "미사일": {
-"n30": 1,
+"n30": 0,
 "base": 1.1,
 "spike": false
 },
 "속보": {
-"n30": 9,
+"n30": 8,
 "base": 0.8,
 "spike": true
 },
@@ -3801,7 +3811,7 @@
 },
 "사고": {
 "n30": 1,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "실종": {
@@ -3910,7 +3920,7 @@
 "handle": "jz0ly.bsky.social",
 "name": "jz0ly.bsky.social",
 "time": "2026-12-30T00:15:59.441Z",
-"likes": 11,
+"likes": 13,
 "reposts": 0,
 "url": "https://bsky.app/profile/jz0ly.bsky.social/post/3n5tvbs7xgs2i",
 "term": "대피"
@@ -4013,32 +4023,15 @@
 "time": "2026-12-30T00:09:02Z",
 "term": "폭발",
 "url": "https://www.youtube.com/watch?v=mfqDLejTWUc"
-},
-{
-"text": "속보: 러시아군, 키이우를 향해 탄도미사일 발사",
-"handle": "spectatorindexko.bsky.social",
-"name": "The Spectator Index 한국어",
-"time": "2026-12-30T00:07:39.044Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n5tusxyjlx2x",
-"term": "미사일"
 }
 ],
 "spikes": [
 {
-"term": "폭발",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-30T00:37:24.925244+00:00"
-},
-{
 "term": "속보",
-"n30": 9,
+"n30": 8,
 "base": 0.8,
 "spike": true,
-"since": "2026-12-30T00:37:24.925244+00:00"
+"since": "2026-12-30T00:39:40.502555+00:00"
 }
 ],
 "baseline": {
@@ -4048,11 +4041,11 @@
 "정전": 0.05,
 "폭발": 0.05,
 "붕괴": 0.05,
-"대피": 1.58,
-"미사일": 1.08,
-"속보": 0.79,
-"지하철": 0.12,
-"사고": 0.21,
+"대피": 1.62,
+"미사일": 0.97,
+"속보": 0.71,
+"지하철": 0.11,
+"사고": 0.29,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
