@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T17:31:41.407828+00:00",
+"updated": "2026-12-30T17:33:58.102014+00:00",
 "errors": [],
 "events": [
 {
@@ -3436,43 +3436,12 @@
 "체불",
 "확보"
 ]
-},
-{
-"id": "ssutm_campaigntotal_news1132",
-"first": "2026-12-30T11:32:01+00:00",
-"last": "2026-12-30T11:32:01+00:00",
-"updated": "2026-12-30T11:38:43.499495+00:00",
-"headline": "두 달째 ‘소비 한파’ 6년 전보다 매서워",
-"cat": "재난",
-"regions": [],
-"sources": [
-"경향신문"
-],
-"updates": [
-{
-"title": "두 달째 ‘소비 한파’ 6년 전보다 매서워",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202612302032015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-"time": "2026-12-30T11:32:01+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "두 달째 ‘소비 한파’ 6년 전보다 매서워",
-"tok": [
-"6년",
-"달째",
-"매서워",
-"소비",
-"전보다",
-"한파"
-]
 }
 ],
 "sns": {
 "terms": {
 "지진": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -3492,13 +3461,13 @@
 "spike": false
 },
 "폭발": {
-"n30": 4,
+"n30": 3,
 "base": 0.1,
 "spike": false
 },
 "붕괴": {
 "n30": 2,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "대피": {
@@ -3518,12 +3487,12 @@
 },
 "지하철": {
 "n30": 1,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "사고": {
 "n30": 0,
-"base": 1.0,
+"base": 0.9,
 "spike": false
 },
 "실종": {
@@ -3759,7 +3728,7 @@
 "n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-30T17:31:41.407828+00:00"
+"since": "2026-12-30T17:33:58.102014+00:00"
 }
 ],
 "baseline": {
@@ -3768,12 +3737,12 @@
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.5,
-"대피": 0.51,
+"붕괴": 0.45,
+"대피": 0.56,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.35,
-"사고": 0.94,
+"지하철": 0.32,
+"사고": 0.85,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3976,6 +3945,24 @@
 },
 "trends": [
 {
+"term": "의료",
+"traffic": "100+",
+"time": "2026-12-30T16:20:00+00:00",
+"news": [
+{
+"title": "내년 2월부터 동네의원 10분 진료에 심층진료수가…13년 만에 의료질평가도 전면 개편",
+"source": "MEDI:GATE NEWS",
+"link": "https://www.medigatenews.com/news/3668738599"
+},
+{
+"title": "상급종합병원·종합병원 평가 분리해 역할·기능 강화",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261230095700530"
+}
+],
+"new": true
+},
+{
 "term": "new year's eve",
 "traffic": "1000+",
 "time": "2026-12-30T15:20:00+00:00",
@@ -4048,24 +4035,6 @@
 "new": true
 },
 {
-"term": "시그널",
-"traffic": "100+",
-"time": "2026-12-30T14:50:00+00:00",
-"news": [
-{
-"title": "조진웅 은퇴작 된 '두번째 시그널'…7.4% 자체 최고 종영",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261229036800005"
-},
-{
-"title": "김혜수, 조진웅 논란 딛고 10년 만에 완주…\"끝내 전하지 못하는 말도 있지만\"",
-"source": "조선일보",
-"link": "https://www.chosun.com/entertainments/celebrity/2026/12/30/GRRWGNLDGQ4GMNTGMFSTCNLBHE/"
-}
-],
-"new": true
-},
-{
 "term": "공소청",
 "traffic": "200+",
 "time": "2026-12-30T14:50:00+00:00",
@@ -4079,6 +4048,24 @@
 "title": "공소청 검사 수사권 사라져…‘노태우 비자금’ 등 중수청 이송",
 "source": "동아일보",
 "link": "https://www.donga.com/news/Society/article/all/20261230/135292186/1"
+}
+],
+"new": true
+},
+{
+"term": "시그널",
+"traffic": "100+",
+"time": "2026-12-30T14:50:00+00:00",
+"news": [
+{
+"title": "조진웅 은퇴작 된 '두번째 시그널'…7.4% 자체 최고 종영",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261229036800005"
+},
+{
+"title": "김혜수, 조진웅 논란 딛고 10년 만에 완주…\"끝내 전하지 못하는 말도 있지만\"",
+"source": "조선일보",
+"link": "https://www.chosun.com/entertainments/celebrity/2026/12/30/GRRWGNLDGQ4GMNTGMFSTCNLBHE/"
 }
 ],
 "new": true
@@ -4122,24 +4109,6 @@
 "title": "Behind Korea’s esports glory, players struggle to get paid",
 "source": "The Korea Herald",
 "link": "https://www.koreaherald.com/article/10984269"
-}
-],
-"new": true
-},
-{
-"term": "비상식량",
-"traffic": "100+",
-"time": "2026-12-30T13:20:00+00:00",
-"news": [
-{
-"title": "청와대 “디지털 재난 대비 비상식량 비축 권고할 상황 아냐”",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/view.do?ncd=8750922"
-},
-{
-"title": "'AI 둠스데이 온다'…생존가방 싸는 세계",
-"source": "이데일리",
-"link": "https://www.edaily.co.kr/News/Read?newsId=01846646645683768&mediaCodeNo=257"
 }
 ],
 "new": true
