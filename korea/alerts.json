@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T22:46:28.910241+00:00",
+"updated": "2026-12-30T22:48:44.000213+00:00",
 "errors": [],
 "events": [
 {
@@ -87,7 +87,7 @@
 "id": "dNeDZiTzZiVUNrRU1OOXcoc52102",
 "first": "2026-12-30T21:02:14+00:00",
 "last": "2026-12-30T22:39:24+00:00",
-"updated": "2026-12-30T22:41:59.979660+00:00",
+"updated": "2026-12-30T22:48:44.000213+00:00",
 "headline": "뉴욕증시 사흘째 동반 하락…다우 1% 밀려 5만선 붕괴",
 "cat": "재난",
 "regions": [],
@@ -153,6 +153,13 @@
 "title": "[속보]뉴욕증시 3대 지수 동반 하락…다우 5만선 붕괴, 나스닥 0.83% 내려",
 "source": "CBC뉴스",
 "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtRExyQjlBZzUtNnZ4a1VTTWFhM1N4WHhhZlRWWnptWk1EUEpfQmJwcEtxTFFFSEt1WnBaRWthQUxpN21oRk9HT21kZXRBQTBTVERfM0VLWHlKYjJZN0tKZ0xhNHdwa0E?oc=5",
+"time": "2026-12-30T22:39:24+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보]뉴욕증시 3대 지수 동반 하락…다우 5만선 붕괴, 나스닥 0.83% 내려",
+"source": "CBC뉴스",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zdmxWYlltYTFYWFdZdnNNQXBtQVRvY0NJQUkwaF8wTjh1RFF6blktSjYyN1hPRnBhREtBYjhOdG1ldG9xQTMxTVRYSzZGUklNbHExN0FXSEd5QnlFdU1nNnlBYVN0OVVo?oc=5",
 "time": "2026-12-30T22:39:24+00:00",
 "stage": "속보"
 }
@@ -1454,8 +1461,8 @@
 "spike": false
 },
 "폭발": {
-"n30": 6,
-"base": 0.1,
+"n30": 7,
+"base": 0.2,
 "spike": true
 },
 "붕괴": {
@@ -1480,7 +1487,7 @@
 },
 "지하철": {
 "n30": 5,
-"base": 1.2,
+"base": 1.3,
 "spike": true
 },
 "사고": {
@@ -1515,6 +1522,16 @@
 }
 },
 "posts": [
+{
+"text": "후배는 입사초기부터 미정이를 이쁘다 생각하다가\n좋아하는 감정이 싹텄는데\n여친은 있고 안걸릴 자신도 있네?\n뭐지?\n다중인격?\n뭐 같은 회사라 차갑게 못하겠다는게\n미정이 성격상 이해가능한건 있는데\n계속 밀고 들어올거고 과연 욕구불만 폭발직전인\n미정이가 어쩌다 술한잔 들어간 자리에서\n후배를 보면?------->게임오버.두번째라 실수도 아님.\n동영상 찍어서->성노예->남편에게들킴->이혼.위자료지불.",
+"handle": "shotinthed.bsky.social",
+"name": "앨리스인체인",
+"time": "2026-12-30T22:48:24.042Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/shotinthed.bsky.social/post/3n5wau6b7y52y",
+"term": "폭발"
+},
 {
 "text": "아니 지하철 사람 개없네\n2호선 아닌줄;;",
 "handle": "sanuwamoney.bsky.social",
@@ -1729,38 +1746,38 @@
 "spikes": [
 {
 "term": "폭발",
-"n30": 6,
-"base": 0.1,
+"n30": 7,
+"base": 0.2,
 "spike": true,
-"since": "2026-12-30T22:46:28.910241+00:00"
+"since": "2026-12-30T22:48:44.000213+00:00"
 },
 {
 "term": "붕괴",
 "n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-30T22:46:28.910241+00:00"
+"since": "2026-12-30T22:48:44.000213+00:00"
 },
 {
 "term": "지하철",
 "n30": 5,
-"base": 1.2,
+"base": 1.3,
 "spike": true,
-"since": "2026-12-30T22:46:28.910241+00:00"
+"since": "2026-12-30T22:48:44.000213+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 0.13,
+"화재": 0.12,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.23,
+"폭발": 0.41,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.19,
-"지하철": 1.32,
-"사고": 0.11,
+"속보": 0.17,
+"지하철": 1.39,
+"사고": 0.1,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
