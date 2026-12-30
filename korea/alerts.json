@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T22:21:46.891403+00:00",
+"updated": "2026-12-30T22:24:02.872721+00:00",
 "errors": [],
 "events": [
 {
@@ -1390,7 +1390,7 @@
 },
 "화재": {
 "n30": 1,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "불났": {
@@ -1405,7 +1405,7 @@
 },
 "폭발": {
 "n30": 3,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "붕괴": {
@@ -1425,17 +1425,17 @@
 },
 "속보": {
 "n30": 3,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "지하철": {
 "n30": 4,
-"base": 1.1,
+"base": 1.2,
 "spike": false
 },
 "사고": {
 "n30": 0,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "실종": {
@@ -1651,16 +1651,16 @@
 "spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.41,
+"화재": 0.37,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.41,
-"붕괴": 0.13,
+"폭발": 0.37,
+"붕괴": 0.12,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.59,
-"지하철": 1.18,
-"사고": 0.32,
+"속보": 0.53,
+"지하철": 1.26,
+"사고": 0.29,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -1836,26 +1836,62 @@
 },
 "trends": [
 {
+"term": "박병 은",
+"traffic": "1000+",
+"time": "2026-12-30T21:20:00+00:00",
+"news": [
+{
+"title": "배우 박병은, 교제하던 연인과 내년 3월 결혼",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261230032700005"
+},
+{
+"title": "‘가족계획’ 박병은, 새신랑 된다…3월 비연예인 연인과 결혼식",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612301004001"
+}
+],
+"new": true
+},
+{
+"term": "퇴직",
+"traffic": "500+",
+"time": "2026-12-30T21:20:00+00:00",
+"news": [
+{
+"title": "퇴직연금사업자 평가 전면 개편…수익률·연금수령 성과 따진다",
+"source": "전기신문",
+"link": "https://www.electimes.com/news/articleView.html?idxno=376803"
+},
+{
+"title": "퇴직연금 평가방식 달라진다…금융사 평가 수익률·연금수령 중심 개편",
+"source": "브릿지경제",
+"link": "https://www.viva100.com/article/20261230500671"
+}
+],
+"new": true
+},
+{
 "term": "구축함",
 "traffic": "200+",
 "time": "2026-12-30T21:10:00+00:00",
 "news": [
 {
-"title": "최신예 이지스구축함 '다산정약용함' 해군 취역식 열려",
-"source": "부산노컷",
-"link": "https://bs.nocutnews.co.kr/news/6627955"
+"title": "캐나다의 ‘페이스메이커’로 나선 K조선…노하우 제값 받아야 [기자24시]",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/business/12246005"
 },
 {
-"title": "‘함정 명가’ HD현대중공업…최초 전투함 생산, 해양방산 역사 50주년[이현호의 방산!톡]",
-"source": "서울경제",
-"link": "https://www.sedaily.com/article/20131805"
+"title": "“이미 너무 늦었다”…‘10년 묵힌’ 캐나다, 한국과 구축함 만들려는 진짜 이유 [밀리터리+]",
+"source": "나우뉴스",
+"link": "https://nownews.seoul.co.kr/news/newsView.php?id=20261230601011"
 }
 ],
 "new": true
 },
 {
 "term": "한국지엠",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-30T21:10:00+00:00",
 "news": [
 {
@@ -1877,14 +1913,14 @@
 "time": "2026-12-30T21:10:00+00:00",
 "news": [
 {
-"title": "'알바라도 쓸걸'…1272만원 날린 유튜버 '땅을 쳤다' [판결문 속의 세상]",
-"source": "한국경제",
-"link": "https://www.hankyung.com/article/202612285747i"
+"title": "‘현대家 며느리’ 노현정, 방송 떠난 지 20년만에 ‘깜짝 행보’",
+"source": "미주중앙일보",
+"link": "https://www.koreadaily.com/article/20261229042542809"
 },
 {
-"title": "직원도 시설도 없는 유튜버, 창업 세금 감면 소송 패소⋯'기업'에 해당 안 돼",
-"source": "로톡뉴스",
-"link": "https://lawtalknews.co.kr/article/NSCPM0OIUL8Z"
+"title": "’현대家 며느리’ 노현정, 20년 만에 방송 복귀…유튜버 변신 예고",
+"source": "연합뉴스TV",
+"link": "https://www.yonhapnewstv.co.kr/news/AKR202612301419197L2"
 }
 ],
 "new": true
@@ -1908,37 +1944,19 @@
 "new": true
 },
 {
-"term": "epl 순위",
-"traffic": "100+",
-"time": "2026-12-30T21:00:00+00:00",
-"news": [
-{
-"title": "‘칼버트-르윈 선제 PK·슈타흐 멀티골’ 리즈, 헐 시티 5-0 완파…4위 도약",
-"source": "제민일보",
-"link": "https://www.jemin.com/news/articleView.html?idxno=856400"
-},
-{
-"title": "\"여권 꺼내라!\" 진짜 '리즈 시절' 돌아온다…24년 만에 PL 4위권 진입, UCL 꿈꾸는 팬들에 감독은 \"일단 잔류부터\"",
-"source": "조선일보",
-"link": "https://www.chosun.com/sports/world-football/2026/12/30/GAYDSNBSMU2DQM3CHBSGGMLFME/"
-}
-],
-"new": true
-},
-{
 "term": "aston villa vs liverpool",
 "traffic": "500+",
 "time": "2026-12-30T20:50:00+00:00",
 "news": [
 {
-"title": "Aston Villa vs Liverpool Confirmed Lineups",
-"source": "WhoScored.com",
-"link": "https://www.whoscored.com/news/FSt3LpAsmUWYrHSQaaeb0A/show/cng112-20261230-aston-villa-vs-liverpool-confirmed-lineup-1798657892"
+"title": "Premier League: Liverpool fight back to hit five at Villa, Chelsea thrash Ipswich",
+"source": "BBC",
+"link": "https://www.bbc.com/sport/football/live/c34gn2wljzwdt"
 },
 {
-"title": "(OFFICIAL-PPV TV)™]Crystal Palace vs AFC Bournemouth 𝐋𝐈𝐕𝐄 Ｓｔｒｅａｍ Ｆ",
+"title": "4k^EPL Streams: Premier League Soccer Live Stream From Anywhere",
 "source": "Steady",
-"link": "https://steady.page/en/epl-live-tv/posts/312e8ae9-9c2a-4b71-bd19-e75367e0d4df"
+"link": "https://steady.page/en/epltvofficials/posts/b27f8ca1-33f9-4e5d-b468-7e8e932e6f53?"
 }
 ],
 "new": true
@@ -1993,24 +2011,6 @@
 "title": "차기 대통령감 물었더니…오세훈 23.2% 오차범위 밖 선두",
 "source": "부산일보",
 "link": "https://www.busan.com/view/busan/view.php?code=2026123010305223799"
-}
-],
-"new": true
-},
-{
-"term": "에코프로",
-"traffic": "500+",
-"time": "2026-12-30T20:30:00+00:00",
-"news": [
-{
-"title": "에코프로머티, 폐장일 18.42% 급등…이틀간 주가 34% 상승",
-"source": "제민일보",
-"link": "https://www.jemin.com/news/articleView.html?idxno=856304"
-},
-{
-"title": "개미들 버티길 잘했네…\"8만원 주식이 11만원 됐다\" 환호 [분석+]",
-"source": "한국경제",
-"link": "https://www.hankyung.com/article/2026123015636"
 }
 ],
 "new": true
