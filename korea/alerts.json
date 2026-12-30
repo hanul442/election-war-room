@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T04:32:21.067963+00:00",
+"updated": "2026-12-30T04:34:37.369632+00:00",
 "errors": [],
 "events": [
 {
@@ -3710,7 +3710,7 @@
 },
 "화재": {
 "n30": 1,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "불났": {
@@ -3745,7 +3745,7 @@
 },
 "속보": {
 "n30": 2,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "지하철": {
@@ -3755,12 +3755,12 @@
 },
 "사고": {
 "n30": 2,
-"base": 1.3,
+"base": 1.4,
 "spike": false
 },
 "실종": {
 "n30": 0,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "단수": {
@@ -3775,7 +3775,7 @@
 },
 "먹통": {
 "n30": 1,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "산불": {
@@ -3974,20 +3974,20 @@
 "spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.52,
+"화재": 0.47,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.06,
+"폭발": 0.05,
 "붕괴": 0.05,
-"대피": 0.15,
+"대피": 0.24,
 "미사일": 0.05,
-"속보": 0.45,
-"지하철": 0.27,
-"사고": 1.37,
-"실종": 0.41,
+"속보": 0.51,
+"지하철": 0.24,
+"사고": 1.43,
+"실종": 0.37,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.56,
+"먹통": 0.6,
 "산불": 0.05
 },
 "errors": [],
@@ -4132,8 +4132,69 @@
 },
 "trends": [
 {
+"term": "성심당",
+"traffic": "500+",
+"time": "2026-12-30T03:30:00+00:00",
+"news": [
+{
+"title": "성심당 직원 손가락 절단 사고…연말 특수 속 ‘18시간 근무’ 논란",
+"source": "주간조선",
+"link": "https://weekly.chosun.com/news/articleView.html?idxno=61197"
+},
+{
+"title": "성심당 직원 손가락 절단 사고에···민주노총 “특별노동감독 해야”",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612301132001"
+}
+],
+"new": true
+},
+{
+"term": "박병은",
+"traffic": "200+",
+"time": "2026-12-30T03:30:00+00:00",
+"news": [
+{
+"title": "49세 박병은, 내년 3월 결혼…“오래 교제한 비연예인”",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Culture/article/all/20261230/135289657/2"
+},
+{
+"title": "배우 박병은, 교제하던 연인과 내년 3월 결혼",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261230032700005"
+}
+],
+"new": true
+},
+{
+"term": "이수정",
+"traffic": "100+",
+"time": "2026-12-30T03:30:00+00:00",
+"news": [
+{
+"title": "경기대, '이재명 아들 군면제' 허위 게시 혐의 이수정 교수 해임",
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/news/2026/society/article/10004144_36918.html"
+},
+{
+"title": "‘이재명 아들 군면제’ 허위 글…이수정 경기대 교수 해임",
+"source": "JTBC",
+"link": "https://news.jtbc.co.kr/article/NB12335476"
+}
+],
+"new": true
+},
+{
+"term": "한국장학재단",
+"traffic": "200+",
+"time": "2026-12-30T03:30:00+00:00",
+"news": [],
+"new": false
+},
+{
 "term": "퇴직",
-"traffic": "1000+",
+"traffic": "2000+",
 "time": "2026-12-30T03:20:00+00:00",
 "news": [
 {
@@ -4155,7 +4216,7 @@
 "time": "2026-12-30T03:10:00+00:00",
 "news": [
 {
-"title": "Live updates: Sixers look to stay unbeaten out West against Kings",
+"title": "Live updates: Sixers take commanding lead into halftime against Kings",
 "source": "NBC Sports Philadelphia",
 "link": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-kings-lebron-james-tyrese-maxey-jaylen-brown-joel-embiid-live-updates/777283/"
 },
@@ -4235,78 +4296,6 @@
 "title": "구글, 성탄절 해킹으로 '제미나이 4' 코드 유출…FBI 수사 착수",
 "source": "연합뉴스",
 "link": "https://www.yna.co.kr/view/AKR20261230006600091"
-}
-],
-"new": true
-},
-{
-"term": "이승엽",
-"traffic": "100+",
-"time": "2026-12-30T02:20:00+00:00",
-"news": [
-{
-"title": "군인 밥값 몰래 계산한 이승엽 화제…\"입대한 아들 생각에\"",
-"source": "연합뉴스TV",
-"link": "https://www.yonhapnewstv.co.kr/news/AKR20261229220720cru"
-},
-{
-"title": "'역시 국민타자' 군인 3명 밥값 대신 내고 후다닥…\"남의 아들 같지 않아서\"",
-"source": "조선일보",
-"link": "https://www.chosun.com/sports/baseball/2026/12/30/MY4GKNRYME3TCNRVHEZTKODCG4/"
-}
-],
-"new": true
-},
-{
-"term": "전북경찰청",
-"traffic": "500+",
-"time": "2026-12-30T02:10:00+00:00",
-"news": [
-{
-"title": "전북경찰청, 같은 부서 경찰관 폭행한 일반직 공무원 감찰",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261230098000055"
-},
-{
-"title": "대구경찰, 연말연시 인파 안전관리·범죄 예방 활동 강화",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261229121300053"
-}
-],
-"new": true
-},
-{
-"term": "홈플러스",
-"traffic": "2000+",
-"time": "2026-12-30T02:00:00+00:00",
-"news": [
-{
-"title": "홈플러스, 공소청 기소에 “깊은 유감…매각·경영 정상화 차질 없어야”",
-"source": "이데일리",
-"link": "https://www.edaily.co.kr/News/Read?newsId=05169286645683440&mediaCodeNo=257"
-},
-{
-"title": "홈플러스 피해자들 \"MBK 김병주 법정 세워달라\"…불기소에 항고(종합)",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261230035951004"
-}
-],
-"new": false
-},
-{
-"term": "엑소",
-"traffic": "500+",
-"time": "2026-12-30T01:40:00+00:00",
-"news": [
-{
-"title": "첸·백현·시우민 엑소 탈퇴…SM \"더 이상 멤버 아니다\"",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261230067000005"
-},
-{
-"title": "“더 이상 엑소 멤버 아니다” SM, 첸백시 탈퇴 공식 발표",
-"source": "브릿지경제",
-"link": "https://www.viva100.com/article/20261230500583"
 }
 ],
 "new": true
