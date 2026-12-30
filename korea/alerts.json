@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T18:59:23.618210+00:00",
+"updated": "2026-12-30T19:01:40.595016+00:00",
 "errors": [],
 "events": [
 {
@@ -1461,41 +1461,6 @@
 "충격",
 "향년"
 ]
-},
-{
-"id": "U45RGVwVktFWUVrODI3QQoc51300",
-"first": "2026-12-30T13:00:53+00:00",
-"last": "2026-12-30T13:00:53+00:00",
-"updated": "2026-12-30T13:04:32.264136+00:00",
-"headline": "청주 아파트 건설 현장 화재, 근로자 14명 구조",
-"cat": "재난",
-"regions": [
-"충북"
-],
-"sources": [
-"스페셜타임스"
-],
-"updates": [
-{
-"title": "청주 아파트 건설 현장 화재, 근로자 14명 구조",
-"source": "스페셜타임스",
-"link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6TUZGT0xNMG9qMW90MVgyQm5GZGMtdERiRnpTVFEzbGtNcDFjZVhDcjczR3R3SFl2X0tVbldxdFFUQjVlS3REWG10dEE0X1dqZ3c1UGx3c0g2U0FNbGZ1ZjRScU45RGVwVktFWUVrODI3QQ?oc=5",
-"time": "2026-12-30T13:00:53+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "청주 아파트 건설 현장 화재, 근로자 14명 구조",
-"tok": [
-"14명",
-"건설",
-"구조",
-"근로자",
-"아파트",
-"청주",
-"현장",
-"화재"
-]
 }
 ],
 "sns": {
@@ -1506,7 +1471,7 @@
 "spike": false
 },
 "화재": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -1536,14 +1501,14 @@
 "spike": false
 },
 "미사일": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 0,
@@ -1552,7 +1517,7 @@
 },
 "사고": {
 "n30": 0,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "실종": {
@@ -1772,15 +1737,7 @@
 "url": "https://www.youtube.com/watch?v=s-T2zbNciCM"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-30T18:59:23.618210+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
@@ -1792,7 +1749,7 @@
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 0.33,
+"사고": 0.3,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
