@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T22:12:45.239791+00:00",
+"updated": "2026-12-30T22:14:59.809131+00:00",
 "errors": [],
 "events": [
 {
@@ -1320,7 +1320,7 @@
 },
 "화재": {
 "n30": 1,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "불났": {
@@ -1335,7 +1335,7 @@
 },
 "폭발": {
 "n30": 3,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "붕괴": {
@@ -1355,12 +1355,12 @@
 },
 "속보": {
 "n30": 3,
-"base": 1.0,
+"base": 0.9,
 "spike": false
 },
 "지하철": {
 "n30": 4,
-"base": 0.6,
+"base": 0.8,
 "spike": false
 },
 "사고": {
@@ -1581,16 +1581,16 @@
 "spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.62,
+"화재": 0.56,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.62,
-"붕괴": 0.2,
+"폭발": 0.56,
+"붕괴": 0.18,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.89,
-"지하철": 0.76,
-"사고": 0.49,
+"속보": 0.8,
+"지하철": 0.88,
+"사고": 0.44,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -1766,6 +1766,60 @@
 },
 "trends": [
 {
+"term": "구축함",
+"traffic": "200+",
+"time": "2026-12-30T21:10:00+00:00",
+"news": [
+{
+"title": "최신예 이지스구축함 '다산정약용함' 해군 취역식 열려",
+"source": "부산노컷",
+"link": "https://bs.nocutnews.co.kr/news/6627955"
+},
+{
+"title": "‘함정 명가’ HD현대중공업…최초 전투함 생산, 해양방산 역사 50주년[이현호의 방산!톡]",
+"source": "서울경제",
+"link": "https://www.sedaily.com/article/20131805"
+}
+],
+"new": true
+},
+{
+"term": "한국지엠",
+"traffic": "100+",
+"time": "2026-12-30T21:10:00+00:00",
+"news": [
+{
+"title": "잘 만들긴 했는데, 한국서 통할까…뷰익 '엘렉트라 E7'",
+"source": "마켓인",
+"link": "https://marketin.edaily.co.kr/News/ReadE?newsId=01459606645684096"
+},
+{
+"title": "[단독] ‘사전예약 6000대라더니’⋯ 한국지엠, 뷰익도 내수도 ‘목표 미달’",
+"source": "브릿지경제",
+"link": "https://www.viva100.com/article/20261230500674"
+}
+],
+"new": false
+},
+{
+"term": "유튜버",
+"traffic": "100+",
+"time": "2026-12-30T21:10:00+00:00",
+"news": [
+{
+"title": "'알바라도 쓸걸'…1272만원 날린 유튜버 '땅을 쳤다' [판결문 속의 세상]",
+"source": "한국경제",
+"link": "https://www.hankyung.com/article/202612285747i"
+},
+{
+"title": "직원도 시설도 없는 유튜버, 창업 세금 감면 소송 패소⋯'기업'에 해당 안 돼",
+"source": "로톡뉴스",
+"link": "https://lawtalknews.co.kr/article/NSCPM0OIUL8Z"
+}
+],
+"new": true
+},
+{
 "term": "แอสตันวิลลา พบ ลิเวอร์พูล",
 "traffic": "200+",
 "time": "2026-12-30T21:00:00+00:00",
@@ -1784,8 +1838,26 @@
 "new": true
 },
 {
+"term": "epl 순위",
+"traffic": "100+",
+"time": "2026-12-30T21:00:00+00:00",
+"news": [
+{
+"title": "‘칼버트-르윈 선제 PK·슈타흐 멀티골’ 리즈, 헐 시티 5-0 완파…4위 도약",
+"source": "제민일보",
+"link": "https://www.jemin.com/news/articleView.html?idxno=856400"
+},
+{
+"title": "\"여권 꺼내라!\" 진짜 '리즈 시절' 돌아온다…24년 만에 PL 4위권 진입, UCL 꿈꾸는 팬들에 감독은 \"일단 잔류부터\"",
+"source": "조선일보",
+"link": "https://www.chosun.com/sports/world-football/2026/12/30/GAYDSNBSMU2DQM3CHBSGGMLFME/"
+}
+],
+"new": true
+},
+{
 "term": "aston villa vs liverpool",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-30T20:50:00+00:00",
 "news": [
 {
@@ -1803,36 +1875,36 @@
 },
 {
 "term": "권희동",
-"traffic": "2000+",
+"traffic": "1000+",
 "time": "2026-12-30T20:40:00+00:00",
 "news": [
 {
-"title": "NC, 이번엔 박건우 4년 60억 비FA 계약",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Sports/article/all/20261231/135294594/2"
+"title": "NC, 외부 FA ‘빈손’… 집토끼 단속 집중",
+"source": "경남신문",
+"link": "https://m.knnews.co.kr/mView.php?idxno=1558763"
 },
 {
-"title": "원태인 놓쳤지만 빈손 철수는 안했다? 일주일만에 370억 쏟아부은 대반전",
-"source": "조선일보",
-"link": "https://www.chosun.com/sports/baseball/2026/12/31/GEYTOOBVMJSWMNJUGJSGKYRUG4/"
+"title": "권희동 NC 재계약 협상 연내 마무리 어려울 듯",
+"source": "재경일보",
+"link": "https://news.jkn.co.kr/post/1213606"
 }
 ],
 "new": true
 },
 {
 "term": "삼전 닉스",
-"traffic": "1000+",
+"traffic": "2000+",
 "time": "2026-12-30T20:40:00+00:00",
 "news": [
 {
-"title": "애플, 삼성전자 모바일 D램 가격 30% 인상 합의…개장전 '약보합'",
-"source": "마켓인",
-"link": "https://marketin.edaily.co.kr/News/ReadE?newsId=05566166645683768"
+"title": "올해 증시 뒤흔들었던 삼전닉스, 최고치 대비 50∼60%대 '뚝'(종합)",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261230148100008"
 },
 {
-"title": "\"메모리 가격 너무 올라 안 산다\"…업계 '저사양' 선호에 낸드 역풍",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/business/12246319"
+"title": "새해 첫 증시 변수는…美 반도체 수출통제·中 배터리 환급 폐지 [코주부]",
+"source": "서울경제",
+"link": "https://www.sedaily.com/article/20132778"
 }
 ],
 "new": true
@@ -1869,78 +1941,6 @@
 "title": "개미들 버티길 잘했네…\"8만원 주식이 11만원 됐다\" 환호 [분석+]",
 "source": "한국경제",
 "link": "https://www.hankyung.com/article/2026123015636"
-}
-],
-"new": true
-},
-{
-"term": "프리미어리그 순위",
-"traffic": "200+",
-"time": "2026-12-30T20:20:00+00:00",
-"news": [
-{
-"title": "맨유, 시즌 첫 무실점 승리…50일 만에 강등권 탈출",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/view.do?ncd=8750143"
-},
-{
-"title": "‘돌아온 탕아’ 래시퍼드, 2년만에 맨유 유니폼 입고 골",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Sports/article/all/20261229/135280081/2"
-}
-],
-"new": true
-},
-{
-"term": "premier league",
-"traffic": "200+",
-"time": "2026-12-30T20:20:00+00:00",
-"news": [
-{
-"title": "Aston Villa vs Liverpool: Premier League preview, team news, stats & head-to-head",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/cqx22nk38rdxt"
-},
-{
-"title": "Preview: Crystal Palace vs. Bournemouth - prediction, team news, lineups",
-"source": "Sports Mole",
-"link": "https://www.sportsmole.co.uk/football/crystal-palace/relegation-battle/preview/crystal-palace-vs-bournemouth-prediction-team-news-lineups_611972.html"
-}
-],
-"new": true
-},
-{
-"term": "man utd đấu với sunderland",
-"traffic": "500+",
-"time": "2026-12-30T20:10:00+00:00",
-"news": [
-{
-"title": "Video bóng đá MU - Sunderland: Đỉnh cao Rashford, Fernandes chuộc lỗi (Ngoại hạng Anh)",
-"source": "Tin tức 24h",
-"link": "https://www.24h.com.vn/bong-da/video-bong-da-mu-sunderland-ngoai-hang-anh-c48a1823610.html"
-},
-{
-"title": "Ngoại hạng Anh: Pochettino xác nhận Mount nghỉ vài tuần sau chấn thương trước Nottingham Forest",
-"source": "懂球帝",
-"link": "https://m.dongqiudi.com/vi/article/100112363"
-}
-],
-"new": true
-},
-{
-"term": "송일국",
-"traffic": "200+",
-"time": "2026-12-30T20:10:00+00:00",
-"news": [
-{
-"title": "송일국, 故 최불암 '장례 운구' 이어 '대리 수상'까지…\"유족 계신데 왜 나왔는지\" [순간포착]",
-"source": "Chosunbiz",
-"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/31/GRQTQYLDMFRTAYLBMJRGGY3DGI/"
-},
-{
-"title": "故 최불암, 특별감사패…대리 수상 송일국 “많은 아이들의 아버지” [MBC 연기대상]",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/broadcasting-service/12246562"
 }
 ],
 "new": true
