@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-30T23:52:25.336327+00:00",
+"updated": "2026-12-30T23:54:40.578476+00:00",
 "errors": [],
 "events": [
 {
 "id": "kljbzdwSXowdjdjWFhpdwoc52000",
 "first": "2026-12-30T20:00:00+00:00",
 "last": "2026-12-30T23:49:13+00:00",
-"updated": "2026-12-30T23:52:25.336327+00:00",
+"updated": "2026-12-30T23:54:40.578476+00:00",
 "headline": "[기상속보]오늘날씨 출근길 영하권 추위 오후부터 전국에 눈·비 수도권 최대 5㎝ 서울 낮 2도...주말예보",
 "cat": "교통",
 "regions": [
@@ -15,6 +15,7 @@
 "충북"
 ],
 "sources": [
+"SBS",
 "경향신문",
 "뉴시스",
 "연합뉴스",
@@ -57,6 +58,13 @@
 "stage": "후속"
 },
 {
+"title": "\"올해 마지막 해넘이 보기 어려울 듯\"…31일 전국 눈·비",
+"source": "SBS",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917074&plink=RSSLINK&cooper=RSSREADER",
+"time": "2026-12-30T23:33:32+00:00",
+"stage": "후속"
+},
+{
 "title": "올해 마지막 날 전국 비 또는 눈…해넘이 보기 어려워",
 "source": "뉴시스",
 "link": "https://www.newsis.com/view/NISX20261231_0003930547",
@@ -69,6 +77,7 @@
 "tok": [
 "2026년",
 "2도",
+"31일",
 "7도",
 "곳곳",
 "기상속보",
@@ -77,6 +86,7 @@
 "보기",
 "서울",
 "수도권",
+"어려울",
 "어려워",
 "영하권",
 "오늘날씨",
@@ -2168,7 +2178,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 4,
+"n30": 3,
 "base": 0.9,
 "spike": false
 },
@@ -2188,18 +2198,18 @@
 "spike": false
 },
 "속보": {
-"n30": 8,
-"base": 0.7,
+"n30": 6,
+"base": 0.8,
 "spike": true
 },
 "지하철": {
 "n30": 3,
-"base": 1.8,
+"base": 1.9,
 "spike": false
 },
 "사고": {
 "n30": 0,
-"base": 1.3,
+"base": 1.2,
 "spike": false
 },
 "실종": {
@@ -2387,16 +2397,6 @@
 "url": "https://www.youtube.com/watch?v=-sZ9OtQW_Do"
 },
 {
-"text": "📰 [재난 속보 · 홍수]\n\n미국 캘리포니아에 기록적인 폭우가 내려 홍수와 산사태 피해가 발생하고 있다.\n📍 미국 캘리포니아\n\n(AI 요약 · 원문은 아래 기사)",
-"handle": "bsky.korea-alert.co.kr",
-"name": "bsky.korea-alert.co.kr",
-"time": "2026-12-30T23:23:40.348Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/bsky.korea-alert.co.kr/post/3n5wctalkpesl",
-"term": "속보"
-},
-{
 "platform": "YouTube",
 "text": "오늘 자정 5법 효력 상실 위기! 연 1조 5천억 소방·주거 재원 멈추나 [파발마 속보]",
 "handle": "UClfrz7tN3krVIwchvSG058A",
@@ -2463,10 +2463,10 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 8,
-"base": 0.7,
+"n30": 6,
+"base": 0.8,
 "spike": true,
-"since": "2026-12-30T23:52:25.336327+00:00"
+"since": "2026-12-30T23:54:40.578476+00:00"
 }
 ],
 "baseline": {
@@ -2474,13 +2474,13 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.9,
+"폭발": 0.91,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.77,
-"지하철": 1.89,
-"사고": 1.16,
+"속보": 0.69,
+"지하철": 2.0,
+"사고": 1.04,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2674,6 +2674,60 @@
 },
 "trends": [
 {
+"term": "수수료",
+"traffic": "100+",
+"time": "2026-12-30T22:50:00+00:00",
+"news": [
+{
+"title": "새해부터 보험설계사 수수료 4년 분급…계약 유지율 높인다",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261230093200002"
+},
+{
+"title": "깜빡 놓친 실손보험금, 앱으로 찾아 청구한다",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Economy/article/all/20261230/135293795/2"
+}
+],
+"new": true
+},
+{
+"term": "대장-홍대선",
+"traffic": "500+",
+"time": "2026-12-30T22:50:00+00:00",
+"news": [
+{
+"title": "인천계양에서 서울 홍대까지 29분…대장홍대선 연장 방안 추진",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8750700"
+},
+{
+"title": "철도 없는 3기 신도시 계양 첫 입주…홍지선 “버스 늘리겠다”",
+"source": "마켓인",
+"link": "https://marketin.edaily.co.kr/News/ReadE?newsId=02712566645683440"
+}
+],
+"new": true
+},
+{
+"term": "2027년 띠",
+"traffic": "100+",
+"time": "2026-12-30T22:40:00+00:00",
+"news": [
+{
+"title": "2027년 대박띠 | 2027년 원숭이띠 운세, 2027년 닭띠 운세",
+"source": "네이버 프리미엄콘텐츠",
+"link": "https://contents.premium.naver.com/moneys/cheonmyeonggak/contents/261222030042677li"
+},
+{
+"title": "\"재물운은 시기, 양띠에 대운 열린다\"…명리학자가 전망한 2027년",
+"source": "뉴스1",
+"link": "https://www.news1.kr/society/general-society/6401537"
+}
+],
+"new": true
+},
+{
 "term": "klasemen manchester united f.c. vs sunderland",
 "traffic": "100+",
 "time": "2026-12-30T22:40:00+00:00",
@@ -2784,60 +2838,6 @@
 "title": "메타 29세 AI 책임자 “인간 너무 멍청…AI가 더 잘 벌어”",
 "source": "동아일보",
 "link": "https://www.donga.com/news/Inter/article/all/20261230/135293127/2"
-}
-],
-"new": true
-},
-{
-"term": "ipswich town vs chelsea",
-"traffic": "100+",
-"time": "2026-12-30T22:20:00+00:00",
-"news": [
-{
-"title": "Ipswich Town vs Chelsea: Premier League preview, team news, stats & head-to-head",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/cwq662m0lmplt"
-},
-{
-"title": "Preview: Ipswich Town vs. Chelsea - prediction, team news, lineups",
-"source": "Sports Mole",
-"link": "https://www.sportsmole.co.uk/football/ipswich-town/relegation-battle/preview/ipswich-vs-chelsea-prediction-team-news-lineups_611973.html"
-}
-],
-"new": true
-},
-{
-"term": "thứ hạng của man utd gặp sunderland",
-"traffic": "500+",
-"time": "2026-12-30T22:10:00+00:00",
-"news": [
-{
-"title": "Video bóng đá MU - Sunderland: Đỉnh cao Rashford, Fernandes chuộc lỗi (Ngoại hạng Anh)",
-"source": "Tin tức 24h",
-"link": "https://www.24h.com.vn/bong-da/video-bong-da-mu-sunderland-ngoai-hang-anh-c48a1823610.html"
-},
-{
-"title": "Ngoại hạng Anh: Pochettino xác nhận Mount nghỉ vài tuần sau chấn thương trước Nottingham Forest",
-"source": "懂球帝",
-"link": "https://m.dongqiudi.com/vi/article/100112363"
-}
-],
-"new": true
-},
-{
-"term": "天氣",
-"traffic": "100+",
-"time": "2026-12-30T22:10:00+00:00",
-"news": [
-{
-"title": "跨年夜變天「2地轉雨」雨區曝光！2027首波冷氣團元旦報到 低溫探11度",
-"source": "Yahoo新聞",
-"link": "https://tw.news.yahoo.com/%E8%B7%A8%E5%B9%B4%E5%A4%9C%E8%AE%8A%E5%A4%A9-2%E5%9C%B0%E8%BD%89%E9%9B%A8-%E9%9B%A8%E5%8D%80%E6%9B%9D%E5%85%89-2027%E9%A6%96%E6%B3%A2%E5%86%B7%E6%B0%A3%E5%9C%98%E5%85%83%E6%97%A6%E5%A0%B1%E5%88%B0-%E4%BD%8E%E6%BA%AB%E6%8E%A211%E5%BA%A6-223700118.html"
-},
-{
-"title": "天氣預報/要變天了！2階段冷空氣接力「氣溫驟降下探7度」，最冷時刻、 跨年元旦天氣曝",
-"source": "風傳媒",
-"link": "https://www.storm.mg/lifestyle/11195791"
 }
 ],
 "new": true
