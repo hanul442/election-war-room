@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T21:52:04.765296+00:00",
+"updated": "2026-12-30T21:54:19.191477+00:00",
 "errors": [],
 "events": [
 {
@@ -1146,13 +1146,13 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 2,
 "base": 0.5,
-"spike": true
+"spike": false
 },
 "붕괴": {
 "n30": 7,
-"base": 0.6,
+"base": 0.5,
 "spike": true
 },
 "대피": {
@@ -1172,7 +1172,7 @@
 },
 "지하철": {
 "n30": 2,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "사고": {
@@ -1428,32 +1428,25 @@
 ],
 "spikes": [
 {
-"term": "폭발",
-"n30": 5,
-"base": 0.5,
-"spike": true,
-"since": "2026-12-30T21:52:04.765296+00:00"
-},
-{
 "term": "붕괴",
 "n30": 7,
-"base": 0.6,
+"base": 0.5,
 "spike": true,
-"since": "2026-12-30T21:52:04.765296+00:00"
+"since": "2026-12-30T21:54:19.191477+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 0.51,
+"화재": 0.56,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.51,
-"붕괴": 0.5,
+"폭발": 0.56,
+"붕괴": 0.45,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 1.2,
-"지하철": 0.41,
-"사고": 1.13,
+"속보": 1.18,
+"지하철": 0.37,
+"사고": 1.12,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -1665,6 +1658,24 @@
 },
 "trends": [
 {
+"term": "aston villa vs liverpool",
+"traffic": "200+",
+"time": "2026-12-30T20:50:00+00:00",
+"news": [
+{
+"title": "(SAMA LIVE FREE) Aston Villa vs. Liverpool – EPL Match Center 30 Dec, 2026",
+"source": "Steady",
+"link": "https://steady.page/en/soccer-match/posts/88c5378d-c09f-4d83-b726-fce12581df95"
+},
+{
+"title": "(OFFICIAL-PPV TV)™]Crystal Palace vs AFC Bournemouth 𝐋𝐈𝐕𝐄 Ｓｔｒｅａｍ Ｆ",
+"source": "Steady",
+"link": "https://steady.page/en/epl-live-tv/posts/312e8ae9-9c2a-4b71-bd19-e75367e0d4df"
+}
+],
+"new": true
+},
+{
 "term": "권희동",
 "traffic": "2000+",
 "time": "2026-12-30T20:40:00+00:00",
@@ -1702,7 +1713,7 @@
 },
 {
 "term": "문화일보",
-"traffic": "500+",
+"traffic": "1000+",
 "time": "2026-12-30T20:30:00+00:00",
 "news": [
 {
@@ -1720,7 +1731,7 @@
 },
 {
 "term": "에코프로",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-30T20:30:00+00:00",
 "news": [
 {
@@ -1760,21 +1771,21 @@
 "time": "2026-12-30T20:20:00+00:00",
 "news": [
 {
-"title": "(SAMA LIVE FREE) Aston Villa vs. Liverpool – EPL Match Center 30 Dec, 2026",
-"source": "Steady",
-"link": "https://steady.page/en/soccer-match/posts/88c5378d-c09f-4d83-b726-fce12581df95"
+"title": "Aston Villa vs Liverpool: Premier League preview, team news, stats & head-to-head",
+"source": "BBC",
+"link": "https://www.bbc.com/sport/football/live/cqx22nk38rdxt"
 },
 {
-"title": "(OFFICIAL-PPV TV)™]Crystal Palace vs AFC Bournemouth 𝐋𝐈𝐕𝐄 Ｓｔｒｅａｍ Ｆ",
-"source": "Steady",
-"link": "https://steady.page/en/epl-live-tv/posts/312e8ae9-9c2a-4b71-bd19-e75367e0d4df"
+"title": "Preview: Crystal Palace vs. Bournemouth - prediction, team news, lineups",
+"source": "Sports Mole",
+"link": "https://www.sportsmole.co.uk/football/crystal-palace/relegation-battle/preview/crystal-palace-vs-bournemouth-prediction-team-news-lineups_611972.html"
 }
 ],
 "new": true
 },
 {
 "term": "man utd đấu với sunderland",
-"traffic": "500+",
+"traffic": "200+",
 "time": "2026-12-30T20:10:00+00:00",
 "news": [
 {
@@ -1822,24 +1833,6 @@
 "title": "'1000억 바르사행' 말까지 나왔다…김민수 \"난 아직 배고프다\" 5경기 4골 대폭발",
 "source": "조선일보",
 "link": "https://www.chosun.com/sports/world-football/2026/12/30/HFRTANBXMU3DMYJZGNRDSNZTGM/"
-}
-],
-"new": true
-},
-{
-"term": "프리미어리그",
-"traffic": "500+",
-"time": "2026-12-30T20:00:00+00:00",
-"news": [
-{
-"title": "[포토뉴스]골 들어가유~ 브라이턴·토트넘 ‘승점 1점씩’",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/20261230200800A"
-},
-{
-"title": "이른 시간 선제골 넣는 마르무시",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISI20261230_0002336493"
 }
 ],
 "new": true
