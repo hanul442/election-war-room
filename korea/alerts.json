@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T10:11:19.857601+00:00",
+"updated": "2026-12-30T10:13:34.309638+00:00",
 "errors": [],
 "events": [
 {
@@ -1784,13 +1784,14 @@
 "id": "NoUlpyNGFRd0c1Sk1sVngoc50909",
 "first": "2026-12-30T09:09:44+00:00",
 "last": "2026-12-30T09:20:01+00:00",
-"updated": "2026-12-30T09:23:20.010630+00:00",
+"updated": "2026-12-30T10:13:34.309638+00:00",
 "headline": "이정현 검찰총장 후보자 \"막중한 책임감…사법제도 정착 위해 최선\"",
 "cat": "사회",
 "regions": [],
 "sources": [
 "경향신문",
-"뉴스1"
+"뉴스1",
+"한국경제"
 ],
 "updates": [
 {
@@ -1799,6 +1800,13 @@
 "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UWXN1UHZLNV9LVjJETDlfXzR1UTdsSFU1VTl1TC05c2pJWU05U2xWT1dYcVNIdk1MVHFRa3hqcHVGejEySEVnSkhjTlptVnFnVElVanNoUlpyNGFRd0c1Sk1sVng?oc=5",
 "time": "2026-12-30T09:09:44+00:00",
 "stage": "얼럿"
+},
+{
+"title": "[속보] 이정현 검찰총장 후보자 \"막중한 책임감…사법제도 정책 위해 최선\"",
+"source": "한국경제",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHY3oxOE1rQkpzcENyYldzdURkbk1CbDJKYUNLQV92a1Q5NEtmM1FXN1hDV0ZGa1BSVjBmYWFKSVBTQWU4aXdTNjc5cy1zSktIeUdoR0N5Z3l5Zw?oc=5",
+"time": "2026-12-30T09:14:13+00:00",
+"stage": "속보"
 },
 {
 "title": "[속보]이정현 검찰총장 후보자 “막중한 책임감 느껴”···공소취소엔 “국민 눈높이에 맞게”",
@@ -1822,6 +1830,7 @@
 "위해",
 "이정현",
 "정착",
+"정책",
 "책임감",
 "최선",
 "후보자"
@@ -4787,7 +4796,7 @@
 },
 "대피": {
 "n30": 1,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "미사일": {
@@ -4797,17 +4806,17 @@
 },
 "속보": {
 "n30": 0,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "지하철": {
-"n30": 8,
-"base": 1.1,
+"n30": 9,
+"base": 1.2,
 "spike": true
 },
 "사고": {
 "n30": 2,
-"base": 3.7,
+"base": 3.5,
 "spike": false
 },
 "실종": {
@@ -4837,6 +4846,16 @@
 }
 },
 "posts": [
+{
+"text": "와 어떤 사람 지하철 내렸다가 다시 타는데 앞사람 꾹꾹 밀어 넣음\n근데 그 방향에 내리려는 사람 있어서 그 사람 인상 찌푸리면서 내림",
+"handle": "lilybellstar.bsky.social",
+"name": "은방울별",
+"time": "2026-12-30T10:13:01.543Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/lilybellstar.bsky.social/post/3n5uwnhqip227",
+"term": "지하철"
+},
 {
 "text": "독일 아파트 붕괴 사망자 8명으로 늘어…거주민 1명 용의선상에\n\n주님, 세상을 떠난 이들에게 영원한 안식을 주소서.\n위령기도 전문은 아래 글에서 함께 기도하실 수 있습니다.",
 "handle": "jspenzer14.bsky.social",
@@ -5017,7 +5036,7 @@
 "name": "[랜선효도] 제주감귤🍊",
 "time": "2026-12-30T09:53:06.644Z",
 "likes": 0,
-"reposts": 2,
+"reposts": 3,
 "url": "https://bsky.app/profile/jejuorange.bsky.social/post/3n5uvjrevfk2g",
 "term": "사고"
 },
@@ -5054,24 +5073,24 @@
 "spikes": [
 {
 "term": "지하철",
-"n30": 8,
-"base": 1.1,
+"n30": 9,
+"base": 1.2,
 "spike": true,
-"since": "2026-12-30T10:11:19.857601+00:00"
+"since": "2026-12-30T10:13:34.309638+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
-"불났": 0.3,
+"불났": 0.27,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.71,
-"대피": 0.45,
+"붕괴": 0.74,
+"대피": 0.51,
 "미사일": 0.05,
-"속보": 0.64,
-"지하철": 1.2,
-"사고": 3.5,
+"속보": 0.58,
+"지하철": 1.38,
+"사고": 3.35,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
