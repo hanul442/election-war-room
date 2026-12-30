@@ -1,7 +1,37 @@
 {
-"updated": "2026-12-30T00:21:35.397652+00:00",
+"updated": "2026-12-30T00:23:53.309714+00:00",
 "errors": [],
 "events": [
+{
+"id": "wNISX20261230_00039288030021",
+"first": "2026-12-30T00:21:57+00:00",
+"last": "2026-12-30T00:21:57+00:00",
+"updated": "2026-12-30T00:23:53.309714+00:00",
+"headline": "[인사]서울시 소방재난본부",
+"cat": "재난",
+"regions": [
+"서울"
+],
+"sources": [
+"뉴시스"
+],
+"updates": [
+{
+"title": "[인사]서울시 소방재난본부",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261230_0003928803",
+"time": "2026-12-30T00:21:57+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "[인사]서울시 소방재난본부",
+"tok": [
+"서울시",
+"소방재난본부",
+"인사"
+]
+},
 {
 "id": "wNISX20261230_00039285910017",
 "first": "2026-12-30T00:17:03+00:00",
@@ -3662,47 +3692,6 @@
 "올빼미",
 "주의보"
 ]
-},
-{
-"id": "wNISX20261229_00039281552001",
-"first": "2026-12-29T20:01:00+00:00",
-"last": "2026-12-29T20:01:00+00:00",
-"updated": "2026-12-29T20:06:26.423265+00:00",
-"headline": "경기북부 아침 최저 -11도…한파 지속",
-"cat": "재난",
-"regions": [
-"경기"
-],
-"sources": [
-"뉴시스"
-],
-"updates": [
-{
-"title": "경기남부, 아침 최저 -11도 추위",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261229_0003928215",
-"time": "2026-12-29T20:00:00+00:00",
-"stage": "후속"
-},
-{
-"title": "경기북부 아침 최저 -11도…한파 지속",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261229_0003928155",
-"time": "2026-12-29T20:01:00+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "경기북부 아침 최저 -11도…한파 지속",
-"tok": [
-"경기남부",
-"경기북부",
-"아침",
-"지속",
-"최저",
-"추위",
-"한파"
-]
 }
 ],
 "sns": {
@@ -3738,23 +3727,23 @@
 "spike": false
 },
 "대피": {
-"n30": 3,
-"base": 0.9,
+"n30": 4,
+"base": 1.0,
 "spike": false
 },
 "미사일": {
 "n30": 2,
-"base": 1.2,
+"base": 1.1,
 "spike": false
 },
 "속보": {
 "n30": 4,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "지하철": {
 "n30": 5,
-"base": 0.3,
+"base": 0.2,
 "spike": true
 },
 "사고": {
@@ -3789,6 +3778,16 @@
 }
 },
 "posts": [
+{
+"text": "\"샘 올트먼 오픈AI 최고경영자(CEO)는 2016년 미 시사 주간지 뉴요커와의 인터뷰에서 이미 금과 항생제, 배터리, 식수 등을 비축하고 캘리포니아주 빅서에 넓은 땅까지 마련해 뒀다고 밝혔다. 지난 21일 미 매체에 따르면 올트먼은 캘리포니아주 나파밸리의 대규모 목장을 매입하고 개조하는 데 3000만달러(약 402억원) 이상을 투입했다. 외부 전력망 없이 생활할 수 있는 발전 시설과 지하 ",
+"handle": "minjae.bsky.social",
+"name": "ミンジェ",
+"time": "2026-12-30T00:22:59.544Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/minjae.bsky.social/post/3n5tvoe35lc2i",
+"term": "대피"
+},
 {
 "text": "트위터 대피소.\n#섹블 #섹트",
 "handle": "jz0ly.bsky.social",
@@ -3977,9 +3976,9 @@
 {
 "term": "지하철",
 "n30": 5,
-"base": 0.3,
+"base": 0.2,
 "spike": true,
-"since": "2026-12-30T00:21:35.397652+00:00"
+"since": "2026-12-30T00:23:53.309714+00:00"
 }
 ],
 "baseline": {
@@ -3989,15 +3988,15 @@
 "정전": 0.05,
 "폭발": 0.05,
 "붕괴": 0.05,
-"대피": 1.01,
-"미사일": 1.15,
-"속보": 0.56,
-"지하철": 0.24,
-"사고": 0.22,
+"대피": 1.21,
+"미사일": 1.14,
+"속보": 0.6,
+"지하철": 0.22,
+"사고": 0.2,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.09,
+"먹통": 0.08,
 "산불": 0.05
 },
 "errors": [],
@@ -4160,6 +4159,60 @@
 },
 "trends": [
 {
+"term": "한반도",
+"traffic": "500+",
+"time": "2026-12-29T23:20:00+00:00",
+"news": [
+{
+"title": "'先평화론'에 \"평화 제도화해야\" vs \"핵위협부터 해소\"",
+"source": "매일경제 마켓",
+"link": "https://stock.mk.co.kr/news/view/1157710"
+},
+{
+"title": "한반도 평화공존을 위한 평화체제 추진 시 고려사항",
+"source": "샌드타임즈",
+"link": "https://www.sandtimes.co.kr/news/articleView.html?idxno=5524"
+}
+],
+"new": false
+},
+{
+"term": "투수",
+"traffic": "500+",
+"time": "2026-12-29T23:20:00+00:00",
+"news": [
+{
+"title": "프로야구 NC, MLB서 7시즌 활약한 투수 우드포드 영입",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8749662"
+},
+{
+"title": "제2의 페디·폰세는 누구?…로렌젠·우드포드·벡·마타, 눈길 사로잡는 외국인 투수",
+"source": "스포츠동아",
+"link": "https://sports.donga.com/sports/article/all/20261230/135284062/1"
+}
+],
+"new": true
+},
+{
+"term": "thứ hạng của everton gặp man city",
+"traffic": "200+",
+"time": "2026-12-29T23:20:00+00:00",
+"news": [
+{
+"title": "Video bóng đá Everton - Man City: Cái kết cay đắng (Ngoại hạng Anh)",
+"source": "Tin tức 24h",
+"link": "https://www.24h.com.vn/bong-da/video-bong-da-everton-man-city-cai-ket-cay-dang-ngoai-hang-anh-c48a1823304.html"
+},
+{
+"title": "Thủ môn giá 1,7 triệu bảng cứu Man City",
+"source": "Znews",
+"link": "https://znews.vn/thu-mon-gia-1-7-trieu-bang-cuu-man-city-post1706802.html"
+}
+],
+"new": true
+},
+{
 "term": "앤서니 데이비스",
 "traffic": "100+",
 "time": "2026-12-29T23:10:00+00:00",
@@ -4281,60 +4334,6 @@
 "title": "2027년은 간호법이 현장에서 온전히 작동하는 해가 되어야 합니다",
 "source": "메디포뉴스",
 "link": "https://www.medifonews.com/news/article.html?no=221693"
-}
-],
-"new": true
-},
-{
-"term": "skhy",
-"traffic": "200+",
-"time": "2026-12-29T22:30:00+00:00",
-"news": [
-{
-"title": "Shinhan cuts SK hynix target price on weaker shipment outlook",
-"source": "Chosunbiz",
-"link": "https://biz.chosun.com/en/en-finance/2026/12/30/WDBFGPKKJFBBRDE6JIKYUWC7S4/"
-},
-{
-"title": "KOSPI and KOSDAQ rise by over 1%… Samsung Electronics and SK Hynix up despite U.S. airstrike on Cuba",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/en/stock/2026/12/29/2026122908465613647"
-}
-],
-"new": true
-},
-{
-"term": "강혜연",
-"traffic": "100+",
-"time": "2026-12-29T22:30:00+00:00",
-"news": [
-{
-"title": "[포토+] 구자욱, '멋진 모습으로 시상식 나들이' (MBC 방송연예대상)",
-"source": "한국경제",
-"link": "https://www.hankyung.com/article/202612309586H"
-},
-{
-"title": "[ET포토] 동방신기 유노윤호, '차원이 다른 아우라'",
-"source": "전자신문",
-"link": "https://www.etnews.com/20261224000279"
-}
-],
-"new": true
-},
-{
-"term": "출연료",
-"traffic": "5000+",
-"time": "2026-12-29T22:20:00+00:00",
-"news": [
-{
-"title": "화사, 30분 노래하고 ‘4억’ 받았다? 대만 기업 송년회 출연료설에 현지 들썩",
-"source": "조선일보",
-"link": "https://www.chosun.com/entertainments/broadcast/2026/12/28/MNTDSMBTMM2DOYZXMRRWCMZRMM/"
-},
-{
-"title": "“30분 공연에 4억? 1억 받았다”…화사측, 대만 기업 송년회 출연료 해명",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Inter/article/all/20261229/135285057/2"
 }
 ],
 "new": true
