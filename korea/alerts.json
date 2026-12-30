@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T21:43:05.388432+00:00",
+"updated": "2026-12-30T21:45:20.508846+00:00",
 "errors": [],
 "events": [
 {
@@ -1468,7 +1468,7 @@
 },
 "화재": {
 "n30": 1,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "불났": {
@@ -1483,7 +1483,7 @@
 },
 "폭발": {
 "n30": 6,
-"base": 0.1,
+"base": 0.2,
 "spike": true
 },
 "붕괴": {
@@ -1508,7 +1508,7 @@
 },
 "지하철": {
 "n30": 2,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "사고": {
@@ -1766,37 +1766,37 @@
 {
 "term": "폭발",
 "n30": 6,
-"base": 0.1,
+"base": 0.2,
 "spike": true,
-"since": "2026-12-30T21:43:05.388432+00:00"
+"since": "2026-12-30T21:45:20.508846+00:00"
 },
 {
 "term": "붕괴",
 "n30": 11,
 "base": 0.8,
 "spike": true,
-"since": "2026-12-30T21:43:05.388432+00:00"
+"since": "2026-12-30T21:45:20.508846+00:00"
 },
 {
 "term": "속보",
 "n30": 5,
 "base": 1.3,
 "spike": true,
-"since": "2026-12-30T21:43:05.388432+00:00"
+"since": "2026-12-30T21:45:20.508846+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 0.24,
+"화재": 0.32,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.24,
-"붕괴": 0.77,
+"폭발": 0.32,
+"붕괴": 0.69,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 1.3,
-"지하철": 0.62,
-"사고": 1.19,
+"속보": 1.27,
+"지하철": 0.56,
+"사고": 1.17,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2098,19 +2098,37 @@
 "new": true
 },
 {
+"term": "premier league",
+"traffic": "200+",
+"time": "2026-12-30T20:20:00+00:00",
+"news": [
+{
+"title": "Aston Villa vs Liverpool: Premier League preview, team news, stats & head-to-head",
+"source": "BBC",
+"link": "https://www.bbc.com/sport/football/live/cqx22nk38rdxt"
+},
+{
+"title": "Premier League 2026-27 – 𝐋𝐢𝐯𝐞 𝐅𝐨𝐨𝐭𝐛𝐚𝐥𝐥: Manchester United vs Sunderland",
+"source": "Steady",
+"link": "https://steady.page/en/epl-live-tv/posts/e74f8156-e8ac-484b-9eb2-48e451528576?def"
+}
+],
+"new": true
+},
+{
 "term": "man utd đấu với sunderland",
 "traffic": "500+",
 "time": "2026-12-30T20:10:00+00:00",
 "news": [
 {
-"title": "Trực tiếp bóng đá MU - Sunderland: Fernandes nhân đôi cách biệt (Ngoại hạng Anh)",
-"source": "Tin tức 24h",
-"link": "https://www.24h.com.vn/bong-da/truc-tiep-bong-da-mu-sunderland-lan-dau-thang-2-tran-lien-tiep-ngoai-hang-anh-c48a1823570.html"
-},
-{
 "title": "Ngoại hạng Anh: Pochettino xác nhận Mount nghỉ vài tuần sau chấn thương trước Nottingham Forest",
 "source": "懂球帝",
 "link": "https://m.dongqiudi.com/vi/article/100112363"
+},
+{
+"title": "Rashford thăng hoa, MU bứt phá trong cuộc đua trụ hạng",
+"source": "Znews",
+"link": "https://znews.vn/rashford-thang-hoa-mu-but-pha-trong-cuoc-dua-tru-hang-post1706808.html"
 }
 ],
 "new": true
@@ -2165,24 +2183,6 @@
 "title": "이른 시간 선제골 넣는 마르무시",
 "source": "뉴시스",
 "link": "https://www.newsis.com/view/NISI20261230_0002336493"
-}
-],
-"new": true
-},
-{
-"term": "epl",
-"traffic": "500+",
-"time": "2026-12-30T20:00:00+00:00",
-"news": [
-{
-"title": "Aston Villa vs Liverpool: Premier League preview, team news, stats & head-to-head",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/cqx22nk38rdxt"
-},
-{
-"title": "Premier League 2026-27 – 𝐋𝐢𝐯𝐞 𝐅𝐨𝐨𝐭𝐛𝐚𝐥𝐥: Manchester United vs Sunderland",
-"source": "Steady",
-"link": "https://steady.page/en/epl-live-tv/posts/e74f8156-e8ac-484b-9eb2-48e451528576?def"
 }
 ],
 "new": true
