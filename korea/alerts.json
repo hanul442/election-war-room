@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T21:09:30.192209+00:00",
+"updated": "2026-12-30T21:11:43.529255+00:00",
 "errors": [],
 "events": [
 {
@@ -90,14 +90,22 @@
 "id": "xU0ZWSDhmSmJVS3k0M1N3oc52105",
 "first": "2026-12-30T21:05:00+00:00",
 "last": "2026-12-30T21:05:00+00:00",
-"updated": "2026-12-30T21:09:30.192209+00:00",
+"updated": "2026-12-30T21:11:43.529255+00:00",
 "headline": "국제유가 급락⋯WTI 3.26%↓",
 "cat": "기타",
 "regions": [],
 "sources": [
+"연합뉴스",
 "이투데이"
 ],
 "updates": [
+{
+"title": "국제유가, 중동긴장에도 美재고 급증에 3%안팎 급락",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261231008000072",
+"time": "2026-12-30T21:02:05+00:00",
+"stage": "후속"
+},
 {
 "title": "[속보] 국제유가 급락⋯WTI 3.26%↓",
 "source": "이투데이",
@@ -110,8 +118,12 @@
 "latest": "국제유가 급락⋯WTI 3.26%↓",
 "tok": [
 "WTI",
+"美재고",
 "국제유",
-"급락"
+"급락",
+"급증",
+"안팎",
+"중동긴장에"
 ]
 },
 {
@@ -1598,7 +1610,7 @@
 },
 "붕괴": {
 "n30": 2,
-"base": 0.7,
+"base": 0.8,
 "spike": false
 },
 "대피": {
@@ -1612,17 +1624,17 @@
 "spike": false
 },
 "속보": {
-"n30": 7,
-"base": 0.2,
+"n30": 8,
+"base": 0.3,
 "spike": true
 },
 "지하철": {
-"n30": 4,
+"n30": 5,
 "base": 0.1,
-"spike": false
+"spike": true
 },
 "사고": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -1653,6 +1665,26 @@
 }
 },
 "posts": [
+{
+"text": "속보: 🇺🇸 미국 연방준비제도 관계자들은 사이버 사고가 미국의 경제 성장과 일자리에 위험을 초래한다고 경고했습니다",
+"handle": "spectatorindexko.bsky.social",
+"name": "The Spectator Index 한국어",
+"time": "2026-12-30T21:10:32.944Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n5w3f7mu2u2a",
+"term": "속보"
+},
+{
+"text": "일찍 나왔는데 지하철 한대 놓쳤네....",
+"handle": "greenvisit.bsky.social",
+"name": "초록마실",
+"time": "2026-12-30T21:09:30.051Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/greenvisit.bsky.social/post/3n5w3de2j5c2h",
+"term": "지하철"
+},
 {
 "platform": "YouTube",
 "text": "탄핵 정국 속 윤석열의 충격적인 발언 전문 #속보 #탄핵 #대통령",
@@ -1879,14 +1911,21 @@
 "n30": 7,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-30T21:09:30.192209+00:00"
+"since": "2026-12-30T21:11:43.529255+00:00"
 },
 {
 "term": "속보",
-"n30": 7,
-"base": 0.2,
+"n30": 8,
+"base": 0.3,
 "spike": true,
-"since": "2026-12-30T21:09:30.192209+00:00"
+"since": "2026-12-30T21:11:43.529255+00:00"
+},
+{
+"term": "지하철",
+"n30": 5,
+"base": 0.1,
+"spike": true,
+"since": "2026-12-30T21:11:43.529255+00:00"
 }
 ],
 "baseline": {
@@ -1895,12 +1934,12 @@
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.79,
+"붕괴": 0.91,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.3,
-"지하철": 0.05,
-"사고": 0.05,
+"속보": 0.47,
+"지하철": 0.15,
+"사고": 0.15,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2221,9 +2260,9 @@
 "link": "https://www.24h.com.vn/bong-da/truc-tiep-bong-da-mu-sunderland-lan-dau-thang-2-tran-lien-tiep-ngoai-hang-anh-c48a1823570.html"
 },
 {
-"title": "Siêu máy tính dự đoán trận quyết đấu giữa Man Utd và Sunderland",
-"source": "Báo Dân trí",
-"link": "https://dantri.com.vn/the-thao/sieu-may-tinh-du-doan-tran-quyet-dau-giua-man-utd-va-sunderland-20261230143850181.htm"
+"title": "Cách Pochettino giữ phòng thay đồ Man Utd không sụp đổ",
+"source": "bongda.com.vn",
+"link": "https://bongda.com.vn/cach-pochettino-giu-phong-thay-do-man-utd-khong-sup-do-d860800.html"
 }
 ],
 "new": true
