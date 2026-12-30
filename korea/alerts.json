@@ -1,12 +1,44 @@
 {
-"updated": "2026-12-30T22:17:16.098585+00:00",
+"updated": "2026-12-30T22:19:31.531414+00:00",
 "errors": [],
 "events": [
+{
+"id": "wNISX20261231_00039303972216",
+"first": "2026-12-30T22:16:15+00:00",
+"last": "2026-12-30T22:16:15+00:00",
+"updated": "2026-12-30T22:19:31.531414+00:00",
+"headline": "양양 단독주택서 화재…인명피해 없어",
+"cat": "재난",
+"regions": [
+"강원"
+],
+"sources": [
+"뉴시스"
+],
+"updates": [
+{
+"title": "양양 단독주택서 화재…인명피해 없어",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261231_0003930397",
+"time": "2026-12-30T22:16:15+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "양양 단독주택서 화재…인명피해 없어",
+"tok": [
+"단독주택서",
+"양양",
+"없어",
+"인명피해",
+"화재"
+]
+},
 {
 "id": "0VklUVUt2dXZXWVo4cGZqoc52213",
 "first": "2026-12-30T22:13:00+00:00",
 "last": "2026-12-30T22:13:00+00:00",
-"updated": "2026-12-30T22:17:16.098585+00:00",
+"updated": "2026-12-30T22:19:31.531414+00:00",
 "headline": "강변북로 한강대교 북단 차량 전복사고 발생",
 "cat": "사회",
 "regions": [],
@@ -20,6 +52,13 @@
 "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4ai1ucDhmdC16aEdOelZGbnMybGlLOFBDM1puRnpjNzhrOVdtREhmbjVyY0xkZ1ZFcjc1cjdrNzlyVjhXbU5sRUlPSmNONkFDalRqTlg1WUFYSTVoT2t1RDV0aWQ0VklUVUt2dXZXWVo4cGZq?oc=5",
 "time": "2026-12-30T22:13:00+00:00",
 "stage": "얼럿"
+},
+{
+"title": "[속보] 강변북로 한강대교 북단 차량 전복사고 발생",
+"source": "이투데이",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5xekpSci1hREduODlCcHVuWHV5Z3dBbFpSNDRqcGZsTVhDQ0I5N1BxM3RCX3dkZFFkNEFmeEZWVDBuT1VUTTlqQnBKc3ZsRHpydy01aA?oc=5",
+"time": "2026-12-30T22:13:00+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
@@ -1351,7 +1390,7 @@
 },
 "화재": {
 "n30": 1,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "불났": {
@@ -1366,7 +1405,7 @@
 },
 "폭발": {
 "n30": 3,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "붕괴": {
@@ -1386,12 +1425,12 @@
 },
 "속보": {
 "n30": 3,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "지하철": {
 "n30": 4,
-"base": 0.9,
+"base": 1.0,
 "spike": false
 },
 "사고": {
@@ -1612,16 +1651,16 @@
 "spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.5,
+"화재": 0.45,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.5,
-"붕괴": 0.16,
+"폭발": 0.45,
+"붕괴": 0.14,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.72,
-"지하철": 0.99,
-"사고": 0.4,
+"속보": 0.65,
+"지하철": 1.09,
+"사고": 0.36,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
