@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T10:29:37.613617+00:00",
+"updated": "2026-12-30T10:31:57.940203+00:00",
 "errors": [],
 "events": [
 {
@@ -4797,7 +4797,7 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 3,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -4812,27 +4812,27 @@
 "spike": false
 },
 "정전": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "폭발": {
-"n30": 2,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "붕괴": {
-"n30": 2,
+"n30": 1,
 "base": 0.9,
 "spike": false
 },
 "대피": {
-"n30": 1,
-"base": 0.7,
+"n30": 0,
+"base": 0.8,
 "spike": false
 },
 "미사일": {
-"n30": 3,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -4842,9 +4842,9 @@
 "spike": false
 },
 "지하철": {
-"n30": 10,
-"base": 2.1,
-"spike": true
+"n30": 4,
+"base": 2.3,
+"spike": false
 },
 "사고": {
 "n30": 2,
@@ -4852,7 +4852,7 @@
 "spike": false
 },
 "실종": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -4878,6 +4878,26 @@
 }
 },
 "posts": [
+{
+"text": "생각해보면 룸샥이는 이제 상탈로 다니는건가요. 게일은 빤쓰 실종?",
+"handle": "kknokcha.bsky.social",
+"name": "[더8]금구리",
+"time": "2026-12-30T10:31:12.548Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/kknokcha.bsky.social/post/3n5uxnywao224",
+"term": "실종"
+},
+{
+"text": "최근 30분간의 주제 🧭:\n\n1. 어케 🆕\n2. 굳이 🆕\n3. 집 🆕\n4. 지하철 🆕\n5. 머리가 🆕\n6. 번째 🆕\n7. 덜 🆕\n8. 잠시 🆕\n9. 있습니다 🆕\n10. 알아서 🆕",
+"handle": "trending-ko.bsky.social",
+"name": "지금 화제의 토픽 - 한국",
+"time": "2026-12-30T10:30:41.943Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/trending-ko.bsky.social/post/3n5uxn2z3bc2w",
+"term": "지하철"
+},
 {
 "text": "ICN 2T에서 리무진 타고 집 가는데 외국인 많네~ 지하철 안타고 버스 타는 사람이 많네 하고 생각해보니\n나도 외국서 공항 도착하고 호텔까지 직항 있으면 리무진을 탔었지 참,,",
 "handle": "labyrinthos.bsky.social",
@@ -4937,16 +4957,6 @@
 "reposts": 0,
 "url": "https://bsky.app/profile/jspenzer14.bsky.social/post/3n5uw2dze3x63",
 "term": "붕괴"
-},
-{
-"text": "180 110 3n 뚱탑 안양거주 뚱그리입니다\n대피용으로 만들어 놨고 \n현재 연애중♡",
-"handle": "ttung-gay95.bsky.social",
-"name": "뚱글이 블스지점",
-"time": "2026-12-30T10:01:34.051Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/ttung-gay95.bsky.social/post/3n5uvyvqvfk2c",
-"term": "대피"
 },
 {
 "platform": "YouTube",
@@ -5057,16 +5067,6 @@
 "url": "https://www.youtube.com/watch?v=0xV-xZmnh6c"
 },
 {
-"text": "지하철에서 자면 안돼\n좋아하는 집 있어?\n내가 사는 그집 \n그집이 내돈내산 집이었어야 해\n월세 내는 집이 아니었어야 해\n\n집주인: ...",
-"handle": "nicksword.bsky.social",
-"name": "오진검 吳眞劍 🏳️‍🌈",
-"time": "2026-12-30T10:00:16.843Z",
-"likes": 2,
-"reposts": 0,
-"url": "https://bsky.app/profile/nicksword.bsky.social/post/3n5uvwobtu22f",
-"term": "지하철"
-},
-{
 "platform": "YouTube",
 "text": "짜빈동 : 294명의 영웅 | EP.02 | 첫 폭발",
 "handle": "UCXUR6SPMtSCYnFCrYTCkDwA",
@@ -5112,28 +5112,20 @@
 "url": "https://www.youtube.com/watch?v=4kKMEuiUcTQ"
 }
 ],
-"spikes": [
-{
-"term": "지하철",
-"n30": 10,
-"base": 2.1,
-"spike": true,
-"since": "2026-12-30T10:29:37.613617+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
-"불났": 0.13,
+"불났": 0.12,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.87,
-"대피": 0.77,
+"붕괴": 0.88,
+"대피": 0.69,
 "미사일": 0.05,
-"속보": 0.28,
-"지하철": 2.26,
-"사고": 2.57,
-"실종": 0.05,
+"속보": 0.25,
+"지하철": 2.43,
+"사고": 2.51,
+"실종": 0.15,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -5417,9 +5409,9 @@
 "link": "https://www.donga.com/news/Politics/article/all/20261230/135293868/2"
 },
 {
-"title": "국힘, 이정현 검찰총장 지명에 “’공소취소청장’이라 불러야“",
-"source": "연합뉴스TV",
-"link": "https://www.yonhapnewstv.co.kr/news/AKR20261230184421cBl"
+"title": "尹정부서 좌천된 공안통…조직 재건·공소취소 시험대",
+"source": "서울경제",
+"link": "https://www.sedaily.com/article/20132821"
 }
 ],
 "new": true
