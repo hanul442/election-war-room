@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T08:05:17.003718+00:00",
+"updated": "2026-12-30T08:07:28.674410+00:00",
 "errors": [],
 "events": [
 {
@@ -217,6 +217,42 @@
 "최종",
 "통보",
 "통지"
+]
+},
+{
+"id": "SDGYZRGFRDGZJQGI4TGNDCMM0754",
+"first": "2026-12-30T07:54:14+00:00",
+"last": "2026-12-30T07:54:14+00:00",
+"updated": "2026-12-30T08:07:28.674410+00:00",
+"headline": "인천 검단 6637가구 가현구역, 조합장 교체… 2028년 분양 추진",
+"cat": "기타",
+"regions": [
+"인천"
+],
+"sources": [
+"조선일보"
+],
+"updates": [
+{
+"title": "[단독] 인천 검단 6637가구 가현구역, 조합장 교체… 2028년 분양 추진",
+"source": "조선일보",
+"link": "https://www.chosun.com/economy/real_estate/2026/12/30/GFSDGYZRGFRDGZJQGI4TGNDCMM/",
+"time": "2026-12-30T07:54:14+00:00",
+"stage": "단독"
+}
+],
+"level": "URGENT",
+"latest": "인천 검단 6637가구 가현구역, 조합장 교체… 2028년 분양 추진",
+"tok": [
+"2028년",
+"6637가구",
+"가현구역",
+"검단",
+"교체",
+"분양",
+"인천",
+"조합장",
+"추진"
 ]
 },
 {
@@ -4171,46 +4207,12 @@
 "진화",
 "확보"
 ]
-},
-{
-"id": "2TOMRWGVSGGZLEMJRGCYLBGE0527",
-"first": "2026-12-30T05:27:03+00:00",
-"last": "2026-12-30T05:27:03+00:00",
-"updated": "2026-12-30T05:37:45.151632+00:00",
-"headline": "벤츠 코리아, 렌터카 업계에 ’40% 할인' 파격 제안… 연말 총력전",
-"cat": "기타",
-"regions": [],
-"sources": [
-"조선일보"
-],
-"updates": [
-{
-"title": "[단독] 벤츠 코리아, 렌터카 업계에 ’40% 할인' 파격 제안… 연말 총력전",
-"source": "조선일보",
-"link": "https://www.chosun.com/economy/industry-company/2026/12/30/GU2TOMRWGVSGGZLEMJRGCYLBGE/",
-"time": "2026-12-30T05:27:03+00:00",
-"stage": "단독"
-}
-],
-"level": "URGENT",
-"latest": "벤츠 코리아, 렌터카 업계에 ’40% 할인' 파격 제안… 연말 총력전",
-"tok": [
-"렌터카",
-"벤츠",
-"업계",
-"연말",
-"제안",
-"총력전",
-"코리아",
-"파격",
-"할인"
-]
 }
 ],
 "sns": {
 "terms": {
 "지진": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -4250,18 +4252,18 @@
 "spike": false
 },
 "속보": {
-"n30": 9,
+"n30": 8,
 "base": 1.9,
 "spike": true
 },
 "지하철": {
-"n30": 4,
+"n30": 5,
 "base": 0.8,
-"spike": false
+"spike": true
 },
 "사고": {
-"n30": 4,
-"base": 5.5,
+"n30": 3,
+"base": 5.3,
 "spike": false
 },
 "실종": {
@@ -4291,6 +4293,16 @@
 }
 },
 "posts": [
+{
+"text": "지하철 역 그리는 연작 같은거 해볼까?",
+"handle": "gunu93.bsky.social",
+"name": "군",
+"time": "2026-12-30T08:06:07.856Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/gunu93.bsky.social/post/3n5upkkg22s2e",
+"term": "지하철"
+},
 {
 "text": "노브라로 다니다가 만원 지하철에서 부비부비하는건 어때요? ㅎㅎ",
 "handle": "negativegaia.bsky.social",
@@ -4441,16 +4453,6 @@
 "url": "https://www.youtube.com/watch?v=AcUeGMY7fUQ"
 },
 {
-"text": "📰 [재난 속보 · 해양사고]\n\n제주 해안가에 벙커C유가 확산하여 마을어장 등에서 심각한 피해가 발생했다.\n📍 제주시 구좌읍\n\n(AI 요약 · 원문은 아래 기사)",
-"handle": "bsky.korea-alert.co.kr",
-"name": "bsky.korea-alert.co.kr",
-"time": "2026-12-30T07:37:00.540Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/bsky.korea-alert.co.kr/post/3n5unwfubdtsl",
-"term": "속보"
-},
-{
 "platform": "YouTube",
 "text": "조희대 대리인단 동공지진! 헌재 질문이 심상치 않다! 탄핵은 끝났다고 봐야지~  #조희대 #탄핵 #헌재 #헌법재판소 #헌재변론준비기일 #로스쿨 #김경호 #박주민 #최욱 #매불쇼",
 "handle": "UCzv5MFX6-pU5n58eJtHuEbA",
@@ -4535,24 +4537,31 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 9,
+"n30": 8,
 "base": 1.9,
 "spike": true,
-"since": "2026-12-30T08:05:17.003718+00:00"
+"since": "2026-12-30T08:07:28.674410+00:00"
+},
+{
+"term": "지하철",
+"n30": 5,
+"base": 0.8,
+"spike": true,
+"since": "2026-12-30T08:07:28.674410+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 0.08,
+"화재": 0.07,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 1.88,
-"지하철": 0.81,
-"사고": 5.31,
+"속보": 1.79,
+"지하철": 0.93,
+"사고": 5.08,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4769,14 +4778,14 @@
 "time": "2026-12-30T06:50:00+00:00",
 "news": [
 {
-"title": "이 대통령, 초대 공소청 수장에 이정현 현 직무대행 지명",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/news/2026/politics/article/10004207_36911.html"
-},
-{
 "title": "[3보] 李대통령, 검찰총장 후보에 이정현 지명…공석 1년반 만",
 "source": "연합뉴스",
 "link": "https://www.yna.co.kr/view/AKR20261230126900001"
+},
+{
+"title": "검찰총장 장기 공백 해소 수순…이정현 후보자 지명",
+"source": "경기일보",
+"link": "https://www.kyeonggi.com/article/20261230580388"
 }
 ],
 "new": true
