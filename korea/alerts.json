@@ -1,7 +1,55 @@
 {
-"updated": "2026-12-30T08:28:28.102768+00:00",
+"updated": "2026-12-30T08:30:45.049865+00:00",
 "errors": [],
 "events": [
+{
+"id": "IGWGJOOJAKLFVXOBSK33IJ3A0726",
+"first": "2026-12-30T07:26:31+00:00",
+"last": "2026-12-30T08:26:40+00:00",
+"updated": "2026-12-30T08:30:45.049865+00:00",
+"headline": "강풍에 폭설 예보... 한라산 백록담 새해 해맞이 행사 취소",
+"cat": "재난",
+"regions": [
+"제주"
+],
+"sources": [
+"연합뉴스",
+"조선일보"
+],
+"updates": [
+{
+"title": "강풍에 폭설 예보... 한라산 백록담 새해 해맞이 행사 취소",
+"source": "조선일보",
+"link": "https://www.chosun.com/national/regional/2026/12/30/PAIGWGJOOJAKLFVXOBSK33IJ3A/",
+"time": "2026-12-30T07:26:31+00:00",
+"stage": "1보"
+},
+{
+"title": "새해 첫날 제주 강풍·눈 예보…한라산 해맞이 야간산행 통제(종합)",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261230131651056",
+"time": "2026-12-30T08:26:40+00:00",
+"stage": "종합"
+}
+],
+"level": "URGENT",
+"latest": "새해 첫날 제주 강풍·눈 예보…한라산 해맞이 야간산행 통제",
+"tok": [
+"강풍",
+"백록담",
+"새해",
+"야간산행",
+"예보",
+"제주",
+"첫날",
+"취소",
+"통제",
+"폭설",
+"한라산",
+"해맞",
+"행사"
+]
+},
 {
 "id": "viewAKR202612300177510090325",
 "first": "2026-12-30T03:25:24+00:00",
@@ -2182,42 +2230,6 @@
 ]
 },
 {
-"id": "IGWGJOOJAKLFVXOBSK33IJ3A0726",
-"first": "2026-12-30T07:26:31+00:00",
-"last": "2026-12-30T07:26:31+00:00",
-"updated": "2026-12-30T07:31:41.215346+00:00",
-"headline": "강풍에 폭설 예보... 한라산 백록담 새해 해맞이 행사 취소",
-"cat": "재난",
-"regions": [
-"제주"
-],
-"sources": [
-"조선일보"
-],
-"updates": [
-{
-"title": "강풍에 폭설 예보... 한라산 백록담 새해 해맞이 행사 취소",
-"source": "조선일보",
-"link": "https://www.chosun.com/national/regional/2026/12/30/PAIGWGJOOJAKLFVXOBSK33IJ3A/",
-"time": "2026-12-30T07:26:31+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "강풍에 폭설 예보... 한라산 백록담 새해 해맞이 행사 취소",
-"tok": [
-"강풍",
-"백록담",
-"새해",
-"예보",
-"취소",
-"폭설",
-"한라산",
-"해맞",
-"행사"
-]
-},
-{
 "id": "wNISX20261230_00039299260724",
 "first": "2026-12-30T07:24:43+00:00",
 "last": "2026-12-30T07:24:43+00:00",
@@ -4264,7 +4276,7 @@
 },
 "폭발": {
 "n30": 6,
-"base": 0.9,
+"base": 1.0,
 "spike": true
 },
 "붕괴": {
@@ -4284,13 +4296,13 @@
 },
 "속보": {
 "n30": 4,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "지하철": {
-"n30": 7,
-"base": 2.3,
-"spike": true
+"n30": 6,
+"base": 2.5,
+"spike": false
 },
 "사고": {
 "n30": 4,
@@ -4349,7 +4361,7 @@
 "handle": "kimnemo.bsky.social",
 "name": "네모",
 "time": "2026-12-30T08:21:09.741Z",
-"likes": 0,
+"likes": 1,
 "reposts": 0,
 "url": "https://bsky.app/profile/kimnemo.bsky.social/post/3n5uqfgnxmk27",
 "term": "사고"
@@ -4583,16 +4595,9 @@
 {
 "term": "폭발",
 "n30": 6,
-"base": 0.9,
+"base": 1.0,
 "spike": true,
-"since": "2026-12-30T08:28:28.102768+00:00"
-},
-{
-"term": "지하철",
-"n30": 7,
-"base": 2.3,
-"spike": true,
-"since": "2026-12-30T08:28:28.102768+00:00"
+"since": "2026-12-30T08:30:45.049865+00:00"
 }
 ],
 "baseline": {
@@ -4600,13 +4605,13 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.97,
+"폭발": 1.07,
 "붕괴": 0.05,
-"대피": 0.6,
+"대피": 0.64,
 "미사일": 0.05,
-"속보": 0.74,
-"지하철": 2.55,
-"사고": 4.48,
+"속보": 0.67,
+"지하철": 2.69,
+"사고": 4.43,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4884,9 +4889,9 @@
 "time": "2026-12-30T06:10:00+00:00",
 "news": [
 {
-"title": "박나래 ‘매니저 갑질’ 불기소…미등록 기획사 운영은 기소유예",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/view.do?ncd=8751888"
+"title": "\"술잔에 맞아\" 박나래 ‘매니저 갑질’ 무혐의…‘주사이모’ 의혹은?",
+"source": "JTBC",
+"link": "https://news.jtbc.co.kr/article/NB12335494"
 },
 {
 "title": "박나래 ’매니저 갑질’ 불기소…미등록 기획사 운영은 기소유예",
@@ -4920,14 +4925,14 @@
 "time": "2026-12-30T05:50:00+00:00",
 "news": [
 {
-"title": "Luka Doncic cleared to return as Lakers host Rockets on Tuesday night",
-"source": "懂球帝",
-"link": "https://m.dongqiudi.com/en/news/552014"
+"title": "NBA: Houston Rockets at Los Angeles Lakers",
+"source": "Reuters Connect",
+"link": "https://www.reutersconnect.com/item/nba-houston-rockets-at-los-angeles-lakers/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2ODQ1NDM"
 },
 {
-"title": "The Los Angeles Lakers surge past Houston with third-quarter dominance.",
-"source": "NBA.com",
-"link": "https://www.nba.com/inside-the-game/blueprint/0022600470/postgame"
+"title": "Luka Doncic: “I was very sad to miss Christmas”",
+"source": "TalkBasket.net",
+"link": "https://www.talkbasket.net/237228-luka-doncic-i-was-very-sad-to-miss-christmas"
 }
 ],
 "new": true
