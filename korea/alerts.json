@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-30T14:51:48.118431+00:00",
+"updated": "2026-12-30T14:54:03.924355+00:00",
 "errors": [],
 "events": [
 {
 "id": "phYWNZS2wyVWlhajNYaWcoc51445",
 "first": "2026-12-30T14:45:00+00:00",
 "last": "2026-12-30T14:45:00+00:00",
-"updated": "2026-12-30T14:51:48.118431+00:00",
+"updated": "2026-12-30T14:54:03.924355+00:00",
 "headline": "뉴욕증시 3대 지수 소폭 상승…다우 5만400선, 나스닥 보합권 등락",
 "cat": "경제",
 "regions": [],
@@ -20,6 +20,13 @@
 "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmM2VuRHlLQ3kxdGw4ZmRaUW5zNUxGanJ5M2lvUkNyVm1qUDZ5V1MtamF4Wmx0eUFUNDZ5LUI3Z19jQUJaV3QyTGZkWEU0Ym1jaktwelJ2aXphYWNZS2wyVWlhajNYaWc?oc=5",
 "time": "2026-12-30T14:45:00+00:00",
 "stage": "얼럿"
+},
+{
+"title": "[속보]뉴욕증시 3대 지수 소폭 상승…다우 5만400선, 나스닥 보합권 등락",
+"source": "CBC뉴스",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oRHVlRUNHWkltTmcxdkRVOC03QWdpSWNTbTZsd2dyWGpiSjZOM0FlOTlPNU1uOVFlWE8xdTNteFo2R1J6QzhvdTlETVRsX0RPbTVsS0ZKWHJCRVRZR2dUX0pfOW1NR2lr?oc=5",
+"time": "2026-12-30T14:45:00+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
@@ -4176,7 +4183,7 @@
 },
 "폭발": {
 "n30": 3,
-"base": 0.9,
+"base": 1.0,
 "spike": false
 },
 "붕괴": {
@@ -4200,13 +4207,13 @@
 "spike": true
 },
 "지하철": {
-"n30": 5,
-"base": 0.4,
-"spike": true
+"n30": 2,
+"base": 0.3,
+"spike": false
 },
 "사고": {
 "n30": 3,
-"base": 4.1,
+"base": 4.0,
 "spike": false
 },
 "실종": {
@@ -4269,7 +4276,7 @@
 "handle": "bleubleubleu.bsky.social",
 "name": "WhyNot?",
 "time": "2026-12-30T14:42:45.946Z",
-"likes": 2,
+"likes": 3,
 "reposts": 0,
 "url": "https://bsky.app/profile/bleubleubleu.bsky.social/post/3n5vfpsaw422n",
 "term": "폭발"
@@ -4289,7 +4296,7 @@
 "handle": "twomothersuns.bsky.social",
 "name": "찬 Chan",
 "time": "2026-12-30T14:41:14.842Z",
-"likes": 2,
+"likes": 3,
 "reposts": 0,
 "url": "https://bsky.app/profile/twomothersuns.bsky.social/post/3n5vfmz2zv22f",
 "term": "폭발"
@@ -4408,7 +4415,7 @@
 "handle": "lora777.bsky.social",
 "name": "꿈꾸는어른",
 "time": "2026-12-30T14:25:18.649Z",
-"likes": 4,
+"likes": 5,
 "reposts": 0,
 "url": "https://bsky.app/profile/lora777.bsky.social/post/3n5veqjrezs2g",
 "term": "사고"
@@ -4483,14 +4490,7 @@
 "n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-30T14:51:48.118431+00:00"
-},
-{
-"term": "지하철",
-"n30": 5,
-"base": 0.4,
-"spike": true,
-"since": "2026-12-30T14:51:48.118431+00:00"
+"since": "2026-12-30T14:54:03.924355+00:00"
 }
 ],
 "baseline": {
@@ -4498,13 +4498,13 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.99,
+"폭발": 1.09,
 "붕괴": 1.04,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.33,
-"사고": 3.98,
+"지하철": 0.3,
+"사고": 3.88,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4698,19 +4698,37 @@
 },
 "trends": [
 {
+"term": "고독사",
+"traffic": "100+",
+"time": "2026-12-30T13:50:00+00:00",
+"news": [
+{
+"title": "[사설]지난해 고독사 4000명 넘어… 외로운 삶이 외로운 죽음으로",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Opinion/article/all/20261230/135294468/2"
+},
+{
+"title": "작년 고독사 4천명 넘어…70대 이상 노인 17% 이상 늘어",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261230052700530"
+}
+],
+"new": true
+},
+{
 "term": "지석진",
 "traffic": "200+",
 "time": "2026-12-30T13:20:00+00:00",
 "news": [
 {
-"title": "‘우리들의 발라드’ 문근영, 여자 신인상 수상!",
-"source": "programs.sbs.co.kr",
-"link": "https://programs.sbs.co.kr/enter/2026entertainment/clip/91170/OC485450453"
-},
-{
 "title": "[ET포토] 지석진, '인자한 미소'",
 "source": "전자신문",
 "link": "https://www.etnews.com/20261230000486"
+},
+{
+"title": "\"김광규가 더러운 세상이라고\" 이서진, 예능인상 수상에 '급'폭로 [2026 SBS 연예대상]",
+"source": "Chosunbiz",
+"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/30/MY3DGMLDMY3DSMBZMIZGIN3DME/"
 }
 ],
 "new": true
@@ -4721,14 +4739,14 @@
 "time": "2026-12-30T13:10:00+00:00",
 "news": [
 {
-"title": "매일유업, 구내식당서 식이섬유 섭취 연구…LDL 콜레스테롤 평균 20% 감소",
-"source": "전자신문",
-"link": "https://www.etnews.com/20261230000291"
+"title": "임신성 당뇨 산모, 손끝 대신 팔 센서로 혈당 더 꾸준히 잰다",
+"source": "아시아투데이",
+"link": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011447"
 },
 {
-"title": "구내식당 밥의 변신…매일유업, 임직원 건강관리 실험 성과 공개",
-"source": "스트레이트뉴스",
-"link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318914"
+"title": "임신성 당뇨 산모, 붙이는 혈당측정기 쓰니…측정 이행률 98%",
+"source": "뉴스1",
+"link": "https://www.news1.kr/bio/welfare-medical/6402040"
 }
 ],
 "new": false
@@ -4829,14 +4847,14 @@
 "time": "2026-12-30T12:10:00+00:00",
 "news": [
 {
-"title": "[ET포토] 로이킴, '깔끔한 브이'",
-"source": "전자신문",
-"link": "https://www.etnews.com/20261230000502"
+"title": "‘우리들의 발라드2’ 정승환, 남자 쇼버라이어티 부문 우수상 수상!",
+"source": "programs.sbs.co.kr",
+"link": "https://programs.sbs.co.kr/enter/2026entertainment/clip/91170/OC485451704"
 },
 {
-"title": "문근영·주우재, '우발라2'로 SBS 연예대상 신인상 나란히 수상",
-"source": "제민일보",
-"link": "http://www.jemin.com/news/articleView.html?idxno=856388"
+"title": "\"사비로 복면 제작해\" '복면달호' 차태현, 오프닝 축하 공연 [2026 SBS 연예대상]",
+"source": "Chosunbiz",
+"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/30/MM3DCYTCHFRGMMTCME4TEZRZHA/"
 }
 ],
 "new": true
@@ -4846,24 +4864,6 @@
 "traffic": "100+",
 "time": "2026-12-30T12:10:00+00:00",
 "news": [],
-"new": true
-},
-{
-"term": "디플러스 기아",
-"traffic": "1000+",
-"time": "2026-12-30T12:00:00+00:00",
-"news": [
-{
-"title": "[단독] 디플러스 기아, 자체 매각 실패…LCK 매각 작업 돌입",
-"source": "SBS 뉴스",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917140"
-},
-{
-"title": "강유정 장관, e스포츠 선수들 만나 \"노력에 합당한 대우 따라야\"",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261230074100017"
-}
-],
 "new": true
 }
 ],
