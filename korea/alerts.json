@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T01:20:51.681332+00:00",
+"updated": "2026-12-30T01:23:06.965850+00:00",
 "errors": [],
 "events": [
 {
@@ -57,7 +57,7 @@
 "id": "yS1I3OWZQdGdkQUJkYkZ0oc50110",
 "first": "2026-12-30T01:10:00+00:00",
 "last": "2026-12-30T01:18:00+00:00",
-"updated": "2026-12-30T01:20:51.681332+00:00",
+"updated": "2026-12-30T01:23:06.965850+00:00",
 "headline": "대전 선화동서 큰 불·대응 1단계...요양병원 180명 긴급대피",
 "cat": "사회",
 "regions": [
@@ -65,7 +65,8 @@
 ],
 "sources": [
 "경향신문",
-"뉴스핌"
+"뉴스핌",
+"연합뉴스"
 ],
 "updates": [
 {
@@ -74,6 +75,13 @@
 "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VVVJyeFU0aUxpODY2R2VzdFVIOTJnZXFYV1FCVm1Nd1pmTDlsWk9PYVpLejJjTFRKeERDRnd4WDVpRk5CMkpmQnBTQXcyS1I3OWZQdGdkQUJkYkZ0?oc=5",
 "time": "2026-12-30T01:10:00+00:00",
 "stage": "얼럿"
+},
+{
+"title": "대전 중구 건물 화재 진화 중…인근 요양병원 환자 180명 대피",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261230061300063",
+"time": "2026-12-30T01:17:21+00:00",
+"stage": "후속"
 },
 {
 "title": "대전 중구 중고제품 매장 화재로 ‘대응 1단계’ 발령 ···요양병원 환자 180명 긴급대피",
@@ -88,17 +96,54 @@
 "tok": [
 "180명",
 "1단계",
+"건물",
 "긴급대피",
 "대응",
 "대전",
+"대피",
 "매장",
 "발령",
 "선화동서",
 "요양병원",
+"인근",
 "중고제품",
 "중구",
+"진화",
 "화재",
 "환자"
+]
+},
+{
+"id": "KOUlKSXlQMTFBY0hQWTY5oc50118",
+"first": "2026-12-30T01:18:00+00:00",
+"last": "2026-12-30T01:18:00+00:00",
+"updated": "2026-12-30T01:23:06.965850+00:00",
+"headline": "청주 용암동 아파트 공사장 화재 발생",
+"cat": "재난",
+"regions": [
+"충북"
+],
+"sources": [
+"이투데이"
+],
+"updates": [
+{
+"title": "[속보] 청주 용암동 아파트 공사장 화재 발생",
+"source": "이투데이",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uQUNqWm1NSV92VDZpb3dQSXI0RmVjUGM0Z01rNWNMU2hqNXBRNzFFTmFHU2ZzTDRGd1hlTFBEeWRpSFdZRlJRRFJoaU5EbHVST3pwRFpHUzRuUHlYVno3R0hyTzZKOUlKSXlQMTFBY0hQWTY5?oc=5",
+"time": "2026-12-30T01:18:00+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "청주 용암동 아파트 공사장 화재 발생",
+"tok": [
+"공사장",
+"발생",
+"아파트",
+"용암동",
+"청주",
+"화재"
 ]
 },
 {
@@ -3745,38 +3790,6 @@
 "철저한",
 "한국"
 ]
-},
-{
-"id": "wNISX20261230_00039285262147",
-"first": "2026-12-29T21:47:09+00:00",
-"last": "2026-12-29T21:47:09+00:00",
-"updated": "2026-12-29T21:49:30.384439+00:00",
-"headline": "충주 음식점 화재…인명피해 없어",
-"cat": "재난",
-"regions": [
-"충북"
-],
-"sources": [
-"뉴시스"
-],
-"updates": [
-{
-"title": "충주 음식점 화재…인명피해 없어",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261230_0003928526",
-"time": "2026-12-29T21:47:09+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "충주 음식점 화재…인명피해 없어",
-"tok": [
-"없어",
-"음식점",
-"인명피해",
-"충주",
-"화재"
-]
 }
 ],
 "sns": {
@@ -3787,7 +3800,7 @@
 "spike": false
 },
 "화재": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -3802,7 +3815,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 6,
 "base": 0.1,
 "spike": true
 },
@@ -3812,7 +3825,7 @@
 "spike": false
 },
 "대피": {
-"n30": 0,
+"n30": 1,
 "base": 0.4,
 "spike": false
 },
@@ -3822,7 +3835,7 @@
 "spike": false
 },
 "속보": {
-"n30": 7,
+"n30": 8,
 "base": 0.1,
 "spike": true
 },
@@ -3832,7 +3845,7 @@
 "spike": false
 },
 "사고": {
-"n30": 0,
+"n30": 2,
 "base": 0.8,
 "spike": false
 },
@@ -3864,11 +3877,41 @@
 },
 "posts": [
 {
+"text": "엄청난바스트한테 공격당햇어요\n\n자꾸여장하고나오는 매력적인 엄청난바스트아저씨한테 교통사고당햇어요",
+"handle": "lovebreakfast.bsky.social",
+"name": "🎄까돈돈이🔕",
+"time": "2026-12-30T01:22:43.748Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/lovebreakfast.bsky.social/post/3n5tyza564c26",
+"term": "사고"
+},
+{
+"text": "📰 [재난 속보 · 화재·폭발]\n\n대전 중구 선화동 건물에서 화재가 발생하여 진화 중이며, 인근 요양병원 환자 180명이 대피했습니다.\n📍 대전 중구\n\n(AI 요약 · 원문은 아래 기사)",
+"handle": "bsky.korea-alert.co.kr",
+"name": "bsky.korea-alert.co.kr",
+"time": "2026-12-30T01:21:31.652Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/bsky.korea-alert.co.kr/post/3n5tyx25zvize",
+"term": "화재"
+},
+{
+"text": "대전 방문객은 늘었지만 성심당 빵만 사고 떠나는 사람들 뿐이라 주변 상권은 다 죽었다 뭐한다 하는데 궁동 대학가는 왜 끼워넣기 했는지 모르겠다. 성심당에서 10km는 떨어진 곳에다가 지금은 당연히 방학이니 비수기지... 대학가 상권은 원래 그런거 아니야?? \n\n100m밖 골목... 뭐 사실 그 근처에 빵사고 즐길 거리가 없는것도 사실이고... 그냥 성심당 줄서다 지쳐 자기 집에 오길 바라는 ",
+"handle": "rosemelda.co.kr",
+"name": "𝔐𝔢𝔩𝔇𝔞✨",
+"time": "2026-12-30T01:20:42.748Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/rosemelda.co.kr/post/3n5tyvmg42s2h",
+"term": "사고"
+},
+{
 "text": "문서운 폭발하는 해 아니랄까봐 올해 마지막 날까지 잠도 못 자고 달력 700장 인쇄하는 중이다 \n각종 서류 행정업무 및 종이에 파묻힌 한해 심지어 종이 개발까지 해낸 2026년",
 "handle": "monmonssi.bsky.social",
 "name": "멍멍씨",
 "time": "2026-12-30T01:20:23.558Z",
-"likes": 0,
+"likes": 1,
 "reposts": 0,
 "url": "https://bsky.app/profile/monmonssi.bsky.social/post/3n5tyuzgesc2w",
 "term": "폭발"
@@ -4057,31 +4100,31 @@
 "spikes": [
 {
 "term": "폭발",
-"n30": 5,
+"n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-30T01:20:51.681332+00:00"
+"since": "2026-12-30T01:23:06.965850+00:00"
 },
 {
 "term": "속보",
-"n30": 7,
+"n30": 8,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-30T01:20:51.681332+00:00"
+"since": "2026-12-30T01:23:06.965850+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 0.05,
+"화재": 0.15,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.15,
+"폭발": 0.34,
 "붕괴": 0.05,
-"대피": 0.39,
-"미사일": 0.75,
-"속보": 0.12,
+"대피": 0.45,
+"미사일": 0.68,
+"속보": 0.21,
 "지하철": 0.05,
-"사고": 0.77,
+"사고": 0.89,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
