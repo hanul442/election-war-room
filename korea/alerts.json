@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T14:43:13.661262+00:00",
+"updated": "2026-12-31T14:45:28.601270+00:00",
 "errors": [],
 "events": [
 {
@@ -4237,13 +4237,13 @@
 "spike": false
 },
 "폭발": {
-"n30": 4,
-"base": 0.7,
+"n30": 2,
+"base": 0.8,
 "spike": false
 },
 "붕괴": {
 "n30": 1,
-"base": 2.9,
+"base": 2.7,
 "spike": false
 },
 "대피": {
@@ -4257,9 +4257,9 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 0,
@@ -4267,8 +4267,8 @@
 "spike": false
 },
 "사고": {
-"n30": 3,
-"base": 2.1,
+"n30": 2,
+"base": 2.2,
 "spike": false
 },
 "실종": {
@@ -4293,7 +4293,7 @@
 },
 "산불": {
 "n30": 1,
-"base": 0.3,
+"base": 0.4,
 "spike": false
 }
 },
@@ -4421,26 +4421,6 @@
 "url": "https://www.youtube.com/watch?v=iVfsnNIa978"
 },
 {
-"text": "26년 막날 액땜은 알.올 만들다 바닥에 쏟아버린 제가 하고 가겠습니다 다덜 신년에는 운수 폭발하시라구",
-"handle": "popototato.bsky.social",
-"name": "동그랑땡",
-"time": "2026-12-31T14:14:40.540Z",
-"likes": 2,
-"reposts": 0,
-"url": "https://bsky.app/profile/popototato.bsky.social/post/3n5xumitgtk2p",
-"term": "폭발"
-},
-{
-"text": "정서적으로 엄청난 안정을 이룩한 한 해였다... 작년까지도 습관적 ㅈ살사고가 약간 남아있었는데(하고싶은거 절대X, 그런 생각을 너무 오래 해온 나머지 남아있던 잔재였음) 올해는 진짜...하나도 안한듯 !!!\n근데 대신 머릿속에서 냐냐냥/삐용삐용<거림 (????)",
-"handle": "dddblade.bsky.social",
-"name": "DDD",
-"time": "2026-12-31T14:14:09.647Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/dddblade.bsky.social/post/3n5xulmcjx22d",
-"term": "사고"
-},
-{
 "platform": "YouTube",
 "text": "김민수결국터졌다 12월6골멀티골폭발 #Shorts",
 "handle": "UCGOXrNRKq_0MzTj_zZsZA3Q",
@@ -4558,32 +4538,24 @@
 "url": "https://www.youtube.com/watch?v=F9sK-m5WBhQ"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2026-12-31T14:43:13.661262+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.06,
+"화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.77,
-"붕괴": 2.72,
-"대피": 0.64,
+"폭발": 0.69,
+"붕괴": 2.55,
+"대피": 0.68,
 "미사일": 0.05,
-"속보": 0.12,
-"지하철": 0.1,
-"사고": 2.2,
+"속보": 0.11,
+"지하철": 0.09,
+"사고": 2.18,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
-"산불": 0.39
+"산불": 0.45
 },
 "errors": [],
 "ytPosts": [
@@ -4817,24 +4789,6 @@
 "new": true
 },
 {
-"term": "紅白歌合戦",
-"traffic": "100+",
-"time": "2026-12-31T13:10:00+00:00",
-"news": [
-{
-"title": "【随時更新】NHK紅白歌合戦 ステージ写真とプレイリストを公開",
-"source": "NHKニュース",
-"link": "https://news.web.nhk/newsweb/na/nd-20261231de99618"
-},
-{
-"title": "HANAが選んだ今年の漢字一文字は「素」。紅組9組と芦田愛菜さんが振り返る「2026年の漢字」",
-"source": "STORY",
-"link": "https://storyweb.jp/lifestyle/835022/"
-}
-],
-"new": true
-},
-{
 "term": "육군사관학교",
 "traffic": "200+",
 "time": "2026-12-31T13:00:00+00:00",
@@ -4879,21 +4833,21 @@
 "time": "2026-12-31T12:30:00+00:00",
 "news": [
 {
+"title": "‘은애하는 도적님아’ 남지현 최우수상 수상! | KBS 261231 방송",
+"source": "대한민국 대표 공영미디어 KBS",
+"link": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026207530-01-000_MFSC13&program_code=T2026-0659&program_id=PS-2026207530-01-000&section_code=03&broadcast_complete_yn=N&section_id=28911"
+},
+{
 "title": "'베스트커플상' 문상민, 남지현에 \"누나는 눈망울이 크고 아름다워\"[2026 KBS 연기대상]",
 "source": "Chosunbiz",
 "link": "https://biz.chosun.com/entertainment/enter_general/2026/12/31/MM2DIZTBHAZDSZBRGE2GGODGMI/"
-},
-{
-"title": "남지현, 최우수상 영예 “100일 된 조카가 이모 보며 행복해 할 때까지 연기하겠다” [2026 KBS 연기대상]",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/broadcasting-service/12247522"
 }
 ],
 "new": true
 },
 {
 "term": "변우석",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-31T12:30:00+00:00",
 "news": [
 {
@@ -4926,6 +4880,24 @@
 }
 ],
 "new": false
+},
+{
+"term": "수원발 ktx",
+"traffic": "500+",
+"time": "2026-12-31T12:20:00+00:00",
+"news": [
+{
+"title": "[2027 달라지는 것] 수원·인천서 KTX 탄다… 휴게소엔 2000원 이하 커피·24시간 편의점",
+"source": "Chosunbiz",
+"link": "https://biz.chosun.com/policy/policy_sub/2026/12/31/NHFJ74ZBYFBAVKNJ25GTF5C7WQ/"
+},
+{
+"title": "고속도로 휴게소에 2000원 커피…수원·인천발 KTX 개통 추진 [2027년 이렇게 달라집니다]",
+"source": "서울경제",
+"link": "https://www.sedaily.com/article/20132919"
+}
+],
+"new": true
 }
 ],
 "trendSeen": [
