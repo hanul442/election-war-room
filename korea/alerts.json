@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T11:12:16.577981+00:00",
+"updated": "2026-12-31T11:14:47.900092+00:00",
 "errors": [],
 "events": [
 {
@@ -1302,6 +1302,38 @@
 "유의",
 "충북",
 "한파주의보"
+]
+},
+{
+"id": "HF0WnppekxoZi1uaEFESQoc51037",
+"first": "2026-12-31T10:37:18+00:00",
+"last": "2026-12-31T10:37:18+00:00",
+"updated": "2026-12-31T11:14:47.900092+00:00",
+"headline": "80대가 몰던 차량, 식당 돌진…6명 부상",
+"cat": "사회",
+"regions": [],
+"sources": [
+"서울신문"
+],
+"updates": [
+{
+"title": "[속보] 80대가 몰던 차량, 식당 돌진…6명 부상",
+"source": "서울신문",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9iTHNkNC1JX01QVWJYTk9ORE9sVEw0cW43THF0dzdUQWpZaTNXc2taRC1nT3Fsb3NQUmlyQ1BVM01pZUpmNGxJS3hFOXQ3U0xTTnFfZjhpTGZFYkg5d1J1eHF0WnppekxoZi1uaEFESQ?oc=5",
+"time": "2026-12-31T10:37:18+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "80대가 몰던 차량, 식당 돌진…6명 부상",
+"tok": [
+"6명",
+"80대",
+"돌진",
+"몰던",
+"부상",
+"식당",
+"차량"
 ]
 },
 {
@@ -3983,49 +4015,13 @@
 "총학",
 "탄핵"
 ]
-},
-{
-"id": "mcFlVTUduWVBQbVZwZW9Boc50723",
-"first": "2026-12-31T07:23:32+00:00",
-"last": "2026-12-31T07:23:32+00:00",
-"updated": "2026-12-31T07:27:07.206199+00:00",
-"headline": "조국, 민주당 `갈라치기` 저격?…`내란 이긴 동지 적으로 돌리더니 극우에 밀려`",
-"cat": "정치",
-"regions": [],
-"sources": [
-"매일신문"
-],
-"updates": [
-{
-"title": "[속보]조국, 민주당 `갈라치기` 저격?…`내란 이긴 동지 적으로 돌리더니 극우에 밀려`",
-"source": "매일신문",
-"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9YSGpDMFNWSWdmLXVmeXo0R2VQZEVQck1vYl9hY1o5WFU1Z1o0Mk52REEwMG0wNUZMdHc0Y3JrbnFJTkZDUmp0VUFtcHAzYTRlcDFmcFlVTUduWVBQbVZwZW9B?oc=5",
-"time": "2026-12-31T07:23:32+00:00",
-"stage": "얼럿"
-}
-],
-"level": "URGENT",
-"latest": "조국, 민주당 `갈라치기` 저격?…`내란 이긴 동지 적으로 돌리더니 극우에 밀려`",
-"tok": [
-"갈라치기",
-"극우",
-"내란",
-"돌리더니",
-"동지",
-"민주당",
-"밀려",
-"이긴",
-"저격",
-"적으",
-"조국"
-]
 }
 ],
 "sns": {
 "terms": {
 "지진": {
 "n30": 0,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "화재": {
@@ -4044,7 +4040,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 0,
+"n30": 1,
 "base": 0.6,
 "spike": false
 },
@@ -4065,7 +4061,7 @@
 },
 "속보": {
 "n30": 3,
-"base": 0.9,
+"base": 1.2,
 "spike": false
 },
 "지하철": {
@@ -4075,7 +4071,7 @@
 },
 "사고": {
 "n30": 0,
-"base": 2.5,
+"base": 2.3,
 "spike": false
 },
 "실종": {
@@ -4105,6 +4101,16 @@
 }
 },
 "posts": [
+{
+"text": "나르갸루 님. (폭발)",
+"handle": "penryn.bsky.social",
+"name": "김펜린",
+"time": "2026-12-31T11:13:13.846Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/penryn.bsky.social/post/3n5xkhzvtm225",
+"term": "폭발"
+},
 {
 "text": "속보: 🇳🇿🇼🇸🇹🇴 뉴질랜드, 사모아, 통가가 2027년을 맞이했습니다.",
 "handle": "spectatorindexko.bsky.social",
@@ -4300,17 +4306,17 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.24,
+"지진": 0.22,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.58,
+"폭발": 0.62,
 "붕괴": 0.05,
 "대피": 0.05,
-"미사일": 0.13,
-"속보": 1.16,
-"지하철": 0.12,
-"사고": 2.29,
+"미사일": 0.12,
+"속보": 1.34,
+"지하철": 0.11,
+"사고": 2.06,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4486,8 +4492,62 @@
 },
 "trends": [
 {
+"term": "연기대상",
+"traffic": "100+",
+"time": "2026-12-31T10:10:00+00:00",
+"news": [
+{
+"title": "'너다연' 이주안, 첫 주연작으로 신인상 \"잔망스러운 우리 팬들, 고마워\"[2026 KBS 연기대상]",
+"source": "Chosunbiz",
+"link": "https://biz.chosun.com/entertainment/enter_general/2026/12/31/GQZGENRWMNTDKY3GGQ2DGZLGG4/"
+},
+{
+"title": "조아람, 순백의 미녀",
+"source": "뉴스핌",
+"link": "https://www.newspim.com/news/view/20261231000930"
+}
+],
+"new": true
+},
+{
+"term": "삼성물산",
+"traffic": "100+",
+"time": "2026-12-31T10:00:00+00:00",
+"news": [
+{
+"title": "광주 신가동, 3년 만에 삼성물산으로 시공사 교체…공사비 부담은 숙제",
+"source": "녹색경제신문",
+"link": "https://www.greened.kr/news/articleView.html?idxno=359105"
+},
+{
+"title": "삼성물산, 광주 신가동 재개발 사업 수주…4천718가구 건설",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261230033000003"
+}
+],
+"new": true
+},
+{
+"term": "새해 카운트다운",
+"traffic": "100+",
+"time": "2026-12-31T10:00:00+00:00",
+"news": [
+{
+"title": "강남구, 18기 미디어폴로 새해 희망 쓴다…2027 새해 카운트다운 영상 송출",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/RPR20261231001400353"
+},
+{
+"title": "33번 타종·K팝·16분 불꽃쇼…서울 도심 5곳서 새해 카운트다운",
+"source": "뉴스1",
+"link": "https://www.news1.kr/local/moi/6403887"
+}
+],
+"new": true
+},
+{
 "term": "수원 kt 대 고양 소노",
-"traffic": "500+",
+"traffic": "1000+",
 "time": "2026-12-31T09:50:00+00:00",
 "news": [],
 "new": true
@@ -4506,24 +4566,6 @@
 "title": "[단독] \"납품 느려, 응분의 대가\"…중수청 과장 메시지에 수사관들 '부글'",
 "source": "노컷뉴스",
 "link": "https://www.nocutnews.co.kr/news/6629597"
-}
-],
-"new": true
-},
-{
-"term": "1월1일",
-"traffic": "100+",
-"time": "2026-12-31T09:40:00+00:00",
-"news": [
-{
-"title": "휘발유 최고가격제 1월 1일부로 해제…경유·등유는 유지",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261231135400003"
-},
-{
-"title": "'출구전략' 첫발⋯남은 건 경유·중동 불씨[석유 최고가 첫 해제]",
-"source": "이투데이",
-"link": "https://www.etoday.co.kr/news/view/2667486"
 }
 ],
 "new": true
@@ -4583,24 +4625,6 @@
 "new": false
 },
 {
-"term": "international adoption",
-"traffic": "100+",
-"time": "2026-12-31T08:40:00+00:00",
-"news": [
-{
-"title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-"source": "BBC",
-"link": "https://www.bbc.com/news/articles/cqkggzx1818ro"
-},
-{
-"title": "South Korea’s foreign adoptions fall to 0 for the first time in decades",
-"source": "AP News",
-"link": "https://apnews.com/article/south-korea-zero-foreign-adoptions-2026-6ea4ff36fab4b5eb8ced24c257332156"
-}
-],
-"new": true
-},
-{
 "term": "양띠",
 "traffic": "100+",
 "time": "2026-12-31T08:40:00+00:00",
@@ -4619,37 +4643,19 @@
 "new": true
 },
 {
-"term": "승리",
-"traffic": "2000+",
-"time": "2026-12-31T08:30:00+00:00",
+"term": "international adoption",
+"traffic": "100+",
+"time": "2026-12-31T08:40:00+00:00",
 "news": [
 {
-"title": "아내 만삭인데…\"승리, 매주 유흥업소 다녔다\" 버닝썬 추가 폭로",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/entertainment/2026/12/31/2026123110593753150"
+"title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+"source": "BBC",
+"link": "https://www.bbc.com/news/articles/cqkggzx1818ro"
 },
 {
-"title": "승리 새 증언 나왔다…6억 파티에 모인 사람들, 버닝썬 연결고리?",
-"source": "JTBC",
-"link": "https://news.jtbc.co.kr/article/NB12335705"
-}
-],
-"new": true
-},
-{
-"term": "배스킨라빈스",
-"traffic": "500+",
-"time": "2026-12-31T08:20:00+00:00",
-"news": [
-{
-"title": "배스킨라빈스, 1월 신제품에 초콜릿·츄러스 조합 적용",
-"source": "로이슈",
-"link": "https://www.lawissue.co.kr/view.php?ud=202612310954084228204ead0791_12"
-},
-{
-"title": "배스킨라빈스, 새해 첫 이달의 맛 '초코 빠삭 츄러스' 출시",
-"source": "넥스트데일리",
-"link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=256508"
+"title": "South Korea’s foreign adoptions fall to 0 for the first time in decades",
+"source": "AP News",
+"link": "https://apnews.com/article/south-korea-zero-foreign-adoptions-2026-6ea4ff36fab4b5eb8ced24c257332156"
 }
 ],
 "new": true
