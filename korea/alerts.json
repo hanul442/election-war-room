@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T12:13:22.149216+00:00",
+"updated": "2026-12-31T12:15:33.748251+00:00",
 "errors": [],
 "events": [
 {
@@ -1766,13 +1766,14 @@
 {
 "id": "ctMFpUWHVYckY0TmlCUWcoc51114",
 "first": "2026-12-31T11:14:40+00:00",
-"last": "2026-12-31T11:14:40+00:00",
-"updated": "2026-12-31T11:21:44.065221+00:00",
+"last": "2026-12-31T11:17:30+00:00",
+"updated": "2026-12-31T12:15:33.748251+00:00",
 "headline": "시진핑 \"더 많은 대만 동포, 조국 통일 동참하길\"",
 "cat": "기타",
 "regions": [],
 "sources": [
-"뉴스1"
+"뉴스1",
+"한국경제"
 ],
 "updates": [
 {
@@ -1781,6 +1782,13 @@
 "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1fY2xwRTBKcmdFTEJYb3k3VUx6emU3OV82OURpX1Q1dTB3Wnc0TUNEejFoQURxRWdWVFEwd1FMU1BiNVJEa1gtLUV0Z3BIcjctMFpUWHVYckY0TmlCUWc?oc=5",
 "time": "2026-12-31T11:14:40+00:00",
 "stage": "얼럿"
+},
+{
+"title": "[속보] 시진핑 \"더 많은 대만 동포, 조국 통일 동참하길\"",
+"source": "한국경제",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RRWFHWl9haklwdS1majFlZHdSLVlsdGhwS2JVTFE1MURQQWJ4c2c3QWtuOVk2ZjlPa09hbXpsT1o5THRfcmpkTXJDMTJYR0hJU3M1T09VY2p2UQ?oc=5",
+"time": "2026-12-31T11:17:30+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
@@ -4249,7 +4257,7 @@
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.2,
+"base": 0.3,
 "spike": false
 },
 "화재": {
@@ -4289,17 +4297,17 @@
 },
 "속보": {
 "n30": 1,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "지하철": {
 "n30": 2,
-"base": 1.6,
+"base": 1.5,
 "spike": false
 },
 "사고": {
 "n30": 1,
-"base": 3.5,
+"base": 3.3,
 "spike": false
 },
 "실종": {
@@ -4364,7 +4372,7 @@
 "handle": "avocadog.bsky.social",
 "name": "avocadog",
 "time": "2026-12-31T11:57:36.644Z",
-"likes": 0,
+"likes": 1,
 "reposts": 0,
 "url": "https://bsky.app/profile/avocadog.bsky.social/post/3n5xmxfeqos2t",
 "term": "사고"
@@ -4553,21 +4561,21 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.32,
+"지진": 0.39,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.78,
-"붕괴": 0.3,
+"폭발": 0.8,
+"붕괴": 0.27,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.5,
-"지하철": 1.54,
-"사고": 3.26,
-"실종": 0.2,
+"속보": 0.45,
+"지하철": 1.49,
+"사고": 3.03,
+"실종": 0.18,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.15,
+"먹통": 0.24,
 "산불": 0.05
 },
 "errors": [],
@@ -4766,6 +4774,24 @@
 "new": true
 },
 {
+"term": "nhk one",
+"traffic": "200+",
+"time": "2026-12-31T11:00:00+00:00",
+"news": [
+{
+"title": "美輪明宏さんのラストメッセージ。大みそかにぜひ、NHK ONEで",
+"source": "NHK",
+"link": "https://www.nhk.or.jp/a-room/articles/500/004/05/"
+},
+{
+"title": "前半 - 美輪明宏の「金色の時間」",
+"source": "NHK",
+"link": "https://www.nhk.jp/p/rs/KZ5K6XW18L/episode/re/PYEUBXTAQV/"
+}
+],
+"new": true
+},
+{
 "term": "진기주",
 "traffic": "100+",
 "time": "2026-12-31T11:00:00+00:00",
@@ -4779,24 +4805,6 @@
 "title": "\"방송사고인 줄\"…진기주, '슬리핑닥터' 깜짝 홍보로 웃음 [KBS연기대상]",
 "source": "뉴스1",
 "link": "https://www.news1.kr/entertain/broadcast-tv/6404936"
-}
-],
-"new": true
-},
-{
-"term": "nhk one",
-"traffic": "100+",
-"time": "2026-12-31T11:00:00+00:00",
-"news": [
-{
-"title": "美輪明宏さんのラストメッセージ。大みそかにぜひ、NHK ONEで",
-"source": "NHK",
-"link": "https://www.nhk.or.jp/a-room/articles/500/004/05/"
-},
-{
-"title": "前半 - 美輪明宏の「金色の時間」",
-"source": "NHK",
-"link": "https://www.nhk.jp/p/rs/KZ5K6XW18L/episode/re/PYEUBXTAQV/"
 }
 ],
 "new": true
@@ -4861,14 +4869,14 @@
 "time": "2026-12-31T10:30:00+00:00",
 "news": [
 {
-"title": "NHK鈴木奈穂子アナ「紅白に関しては、『慣れる』ということがない」",
-"source": "サンスポ",
-"link": "https://www.sanspo.com/article/20261231-RDVLKTMWOJDPRBJHTGI7G2UZ7E/"
+"title": "【紅白】オードリー、サプライズで漫才披露 水森かおりの曲中に春日は「鬼瓦」",
+"source": "佐賀新聞",
+"link": "https://www.saga-s.co.jp/articles/-/1861338"
 },
 {
-"title": "博多華丸・大吉が明かした役割分担とお互いへの感謝 照れまくる仲良しコンビは大学同級生（スポニチアネックス）",
-"source": "Yahoo!ニュース",
-"link": "https://news.yahoo.co.jp/articles/fbb6506dcb19cfa9a04147254ce7a94c2ed75a88"
+"title": "NHK PR「2009年の『鬼瓦』以来17年ぶりの紅白です」",
+"source": "サンスポ",
+"link": "https://www.sanspo.com/article/20261231-YYOD45OALFG6NILEFPMR2GF3TQ/"
 }
 ],
 "new": true
@@ -4897,14 +4905,14 @@
 "time": "2026-12-31T10:10:00+00:00",
 "news": [
 {
-"title": "‘데뷔 3주년’ ONE PACT(원팩트), 2026년 세계 22개 도시 누볐다!",
-"source": "스포츠경향",
-"link": "https://sports.khan.co.kr/article/202612312039003"
+"title": "'이숙캠', 31일 결방…'냉부해' 특별판 방송",
+"source": "조선일보",
+"link": "https://www.chosun.com/entertainments/enter_general/2026/12/31/MQYDGZRWMZTDOZLEGRRTOMJUME/"
 },
 {
-"title": "원팩트, 신보 3장·13개국 22개 도시 투어로 빛낸 데뷔 3주년",
-"source": "스포츠월드",
-"link": "https://www.sportsworldi.com/newsView/20261231506124"
+"title": "‘이혼숙려캠프’ 오늘(31일) 휴방…‘규칙 부부’ 솔루션 내년 공개",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/hot-issues/12246677"
 }
 ],
 "new": true
