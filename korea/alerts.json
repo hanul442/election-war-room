@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-31T14:11:41.076981+00:00",
+"updated": "2026-12-31T14:13:53.982137+00:00",
 "errors": [],
 "events": [
 {
 "id": "wNISX20261231_00039316581409",
 "first": "2026-12-31T14:09:00+00:00",
-"last": "2026-12-31T14:09:00+00:00",
-"updated": "2026-12-31T14:11:41.076981+00:00",
+"last": "2026-12-31T14:12:01+00:00",
+"updated": "2026-12-31T14:13:53.982137+00:00",
 "headline": "지하철 1호선 종각역, '제야의 종' 행사에 무정차 통과",
 "cat": "교통",
 "regions": [],
@@ -20,13 +20,22 @@
 "link": "https://www.newsis.com/view/NISX20261231_0003931658",
 "time": "2026-12-31T14:09:00+00:00",
 "stage": "얼럿"
+},
+{
+"title": "제야의 종 인파 대비…1호선 종각역 무정차 통과",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261231_0003931464",
+"time": "2026-12-31T14:12:01+00:00",
+"stage": "후속"
 }
 ],
 "level": "URGENT",
-"latest": "지하철 1호선 종각역, '제야의 종' 행사에 무정차 통과",
+"latest": "제야의 종 인파 대비…1호선 종각역 무정차 통과",
 "tok": [
 "1호선",
+"대비",
 "무정차",
+"인파",
 "제야",
 "종각역",
 "지하철",
@@ -337,7 +346,7 @@
 "id": "WNhZm1tYVRyTDZfdktJdQoc51337",
 "first": "2026-12-31T13:37:18+00:00",
 "last": "2026-12-31T13:53:00+00:00",
-"updated": "2026-12-31T14:02:01.732427+00:00",
+"updated": "2026-12-31T14:13:53.982137+00:00",
 "headline": "'보안관리 부실 은폐' 선관위 직원 2명 모두 구속영장 기각",
 "cat": "기타",
 "regions": [],
@@ -348,7 +357,8 @@
 "뉴시스",
 "머니투데이",
 "연합뉴스",
-"파이낸셜뉴스"
+"파이낸셜뉴스",
+"한국경제"
 ],
 "updates": [
 {
@@ -363,6 +373,13 @@
 "source": "뉴스1",
 "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XTnVWNEg0ZHFMeFZXejBZcnVLaFl4NEdnTzZIVmdsZ3FXVHRzVDZxVERwQ3RKWDhCNjVPNGRqQ1NKRVFtVl8wUE82Wm1SQW9jbmhySG9hNF9XRC1qclFqUWdQbnM?oc=5",
 "time": "2026-12-31T13:37:57+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보] '선거시스템 보안 부실 은폐' 선관위 직원 2명 구속영장 기각",
+"source": "한국경제",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50ZGYtNzNHTDRwQVZKSjNNVTl1cVpPRmtvNWZEMUtRQWFpOWZtZVd0NFdFQl9laVd5dHNsU1hnMVUteVl5VVZEeExNQVFldVhkeFhoN0VPZHRsZw?oc=5",
+"time": "2026-12-31T13:39:49+00:00",
 "stage": "속보"
 },
 {
@@ -4238,7 +4255,7 @@
 "terms": {
 "지진": {
 "n30": 0,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "화재": {
@@ -4257,18 +4274,18 @@
 "spike": false
 },
 "폭발": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "붕괴": {
 "n30": 7,
-"base": 2.6,
+"base": 2.9,
 "spike": false
 },
 "대피": {
 "n30": 0,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "미사일": {
@@ -4278,12 +4295,12 @@
 },
 "속보": {
 "n30": 2,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "지하철": {
-"n30": 3,
-"base": 0.5,
+"n30": 2,
+"base": 0.4,
 "spike": false
 },
 "사고": {
@@ -4542,16 +4559,16 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.24,
-"화재": 0.27,
+"지진": 0.22,
+"화재": 0.24,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 2.94,
-"대피": 0.33,
+"붕괴": 3.25,
+"대피": 0.3,
 "미사일": 0.05,
-"속보": 0.51,
-"지하철": 0.41,
+"속보": 0.46,
+"지하철": 0.37,
 "사고": 1.05,
 "실종": 0.05,
 "단수": 0.05,
@@ -4737,6 +4754,24 @@
 },
 "trends": [
 {
+"term": "紅白歌合戦",
+"traffic": "100+",
+"time": "2026-12-31T13:10:00+00:00",
+"news": [
+{
+"title": "【随時更新】NHK紅白歌合戦 ステージ写真とプレイリストを公開",
+"source": "NHKニュース",
+"link": "https://news.web.nhk/newsweb/na/nd-20261231de99618"
+},
+{
+"title": "HANAが選んだ今年の漢字一文字は「素」。紅組9組と芦田愛菜さんが振り返る「2026年の漢字」",
+"source": "STORY",
+"link": "https://storyweb.jp/lifestyle/835022/"
+}
+],
+"new": true
+},
+{
 "term": "진세연",
 "traffic": "200+",
 "time": "2026-12-31T13:00:00+00:00",
@@ -4861,24 +4896,6 @@
 "title": "Namkoong Min Eyes the Grand Prize: “I’d Be So Happy to Win. Give It to Me” [2026 KBS Drama Awards]",
 "source": "매일경제",
 "link": "https://www.mk.co.kr/en/broadcasting-service/12247463"
-}
-],
-"new": true
-},
-{
-"term": "디즈니",
-"traffic": "100+",
-"time": "2026-12-31T12:20:00+00:00",
-"news": [
-{
-"title": "10 MCU Characters Most Likely to Be Replaced in the 'Avengers: Secret Wars' Universe Reset",
-"source": "MovieWeb",
-"link": "https://movieweb.com/avengers-secret-wars-universe-wipe-characters-replaced/"
-},
-{
-"title": "Marvel Reveals Post-Secret Wars Plans For Disney+",
-"source": "What's On Disney Plus",
-"link": "https://whatsondisneyplus.com/marvel-reveals-post-secret-wars-plans-for-disney/"
 }
 ],
 "new": true
