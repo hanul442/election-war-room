@@ -1,21 +1,37 @@
 {
-"updated": "2026-12-31T00:23:49.785155+00:00",
+"updated": "2026-12-31T00:26:07.768217+00:00",
 "errors": [],
 "events": [
 {
 "id": "JfbUR4Nl9MSFN6TERJZWMoc50017",
 "first": "2026-12-31T00:17:48+00:00",
 "last": "2026-12-31T00:17:48+00:00",
-"updated": "2026-12-31T00:23:49.785155+00:00",
+"updated": "2026-12-31T00:26:07.768217+00:00",
 "headline": "서울시, 강설 대응 1단계 발령…퇴근길 혼잡에 밤엔 빙판길 우려",
 "cat": "교통",
 "regions": [
 "서울"
 ],
 "sources": [
-"세계일보"
+"뉴시스",
+"세계일보",
+"연합뉴스"
 ],
 "updates": [
+{
+"title": "서울시, 강설 대응 1단계 발령…'대중교통 이용' 당부",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261231030400004",
+"time": "2026-12-31T00:01:21+00:00",
+"stage": "후속"
+},
+{
+"title": "서울시, 강설 대응 1단계 발령…인력 6000명 투입",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261231_0003930635",
+"time": "2026-12-31T00:15:44+00:00",
+"stage": "후속"
+},
 {
 "title": "[속보] 서울시, 강설 대응 1단계 발령…퇴근길 혼잡에 밤엔 빙판길 우려",
 "source": "세계일보",
@@ -28,14 +44,20 @@
 "latest": "서울시, 강설 대응 1단계 발령…퇴근길 혼잡에 밤엔 빙판길 우려",
 "tok": [
 "1단계",
+"6000명",
 "강설",
+"당부",
 "대응",
+"대중교통",
 "발령",
 "밤엔",
 "빙판길",
 "서울시",
 "우려",
+"이용",
+"인력",
 "퇴근길",
+"투입",
 "혼잡"
 ]
 },
@@ -2573,12 +2595,12 @@
 },
 "폭발": {
 "n30": 2,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "붕괴": {
 "n30": 5,
-"base": 0.7,
+"base": 0.9,
 "spike": true
 },
 "대피": {
@@ -2598,12 +2620,12 @@
 },
 "지하철": {
 "n30": 1,
-"base": 1.7,
+"base": 1.5,
 "spike": false
 },
 "사고": {
-"n30": 3,
-"base": 2.3,
+"n30": 2,
+"base": 2.4,
 "spike": false
 },
 "실종": {
@@ -2842,18 +2864,8 @@
 "name": "Angry Discordant",
 "time": "2026-12-30T23:58:09.047Z",
 "likes": 2,
-"reposts": 1,
-"url": "https://bsky.app/profile/quintavirtus.net/post/3n5weqvhjdc2o",
-"term": "사고"
-},
-{
-"text": "무안공항 사고 \"중간보고서\" 라는 걸 봤다. 내용이 없다. 사고의 실체를 밝히는 베이스 팩트를 나열한 별첨도 없다. CVR 트랜스크립트도 FDR도 기체 정비기록도 뭣도 없다. NTSB가 보통 퍼블릭으로 띄울 내용이 이따위라면 아예 내지도 않았을 것이다. 사고 발생으로부터는 이미 2년이 지났다. 이건 보고서도 뭣도 아니고 \"조사단의 입장\" 만 얼버무려 놨다. 왜 이따위인가? 문제의 시설물의 책",
-"handle": "quintavirtus.net",
-"name": "Angry Discordant",
-"time": "2026-12-30T23:54:29.355Z",
-"likes": 3,
 "reposts": 2,
-"url": "https://bsky.app/profile/quintavirtus.net/post/3n5wekca7i22o",
+"url": "https://bsky.app/profile/quintavirtus.net/post/3n5weqvhjdc2o",
 "term": "사고"
 }
 ],
@@ -2861,16 +2873,16 @@
 {
 "term": "붕괴",
 "n30": 5,
-"base": 0.7,
+"base": 0.9,
 "spike": true,
-"since": "2026-12-31T00:23:49.785155+00:00"
+"since": "2026-12-31T00:26:07.768217+00:00"
 },
 {
 "term": "속보",
 "n30": 7,
 "base": 0.7,
 "spike": true,
-"since": "2026-12-31T00:23:49.785155+00:00"
+"since": "2026-12-31T00:26:07.768217+00:00"
 }
 ],
 "baseline": {
@@ -2878,14 +2890,14 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.33,
-"붕괴": 0.87,
+"폭발": 0.3,
+"붕괴": 0.98,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.7,
-"지하철": 1.5,
-"사고": 2.39,
-"실종": 0.64,
+"속보": 0.73,
+"지하철": 1.35,
+"사고": 2.35,
+"실종": 0.68,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -3171,14 +3183,14 @@
 "time": "2026-12-30T23:00:00+00:00",
 "news": [
 {
-"title": "Aston Villa 2-5 Liverpool (Dec 30, 2026) Player Stats",
-"source": "ESPN",
-"link": "https://www.espn.com/soccer/player-stats/_/gameId/401879194"
+"title": "Coventry City 1-3 Brentford: Jaidon Anthony, Igor Thiago and Fabio Carvalho goals as Bees beat 10-man Sky Blues",
+"source": "BBC",
+"link": "https://www.bbc.com/sport/football/live/cw077gd59gryt"
 },
 {
-"title": "Why Stephen A. is worried about Miami's national title chances",
+"title": "Coventry 1-3 Brentford (Dec 30, 2026) Game Analysis",
 "source": "ESPN",
-"link": "http://www.espn.com/video/clip/_/id/50848968"
+"link": "https://www.espn.com/soccer/report/_/gameId/401878730"
 }
 ],
 "new": true
