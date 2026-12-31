@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T12:40:40.990003+00:00",
+"updated": "2026-12-31T12:42:55.634499+00:00",
 "errors": [],
 "events": [
 {
@@ -4302,7 +4302,7 @@
 "terms": {
 "지진": {
 "n30": 0,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "화재": {
@@ -4316,12 +4316,12 @@
 "spike": false
 },
 "정전": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "폭발": {
-"n30": 2,
+"n30": 1,
 "base": 0.9,
 "spike": false
 },
@@ -4341,17 +4341,17 @@
 "spike": false
 },
 "속보": {
-"n30": 4,
-"base": 0.2,
-"spike": false
+"n30": 5,
+"base": 0.1,
+"spike": true
 },
 "지하철": {
 "n30": 1,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "사고": {
-"n30": 1,
+"n30": 2,
 "base": 1.4,
 "spike": false
 },
@@ -4371,7 +4371,7 @@
 "spike": false
 },
 "먹통": {
-"n30": 1,
+"n30": 0,
 "base": 0.7,
 "spike": false
 },
@@ -4382,6 +4382,26 @@
 }
 },
 "posts": [
+{
+"text": "날먹지마 신호 -> 친구가 맛있어보영 신호로 바꾸는 것도 벌레의 사고방식다워서 무섭달지",
+"handle": "buks8u8.bsky.social",
+"name": "북스",
+"time": "2026-12-31T12:40:50.445Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/buks8u8.bsky.social/post/3n5xpeoe3qk2a",
+"term": "사고"
+},
+{
+"text": "속보: 유가 6% 이상 상승",
+"handle": "spectatorindexko.bsky.social",
+"name": "The Spectator Index 한국어",
+"time": "2026-12-31T12:40:24.444Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n5xpdwecgr2h",
+"term": "속보"
+},
 {
 "text": "강아지들 눈치볼때 고래는 되는 거 맹키로👀\n\n이빈이도 가아아끔 눈치 봤을 것\n\n열에 아홉은 그저 어린이 다운 실수여서 넘겼지만\n\n열 중 한 번은 사고쳐놓고 어...어뜨카지 하는게 보고시픔 제딴에는 숨긴다고 숨겼는데 숨겨질 리가 있나\n\n게다가 추궁했을때 거짓말 했다가 결국 된통 혼나고 병아리눈물 뚝뚝 흘리다가 하안참뒤에야 서로 화해(?)하고 같은 침대서 잠드는 윤종&이빈(보통 따로 잡니다)",
 "handle": "donggle.bsky.social",
@@ -4454,26 +4474,6 @@
 "time": "2026-12-31T12:12:51Z",
 "term": "정전",
 "url": "https://www.youtube.com/watch?v=6GDaN6kgiwg"
-},
-{
-"text": "블친 여러분 새해 복 많이 받으십시오 🙇 \n(서버 먹통될까 봐 미리,,,,)",
-"handle": "chawanmushi.bsky.social",
-"name": "완",
-"time": "2026-12-31T12:11:09.448Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/chawanmushi.bsky.social/post/3n5xnpmntcs25",
-"term": "먹통"
-},
-{
-"text": "우울증으로 약 먹은 건 어쩔 수 없는데 폭식이 폭발해서 체중조절 실패하고 있는 건 좀 슬픔",
-"handle": "lardo.bsky.social",
-"name": "별도🕯️🎗️",
-"time": "2026-12-31T12:10:49.450Z",
-"likes": 1,
-"reposts": 0,
-"url": "https://bsky.app/profile/lardo.bsky.social/post/3n5xnpf4ins23",
-"term": "폭발"
 },
 {
 "platform": "YouTube",
@@ -4566,23 +4566,31 @@
 "url": "https://www.youtube.com/watch?v=UNUyyBY_C4M"
 }
 ],
-"spikes": [],
+"spikes": [
+{
+"term": "속보",
+"n30": 5,
+"base": 0.1,
+"spike": true,
+"since": "2026-12-31T12:42:55.634499+00:00"
+}
+],
 "baseline": {
-"지진": 0.62,
+"지진": 0.56,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.94,
-"붕괴": 0.09,
+"폭발": 0.85,
+"붕괴": 0.08,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.14,
-"지하철": 0.5,
-"사고": 1.36,
+"속보": 0.23,
+"지하철": 0.45,
+"사고": 1.42,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.74,
+"먹통": 0.67,
 "산불": 0.05
 },
 "errors": [],
