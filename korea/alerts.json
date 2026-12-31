@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T16:12:04.373175+00:00",
+"updated": "2026-12-31T16:14:18.615392+00:00",
 "errors": [],
 "events": [
 {
@@ -4349,7 +4349,7 @@
 },
 "사고": {
 "n30": 0,
-"base": 3.2,
+"base": 2.9,
 "spike": false
 },
 "실종": {
@@ -4557,14 +4557,14 @@
 "n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-31T16:12:04.373175+00:00"
+"since": "2026-12-31T16:14:18.615392+00:00"
 },
 {
 "term": "속보",
 "n30": 6,
 "base": 0.1,
 "spike": true,
-"since": "2026-12-31T16:12:04.373175+00:00"
+"since": "2026-12-31T16:14:18.615392+00:00"
 }
 ],
 "baseline": {
@@ -4573,16 +4573,16 @@
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.12,
+"붕괴": 0.11,
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
 "지하철": 0.05,
-"사고": 2.92,
+"사고": 2.63,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.37,
+"먹통": 0.33,
 "산불": 0.05
 },
 "errors": [],
@@ -4763,8 +4763,44 @@
 },
 "trends": [
 {
+"term": "디스패치",
+"traffic": "500+",
+"time": "2026-12-31T15:10:00+00:00",
+"news": [
+{
+"title": "뷔·장원영, 새해 앞두고 불거진 열애설…SNS서 추측 확산",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/entertain/12246832"
+},
+{
+"title": "2027년 1월 1일 디스패치 첫 열애설 주인공은? 역대 커플·보도 시간 보니",
+"source": "아주경제",
+"link": "https://www.ajunews.com/view/20261229151851100"
+}
+],
+"new": true
+},
+{
+"term": "이도현",
+"traffic": "100+",
+"time": "2026-12-31T15:10:00+00:00",
+"news": [
+{
+"title": "이병헌·이동욱·고윤정·이도현 초호화 라인업 완성…영화 '남벌' 크랭크인",
+"source": "YTN",
+"link": "https://www.ytn.co.kr/_sn/0117_202612291048505961"
+},
+{
+"title": "'기생충' 조여정 아들 이렇게 컸어?..정현준, '남벌' 고윤정 남동생 된다 [공식]",
+"source": "조선일보",
+"link": "https://www.chosun.com/entertainments/movie/2026/12/31/MY4WMMDCMNRGIMZRMVSTAZJQMQ/"
+}
+],
+"new": true
+},
+{
 "term": "황정음",
-"traffic": "1000+",
+"traffic": "2000+",
 "time": "2026-12-31T15:00:00+00:00",
 "news": [
 {
@@ -4779,24 +4815,6 @@
 }
 ],
 "new": false
-},
-{
-"term": "올해",
-"traffic": "500+",
-"time": "2026-12-31T15:00:00+00:00",
-"news": [
-{
-"title": "[새해 달라지는 것] 청년문화패스 19∼34세로 확대…10만∼15만원 지원",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261229155100005"
-},
-{
-"title": "[새해 달라지는 것 - 문화·관광·환경]‘청년문화패스’ 19~34세 확대…체육 분야도 가능",
-"source": "경향신문",
-"link": "https://www.khan.co.kr/article/202612312023035"
-}
-],
-"new": true
 },
 {
 "term": "설날",
@@ -4817,19 +4835,19 @@
 "new": true
 },
 {
-"term": "타종",
-"traffic": "2000+",
+"term": "올해",
+"traffic": "200+",
 "time": "2026-12-31T15:00:00+00:00",
 "news": [
 {
-"title": "인천1호선 검단 방면, 새해 첫날 연장··· 예술회관역 막차 0시 52분",
-"source": "인천투데이",
-"link": "https://www.incheontoday.com/news/articleView.html?idxno=328538"
+"title": "전남광주통합특별시 서구, ‘2026 올해의 MVP’에 이다영 주무관 선정",
+"source": "한국미디어뉴스",
+"link": "https://www.kitvnews.co.kr/news/article.html?no=1712717"
 },
 {
-"title": "춘천시, 31일 제야의 종 타종…붉은 양과 함께 새해맞이",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261230044500062"
+"title": "전남광주 서구, 국비 54억원 확보한 적극행정…이다영 주무관 올해의 MVP",
+"source": "매일일보",
+"link": "https://www.m-i.kr/news/articleView.html?idxno=2037447"
 }
 ],
 "new": true
@@ -4848,6 +4866,24 @@
 "title": "[오늘의 운세] 1월 1일 금요일 (음력 11월 24일) 띠별 운세",
 "source": "경기일보",
 "link": "https://www.kyeonggi.com/article/20261224580109"
+}
+],
+"new": true
+},
+{
+"term": "타종",
+"traffic": "2000+",
+"time": "2026-12-31T15:00:00+00:00",
+"news": [
+{
+"title": "인천1호선 검단 방면, 새해 첫날 연장··· 예술회관역 막차 0시 52분",
+"source": "인천투데이",
+"link": "https://www.incheontoday.com/news/articleView.html?idxno=328538"
+},
+{
+"title": "춘천시, 31일 제야의 종 타종…붉은 양과 함께 새해맞이",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261230044500062"
 }
 ],
 "new": true
@@ -4902,31 +4938,6 @@
 "title": "에일리·최시훈 파경에 현직 변호사 \"에일리 씨 경솔한 결혼 했다\" 주장",
 "source": "파이낸셜뉴스",
 "link": "https://www.fnnews.com/news/202612301525518780"
-}
-],
-"new": true
-},
-{
-"term": "신년운세",
-"traffic": "100+",
-"time": "2026-12-31T14:50:00+00:00",
-"news": [],
-"new": true
-},
-{
-"term": "2027년 해",
-"traffic": "100+",
-"time": "2026-12-31T14:50:00+00:00",
-"news": [
-{
-"title": "김학홍 문경시장 `2027년은 실행과 도약의 해`선포…미래 100년 성장 기반구축 할 터…",
-"source": "매일신문",
-"link": "https://www.imaeil.com/page/view/2027010100204686597"
-},
-{
-"title": "[신년사]김학홍 문경시장 “2027년, 성장의 밑그림을 시민의 성과로”",
-"source": "아시아경제",
-"link": "https://view.asiae.co.kr/article/2026123117452100126"
 }
 ],
 "new": true
