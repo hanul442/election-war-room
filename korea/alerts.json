@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-31T08:54:13.388883+00:00",
+"updated": "2026-12-31T08:56:27.182502+00:00",
 "errors": [],
 "events": [
 {
 "id": "wNISX20261231_00039317170827",
 "first": "2026-12-31T08:27:34+00:00",
 "last": "2026-12-31T08:51:57+00:00",
-"updated": "2026-12-31T08:54:13.388883+00:00",
+"updated": "2026-12-31T08:56:27.182502+00:00",
 "headline": "특검, '내란중요임무종사 혐의' 조성현 대령 징역 7년 구형",
 "cat": "기타",
 "regions": [],
@@ -15,6 +15,7 @@
 "뉴시스",
 "연합뉴스",
 "연합뉴스TV",
+"채널A",
 "한국경제"
 ],
 "updates": [
@@ -59,6 +60,13 @@
 "link": "https://www.yna.co.kr/view/AKR20261231145300004",
 "time": "2026-12-31T08:41:14+00:00",
 "stage": "후속"
+},
+{
+"title": "[속보]특검, ‘서강대교 회군’ 조성현 대령에 징역 7년 구형",
+"source": "채널A",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BTkM0VXNrd3BOOU95ZG9aVVZveDl6VHZFci0yZ2hibDE0NHhkdERaLUNZbjhzQ2NpX3dDTXVDT2NDR2lFZjlmbERtMlZBakRvYUxXU0RXZy1BNzBSYUHSAWNBVV95cUxQWjAwc1YycXhxSEVycFc5akdpSFk0TzluTUhURWlUVnZNZ01VUFJpOVdJWXh1Xy1ka1ZneXpHVW1SN2FWZDhtWnpmckdVelZwaW1iYUZOOUdmdHZkTHBSYm1MWHM?oc=5",
+"time": "2026-12-31T08:49:00+00:00",
+"stage": "속보"
 },
 {
 "title": "특검, '서강대교 회군' 조성현 대령 내란가담 혐의 징역 7년 구형",
@@ -3900,7 +3908,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 2,
+"n30": 1,
 "base": 1.6,
 "spike": false
 },
@@ -3921,17 +3929,17 @@
 },
 "속보": {
 "n30": 4,
-"base": 2.2,
+"base": 2.1,
 "spike": false
 },
 "지하철": {
-"n30": 3,
-"base": 0.6,
-"spike": false
+"n30": 5,
+"base": 0.5,
+"spike": true
 },
 "사고": {
 "n30": 3,
-"base": 1.6,
+"base": 1.8,
 "spike": false
 },
 "실종": {
@@ -3961,6 +3969,26 @@
 }
 },
 "posts": [
+{
+"text": "#자위#섹블#야노\n\n지하철에서 올리고있다면 믿어줄랭?",
+"handle": "qlalfrhdwn.bsky.social",
+"name": "비밀임",
+"time": "2026-12-31T08:56:10.248Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/qlalfrhdwn.bsky.social/post/3n5xcswn2vs2p",
+"term": "지하철"
+},
+{
+"text": "오늘은 웬일로 지하철에 앉아서 왔다ㅎㅎ\n아니 사진 찍는다니까 혼자 어딜 보는 거야ㅋㅋ #aiart #aibl",
+"handle": "aibl-afterwork.bsky.social",
+"name": "aibl-afterwork.bsky.social",
+"time": "2026-12-31T08:55:09.440Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/aibl-afterwork.bsky.social/post/3n5xcr3ppu226",
+"term": "지하철"
+},
 {
 "text": "세라젬가서 등지진겸 신년맞이 참수하러옴",
 "handle": "me3.bsky.social",
@@ -4076,16 +4104,6 @@
 "url": "https://www.youtube.com/watch?v=uxF4soDccSw"
 },
 {
-"text": "부식 포튜이티로 바꾸고 갈샷 크랙샷+화염으로 폭발챙기면서 바부폭+약피까지못먹나? 상확낮아서",
-"handle": "pugu.bsky.social",
-"name": "Pug",
-"time": "2026-12-31T08:25:39.648Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/pugu.bsky.social/post/3n5xb4fk4cc2l",
-"term": "폭발"
-},
-{
 "platform": "YouTube",
 "text": "2026년 조회수 폭발 TOP5 ... 압도적으로 터진 1위는?",
 "handle": "UCWGk_-J9WJxgFBAgJXi4ilA",
@@ -4149,19 +4167,27 @@
 "url": "https://www.youtube.com/watch?v=hTk59FUjWt0"
 }
 ],
-"spikes": [],
+"spikes": [
+{
+"term": "지하철",
+"n30": 5,
+"base": 0.5,
+"spike": true,
+"since": "2026-12-31T08:56:27.182502+00:00"
+}
+],
 "baseline": {
-"지진": 0.15,
+"지진": 0.24,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.63,
+"폭발": 1.57,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 2.1,
-"지하철": 0.5,
-"사고": 1.77,
+"속보": 1.99,
+"지하철": 0.65,
+"사고": 1.89,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
