@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T18:50:55.728551+00:00",
+"updated": "2026-12-31T18:53:10.394820+00:00",
 "errors": [],
 "events": [
 {
@@ -3009,7 +3009,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -3019,8 +3019,8 @@
 "spike": false
 },
 "대피": {
-"n30": 1,
-"base": 0.7,
+"n30": 0,
+"base": 0.8,
 "spike": false
 },
 "미사일": {
@@ -3029,7 +3029,7 @@
 "spike": false
 },
 "속보": {
-"n30": 6,
+"n30": 5,
 "base": 0.9,
 "spike": true
 },
@@ -3040,7 +3040,7 @@
 },
 "사고": {
 "n30": 2,
-"base": 1.0,
+"base": 1.1,
 "spike": false
 },
 "실종": {
@@ -3064,7 +3064,7 @@
 "spike": false
 },
 "산불": {
-"n30": 1,
+"n30": 0,
 "base": 0.9,
 "spike": false
 }
@@ -3181,16 +3181,6 @@
 "url": "https://www.youtube.com/watch?v=FifJw3snXRo"
 },
 {
-"text": "⚠️ [긴급재난] 산불 — 강원특별자치도 양양군 현남면\n\n02:15 현남면 인구리 산124 산불. 인근주민 산불 확산시 현남면사무소로 대피필요. Evacuation, Forest fire [양양군]\n\n🕒 1월 1일 03:20 발송 · 행정안전부 재난문자",
-"handle": "bsky.korea-alert.co.kr",
-"name": "bsky.korea-alert.co.kr",
-"time": "2026-12-31T18:22:29.343Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/bsky.korea-alert.co.kr/post/3n5ychm2sb2sl",
-"term": "대피"
-},
-{
 "platform": "YouTube",
 "text": "애쉬 프라임 풀모딩 | 은신 위력 297%! 분신 폭발·3번 합류 세팅 [워프레임]",
 "handle": "UCMuEiW-QTtiZlotkcgZHoRw",
@@ -3198,16 +3188,6 @@
 "time": "2026-12-31T18:21:55Z",
 "term": "폭발",
 "url": "https://www.youtube.com/watch?v=UPmuqbxsoG8"
-},
-{
-"text": "[속보] 17시에 먹은 저녁이 아직도 소화가 안 돼....",
-"handle": "nymian.bsky.social",
-"name": "✨️Nymian.M. / 팡",
-"time": "2026-12-31T18:21:12.154Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/nymian.bsky.social/post/3n5ycfbeazc2d",
-"term": "속보"
 },
 {
 "platform": "YouTube",
@@ -3258,29 +3238,29 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 6,
+"n30": 5,
 "base": 0.9,
 "spike": true,
-"since": "2026-12-31T18:50:55.728551+00:00"
+"since": "2026-12-31T18:53:10.394820+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
-"정전": 0.08,
-"폭발": 0.11,
+"정전": 0.07,
+"폭발": 0.1,
 "붕괴": 0.05,
-"대피": 0.77,
+"대피": 0.69,
 "미사일": 0.05,
-"속보": 0.95,
+"속보": 0.85,
 "지하철": 0.05,
-"사고": 1.12,
+"사고": 1.21,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
-"산불": 0.94
+"산불": 0.85
 },
 "errors": [],
 "ytPosts": [
