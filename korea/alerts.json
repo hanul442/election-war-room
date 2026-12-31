@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T00:53:29.263282+00:00",
+"updated": "2026-12-31T00:55:42.283596+00:00",
 "errors": [],
 "events": [
 {
@@ -42,14 +42,15 @@
 "id": "viewAKR202612310446005040045",
 "first": "2026-12-31T00:45:24+00:00",
 "last": "2026-12-31T00:50:46+00:00",
-"updated": "2026-12-31T00:53:29.263282+00:00",
+"updated": "2026-12-31T00:55:42.283596+00:00",
 "headline": "합참 작전본부장에 첫 해군 곽광섭…최초 女사단장도 탄생",
 "cat": "기타",
 "regions": [],
 "sources": [
 "SBS",
 "스페셜타임스",
-"연합뉴스"
+"연합뉴스",
+"중앙일보"
 ],
 "updates": [
 {
@@ -67,6 +68,20 @@
 "stage": "속보"
 },
 {
+"title": "[속보] 합참 작전본부장에 첫 해군 곽광섭…최초 女사단장도 탄생",
+"source": "중앙일보",
+"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Sak45M2xTTUoyV1Z5RjBsa0x4MEZzcldPbWVfcXlJeW5fS1pZTUVlQXNpWFl2YmktX09qQlNocTZOVEU0T0NtM0NTd1lWbmtEdml3Nmt3?oc=5",
+"time": "2026-12-31T00:49:01+00:00",
+"stage": "속보"
+},
+{
+"title": "합참 작전본부장에 첫 해군 곽광섭…최초 여성 사단장 탄생",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261231049300504",
+"time": "2026-12-31T00:50:15+00:00",
+"stage": "후속"
+},
+{
 "title": "[속보] 합참 작전본부장에 첫 해군 곽광섭…최초 여사단장도 탄생",
 "source": "SBS",
 "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917735&plink=RSSLINK&cooper=RSSREADER",
@@ -77,6 +92,7 @@
 "level": "URGENT",
 "latest": "합참 작전본부장에 첫 해군 곽광섭…최초 여사단장도 탄생",
 "tok": [
+"女사단장",
 "곽광섭",
 "사단장",
 "여사단장",
@@ -3052,7 +3068,7 @@
 },
 "붕괴": {
 "n30": 1,
-"base": 1.0,
+"base": 0.9,
 "spike": false
 },
 "대피": {
@@ -3061,28 +3077,28 @@
 "spike": false
 },
 "미사일": {
-"n30": 1,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 12,
-"base": 0.5,
+"n30": 11,
+"base": 0.4,
 "spike": true
 },
 "지하철": {
 "n30": 2,
-"base": 0.6,
+"base": 0.7,
 "spike": false
 },
 "사고": {
 "n30": 0,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "실종": {
 "n30": 0,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "단수": {
@@ -3107,6 +3123,16 @@
 }
 },
 "posts": [
+{
+"text": "왜 다들 AI로 똑같은 브라우저 게임을 만들까?\n\n서로 다른 두 사람이 AI로 만든 비행 게임은 제목도 Dusk Patrol로 같고, F키로 미사일을 쏘고 Shift키로 가속하는 것까지 똑같습니다.\n\n한 갤러리의 프롬프트 43개 중 서로 다른 계정에서 10단어 이상 연속으로 일치한 건 레이싱 게임 한 쌍뿐이었는데요. 원하는 게임을 구체적으로 설명하지 않고 AI에 아이디어와 디자인까지 맡겨서 ",
+"handle": "news.hada.io",
+"name": "GeekNews",
+"time": "2026-12-31T00:54:47.446Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/news.hada.io/post/3n5whw6gyjy2m",
+"term": "미사일"
+},
 {
 "text": "출근지하철같다",
 "handle": "ossacranii.bsky.social",
@@ -3319,10 +3345,10 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 12,
-"base": 0.5,
+"n30": 11,
+"base": 0.4,
 "spike": true,
-"since": "2026-12-31T00:53:29.263282+00:00"
+"since": "2026-12-31T00:55:42.283596+00:00"
 }
 ],
 "baseline": {
@@ -3330,14 +3356,14 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.09,
-"붕괴": 0.86,
+"폭발": 0.08,
+"붕괴": 0.77,
 "대피": 0.05,
-"미사일": 0.05,
-"속보": 0.41,
-"지하철": 0.66,
-"사고": 0.74,
-"실종": 0.34,
+"미사일": 0.15,
+"속보": 0.37,
+"지하철": 0.69,
+"사고": 0.67,
+"실종": 0.31,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -3620,26 +3646,8 @@
 "new": true
 },
 {
-"term": "모두의 카드",
-"traffic": "200+",
-"time": "2026-12-30T23:30:00+00:00",
-"news": [
-{
-"title": "“아침 7시 전에 버스 타면 교통비 반값”…새해 ‘모두의카드’ 혜택 커진다",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/society/12246614"
-},
-{
-"title": "모두의카드 새벽 4시부터 추가환급…청소년 혜택 20→30% 확대",
-"source": "SBS 뉴스",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917638"
-}
-],
-"new": true
-},
-{
 "term": "이현이",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-30T23:20:00+00:00",
 "news": [
 {
@@ -3715,6 +3723,24 @@
 "time": "2026-12-30T23:10:00+00:00",
 "news": [],
 "new": true
+},
+{
+"term": "한화 이글스",
+"traffic": "500+",
+"time": "2026-12-30T23:10:00+00:00",
+"news": [
+{
+"title": "KBO 출신 외인, 대만행 러시 이어진다! '前 한화' 화이트도 푸방행 가능성 제기",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/sports/2026/12/31/2026123023180649308"
+},
+{
+"title": "이럴수가! KBO 러브콜에도 대만 잔류…'日 독립리그 MVP' 출신 투수, 심지어 아시아쿼터 아닌 외인 대우였다니!",
+"source": "스포탈코리아",
+"link": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553820485"
+}
+],
+"new": false
 }
 ],
 "trendSeen": [
