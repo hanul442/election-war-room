@@ -1,12 +1,46 @@
 {
-"updated": "2026-12-31T10:42:48.884777+00:00",
+"updated": "2026-12-31T10:45:04.187014+00:00",
 "errors": [],
 "events": [
+{
+"id": "wNISX20261231_00039319151043",
+"first": "2026-12-31T10:43:14+00:00",
+"last": "2026-12-31T10:43:14+00:00",
+"updated": "2026-12-31T10:45:04.187014+00:00",
+"headline": "충북 11개 시·군 '한파주의보'…\"빙판길 교통안전 유의\"",
+"cat": "재난",
+"regions": [
+"경기",
+"충북"
+],
+"sources": [
+"뉴시스"
+],
+"updates": [
+{
+"title": "충북 11개 시·군 '한파주의보'…\"빙판길 교통안전 유의\"",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20261231_0003931915",
+"time": "2026-12-31T10:43:14+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "충북 11개 시·군 '한파주의보'…\"빙판길 교통안전 유의\"",
+"tok": [
+"11개",
+"교통안전",
+"빙판길",
+"유의",
+"충북",
+"한파주의보"
+]
+},
 {
 "id": "wNISX20261231_00039318961015",
 "first": "2026-12-31T10:15:04+00:00",
 "last": "2026-12-31T10:40:25+00:00",
-"updated": "2026-12-31T10:42:48.884777+00:00",
+"updated": "2026-12-31T10:45:04.187014+00:00",
 "headline": "여야, 지방세법 등 일몰법 5건 처리 합의…국힘 필버 중단키로",
 "cat": "기타",
 "regions": [],
@@ -22,6 +56,7 @@
 "뉴시스",
 "더팩트",
 "데일리안",
+"동아일보",
 "매일경제",
 "머니투데이",
 "아시아경제",
@@ -201,6 +236,13 @@
 "source": "매일경제",
 "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlZTVKZXNRY3RQS0xDRjJyQXlzVjVGelRaNTJvdzFfOGQ1cDhuSmxVcGV5LURvOTVXNHZ1T0dZUjBTMU1QVVR1U013d1BPQXB2bGdFNlpn?oc=5",
 "time": "2026-12-31T10:32:29+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보]국힘 “오후 8시 필버 중단…일몰법 2건 추가 처리”",
+"source": "동아일보",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04M3pkTmpzeF80ZUhOSWFtczFBTzdOdy1hZkJFRkx3UXRGYzVtdUYyYmdFZTlxdWRqMHQxeWpQUWY5Z1pzOU9obm5CS2NQYTdLX0UxdjQ5QnFYOTg5Z3hYcEFuNjF2cmlscDd3?oc=5",
+"time": "2026-12-31T10:34:00+00:00",
 "stage": "속보"
 },
 {
@@ -3978,49 +4020,12 @@
 "한파",
 "해맞"
 ]
-},
-{
-"id": "wNISX20261231_00039315220634",
-"first": "2026-12-31T06:34:15+00:00",
-"last": "2026-12-31T06:42:59+00:00",
-"updated": "2026-12-31T06:48:23.696566+00:00",
-"headline": "[인사]부산소방재난본부",
-"cat": "재난",
-"regions": [
-"부산"
-],
-"sources": [
-"뉴시스",
-"연합뉴스"
-],
-"updates": [
-{
-"title": "[인사]부산소방재난본부",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20261231_0003931522",
-"time": "2026-12-31T06:34:15+00:00",
-"stage": "1보"
-},
-{
-"title": "[인사] 부산소방재난본부",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261231120400051",
-"time": "2026-12-31T06:42:59+00:00",
-"stage": "후속"
-}
-],
-"level": "ALERT",
-"latest": "[인사] 부산소방재난본부",
-"tok": [
-"부산소방재난본부",
-"인사"
-]
 }
 ],
 "sns": {
 "terms": {
 "지진": {
-"n30": 1,
+"n30": 0,
 "base": 0.9,
 "spike": false
 },
@@ -4056,7 +4061,7 @@
 },
 "미사일": {
 "n30": 0,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "속보": {
@@ -4066,12 +4071,12 @@
 },
 "지하철": {
 "n30": 0,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "사고": {
 "n30": 4,
-"base": 2.2,
+"base": 2.4,
 "spike": false
 },
 "실종": {
@@ -4106,7 +4111,7 @@
 "handle": "graycoin.bsky.social",
 "name": "⚔️⚔️⚔️",
 "time": "2026-12-31T10:37:11.942Z",
-"likes": 1,
+"likes": 2,
 "reposts": 0,
 "url": "https://bsky.app/profile/graycoin.bsky.social/post/3n5xihlyp4k2c",
 "term": "사고"
@@ -4159,16 +4164,6 @@
 "time": "2026-12-31T10:15:20Z",
 "term": "속보",
 "url": "https://www.youtube.com/watch?v=17cd-5FR478"
-},
-{
-"text": "시냇물이 나왔었다는 사실을 머리에서 지운지 오래인 수수 동공지진",
-"handle": "susu1x11.bsky.social",
-"name": "수수🐌",
-"time": "2026-12-31T10:13:56.043Z",
-"likes": 5,
-"reposts": 0,
-"url": "https://bsky.app/profile/susu1x11.bsky.social/post/3n5xh5ysqe22w",
-"term": "지진"
 },
 {
 "platform": "YouTube",
@@ -4272,17 +4267,17 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.93,
+"지진": 0.84,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.17,
+"폭발": 1.15,
 "붕괴": 0.05,
 "대피": 0.05,
-"미사일": 0.5,
-"속보": 0.09,
-"지하철": 0.44,
-"사고": 2.39,
+"미사일": 0.45,
+"속보": 0.08,
+"지하철": 0.4,
+"사고": 2.55,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4404,6 +4399,42 @@
 },
 "trends": [
 {
+"term": "중대범죄수사청",
+"traffic": "100+",
+"time": "2026-12-31T09:40:00+00:00",
+"news": [
+{
+"title": "중수청 내부 갈등…\"보고 납품 속도 느려, 응분 대가 치를 것\"",
+"source": "조선일보",
+"link": "https://www.chosun.com/national/court_law/2026/12/31/E57JH7LYSVHDNJSPNRBTKFLUP4/"
+},
+{
+"title": "[단독] \"납품 느려, 응분의 대가\"…중수청 과장 메시지에 수사관들 '부글'",
+"source": "노컷뉴스",
+"link": "https://www.nocutnews.co.kr/news/6629597"
+}
+],
+"new": true
+},
+{
+"term": "1월1일",
+"traffic": "100+",
+"time": "2026-12-31T09:40:00+00:00",
+"news": [
+{
+"title": "휘발유 최고가격제 1월 1일부로 해제…경유·등유는 유지",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261231135400003"
+},
+{
+"title": "석유 최고 가격제 해제 배경은…\"시장 수급·유가 하향 안정 고려\"",
+"source": "연합인포맥스",
+"link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452137"
+}
+],
+"new": true
+},
+{
 "term": "김흥국",
 "traffic": "1000+",
 "time": "2026-12-31T09:20:00+00:00",
@@ -4456,6 +4487,24 @@
 }
 ],
 "new": false
+},
+{
+"term": "양띠",
+"traffic": "100+",
+"time": "2026-12-31T08:40:00+00:00",
+"news": [
+{
+"title": "레고랜드, 양띠 한 명이면 두 명이 논다 [PS]",
+"source": "스포츠동아",
+"link": "https://sports.donga.com/life/article/all/20261231/135297014/1"
+},
+{
+"title": "레고랜드, 양띠 방문객 동반 1인 무료입장…'양껏 놀자'",
+"source": "싱글리스트",
+"link": "https://www.slist.kr/news/articleView.html?idxno=793892"
+}
+],
+"new": true
 },
 {
 "term": "international adoption",
@@ -4525,60 +4574,6 @@
 "title": "2026년 12월 30일, 오늘의 띠별 운세 [인포그래픽]",
 "source": "시선뉴스",
 "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251687"
-}
-],
-"new": true
-},
-{
-"term": "보신각",
-"traffic": "100+",
-"time": "2026-12-31T08:20:00+00:00",
-"news": [
-{
-"title": "타종 행사에 인파 몰리는 보신각…정부, 안전대책 점검",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261231130300530"
-},
-{
-"title": "종로·명동·잠실 교통통제‥보신각 일대 6시부터",
-"source": "MBC 뉴스",
-"link": "https://imnews.imbc.com/replay/2026/nw1400/article/10004483_36974.html"
-}
-],
-"new": true
-},
-{
-"term": "가요대제전 2026",
-"traffic": "200+",
-"time": "2026-12-31T08:00:00+00:00",
-"news": [
-{
-"title": "카리나부터 아이쇼스피드까지…'2026 MBC 가요대제전' 오늘(31일) 개최",
-"source": "iMBC 연예",
-"link": "https://enews.imbc.com/News/RetrieveNewsInfo/530090"
-},
-{
-"title": "[공지] 261230 (수) SHOTARO 2026 MBC 가요대제전 - Special Stage 사전녹화 추가 참여 안내",
-"source": "Weverse",
-"link": "https://weverse.io/riize/notice/42179?hl=ko"
-}
-],
-"new": true
-},
-{
-"term": "초과근무",
-"traffic": "2000+",
-"time": "2026-12-31T07:40:00+00:00",
-"news": [
-{
-"title": "[단독]공무원 초과근무 인증, 1시간→2시간 완화...\"현장 불만 반영\"",
-"source": "머니투데이",
-"link": "https://www.mt.co.kr/policy/2026/12/30/2026123015402031950"
-},
-{
-"title": "초과근무 1일 4시간 상한 폐지…월 57시간은 유지",
-"source": "재경일보",
-"link": "https://news.jkn.co.kr/post/1199853"
 }
 ],
 "new": true
