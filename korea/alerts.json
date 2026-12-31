@@ -1,7 +1,44 @@
 {
-"updated": "2026-12-31T00:21:36.240247+00:00",
+"updated": "2026-12-31T00:23:49.785155+00:00",
 "errors": [],
 "events": [
+{
+"id": "JfbUR4Nl9MSFN6TERJZWMoc50017",
+"first": "2026-12-31T00:17:48+00:00",
+"last": "2026-12-31T00:17:48+00:00",
+"updated": "2026-12-31T00:23:49.785155+00:00",
+"headline": "서울시, 강설 대응 1단계 발령…퇴근길 혼잡에 밤엔 빙판길 우려",
+"cat": "교통",
+"regions": [
+"서울"
+],
+"sources": [
+"세계일보"
+],
+"updates": [
+{
+"title": "[속보] 서울시, 강설 대응 1단계 발령…퇴근길 혼잡에 밤엔 빙판길 우려",
+"source": "세계일보",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYQ2tWT3l1dmVoNm85cFFvWG5VMm11WkVPSTl1emZ6c21NWW8tVUIzRjdvOFlMd1JDNExIcENQTHpjVmgwdFBoODJDeWlyaVRRX3hmeHZwWk3SAVdBVV95cUxPbURzNDc2ZGNMSHE1VXU3OGlHamwtNUxBdGxUTjZrbDNGOTBGSlpiLWdTYlY5UzB3MUZ5Yzl1c1JTQy1tVkt4bVJfbUR4Nl9MSFN6TERJZWM?oc=5",
+"time": "2026-12-31T00:17:48+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "서울시, 강설 대응 1단계 발령…퇴근길 혼잡에 밤엔 빙판길 우려",
+"tok": [
+"1단계",
+"강설",
+"대응",
+"발령",
+"밤엔",
+"빙판길",
+"서울시",
+"우려",
+"퇴근길",
+"혼잡"
+]
+},
 {
 "id": "Rvb3A3UjRGeE5pZ2ZwZXkoc50015",
 "first": "2026-12-31T00:15:54+00:00",
@@ -490,14 +527,22 @@
 "id": "0c3ZCVmNyY1NPN2lXdGFRoc50005",
 "first": "2026-12-31T00:05:25+00:00",
 "last": "2026-12-31T00:05:25+00:00",
-"updated": "2026-12-31T00:21:36.240247+00:00",
+"updated": "2026-12-31T00:23:49.785155+00:00",
 "headline": "李대통령 지지율 28.9%…20대선 10%대 [리얼미터]",
 "cat": "정치",
 "regions": [],
 "sources": [
+"경향신문",
 "매일경제"
 ],
 "updates": [
+{
+"title": "올해 마지막 날 이 대통령 지지율 28.9%…총선 ‘정부 견제’ 64.7%[리얼미터]",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202612310900011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+"time": "2026-12-31T00:00:01+00:00",
+"stage": "후속"
+},
 {
 "title": "[속보] 李대통령 지지율 28.9%…20대선 10%대 [리얼미터]",
 "source": "매일경제",
@@ -511,8 +556,12 @@
 "tok": [
 "20대선",
 "李대통령",
+"견제",
+"대통령",
 "리얼미터",
-"지지율"
+"마지막",
+"지지율",
+"총선"
 ]
 },
 {
@@ -2529,7 +2578,7 @@
 },
 "붕괴": {
 "n30": 5,
-"base": 0.6,
+"base": 0.7,
 "spike": true
 },
 "대피": {
@@ -2544,17 +2593,17 @@
 },
 "속보": {
 "n30": 7,
-"base": 0.6,
+"base": 0.7,
 "spike": true
 },
 "지하철": {
 "n30": 1,
-"base": 1.9,
+"base": 1.7,
 "spike": false
 },
 "사고": {
 "n30": 3,
-"base": 2.2,
+"base": 2.3,
 "spike": false
 },
 "실종": {
@@ -2812,16 +2861,16 @@
 {
 "term": "붕괴",
 "n30": 5,
-"base": 0.6,
+"base": 0.7,
 "spike": true,
-"since": "2026-12-31T00:21:36.240247+00:00"
+"since": "2026-12-31T00:23:49.785155+00:00"
 },
 {
 "term": "속보",
 "n30": 7,
-"base": 0.6,
+"base": 0.7,
 "spike": true,
-"since": "2026-12-31T00:21:36.240247+00:00"
+"since": "2026-12-31T00:23:49.785155+00:00"
 }
 ],
 "baseline": {
@@ -2829,14 +2878,14 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.37,
-"붕괴": 0.74,
+"폭발": 0.33,
+"붕괴": 0.87,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.67,
-"지하철": 1.67,
-"사고": 2.32,
-"실종": 0.6,
+"속보": 0.7,
+"지하철": 1.5,
+"사고": 2.39,
+"실종": 0.64,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -3002,8 +3051,44 @@
 },
 "trends": [
 {
+"term": "이현이",
+"traffic": "200+",
+"time": "2026-12-30T23:20:00+00:00",
+"news": [
+{
+"title": "[사진]이지혜-문재완 부부, '연예대상 하트'",
+"source": "Chosunbiz",
+"link": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/30/MU2TMMDFGMZTAY3BGQYTMYZUGA/"
+},
+{
+"title": "[포토] 유재석, '올해의 예능인상' 수상(2026 SBS 연예대상)",
+"source": "아주경제",
+"link": "https://www.ajunews.com/view/20261230231912593"
+}
+],
+"new": true
+},
+{
+"term": "광명시",
+"traffic": "200+",
+"time": "2026-12-30T23:20:00+00:00",
+"news": [
+{
+"title": "인천 문학경기장, 정부 복합돔 유치 기대감 ‘솔솔’…31일 판가름",
+"source": "경기일보",
+"link": "https://www.kyeonggi.com/article/20261230580281"
+},
+{
+"title": "\"대한민국 성장 기회, 부산 북항에서 찾아야”",
+"source": "부산일보",
+"link": "https://mobile.busan.com/view/busan/view.php?code=2026122918251633296"
+}
+],
+"new": true
+},
+{
 "term": "kbo 리그",
-"traffic": "1000+",
+"traffic": "2000+",
 "time": "2026-12-30T23:10:00+00:00",
 "news": [
 {
@@ -3020,8 +3105,26 @@
 "new": true
 },
 {
+"term": "aston villa vs liverpool f.c. standings",
+"traffic": "2000+",
+"time": "2026-12-30T23:10:00+00:00",
+"news": [
+{
+"title": "Andoni Iraola press conference: Fitness update and requirements at Aston Villa",
+"source": "Liverpool FC",
+"link": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-fitness-update-and-requirements-at-aston-villa"
+},
+{
+"title": "4k^EPL Streams: Premier League Soccer Live Stream From Anywhere",
+"source": "Steady",
+"link": "https://steady.page/en/epltvofficials/posts/be530b7d-6ae8-439f-a0d4-79f51f168eac"
+}
+],
+"new": true
+},
+{
 "term": "한화 이글스",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2026-12-30T23:10:00+00:00",
 "news": [
 {
@@ -3036,6 +3139,13 @@
 }
 ],
 "new": false
+},
+{
+"term": "영양군",
+"traffic": "100+",
+"time": "2026-12-30T23:10:00+00:00",
+"news": [],
+"new": true
 },
 {
 "term": "조선민주주의인민공화국",
@@ -3105,78 +3215,6 @@
 "title": "올해가 가기 전에 꼭 챙겨야 할 세제 혜택",
 "source": "네이버페이 머니스토리",
 "link": "https://story.pay.naver.com/content/4252_1_C2"
-}
-],
-"new": true
-},
-{
-"term": "다우 존스 산업평균지수",
-"traffic": "200+",
-"time": "2026-12-30T23:00:00+00:00",
-"news": [
-{
-"title": "[속보] 美연준 매파 본색에 뉴욕증시 사흘 연속 하락",
-"source": "이데일리",
-"link": "https://www.edaily.co.kr/News/Read?newsId=01577686645684096&mediaCodeNo=257"
-},
-{
-"title": "국채 금리 상승에 뉴욕증시 하락, 구글 AI 코드 탈취",
-"source": "네이버페이 머니스토리",
-"link": "https://story.pay.naver.com/content/4345_2_C1"
-}
-],
-"new": true
-},
-{
-"term": "수수료",
-"traffic": "100+",
-"time": "2026-12-30T22:50:00+00:00",
-"news": [
-{
-"title": "새해부터 보험설계사 수수료 4년 분급…계약 유지율 높인다",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261230093200002"
-},
-{
-"title": "새해부터 키즈풀·병원·문신업소 배상보험 의무화된다",
-"source": "지디넷코리아",
-"link": "https://zdnet.co.kr/view/?no=20261230114046"
-}
-],
-"new": true
-},
-{
-"term": "대장-홍대선",
-"traffic": "200+",
-"time": "2026-12-30T22:50:00+00:00",
-"news": [
-{
-"title": "인천계양에서 서울 홍대까지 29분…대장홍대선 연장 방안 추진",
-"source": "KBS 뉴스",
-"link": "https://news.kbs.co.kr/news/view.do?ncd=8750700"
-},
-{
-"title": "철도 없는 3기 신도시 계양 첫 입주…홍지선 “버스 늘리겠다”",
-"source": "마켓인",
-"link": "https://marketin.edaily.co.kr/News/ReadE?newsId=02712566645683440"
-}
-],
-"new": true
-},
-{
-"term": "2027년 띠",
-"traffic": "100+",
-"time": "2026-12-30T22:40:00+00:00",
-"news": [
-{
-"title": "2027년 대박띠 | 2027년 원숭이띠 운세, 2027년 닭띠 운세",
-"source": "네이버 프리미엄콘텐츠",
-"link": "https://contents.premium.naver.com/moneys/cheonmyeonggak/contents/261222030042677li"
-},
-{
-"title": "\"재물운은 시기, 양띠에 대운 열린다\"…명리학자가 전망한 2027년",
-"source": "뉴스1",
-"link": "https://www.news1.kr/society/general-society/6401537"
 }
 ],
 "new": true
