@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T09:47:23.689145+00:00",
+"updated": "2026-12-31T09:49:37.738614+00:00",
 "errors": [],
 "events": [
 {
@@ -3788,7 +3788,7 @@
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.3,
+"base": 0.4,
 "spike": false
 },
 "화재": {
@@ -3807,7 +3807,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 2,
+"n30": 1,
 "base": 1.2,
 "spike": false
 },
@@ -3817,7 +3817,7 @@
 "spike": false
 },
 "대피": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -3827,17 +3827,17 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
-"base": 1.2,
-"spike": true
+"n30": 2,
+"base": 1.1,
+"spike": false
 },
 "지하철": {
 "n30": 4,
-"base": 2.0,
+"base": 1.9,
 "spike": false
 },
 "사고": {
-"n30": 2,
+"n30": 1,
 "base": 1.6,
 "spike": false
 },
@@ -3990,16 +3990,6 @@
 "url": "https://www.youtube.com/watch?v=1yDPMb2ZcJs"
 },
 {
-"text": "올 한 해 고생 많았어 \n\n내년에는 더 신나게 놀고\n맛있는 것도 많이 먹고\n예쁜 것도 많이 사고\n좋은 일만 가득하길~😆",
-"handle": "onsom.bsky.social",
-"name": "ON:SOM",
-"time": "2026-12-31T09:19:06.744Z",
-"likes": 1,
-"reposts": 0,
-"url": "https://bsky.app/profile/onsom.bsky.social/post/3n5xe3xluk22n",
-"term": "사고"
-},
-{
 "platform": "YouTube",
 "text": "티켓 한 장에 320만 원? 비, 내전 중인 미얀마 공연 강행 논란 #비 #미얀마 #수호 #속보",
 "handle": "UCnIn_y8phEp1w2UNLGVdKYQ",
@@ -4072,27 +4062,19 @@
 "url": "https://www.youtube.com/watch?v=LN3goPx6X7k"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 1.2,
-"spike": true,
-"since": "2026-12-31T09:47:23.689145+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.41,
+"지진": 0.47,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.2,
+"폭발": 1.18,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 1.11,
-"지하철": 1.91,
-"사고": 1.61,
+"속보": 1.0,
+"지하철": 1.82,
+"사고": 1.55,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
