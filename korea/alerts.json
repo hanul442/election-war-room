@@ -1,7 +1,42 @@
 {
-"updated": "2026-12-31T03:29:01.381591+00:00",
+"updated": "2026-12-31T03:31:17.105560+00:00",
 "errors": [],
 "events": [
+{
+"id": "viewAKR202612310835005270328",
+"first": "2026-12-31T03:28:15+00:00",
+"last": "2026-12-31T03:28:15+00:00",
+"updated": "2026-12-31T03:31:17.105560+00:00",
+"headline": "인천 서해에 풍랑주의보…강화 등 5곳 한파주의보 유지",
+"cat": "재난",
+"regions": [
+"인천",
+"경기"
+],
+"sources": [
+"연합뉴스"
+],
+"updates": [
+{
+"title": "인천 서해에 풍랑주의보…강화 등 5곳 한파주의보 유지",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261231083500527",
+"time": "2026-12-31T03:28:15+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "인천 서해에 풍랑주의보…강화 등 5곳 한파주의보 유지",
+"tok": [
+"5곳",
+"강화",
+"서해",
+"유지",
+"인천",
+"풍랑주의보",
+"한파주의보"
+]
+},
 {
 "id": "DT19aUEFlaXQ2SEpUbjNnoc50324",
 "first": "2026-12-31T03:24:00+00:00",
@@ -3318,58 +3353,6 @@
 "투입",
 "혼잡"
 ]
-},
-{
-"id": "UVHMnRjdDE2LUV6THZZQQoc50105",
-"first": "2026-12-31T01:05:46+00:00",
-"last": "2026-12-31T01:08:13+00:00",
-"updated": "2026-12-31T01:16:33.391584+00:00",
-"headline": "부산 북항에 ‘대형 돔구장’ 들어선다...인천에는 ‘중형 돔구장’",
-"cat": "기타",
-"regions": [
-"부산",
-"인천"
-],
-"sources": [
-"insight.co.kr",
-"미주중앙일보",
-"중앙일보"
-],
-"updates": [
-{
-"title": "[속보] 부산 북항에 ‘대형 돔구장’ 들어선다...인천에는 ‘중형 돔구장’",
-"source": "insight.co.kr",
-"link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ZbUd1a0oyNXNJbXBhcm9FTmoybm80RHJuVXE3X1dvODV3NThra2lDUDZRanY1VVptbnQwa01pOUVHMnRjdDE2LUV6THZZQQ?oc=5",
-"time": "2026-12-31T01:05:46+00:00",
-"stage": "얼럿"
-},
-{
-"title": "[속보] 대형 돔구장, 부산 북항... 중형 돔구장은 인천에",
-"source": "미주중앙일보",
-"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zd2ctZ2VfWmprVVl5cWdvbGoxVGpkd29ETGpvMG1uQmV0RThiTWduTEIzb0pFMFV3bkYwc3ZCUGRuU29tRXdHMVR3a21qdEZlRWk0WHdOaTRCZzcycHFVTHF3?oc=5",
-"time": "2026-12-31T01:08:00+00:00",
-"stage": "속보"
-},
-{
-"title": "[속보] 대형 돔구장, 부산 북항... 중형 돔구장은 인천에",
-"source": "중앙일보",
-"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wRXcxMFdsR0xaUmdtUzQ1cS14NTZjZ1pRcWVPQldsTjN0TVdKaF9SWTBkYjcxczdFS19CVVJhSkplX3V6V1p3YTBCQUVzdGRXVU51X2dn?oc=5",
-"time": "2026-12-31T01:08:13+00:00",
-"stage": "속보"
-}
-],
-"level": "URGENT",
-"latest": "대형 돔구장, 부산 북항... 중형 돔구장은 인천에",
-"tok": [
-"대형",
-"돔구장",
-"들어선다",
-"부산",
-"북항",
-"인천",
-"인천에",
-"중형"
-]
 }
 ],
 "sns": {
@@ -3380,7 +3363,7 @@
 "spike": false
 },
 "화재": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -3395,12 +3378,12 @@
 "spike": false
 },
 "폭발": {
-"n30": 2,
+"n30": 1,
 "base": 0.6,
 "spike": false
 },
 "붕괴": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -3416,17 +3399,17 @@
 },
 "속보": {
 "n30": 7,
-"base": 0.9,
+"base": 0.8,
 "spike": true
 },
 "지하철": {
-"n30": 4,
+"n30": 3,
 "base": 0.6,
 "spike": false
 },
 "사고": {
-"n30": 0,
-"base": 1.1,
+"n30": 1,
+"base": 1.0,
 "spike": false
 },
 "실종": {
@@ -3456,6 +3439,16 @@
 }
 },
 "posts": [
+{
+"text": "해적왕님이 정말 푸리오사고 정호연이시더란.",
+"handle": "omija.bsky.social",
+"name": "OMIJA",
+"time": "2026-12-31T03:30:47.247Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/omija.bsky.social/post/3n5wqn4g66c26",
+"term": "사고"
+},
 {
 "platform": "YouTube",
 "text": "[단박에 속보] 트럼프 '포큐파인법' 서명…대만 무기 판매 의회 심사 30→15일 #shorts",
@@ -3615,9 +3608,9 @@
 {
 "term": "속보",
 "n30": 7,
-"base": 0.9,
+"base": 0.8,
 "spike": true,
-"since": "2026-12-31T03:29:01.381591+00:00"
+"since": "2026-12-31T03:31:17.105560+00:00"
 }
 ],
 "baseline": {
@@ -3625,12 +3618,12 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.56,
+"폭발": 0.5,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.78,
-"지하철": 0.64,
+"속보": 0.7,
+"지하철": 0.68,
 "사고": 1.0,
 "실종": 0.05,
 "단수": 0.05,
@@ -3889,9 +3882,9 @@
 "link": "https://zdnet.co.kr/view/?no=20261228082143"
 },
 {
-"title": "\"새해에도 하~이마트로 가요”…이번엔 다이슨 ‘0원 구독’",
-"source": "이데일리",
-"link": "https://www.edaily.co.kr/News/Read?newsId=02673206645683768&mediaCodeNo=257"
+"title": "롯데하이마트, 새해 첫 세일…가전 할인에 '0원 구독'·포인트 적립까지",
+"source": "전자신문",
+"link": "https://www.etnews.com/20261229000415"
 }
 ],
 "new": true
