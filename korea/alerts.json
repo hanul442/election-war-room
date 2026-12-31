@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T12:33:39.832419+00:00",
+"updated": "2026-12-31T12:36:13.918090+00:00",
 "errors": [],
 "events": [
 {
@@ -4314,7 +4314,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 3,
+"n30": 2,
 "base": 0.9,
 "spike": false
 },
@@ -4334,18 +4334,18 @@
 "spike": false
 },
 "속보": {
-"n30": 10,
+"n30": 8,
 "base": 0.2,
 "spike": true
 },
 "지하철": {
 "n30": 1,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "사고": {
 "n30": 0,
-"base": 1.8,
+"base": 1.6,
 "spike": false
 },
 "실종": {
@@ -4562,28 +4562,28 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 10,
+"n30": 8,
 "base": 0.2,
 "spike": true,
-"since": "2026-12-31T12:33:39.832419+00:00"
+"since": "2026-12-31T12:36:13.918090+00:00"
 }
 ],
 "baseline": {
-"지진": 0.74,
+"지진": 0.77,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.91,
-"붕괴": 0.12,
+"폭발": 0.92,
+"붕괴": 0.11,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.2,
-"지하철": 0.69,
-"사고": 1.6,
-"실종": 0.08,
+"속보": 0.18,
+"지하철": 0.62,
+"사고": 1.44,
+"실종": 0.07,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.64,
+"먹통": 0.68,
 "산불": 0.05
 },
 "errors": [],
@@ -4756,16 +4756,16 @@
 "link": "https://www.newspim.com/news/view/20261231000940"
 },
 {
-"title": "안희연 꽈당 \"어떡하니\" [O! STAR 숏폼]",
+"title": "‘결혼 연기’ 하니, 레드카펫서 제대로 ‘꽈당’..하석진 냉큼 달려와 부축 [Oh!쎈 이슈]",
 "source": "미주중앙일보",
-"link": "https://www.koreadaily.com/article/20261231025022515"
+"link": "https://www.koreadaily.com/article/20261231041128853"
 }
 ],
 "new": true
 },
 {
 "term": "kick",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-31T11:20:00+00:00",
 "news": [
 {
@@ -4813,6 +4813,24 @@
 "title": "前半 - 美輪明宏の「金色の時間」",
 "source": "NHK",
 "link": "https://www.nhk.jp/p/rs/KZ5K6XW18L/episode/re/PYEUBXTAQV/"
+}
+],
+"new": true
+},
+{
+"term": "해돋이 시간",
+"traffic": "100+",
+"time": "2026-12-31T11:00:00+00:00",
+"news": [
+{
+"title": "새해 첫날 '영하 16도' 매서운 한파…해돋이 구름 사이로",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261231142300530"
+},
+{
+"title": "[날씨] 경남 새해 첫날, 맹추위 기승…서부 내륙 눈",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8753409"
 }
 ],
 "new": true
@@ -4877,14 +4895,14 @@
 "time": "2026-12-31T10:30:00+00:00",
 "news": [
 {
-"title": "Winners Of The 2026 MBC Drama Awards",
-"source": "Soompi",
-"link": "https://www.soompi.com/article/1901672wpp/winners-of-the-2026-mbc-drama-awards"
+"title": "Haha wins Entertainer of the Year and becomes grand prize finalist",
+"source": "Chosunbiz",
+"link": "https://biz.chosun.com/en/en-entertainment/2026/12/30/ZLKW5ZHLKJC5NEYBQXUWE47CGM/"
 },
 {
-"title": "Jisung wins grand prize as Perfect Crown takes drama of the year",
-"source": "Chosunbiz",
-"link": "https://biz.chosun.com/en/en-entertainment/2026/12/31/CIXNP57ZDVE6VMQU7D2RIZA5PE/"
+"title": "'MBC Entertainment Awards' Copy the 'Pinggyego' Awards? The 'Lucky Draw' and 'Photocards' Also Overlapped",
+"source": "스포츠조선",
+"link": "https://www.sportschosun.com/en/celebrity/2026-12-31/202612310100179120013505"
 }
 ],
 "new": true
@@ -4895,39 +4913,20 @@
 "time": "2026-12-31T10:30:00+00:00",
 "news": [
 {
+"title": "【紅白】T.M.Revolution ド派手衣装にネット騒然 コンプラ遵守予告も“白い正装”で登場",
+"source": "スポニチ Sponichi Annex",
+"link": "https://www.sponichi.co.jp/entertainment/news/2026/12/31/kiji/20261231s00041000375000c.html"
+},
+{
 "title": "オリコンニュース",
 "source": "FM NACK5 79.5MHz（エフエムナックファイブ）",
-"link": "https://www.nack5.co.jp/oricon/2503451/"
-},
-{
-"title": "【紅白本番】SixTONES、4年ぶりNHKホールで前半ラスト飾る 二宮和也との掛け合い＆儚い特別演出に注目集まる「映画のワンシーンみたい」",
-"source": "モデルプレス",
-"link": "https://mdpr.jp/music/detail/4903854"
-}
-],
-"new": true
-},
-{
-"term": "2026년",
-"traffic": "200+",
-"time": "2026-12-31T10:10:00+00:00",
-"news": [
-{
-"title": "실적은 올라도 수주는 내리막…상선 밖에서 성장동력 찾는다 [2027 투자노트-②조선]",
-"source": "에너지경제신문",
-"link": "https://www.ekn.kr/web/view.php?key=20261223022217391"
-},
-{
-"title": "[글로벌 조선소 지도] 중국도 LNG선 16개월 만에 건조…한국 조선 승부처는 생산성",
-"source": "글로벌이코노믹",
-"link": "https://www.g-enews.com/article/World/2026/12/202612290604478625fbbec65dfb_1"
+"link": "https://www.nack5.co.jp/oricon/2503642/"
 }
 ],
 "new": true
 }
 ],
 "trendSeen": [
-"한국",
 "한국 민속촌",
 "한국 사우디",
 "한국 야구",
@@ -5048,6 +5047,7 @@
 "해군 부사관",
 "해군사관학교",
 "해돋이",
+"해돋이 시간",
 "해든이",
 "해리 케인",
 "해리포터",
