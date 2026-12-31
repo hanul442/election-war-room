@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T21:29:55.338684+00:00",
+"updated": "2026-12-31T21:32:10.608994+00:00",
 "errors": [],
 "events": [
 {
@@ -205,14 +205,22 @@
 "id": "JaV0U3emRHdi1KR3hfeUkoc52125",
 "first": "2026-12-31T21:25:26+00:00",
 "last": "2026-12-31T21:25:26+00:00",
-"updated": "2026-12-31T21:29:55.338684+00:00",
+"updated": "2026-12-31T21:32:10.608994+00:00",
 "headline": "李 대통령 “2027년은 민생 역전의 시간…국민 삶의 대도약 이룰 것”",
 "cat": "정치",
 "regions": [],
 "sources": [
+"SBS",
 "강원일보"
 ],
 "updates": [
+{
+"title": "\"2027년, 양극화 극복하고 민생 역전\"",
+"source": "SBS",
+"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919017&plink=RSSLINK&cooper=RSSREADER",
+"time": "2026-12-31T21:21:52+00:00",
+"stage": "후속"
+},
 {
 "title": "[속보] 李 대통령 “2027년은 민생 역전의 시간…국민 삶의 대도약 이룰 것”",
 "source": "강원일보",
@@ -226,11 +234,13 @@
 "tok": [
 "2027년",
 "국민",
+"극복하고",
 "대도약",
 "대통령",
 "민생",
 "삶의",
 "시간",
+"양극화",
 "역전",
 "이룰"
 ]
@@ -3078,7 +3088,7 @@
 "spike": false
 },
 "화재": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -3093,12 +3103,12 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 4,
 "base": 0.2,
-"spike": true
+"spike": false
 },
 "붕괴": {
-"n30": 3,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -3108,23 +3118,23 @@
 "spike": false
 },
 "미사일": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 11,
+"n30": 9,
 "base": 2.4,
 "spike": true
 },
 "지하철": {
 "n30": 1,
-"base": 0.5,
+"base": 0.6,
 "spike": false
 },
 "사고": {
-"n30": 1,
-"base": 0.7,
+"n30": 0,
+"base": 0.8,
 "spike": false
 },
 "실종": {
@@ -3310,26 +3320,6 @@
 "url": "https://www.youtube.com/watch?v=-BEVYxlztww"
 },
 {
-"text": "속보: ChatGPT가 많은 사용자에게 다운된 것으로 보입니다",
-"handle": "spectatorindexko.bsky.social",
-"name": "The Spectator Index 한국어",
-"time": "2026-12-31T21:01:51.844Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n5ylem5x7m2i",
-"term": "속보"
-},
-{
-"text": "▲밤사이 내린 눈과 기온 하강으로 도로살얼음에 의한 미끄럼사고 위험 증가 ▲새해 연휴 나들이길 차량운행 시 감속운행, 충분한 안전거리 확보 등 안전운전에 각별히 유의해 주시기 바랍니다.  [국토교통부]",
-"handle": "haruarona.lily.rs",
-"name": "🌈청야🌠",
-"time": "2026-12-31T21:00:37.043Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/haruarona.lily.rs/post/3n5ylcep4t22m",
-"term": "사고"
-},
-{
 "platform": "YouTube",
 "text": "장동혁 \"2027년은 이재명 정권 붕괴의 해\" 학생 사찰 의혹 TF 출범 #장동혁#자유대한TV",
 "handle": "UCir3XF-kAy_AD4Y5Y2MF-Fw",
@@ -3377,18 +3367,11 @@
 ],
 "spikes": [
 {
-"term": "폭발",
-"n30": 5,
-"base": 0.2,
-"spike": true,
-"since": "2026-12-31T21:29:55.338684+00:00"
-},
-{
 "term": "속보",
-"n30": 11,
+"n30": 9,
 "base": 2.4,
 "spike": true,
-"since": "2026-12-31T21:29:55.338684+00:00"
+"since": "2026-12-31T21:32:10.608994+00:00"
 }
 ],
 "baseline": {
@@ -3396,13 +3379,13 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.23,
+"폭발": 0.21,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 2.36,
-"지하철": 0.56,
-"사고": 0.77,
+"속보": 2.22,
+"지하철": 0.6,
+"사고": 0.69,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3642,9 +3625,9 @@
 "link": "https://www.yna.co.kr/view/AKR20270101008000034"
 },
 {
-"title": "새해 첫날 영하 16도 강추위⋯충남ㆍ호남ㆍ제주 눈 [날씨]",
-"source": "이투데이",
-"link": "https://www.etoday.co.kr/news/view/2667431"
+"title": "[오늘 날씨] 낮에도 전국 영하권 추위…충남·전라 많은 눈",
+"source": "머니투데이",
+"link": "https://www.mt.co.kr/society/2027/01/01/2026123117330612547"
 }
 ],
 "new": true
