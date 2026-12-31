@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T02:00:04.413569+00:00",
+"updated": "2026-12-31T02:02:17.987088+00:00",
 "errors": [],
 "events": [
 {
@@ -3647,7 +3647,7 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -3667,9 +3667,9 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
-"base": 0.2,
-"spike": true
+"n30": 3,
+"base": 0.3,
+"spike": false
 },
 "붕괴": {
 "n30": 2,
@@ -3678,12 +3678,12 @@
 },
 "대피": {
 "n30": 0,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "미사일": {
-"n30": 1,
-"base": 0.2,
+"n30": 0,
+"base": 0.1,
 "spike": false
 },
 "속보": {
@@ -3692,8 +3692,13 @@
 "spike": false
 },
 "지하철": {
-"n30": 4,
+"n30": 2,
 "base": 0.7,
+"spike": false
+},
+"사고": {
+"n30": 1,
+"base": 3.3,
 "spike": false
 },
 "실종": {
@@ -3723,6 +3728,16 @@
 }
 },
 "posts": [
+{
+"text": "아니 속보만 보고 그냥 넘겼는데 35사단장이네",
+"handle": "retaetaeh.bsky.social",
+"name": "더위먹은민츠",
+"time": "2026-12-31T02:00:59.844Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/retaetaeh.bsky.social/post/3n5wlml76hc2i",
+"term": "속보"
+},
 {
 "text": "너무설레\n아니근데지금불안한게 일년반연재중에 일년정도 더연재하고 완결각이면 지금 기승~전 쯤일텐데 서원이요즘분량폭발인데.... 빛났다 사라지는 건 아니겟죠",
 "handle": "dooboooo.bsky.social",
@@ -3786,6 +3801,16 @@
 "time": "2026-12-31T01:38:55Z",
 "term": "폭발",
 "url": "https://www.youtube.com/watch?v=Pr6CNrDY7rU"
+},
+{
+"text": "아니 잠깐만😱😱😱\n다이어리 衣替え하려다가 \n일상용 다이어리(호보니치)만 사고\n내년치 스케쥴러(트노 위클리) 안 산거 지금 깨달음🤦‍♀️🤦‍♀️🤦‍♀️🤦‍♀️💦\n내일부터 쓸 스케줄러가 없자나😱😱😱",
+"handle": "senje.bsky.social",
+"name": "센제",
+"time": "2026-12-31T01:37:17.750Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/senje.bsky.social/post/3n5wkbvhmrs2r",
+"term": "사고"
 },
 {
 "platform": "YouTube",
@@ -3923,36 +3948,26 @@
 "url": "https://www.youtube.com/watch?v=XcSncb9aP2U"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 5,
-"base": 0.2,
-"spike": true,
-"since": "2026-12-31T02:00:04.413569+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.32,
+"폭발": 0.39,
 "붕괴": 0.05,
-"대피": 0.33,
-"미사일": 0.14,
-"속보": 0.77,
-"지하철": 0.66,
-"사고": 3.26,
+"대피": 0.3,
+"미사일": 0.13,
+"속보": 0.79,
+"지하철": 0.59,
+"사고": 3.03,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
 },
-"errors": [
-"사고: HTTPError"
-],
+"errors": [],
 "ytPosts": [
 {
 "platform": "YouTube",
@@ -4279,14 +4294,14 @@
 "time": "2026-12-31T00:10:00+00:00",
 "news": [
 {
-"title": "한파 속 10시간 만에 5000명 모였다… 경상국립대도 대법원장 탄핵 규탄",
-"source": "조선일보",
-"link": "https://www.chosun.com/national/regional/2026/12/31/DFV6EZATJNDD3O2YR42V42WVDE/"
-},
-{
 "title": "전주대, '대법원장 탄핵반대' 결의…군산대·우석대는 무산(종합)",
 "source": "연합뉴스",
 "link": "https://www.yna.co.kr/view/AKR20261231001051055"
+},
+{
+"title": "새벽에 5017명 모인 경상국립대, 예술대 포문 연 동아방송예대… 연말에도 학생총회 움직임",
+"source": "서울경제",
+"link": "https://www.sedaily.com/article/20133014"
 }
 ],
 "new": true
