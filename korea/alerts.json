@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T01:41:40.701419+00:00",
+"updated": "2027-01-01T01:43:55.668218+00:00",
 "errors": [],
 "events": [
 {
@@ -4341,17 +4341,17 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "지하철": {
-"n30": 4,
+"n30": 3,
 "base": 0.7,
 "spike": false
 },
 "사고": {
-"n30": 1,
+"n30": 2,
 "base": 0.5,
 "spike": false
 },
@@ -4382,6 +4382,16 @@
 }
 },
 "posts": [
+{
+"text": "ai가이만큼발달한시대인데 기름유출사고는그걸로어떻게못하나(.........",
+"handle": "young1one.bsky.social",
+"name": "겨울",
+"time": "2027-01-01T01:41:47.042Z",
+"likes": 1,
+"reposts": 0,
+"url": "https://bsky.app/profile/young1one.bsky.social/post/3n5z2z2p6as2d",
+"term": "사고"
+},
 {
 "platform": "YouTube",
 "text": "이란 반다르아바스·이스파한 폭발 보도, 미군 공습일까?",
@@ -4556,15 +4566,7 @@
 "url": "https://www.youtube.com/watch?v=2F-mS8jlOuM"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2027-01-01T01:41:40.701419+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
@@ -4575,8 +4577,8 @@
 "대피": 0.05,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 0.74,
-"사고": 0.51,
+"지하철": 0.77,
+"사고": 0.66,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4743,6 +4745,24 @@
 },
 "trends": [
 {
+"term": "인천국제공항",
+"traffic": "200+",
+"time": "2027-01-01T00:30:00+00:00",
+"news": [
+{
+"title": "과태료 최대 10만원인데 버젓이 ‘뻐끔’…인천공항서 무슨 일이",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/society/12247481"
+},
+{
+"title": "인천공항 터미널서 담배 연기 '폴폴'…\"순찰 강화\"",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261231134400065"
+}
+],
+"new": true
+},
+{
 "term": "어벤져 스 둠스 데이",
 "traffic": "100+",
 "time": "2027-01-01T00:30:00+00:00",
@@ -4756,24 +4776,6 @@
 "title": "500만 넘긴 ‘둠스데이’… 주말 관객은 일주일 새 37% 줄어",
 "source": "IT조선",
 "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004648"
-}
-],
-"new": true
-},
-{
-"term": "인천국제공항",
-"traffic": "100+",
-"time": "2027-01-01T00:30:00+00:00",
-"news": [
-{
-"title": "과태료 최대 10만원인데 버젓이 ‘뻐끔’…인천공항서 무슨 일이",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/society/12247481"
-},
-{
-"title": "인천공항 터미널서 담배 연기 '폴폴'…\"순찰 강화\"",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20261231134400065"
 }
 ],
 "new": true
@@ -4852,7 +4854,7 @@
 },
 {
 "term": "휴머노이드",
-"traffic": "100+",
+"traffic": "200+",
 "time": "2026-12-31T23:30:00+00:00",
 "news": [
 {
@@ -4870,7 +4872,7 @@
 },
 {
 "term": "철도",
-"traffic": "1000+",
+"traffic": "2000+",
 "time": "2026-12-31T23:20:00+00:00",
 "news": [
 {
