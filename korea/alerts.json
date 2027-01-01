@@ -1,7 +1,80 @@
 {
-"updated": "2027-01-01T21:02:24.620511+00:00",
+"updated": "2027-01-01T21:05:37.990531+00:00",
 "errors": [],
 "events": [
+{
+"id": "ssutm_campaigntotal_news2100",
+"first": "2027-01-01T21:00:09+00:00",
+"last": "2027-01-01T21:00:09+00:00",
+"updated": "2027-01-01T21:05:37.990531+00:00",
+"headline": "공소청 출범 후 첫 전문검사 18명 인증···“수사권 줄었지만 전문성 수요는 여전”",
+"cat": "사회",
+"regions": [],
+"sources": [
+"경향신문"
+],
+"updates": [
+{
+"title": "[단독]공소청 출범 후 첫 전문검사 18명 인증···“수사권 줄었지만 전문성 수요는 여전”",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202701020600091/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+"time": "2027-01-01T21:00:09+00:00",
+"stage": "단독"
+}
+],
+"level": "URGENT",
+"latest": "공소청 출범 후 첫 전문검사 18명 인증···“수사권 줄었지만 전문성 수요는 여전”",
+"tok": [
+"18명",
+"공소청",
+"수사권",
+"수요",
+"여전",
+"인증",
+"전문검사",
+"전문성",
+"줄었지",
+"출범"
+]
+},
+{
+"id": "GH3SQO3FEJRJQQWAGQOTQASU2100",
+"first": "2027-01-01T21:00:01+00:00",
+"last": "2027-01-01T21:00:01+00:00",
+"updated": "2027-01-01T21:05:37.990531+00:00",
+"headline": "[산업X파일] 유통업계, 뒤늦은 한파에 ‘안도의 한숨’ 쉬지만...겨울 성수기 만회는 어려울 듯",
+"cat": "재난",
+"regions": [
+"서울"
+],
+"sources": [
+"조선일보"
+],
+"updates": [
+{
+"title": "[산업X파일] 유통업계, 뒤늦은 한파에 ‘안도의 한숨’ 쉬지만...겨울 성수기 만회는 어려울 듯",
+"source": "조선일보",
+"link": "https://www.chosun.com/economy/market_trend/2027/01/02/WMGH3SQO3FEJRJQQWAGQOTQASU/",
+"time": "2027-01-01T21:00:01+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "[산업X파일] 유통업계, 뒤늦은 한파에 ‘안도의 한숨’ 쉬지만...겨울 성수기 만회는 어려울 듯",
+"tok": [
+"겨울",
+"뒤늦",
+"만회",
+"산업X파일",
+"성수기",
+"쉬지",
+"안도",
+"어려울",
+"유통업계",
+"한숨",
+"한파"
+]
+},
 {
 "id": "wNISX20270102_00039324812058",
 "first": "2027-01-01T20:58:19+00:00",
@@ -1200,12 +1273,12 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "화재": {
-"n30": 0,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
@@ -1220,17 +1293,17 @@
 "spike": false
 },
 "폭발": {
+"n30": 5,
+"base": 0.1,
+"spike": true
+},
+"붕괴": {
 "n30": 1,
 "base": 0.1,
 "spike": false
 },
-"붕괴": {
-"n30": 0,
-"base": 0.1,
-"spike": false
-},
 "대피": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -1240,12 +1313,12 @@
 "spike": false
 },
 "속보": {
-"n30": 1,
+"n30": 6,
 "base": 0.1,
-"spike": false
+"spike": true
 },
 "지하철": {
-"n30": 1,
+"n30": 3,
 "base": 0.1,
 "spike": false
 },
@@ -1282,6 +1355,42 @@
 },
 "posts": [
 {
+"platform": "YouTube",
+"text": "질투 폭발! 왜 자꾸 벗으래? #자기야백년손님 #shorts",
+"handle": "UCupgX74sgHkjw1h6Ztx270Q",
+"name": "즐숏",
+"time": "2027-01-01T21:05:25Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=8GKcTfhg6ok"
+},
+{
+"platform": "YouTube",
+"text": "감각 마비 네온 폭발",
+"handle": "UCyuA3ObHK15ZGhKXpEGDYbA",
+"name": "LDAWG",
+"time": "2027-01-01T21:04:45Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=QiUNde59RcU"
+},
+{
+"platform": "YouTube",
+"text": "막힌 길 너머, 함께 건넌 세 가족 | 토팡가 안전 대피 | 오로라 뉴스",
+"handle": "UCh72msj5kQ7-DgtACkLIGfA",
+"name": "오늘의 오로라",
+"time": "2027-01-01T21:04:25Z",
+"term": "대피",
+"url": "https://www.youtube.com/watch?v=0G3yhjPdztM"
+},
+{
+"platform": "YouTube",
+"text": "🔴 베이지색 코트 입고 지하철에서 듣는 노래 | 일할 때 듣는 겨울 카페팝 라이브",
+"handle": "UCuiMAxXUMKNlEXePMdmlzLw",
+"name": "동물탐구끝판왕",
+"time": "2027-01-01T21:03:21Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=6jPAACdu-M0"
+},
+{
 "text": "아니저도 공통루트는 무난하게 재밌게 했다가 개별 루트에서 흥미를 좀 잃고 진상루트에서 분노폭발 스스로의 털을 뽑는 우끼끼로 산화했기에 ",
 "handle": "erina333.bsky.social",
 "name": "에리나/エリナ",
@@ -1303,196 +1412,148 @@
 },
 {
 "platform": "YouTube",
-"text": "김해공항→해운대 택시 2만 5천 원? 경전철+지하철 1,800원·70분, 공항리무진 9,500원 (부산교통 꿀팁) 🇰🇷 #부산여행 #김해공항 #부산교통 #해운대 #Shorts",
-"handle": "UCbr4jC2SeEspjbfk7D6bIYQ",
-"name": "악필의 놀이터",
-"time": "2027-01-01T20:32:40Z",
+"text": "속보 공소취소 모임 아니라는 말의 속뜻？ 박형수가 읽어 낸 의미",
+"handle": "UCZHtpS_Ivd8fXthDB50fZbQ",
+"name": "우파잇슈",
+"time": "2027-01-01T21:00:33Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=eGMPoTMEQ0o"
+},
+{
+"platform": "YouTube",
+"text": "손님이 난로, 지하철이 보일러",
+"handle": "UCqRAlBdFk9bZ0nNKJlhfrSQ",
+"name": "여백의메모",
+"time": "2027-01-01T21:00:30Z",
 "term": "지하철",
-"url": "https://www.youtube.com/watch?v=dRM2VAwJwR0"
+"url": "https://www.youtube.com/watch?v=UbDMSy2PefA"
 },
 {
 "platform": "YouTube",
-"text": "※긴급속보※ [리플 XRP] 제대로 터졌다!! 21.5달러 간다!! 개당 29,000원!! 경사났다!!",
-"handle": "UCDBniJtWmmDbGiJ68UbBrUw",
-"name": "오늘의 코인뉴스",
-"time": "2027-01-01T20:30:36Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=f4rHnRPbg8Y"
+"text": "벌써 20분째 저러고 계세요! 지하철 입구에서 마주친 한국노인 셀카 찍던 외국인 커플 웃음 멈춤 이유",
+"handle": "UCAiFJWtOE3zbInnJrAl2f6g",
+"name": "한국에반한외국인",
+"time": "2027-01-01T21:00:21Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=FpKI8Ks8v8E"
 },
 {
 "platform": "YouTube",
-"text": "군침 폭발하게 만드는 경주오백년누룽지백숙!",
-"handle": "UCc95OV4ily_JzI_i6ock5gQ",
-"name": "바로그김치삼촌",
-"time": "2027-01-01T20:30:31Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=8Xhwj_-z-Rw"
-},
-{
-"platform": "YouTube",
-"text": "속보) '수개월 안에 끌어내릴 수 있어' 이재명 스스로 무너졌다! 청와대 멘붕, 민주 발만 동동!!",
-"handle": "UCUNwNXVrWAHQpc8gPp1c6kw",
-"name": "정의구현 박완석",
-"time": "2027-01-01T20:30:16Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=9tusr_8WaTM"
-},
-{
-"platform": "YouTube",
-"text": "2026년 기후재난 24건을 조사했더니… 충격적인 결과 : 폭염과 홍수, 가뭄과 산불을 키우는 기후변화의 영향이 과학적인 분석.우리가 경험했던 환경을 미래세대도 누릴 수 있을까요?",
-"handle": "UCCMrHcUYKpLe_imIjm0jf7w",
-"name": "STARFIRELOG ",
-"time": "2027-01-01T20:30:14Z",
-"term": "산불",
-"url": "https://www.youtube.com/watch?v=ebC8zJmyY8A"
-},
-{
-"platform": "YouTube",
-"text": "금시세 1돈 오늘현재 휴장 속보! 스위스 은행 5,000달러 선언",
-"handle": "UCxNRv9hn82SHygUgk4gDl8A",
-"name": "금시세",
-"time": "2027-01-01T20:30:09Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=OE-8a9EXkMM"
-},
-{
-"platform": "YouTube",
-"text": "6년 묻힌 뒤 2년 폭발, 한국 대행 순서 #Shorts",
-"handle": "UCHwvwS3stsuDoCzS0Zcew9w",
-"name": "플럭스노트",
-"time": "2027-01-01T20:30:03Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=eVBPwOu9Ah0"
-},
-{
-"platform": "YouTube",
-"text": "캐시캣 충격속보 !! [캐시캣 CASHCAT] 미국장 쉬는 날 밤 한 시간 23억 몰렸다 !! 72.7원 넘으면 74원 가나 !! #캐시캣 #cashcat #코인시황",
-"handle": "UC4gwfB6ke8qi46NLf5UlLUQ",
-"name": "차트해설가 차도현",
-"time": "2027-01-01T20:30:01Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=vO_KyIAmZ6E"
-},
-{
-"platform": "YouTube",
-"text": "[루닛 주가전망] *주말 속보* 와..1월 25일 다가오기 전에 꼭 보세요, 경영진 312억 매도 일정이 남긴 진짜 변수",
-"handle": "UCtEg_LyuNhbFWvhwV4DZAoQ",
-"name": "슈퍼장대양봉TV",
-"time": "2027-01-01T20:28:25Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=dF6GXQAxYBk"
-},
-{
-"platform": "YouTube",
-"text": "왜 이제 샀을까! 후기 폭발 반려견 대리석 쿨매트 꿀조합: 대용량·아반펫·강아지 총정리",
-"handle": "UCyBxl0Lf-wyBzct7I1oaH4g",
-"name": "스마트클릭",
-"time": "2027-01-01T20:26:01Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=LihnhMwTKhI"
-},
-{
-"platform": "YouTube",
-"text": "555m 롯데월드타워는 태풍·지진에 왜 안 부러질까? (한국 건축 공학 EP.17)",
-"handle": "UC8uPJmAda2iPjnmohzX-JBw",
-"name": "한놈두시기",
-"time": "2027-01-01T20:16:02Z",
-"term": "지진",
-"url": "https://www.youtube.com/watch?v=wOip2n4J4OQ"
-},
-{
-"platform": "YouTube",
-"text": "174억8천만원 재초환 부과…강남 1호 반포현대 1인당 2억1,850만원 [속보한줄]",
-"handle": "UCc3Nyn-vGVFMed-7RtH8VvQ",
-"name": "속보한줄",
-"time": "2027-01-01T20:15:30Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=99vqTiQc2VI"
-},
-{
-"platform": "YouTube",
-"text": "이정후 vs MLB 괴물 투수, 미국 중계진 폭발한 첫 홈런 실제 음성ㄷㄷ #이정후 #MLB #자이언츠",
-"handle": "UCaDExiPN6xPRavqEmbwE01Q",
-"name": "스포츠레전드TV",
-"time": "2027-01-01T20:14:46Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=63QpfUxNuGo"
-},
-{
-"platform": "YouTube",
-"text": "애국뉴스속보 라이브 스트리밍 중",
-"handle": "UCemWf6qTLU6glqRU6LOih3A",
-"name": "애국뉴스속보",
-"time": "2027-01-01T20:12:37Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=XGMVzeYIn7o"
-},
-{
-"platform": "YouTube",
-"text": "최종 1펄롱 13.8초 폭발! 8위에서 2위로 — 복병 ⑩ 선더불릿, 부경 1경주 복기",
-"handle": "UCc6a2kHzo_zaH1XFemVduwA",
-"name": "복병마 연구소",
-"time": "2027-01-01T20:10:28Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=J0HvCUJFkuU"
-},
-{
-"platform": "YouTube",
-"text": "[한화솔루션 주가전망] *주말 속보* 보셨나요? 19.82% 급등 다음 날 거래량 확 줄였는데도 \"이 자리\" 지켰습니다.",
-"handle": "UCs-VUSOSWP22YuJHoDWTz_w",
-"name": "주식구조대TV",
-"time": "2027-01-01T20:08:27Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=UVV43siGA6M"
-},
-{
-"platform": "YouTube",
-"text": "[삼성전자 주가 전망] *15분전긴급속보* 공매도 76% 증발하고 기관은 1300만주 채웠네요! 새해 첫날 무조건 \"이렇게\" 됩니다 #삼성전자 #삼성전자주가전망",
-"handle": "UCDMIgVmN_nXva6q1FcXu1wg",
-"name": "주식 처방전",
-"time": "2027-01-01T20:08:05Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=dbweh87GTuc"
-},
-{
-"platform": "YouTube",
-"text": "전기난로 화재 51%, 원인은? #shorts",
-"handle": "UCsIbMzFOItqTtFNm7oy5dUQ",
-"name": "지름신이 알려주는 지름길",
-"time": "2027-01-01T20:05:42Z",
+"text": "\"삼성화재 해체하라!\" 생방송 난입 사고…미국 5개 주 AI 해킹 비상사태·박나래 전 매니저 녹취 파문",
+"handle": "UC6C3vFV0hWY8lMucktqNErw",
+"name": "잡지식",
+"time": "2027-01-01T21:00:20Z",
 "term": "화재",
-"url": "https://www.youtube.com/watch?v=3uq37s5a7UU"
+"url": "https://www.youtube.com/watch?v=tybLsV9978o"
 },
 {
 "platform": "YouTube",
-"text": "(광고) 정전 나면 끝! 불 없이 먹는 딱 5가지 #17",
-"handle": "UCYjEdq9aA5nQmt9AZqvXyeQ",
-"name": "오늘의 살림반전",
-"time": "2027-01-01T20:04:06Z",
-"term": "정전",
-"url": "https://www.youtube.com/watch?v=kwiL_4KVZoc"
+"text": "[경보 브리핑] 김민석 탄핵 총력·장동혁 정권 붕괴·조희대 가처분 | 1월 2일 🚨",
+"handle": "UCy3_lVVkCfQt38IfMkPDmww",
+"name": "대한민국 경보",
+"time": "2027-01-01T21:00:19Z",
+"term": "붕괴",
+"url": "https://www.youtube.com/watch?v=7Mltymyt3eI"
 },
 {
 "platform": "YouTube",
-"text": "지하철 탈 때 신용카드? 2027년 40% 공제 끝났어요!",
-"handle": "UCCFQX_jwib6Scw6zODynerg",
-"name": "크크tv",
-"time": "2027-01-01T20:03:49Z",
-"term": "지하철",
-"url": "https://www.youtube.com/watch?v=j4pkezCVvBg"
+"text": "【광우스님】 날삼재 마지막 기회! 돼지·토끼·양띠 재물 폭발의 조건",
+"handle": "UCrHzzfPw9rbIaa5HEEQIAjA",
+"name": "길조로운 운명",
+"time": "2027-01-01T21:00:19Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=jev29_r3aEs"
+},
+{
+"platform": "YouTube",
+"text": "화재 때 엘리베이터 타면 안 되는 이유",
+"handle": "UCPVYLxY6EPjjKnc_Ug8sdng",
+"name": "한 끗 상식",
+"time": "2027-01-01T21:00:13Z",
+"term": "화재",
+"url": "https://www.youtube.com/watch?v=CRY0H34VRKg"
+},
+{
+"platform": "YouTube",
+"text": "일본에서 대지진이 난다면 한국도 쓰나미에 휩쓸릴까?",
+"handle": "UCJC8QHnhDMZIptMUIChXzYg",
+"name": "DYNASTY AWAKENED",
+"time": "2027-01-01T21:00:11Z",
+"term": "지진",
+"url": "https://www.youtube.com/watch?v=CfgkBbGGPxY"
+},
+{
+"platform": "YouTube",
+"text": "2027 전기차 보조금, 반만 받으면 174만 원 더 든다 | 정책 속보",
+"handle": "UC86lalOB4-Ta1eCjBgxBT3w",
+"name": "직장인 백호",
+"time": "2027-01-01T21:00:10Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=cmbkp69W0lA"
+},
+{
+"platform": "YouTube",
+"text": "보로스보다 약하다는 말에 폭발한 여왕을 상대로 사이타마가 꺼낸 기술 [원펀맨 2부]",
+"handle": "UCs270HY8hJgQX1h0v7LqaJA",
+"name": "하이라이트 어워즈",
+"time": "2027-01-01T21:00:06Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=-M2j-Jmo8iI"
+},
+{
+"platform": "YouTube",
+"text": "※긴급속보※ [월드코인 WLD] 팀 관련 지갑이 던졌다!! 새해 첫 새벽 1억1,301만 개 팔렸다!! 315원 넘으면 338원 갈까?? #월드코인 #wld #코인시황",
+"handle": "UCC1W8NUAJ5c5KH6W1z6h8qA",
+"name": "코인 핫라인",
+"time": "2027-01-01T21:00:02Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=lhcmMJa-3tI"
+},
+{
+"platform": "YouTube",
+"text": "[속보] '한국인도 어서 오시라요'...베이징 평양 옥류관의 충격 변신!",
+"handle": "UCoE5d_qLtr7O1zBbpfsQxtg",
+"name": "평양 워치 ",
+"time": "2027-01-01T21:00:01Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=BIG8y34Pil8"
+},
+{
+"platform": "YouTube",
+"text": "[우리기술 주가전망] 💥[긴급] 1월 2일 (토), [속보] 27년 새해, 설마했는데 반전?! 27년 뇌정지 속보!! #우리기술 #우리기술주가 #우리기술주가전망",
+"handle": "UCzaEWnA5P25_kQhJKbnJTTQ",
+"name": "데일리경제뉴스",
+"time": "2027-01-01T21:00:00Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=wFi3pADoa3k"
 }
 ],
-"spikes": [],
+"spikes": [
+{
+"term": "폭발",
+"n30": 5,
+"base": 0.1,
+"spike": true,
+"since": "2027-01-01T21:05:37.990531+00:00"
+},
+{
+"term": "속보",
+"n30": 6,
+"base": 0.1,
+"spike": true,
+"since": "2027-01-01T21:05:37.990531+00:00"
+}
+],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.15,
+"폭발": 0.24,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.15,
+"속보": 0.24,
 "지하철": 0.05,
 "사고": 0.05,
 "실종": 0.05,
@@ -1505,186 +1566,159 @@
 "ytPosts": [
 {
 "platform": "YouTube",
-"text": "김해공항→해운대 택시 2만 5천 원? 경전철+지하철 1,800원·70분, 공항리무진 9,500원 (부산교통 꿀팁) 🇰🇷 #부산여행 #김해공항 #부산교통 #해운대 #Shorts",
-"handle": "UCbr4jC2SeEspjbfk7D6bIYQ",
-"name": "악필의 놀이터",
-"time": "2027-01-01T20:32:40Z",
+"text": "막힌 길 너머, 함께 건넌 세 가족 | 토팡가 안전 대피 | 오로라 뉴스",
+"handle": "UCh72msj5kQ7-DgtACkLIGfA",
+"name": "오늘의 오로라",
+"time": "2027-01-01T21:04:25Z",
+"term": "대피",
+"url": "https://www.youtube.com/watch?v=0G3yhjPdztM"
+},
+{
+"platform": "YouTube",
+"text": "질투 폭발! 왜 자꾸 벗으래? #자기야백년손님 #shorts",
+"handle": "UCupgX74sgHkjw1h6Ztx270Q",
+"name": "즐숏",
+"time": "2027-01-01T21:05:25Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=8GKcTfhg6ok"
+},
+{
+"platform": "YouTube",
+"text": "감각 마비 네온 폭발",
+"handle": "UCyuA3ObHK15ZGhKXpEGDYbA",
+"name": "LDAWG",
+"time": "2027-01-01T21:04:45Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=QiUNde59RcU"
+},
+{
+"platform": "YouTube",
+"text": "🔴 베이지색 코트 입고 지하철에서 듣는 노래 | 일할 때 듣는 겨울 카페팝 라이브",
+"handle": "UCuiMAxXUMKNlEXePMdmlzLw",
+"name": "동물탐구끝판왕",
+"time": "2027-01-01T21:03:21Z",
 "term": "지하철",
-"url": "https://www.youtube.com/watch?v=dRM2VAwJwR0"
+"url": "https://www.youtube.com/watch?v=6jPAACdu-M0"
 },
 {
 "platform": "YouTube",
-"text": "속보) '수개월 안에 끌어내릴 수 있어' 이재명 스스로 무너졌다! 청와대 멘붕, 민주 발만 동동!!",
-"handle": "UCUNwNXVrWAHQpc8gPp1c6kw",
-"name": "정의구현 박완석",
-"time": "2027-01-01T20:30:16Z",
+"text": "[경보 브리핑] 김민석 탄핵 총력·장동혁 정권 붕괴·조희대 가처분 | 1월 2일 🚨",
+"handle": "UCy3_lVVkCfQt38IfMkPDmww",
+"name": "대한민국 경보",
+"time": "2027-01-01T21:00:19Z",
+"term": "붕괴",
+"url": "https://www.youtube.com/watch?v=7Mltymyt3eI"
+},
+{
+"platform": "YouTube",
+"text": "[우리기술 주가전망] 💥[긴급] 1월 2일 (토), [속보] 27년 새해, 설마했는데 반전?! 27년 뇌정지 속보!! #우리기술 #우리기술주가 #우리기술주가전망",
+"handle": "UCzaEWnA5P25_kQhJKbnJTTQ",
+"name": "데일리경제뉴스",
+"time": "2027-01-01T21:00:00Z",
 "term": "속보",
-"url": "https://www.youtube.com/watch?v=9tusr_8WaTM"
+"url": "https://www.youtube.com/watch?v=wFi3pADoa3k"
 },
 {
 "platform": "YouTube",
-"text": "2026년 기후재난 24건을 조사했더니… 충격적인 결과 : 폭염과 홍수, 가뭄과 산불을 키우는 기후변화의 영향이 과학적인 분석.우리가 경험했던 환경을 미래세대도 누릴 수 있을까요?",
-"handle": "UCCMrHcUYKpLe_imIjm0jf7w",
-"name": "STARFIRELOG ",
-"time": "2027-01-01T20:30:14Z",
-"term": "산불",
-"url": "https://www.youtube.com/watch?v=ebC8zJmyY8A"
-},
-{
-"platform": "YouTube",
-"text": "금시세 1돈 오늘현재 휴장 속보! 스위스 은행 5,000달러 선언",
-"handle": "UCxNRv9hn82SHygUgk4gDl8A",
-"name": "금시세",
-"time": "2027-01-01T20:30:09Z",
+"text": "[속보] '한국인도 어서 오시라요'...베이징 평양 옥류관의 충격 변신!",
+"handle": "UCoE5d_qLtr7O1zBbpfsQxtg",
+"name": "평양 워치 ",
+"time": "2027-01-01T21:00:01Z",
 "term": "속보",
-"url": "https://www.youtube.com/watch?v=OE-8a9EXkMM"
+"url": "https://www.youtube.com/watch?v=BIG8y34Pil8"
 },
 {
 "platform": "YouTube",
-"text": "※긴급속보※ [리플 XRP] 제대로 터졌다!! 21.5달러 간다!! 개당 29,000원!! 경사났다!!",
-"handle": "UCDBniJtWmmDbGiJ68UbBrUw",
-"name": "오늘의 코인뉴스",
-"time": "2027-01-01T20:30:36Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=f4rHnRPbg8Y"
-},
-{
-"platform": "YouTube",
-"text": "캐시캣 충격속보 !! [캐시캣 CASHCAT] 미국장 쉬는 날 밤 한 시간 23억 몰렸다 !! 72.7원 넘으면 74원 가나 !! #캐시캣 #cashcat #코인시황",
-"handle": "UC4gwfB6ke8qi46NLf5UlLUQ",
-"name": "차트해설가 차도현",
-"time": "2027-01-01T20:30:01Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=vO_KyIAmZ6E"
-},
-{
-"platform": "YouTube",
-"text": "군침 폭발하게 만드는 경주오백년누룽지백숙!",
-"handle": "UCc95OV4ily_JzI_i6ock5gQ",
-"name": "바로그김치삼촌",
-"time": "2027-01-01T20:30:31Z",
+"text": "【광우스님】 날삼재 마지막 기회! 돼지·토끼·양띠 재물 폭발의 조건",
+"handle": "UCrHzzfPw9rbIaa5HEEQIAjA",
+"name": "길조로운 운명",
+"time": "2027-01-01T21:00:19Z",
 "term": "폭발",
-"url": "https://www.youtube.com/watch?v=8Xhwj_-z-Rw"
+"url": "https://www.youtube.com/watch?v=jev29_r3aEs"
 },
 {
 "platform": "YouTube",
-"text": "6년 묻힌 뒤 2년 폭발, 한국 대행 순서 #Shorts",
-"handle": "UCHwvwS3stsuDoCzS0Zcew9w",
-"name": "플럭스노트",
-"time": "2027-01-01T20:30:03Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=eVBPwOu9Ah0"
-},
-{
-"platform": "YouTube",
-"text": "[루닛 주가전망] *주말 속보* 와..1월 25일 다가오기 전에 꼭 보세요, 경영진 312억 매도 일정이 남긴 진짜 변수",
-"handle": "UCtEg_LyuNhbFWvhwV4DZAoQ",
-"name": "슈퍼장대양봉TV",
-"time": "2027-01-01T20:28:25Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=dF6GXQAxYBk"
-},
-{
-"platform": "YouTube",
-"text": "왜 이제 샀을까! 후기 폭발 반려견 대리석 쿨매트 꿀조합: 대용량·아반펫·강아지 총정리",
-"handle": "UCyBxl0Lf-wyBzct7I1oaH4g",
-"name": "스마트클릭",
-"time": "2027-01-01T20:26:01Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=LihnhMwTKhI"
-},
-{
-"platform": "YouTube",
-"text": "555m 롯데월드타워는 태풍·지진에 왜 안 부러질까? (한국 건축 공학 EP.17)",
-"handle": "UC8uPJmAda2iPjnmohzX-JBw",
-"name": "한놈두시기",
-"time": "2027-01-01T20:16:02Z",
+"text": "일본에서 대지진이 난다면 한국도 쓰나미에 휩쓸릴까?",
+"handle": "UCJC8QHnhDMZIptMUIChXzYg",
+"name": "DYNASTY AWAKENED",
+"time": "2027-01-01T21:00:11Z",
 "term": "지진",
-"url": "https://www.youtube.com/watch?v=wOip2n4J4OQ"
+"url": "https://www.youtube.com/watch?v=CfgkBbGGPxY"
 },
 {
 "platform": "YouTube",
-"text": "174억8천만원 재초환 부과…강남 1호 반포현대 1인당 2억1,850만원 [속보한줄]",
-"handle": "UCc3Nyn-vGVFMed-7RtH8VvQ",
-"name": "속보한줄",
-"time": "2027-01-01T20:15:30Z",
+"text": "※긴급속보※ [월드코인 WLD] 팀 관련 지갑이 던졌다!! 새해 첫 새벽 1억1,301만 개 팔렸다!! 315원 넘으면 338원 갈까?? #월드코인 #wld #코인시황",
+"handle": "UCC1W8NUAJ5c5KH6W1z6h8qA",
+"name": "코인 핫라인",
+"time": "2027-01-01T21:00:02Z",
 "term": "속보",
-"url": "https://www.youtube.com/watch?v=99vqTiQc2VI"
+"url": "https://www.youtube.com/watch?v=lhcmMJa-3tI"
 },
 {
 "platform": "YouTube",
-"text": "이정후 vs MLB 괴물 투수, 미국 중계진 폭발한 첫 홈런 실제 음성ㄷㄷ #이정후 #MLB #자이언츠",
-"handle": "UCaDExiPN6xPRavqEmbwE01Q",
-"name": "스포츠레전드TV",
-"time": "2027-01-01T20:14:46Z",
+"text": "보로스보다 약하다는 말에 폭발한 여왕을 상대로 사이타마가 꺼낸 기술 [원펀맨 2부]",
+"handle": "UCs270HY8hJgQX1h0v7LqaJA",
+"name": "하이라이트 어워즈",
+"time": "2027-01-01T21:00:06Z",
 "term": "폭발",
-"url": "https://www.youtube.com/watch?v=63QpfUxNuGo"
+"url": "https://www.youtube.com/watch?v=-M2j-Jmo8iI"
 },
 {
 "platform": "YouTube",
-"text": "애국뉴스속보 라이브 스트리밍 중",
-"handle": "UCemWf6qTLU6glqRU6LOih3A",
-"name": "애국뉴스속보",
-"time": "2027-01-01T20:12:37Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=XGMVzeYIn7o"
-},
-{
-"platform": "YouTube",
-"text": "최종 1펄롱 13.8초 폭발! 8위에서 2위로 — 복병 ⑩ 선더불릿, 부경 1경주 복기",
-"handle": "UCc6a2kHzo_zaH1XFemVduwA",
-"name": "복병마 연구소",
-"time": "2027-01-01T20:10:28Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=J0HvCUJFkuU"
-},
-{
-"platform": "YouTube",
-"text": "[삼성전자 주가 전망] *15분전긴급속보* 공매도 76% 증발하고 기관은 1300만주 채웠네요! 새해 첫날 무조건 \"이렇게\" 됩니다 #삼성전자 #삼성전자주가전망",
-"handle": "UCDMIgVmN_nXva6q1FcXu1wg",
-"name": "주식 처방전",
-"time": "2027-01-01T20:08:05Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=dbweh87GTuc"
-},
-{
-"platform": "YouTube",
-"text": "[한화솔루션 주가전망] *주말 속보* 보셨나요? 19.82% 급등 다음 날 거래량 확 줄였는데도 \"이 자리\" 지켰습니다.",
-"handle": "UCs-VUSOSWP22YuJHoDWTz_w",
-"name": "주식구조대TV",
-"time": "2027-01-01T20:08:27Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=UVV43siGA6M"
-},
-{
-"platform": "YouTube",
-"text": "전기난로 화재 51%, 원인은? #shorts",
-"handle": "UCsIbMzFOItqTtFNm7oy5dUQ",
-"name": "지름신이 알려주는 지름길",
-"time": "2027-01-01T20:05:42Z",
+"text": "화재 때 엘리베이터 타면 안 되는 이유",
+"handle": "UCPVYLxY6EPjjKnc_Ug8sdng",
+"name": "한 끗 상식",
+"time": "2027-01-01T21:00:13Z",
 "term": "화재",
-"url": "https://www.youtube.com/watch?v=3uq37s5a7UU"
+"url": "https://www.youtube.com/watch?v=CRY0H34VRKg"
 },
 {
 "platform": "YouTube",
-"text": "지하철 탈 때 신용카드? 2027년 40% 공제 끝났어요!",
-"handle": "UCCFQX_jwib6Scw6zODynerg",
-"name": "크크tv",
-"time": "2027-01-01T20:03:49Z",
+"text": "2027 전기차 보조금, 반만 받으면 174만 원 더 든다 | 정책 속보",
+"handle": "UC86lalOB4-Ta1eCjBgxBT3w",
+"name": "직장인 백호",
+"time": "2027-01-01T21:00:10Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=cmbkp69W0lA"
+},
+{
+"platform": "YouTube",
+"text": "벌써 20분째 저러고 계세요! 지하철 입구에서 마주친 한국노인 셀카 찍던 외국인 커플 웃음 멈춤 이유",
+"handle": "UCAiFJWtOE3zbInnJrAl2f6g",
+"name": "한국에반한외국인",
+"time": "2027-01-01T21:00:21Z",
 "term": "지하철",
-"url": "https://www.youtube.com/watch?v=j4pkezCVvBg"
+"url": "https://www.youtube.com/watch?v=FpKI8Ks8v8E"
 },
 {
 "platform": "YouTube",
-"text": "(광고) 정전 나면 끝! 불 없이 먹는 딱 5가지 #17",
-"handle": "UCYjEdq9aA5nQmt9AZqvXyeQ",
-"name": "오늘의 살림반전",
-"time": "2027-01-01T20:04:06Z",
-"term": "정전",
-"url": "https://www.youtube.com/watch?v=kwiL_4KVZoc"
+"text": "\"삼성화재 해체하라!\" 생방송 난입 사고…미국 5개 주 AI 해킹 비상사태·박나래 전 매니저 녹취 파문",
+"handle": "UC6C3vFV0hWY8lMucktqNErw",
+"name": "잡지식",
+"time": "2027-01-01T21:00:20Z",
+"term": "화재",
+"url": "https://www.youtube.com/watch?v=tybLsV9978o"
+},
+{
+"platform": "YouTube",
+"text": "속보 공소취소 모임 아니라는 말의 속뜻？ 박형수가 읽어 낸 의미",
+"handle": "UCZHtpS_Ivd8fXthDB50fZbQ",
+"name": "우파잇슈",
+"time": "2027-01-01T21:00:33Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=eGMPoTMEQ0o"
+},
+{
+"platform": "YouTube",
+"text": "손님이 난로, 지하철이 보일러",
+"handle": "UCqRAlBdFk9bZ0nNKJlhfrSQ",
+"name": "여백의메모",
+"time": "2027-01-01T21:00:30Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=UbDMSy2PefA"
 }
 ],
-"ytAt": "2027-01-01T20:34:24.852462+00:00"
+"ytAt": "2027-01-01T21:05:37.990531+00:00"
 },
 "trends": [
 {
