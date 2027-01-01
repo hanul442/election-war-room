@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T04:52:24.237854+00:00",
+"updated": "2027-01-01T04:54:39.690335+00:00",
 "errors": [],
 "events": [
 {
@@ -4188,7 +4188,7 @@
 "terms": {
 "지진": {
 "n30": 0,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "화재": {
@@ -4212,7 +4212,7 @@
 "spike": false
 },
 "붕괴": {
-"n30": 1,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
@@ -4227,9 +4227,9 @@
 "spike": false
 },
 "속보": {
-"n30": 4,
-"base": 0.9,
-"spike": false
+"n30": 5,
+"base": 0.8,
+"spike": true
 },
 "지하철": {
 "n30": 1,
@@ -4237,12 +4237,12 @@
 "spike": false
 },
 "사고": {
-"n30": 1,
+"n30": 2,
 "base": 1.6,
 "spike": false
 },
 "실종": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -4268,6 +4268,36 @@
 }
 },
 "posts": [
+{
+"text": "그런것같아요 셉막내 툽맏형 이케 동갑이라 완전 세계관붕괴됨",
+"handle": "jantteuk.bsky.social",
+"name": "잔뜩",
+"time": "2027-01-01T04:53:17.944Z",
+"likes": 1,
+"reposts": 0,
+"url": "https://bsky.app/profile/jantteuk.bsky.social/post/3n5zfpl6w722p",
+"term": "붕괴"
+},
+{
+"text": "📰 [재난 속보 · 산사태]\n\n인도령 카슈미르에서 폭설로 인한 눈사태로 최소 65명이 사망하고 다수가 실종되었습니다.\n📍 인도령 카슈미르\n\n(AI 요약 · 원문은 아래 기사)",
+"handle": "bsky.korea-alert.co.kr",
+"name": "bsky.korea-alert.co.kr",
+"time": "2027-01-01T04:52:56.450Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/bsky.korea-alert.co.kr/post/3n5zfowxrpxsl",
+"term": "속보"
+},
+{
+"text": " 맞는말인데 이거도 맞는말인듯?! 의 생각이 있습니다\n일단 \n1 성심당이 이렇게 사고 후 상식적 절차를 밟았고 노동청의 절차에도 응함 (정부와 연계된 재발 방지와 노동환경 개선 등)\n2 성심당도 이렇게 한다: 산재에 대한 평균 올리기(기업 스스로도 노력을 보이는데 노동청의 감독도 받고, 노조 의견 수용과 노동환경 개선 의지가 강함)\n3 와 산재도 숨기고 감독도 제대로 안 받는 기업은 무슨 색",
+"handle": "cyberdog2077.bsky.social",
+"name": "적벽을 싹싹 빌어요",
+"time": "2027-01-01T04:52:34.952Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/cyberdog2077.bsky.social/post/3n5zfoc77lk26",
+"term": "사고"
+},
 {
 "platform": "YouTube",
 "text": "[안랩 주가 전망] 1/1 새해 역대급 속보 '4300억 진실' 주가 대박났다!$^$$^!^^! / 주주 필수 시청 영상 #안랩주가전망 #안랩 #안랩주가 #안랩전망",
@@ -4432,20 +4462,28 @@
 "url": "https://www.youtube.com/watch?v=FTKmA1qgIas"
 }
 ],
-"spikes": [],
+"spikes": [
+{
+"term": "속보",
+"n30": 5,
+"base": 0.8,
+"spike": true,
+"since": "2027-01-01T04:54:39.690335+00:00"
+}
+],
 "baseline": {
-"지진": 0.7,
+"지진": 0.63,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.05,
+"붕괴": 0.15,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.79,
+"속보": 0.81,
 "지하철": 0.05,
-"사고": 1.56,
-"실종": 0.05,
+"사고": 1.6,
+"실종": 0.15,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -4611,6 +4649,24 @@
 },
 "trends": [
 {
+"term": "kia 타이거즈",
+"traffic": "2000+",
+"time": "2027-01-01T03:50:00+00:00",
+"news": [
+{
+"title": "\"김도영이 떠나기 전, 양현종이 마지막 공 던지기 전\"… 181억 베팅한 KIA가 우승을 간절히 원하는 이유",
+"source": "파이낸셜뉴스",
+"link": "https://www.fnnews.com/news/202612310604528673"
+},
+{
+"title": "네일·올러·시라카와에 양현종까지…KIA 국내 5선발 경쟁 본격화",
+"source": "전남일보|진일보",
+"link": "https://www.jnilbo.com/news/articleView.html?idxno=90000099417"
+}
+],
+"new": true
+},
+{
 "term": "박정환",
 "traffic": "100+",
 "time": "2027-01-01T03:40:00+00:00",
@@ -4726,24 +4782,6 @@
 "new": true
 },
 {
-"term": "노소영",
-"traffic": "2000+",
-"time": "2027-01-01T03:10:00+00:00",
-"news": [
-{
-"title": "9440억원으로 끝난 ‘세기의 이혼’… 끝나지 않은 ‘선경 300억’",
-"source": "조선일보",
-"link": "https://www.chosun.com/national/court_law/2026/12/30/LQDRG2BZOZEZFLHYK4DHWJMUXI/"
-},
-{
-"title": "‘세기의 재산분할’부터 사상 첫 대법원장 탄핵소추까지 [사법 대전환을 넘어 ①]",
-"source": "이투데이",
-"link": "https://www.etoday.co.kr/news/view/2666593"
-}
-],
-"new": true
-},
-{
 "term": "무역",
 "traffic": "200+",
 "time": "2027-01-01T03:10:00+00:00",
@@ -4762,19 +4800,19 @@
 "new": true
 },
 {
-"term": "джин юн",
-"traffic": "100+",
-"time": "2027-01-01T03:00:00+00:00",
+"term": "노소영",
+"traffic": "2000+",
+"time": "2027-01-01T03:10:00+00:00",
 "news": [
 {
-"title": "В Сеуле умер Джин Юн, превративший Fila в международный бренд",
-"source": "Euronews.com",
-"link": "https://ru.euronews.com/2026/12/31/farewell-to-the-manager-behind-the-global-success-of-the-fila-brand-gene-yoon-has-died-in"
+"title": "9440억원으로 끝난 ‘세기의 이혼’… 끝나지 않은 ‘선경 300억’",
+"source": "조선일보",
+"link": "https://www.chosun.com/national/court_law/2026/12/30/LQDRG2BZOZEZFLHYK4DHWJMUXI/"
 },
 {
-"title": "Компания Misto Holdings скорбит по поводу кончины своего основателя Джина Юна",
-"source": "FashionNetwork Россия",
-"link": "https://ru.fashionnetwork.com/news/Kompaniya-misto-holdings-skorbit-po-povodu-konchiny-svoyego-osnovatelya-dzhina-yuna,1898764.html"
+"title": "‘세기의 재산분할’부터 사상 첫 대법원장 탄핵소추까지 [사법 대전환을 넘어 ①]",
+"source": "이투데이",
+"link": "https://www.etoday.co.kr/news/view/2666593"
 }
 ],
 "new": true
