@@ -1,15 +1,16 @@
 {
-"updated": "2027-01-01T09:28:35.753779+00:00",
+"updated": "2027-01-01T09:30:53.612917+00:00",
 "errors": [],
 "events": [
 {
 "id": "wNISX20270101_00039322100143",
 "first": "2027-01-01T01:43:07+00:00",
 "last": "2027-01-01T09:23:03+00:00",
-"updated": "2027-01-01T09:28:35.753779+00:00",
+"updated": "2027-01-01T09:30:53.612917+00:00",
 "headline": "'강풍경보' 제주 한림항 어선 화재…소방 대응 1단계",
 "cat": "재난",
 "regions": [
+"강원",
 "전남",
 "제주"
 ],
@@ -196,6 +197,20 @@
 "stage": "후속"
 },
 {
+"title": "새해 첫날 강원 곳곳서 차량 사고 잇따라…16명 경상(종합)",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20270101054051062",
+"time": "2027-01-01T08:28:21+00:00",
+"stage": "종합"
+},
+{
+"title": "새해 첫날 강원 곳곳서 차량 사고 잇따라 16명 경상",
+"source": "스페셜타임스",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TQXBrRG9GWnJST1VYMU0wLXpCYUdXc3Jwa2JKTjdQYXdZVE05RUFrX21iRHFiSnFsaW53a2N3eklPSFZUekU2c0xXQ1NCamFtY2RXNXJaUUhOX2xkU0FQbEVqT29OWFhuTktIdDRrNVd2WjQ?oc=5",
+"time": "2027-01-01T08:32:50+00:00",
+"stage": "후속"
+},
+{
 "title": "새해 첫 날 제주 눈길 사고에 어선 화재(종합2보)",
 "source": "뉴시스",
 "link": "https://www.newsis.com/view/NISX20270101_0003932399",
@@ -213,14 +228,18 @@
 "level": "URGENT",
 "latest": "제주 새해 첫날 강풍·폭설…차량 전복·어선 화재 잇따라(종합2보)",
 "tok": [
+"16명",
 "1단계",
 "2척",
 "2척서",
 "4시간",
 "4시간여",
+"강원",
 "강풍",
 "강풍경보",
 "결항",
+"경상",
+"곳곳서",
 "눈길",
 "대응",
 "막바지",
@@ -248,11 +267,7 @@
 "진화",
 "차량",
 "첫날",
-"폭설",
-"피해",
-"한림항",
-"한림항서",
-"항공편"
+"폭설"
 ]
 },
 {
@@ -846,6 +861,40 @@
 "동부",
 "먼바다",
 "풍랑주의보"
+]
+},
+{
+"id": "g4bWtQMDRabV9kck56Ymsoc50846",
+"first": "2027-01-01T08:46:40+00:00",
+"last": "2027-01-01T08:46:40+00:00",
+"updated": "2027-01-01T09:30:53.612917+00:00",
+"headline": "두달만에 8천만원→3억원…경기도 ‘주먹구구 재초환’ 대혼란",
+"cat": "기타",
+"regions": [
+"경기"
+],
+"sources": [
+"매일경제"
+],
+"updates": [
+{
+"title": "[단독] 두달만에 8천만원→3억원…경기도 ‘주먹구구 재초환’ 대혼란",
+"source": "매일경제",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHOExVazM4VXRla2Itc0ctSDBUQ1pQdG0weHBqRjd6aEJ6eEFvdm5nNUVTYWlpWVJZRlNSZ1BEb05jRnNJcWdldDg4bWtQMDRabV9kck56Yms?oc=5",
+"time": "2027-01-01T08:46:40+00:00",
+"stage": "단독"
+}
+],
+"level": "URGENT",
+"latest": "두달만에 8천만원→3억원…경기도 ‘주먹구구 재초환’ 대혼란",
+"tok": [
+"3억원",
+"8천만원",
+"경기",
+"대혼란",
+"두달만",
+"재초환",
+"주먹구구"
 ]
 },
 {
@@ -3718,12 +3767,12 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 4,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "화재": {
-"n30": 3,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -3733,43 +3782,43 @@
 "spike": false
 },
 "정전": {
-"n30": 1,
-"base": 0.1,
-"spike": false
-},
-"폭발": {
-"n30": 4,
-"base": 1.0,
-"spike": false
-},
-"붕괴": {
-"n30": 1,
-"base": 0.1,
-"spike": false
-},
-"대피": {
 "n30": 0,
 "base": 0.1,
 "spike": false
 },
+"폭발": {
+"n30": 1,
+"base": 1.0,
+"spike": false
+},
+"붕괴": {
+"n30": 0,
+"base": 0.1,
+"spike": false
+},
+"대피": {
+"n30": 1,
+"base": 0.1,
+"spike": false
+},
 "미사일": {
-"n30": 2,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 2,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "지하철": {
-"n30": 3,
+"n30": 1,
 "base": 1.1,
 "spike": false
 },
 "사고": {
 "n30": 1,
-"base": 1.7,
+"base": 1.6,
 "spike": false
 },
 "실종": {
@@ -3799,6 +3848,16 @@
 }
 },
 "posts": [
+{
+"text": "#섹트 #섹블 #오프 #만남\n\n섹트 대피소 안 필요하세요?\nt.me/sexxtwit",
+"handle": "fjsnss.bsky.social",
+"name": "fjsnss.bsky.social",
+"time": "2027-01-01T09:28:25.741Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/fjsnss.bsky.social/post/3n5zv3jmyyc2d",
+"term": "대피"
+},
 {
 "text": "이후 1983년 KAL007기 사건이 터지면서 한동안 소련 외교 공관과의 접촉이 차단되었다가, 1984년에 이 조치가 풀리게 된다. 여기에 올림픽 유치와 참가를 비밀리에 소련과 논의하면서 양국간의 비공식적 공식교류는 폭발적으로 늘어남.\n\n그리고 88올림픽때 논의한 결과로 KOTRA 사무소가 생기고 상호 영사처가 설치되고 정상회담도 열리고... 돈도 빌려주고... 그렇게 수교하고...",
 "handle": "nfsc.bsky.social",
@@ -4009,12 +4068,12 @@
 "정전": 0.05,
 "폭발": 0.99,
 "붕괴": 0.05,
-"대피": 0.05,
+"대피": 0.15,
 "미사일": 0.05,
 "속보": 0.05,
-"지하철": 1.12,
-"사고": 1.61,
-"실종": 0.37,
+"지하철": 1.11,
+"사고": 1.55,
+"실종": 0.33,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -4289,14 +4348,14 @@
 "time": "2027-01-01T07:20:00+00:00",
 "news": [
 {
+"title": "대동, 외국계 매각되나…지역 경제계 “기술 유출·사모펀드 표적 우려”",
+"source": "영남일보",
+"link": "https://www.yeongnam.com/web/view.php?key=20261229020079710"
+},
+{
 "title": "‘회생절차 대동’ 협력사 연쇄도산 위기인데…회장은 보유지분 매각중",
 "source": "매일경제 마켓",
 "link": "https://stock.mk.co.kr/news/view/1226272"
-},
-{
-"title": "대동 협력업체 '휘청'…대구시 500억 특별 보증",
-"source": "SBS 뉴스",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918102"
 }
 ],
 "new": true
@@ -4330,9 +4389,9 @@
 "link": "https://d.kbs.co.kr/news/view?newsCode=8752785"
 },
 {
-"title": "'슈퍼 엘니뇨' 떠나고 '라니냐' 온다?...올해 날씨도 심상찮다 [Y녹취록]",
-"source": "YTN",
-"link": "https://www.ytn.co.kr/_ln/0134_202701011112306623"
+"title": "엘니뇨와 북극 소용돌이의 와해, 온난화가 태평양·북극 동시 자극하며 '이상한 겨울' 예고",
+"source": "비즈니스포스트",
+"link": "https://www.businesspost.co.kr/BP?command=article_view&num=455693"
 }
 ],
 "new": true
