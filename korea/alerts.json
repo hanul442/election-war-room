@@ -1,7 +1,39 @@
 {
-"updated": "2027-01-01T02:29:33.911082+00:00",
+"updated": "2027-01-01T02:31:47.641317+00:00",
 "errors": [],
 "events": [
+{
+"id": "wNISX20270101_00039322470230",
+"first": "2027-01-01T02:30:07+00:00",
+"last": "2027-01-01T02:30:07+00:00",
+"updated": "2027-01-01T02:31:47.641317+00:00",
+"headline": "양양 동해고속도로 임시휴게소 인근서 산불",
+"cat": "재난",
+"regions": [
+"강원"
+],
+"sources": [
+"뉴시스"
+],
+"updates": [
+{
+"title": "양양 동해고속도로 임시휴게소 인근서 산불",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20270101_0003932247",
+"time": "2027-01-01T02:30:07+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "양양 동해고속도로 임시휴게소 인근서 산불",
+"tok": [
+"동해고속도",
+"산불",
+"양양",
+"인근서",
+"임시휴게소"
+]
+},
 {
 "id": "BDQWX46NATHP5Z3Z4IWOIJ5M0226",
 "first": "2027-01-01T02:26:01+00:00",
@@ -3988,46 +4020,6 @@
 "종이컵",
 "한파"
 ]
-},
-{
-"id": "tTnFYejd5MndoYXgwSmJPoc52220",
-"first": "2026-12-31T22:20:00+00:00",
-"last": "2026-12-31T22:20:00+00:00",
-"updated": "2026-12-31T22:37:31.333360+00:00",
-"headline": "1월 1일 주식 시장 '휴장'... 새해 첫 거래일은 4일",
-"cat": "기타",
-"regions": [],
-"sources": [
-"금강일보"
-],
-"updates": [
-{
-"title": "[속보] 1월 1일 주식 시장 '휴장'... 새해 첫 거래일은 4일",
-"source": "금강일보",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yMjJGQ1gzNEpnTUpWcEpDMDI5MnhkaVItcTBTaVVPYV85T2NEaUo0cEsyMVJxdzlDeHhJbENKdFRQbXh1d3R0RFVKMnQwSXFuS3czMVh6anUtTnFYejd5MndoYXgwSmJP?oc=5",
-"time": "2026-12-31T22:20:00+00:00",
-"stage": "얼럿"
-},
-{
-"title": "[속보] 1월 1일 주식 시장 '휴장'... 새해 첫 거래일은 4일",
-"source": "금강일보",
-"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FeHQ2dEdUOWFlLU9Ydjd1QlJNdG93Yld3dzZuWGFzYVdNZklIXzlIVm4xb1NUTDhYU0lRR014azJXdkhoMS0waVFZcWtVdUZ3azhQbkx4SGk0NjlHdXpxZXRXUnFENUVHOWc?oc=5",
-"time": "2026-12-31T22:20:00+00:00",
-"stage": "속보"
-}
-],
-"level": "URGENT",
-"latest": "1월 1일 주식 시장 '휴장'... 새해 첫 거래일은 4일",
-"tok": [
-"1월",
-"1일",
-"4일",
-"거래일",
-"새해",
-"시장",
-"주식",
-"휴장"
-]
 }
 ],
 "sns": {
@@ -4048,17 +4040,17 @@
 "spike": false
 },
 "정전": {
-"n30": 2,
+"n30": 1,
 "base": 0.6,
 "spike": false
 },
 "폭발": {
-"n30": 2,
+"n30": 0,
 "base": 0.6,
 "spike": false
 },
 "붕괴": {
-"n30": 3,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -4068,23 +4060,23 @@
 "spike": false
 },
 "미사일": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 4,
+"n30": 1,
 "base": 0.6,
 "spike": false
 },
 "지하철": {
-"n30": 1,
+"n30": 0,
 "base": 0.2,
 "spike": false
 },
 "사고": {
 "n30": 2,
-"base": 2.7,
+"base": 2.6,
 "spike": false
 },
 "실종": {
@@ -4139,7 +4131,7 @@
 "handle": "batmask.bsky.social",
 "name": "BATMASK",
 "time": "2027-01-01T02:11:22.842Z",
-"likes": 0,
+"likes": 1,
 "reposts": 0,
 "url": "https://bsky.app/profile/batmask.bsky.social/post/3n5z4o2luv226",
 "term": "정전"
@@ -4274,16 +4266,16 @@
 "spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.56,
+"화재": 0.5,
 "불났": 0.05,
-"정전": 0.6,
-"폭발": 0.56,
+"정전": 0.64,
+"폭발": 0.5,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.56,
-"지하철": 0.23,
-"사고": 2.6,
+"속보": 0.5,
+"지하철": 0.21,
+"사고": 2.54,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4451,13 +4443,7 @@
 "term": "용인반도체클러스터",
 "traffic": "500+",
 "time": "2027-01-01T01:00:00+00:00",
-"news": [
-{
-"title": "용인 반도체클러스터 시험운전 시작…경기도 합동점검·상시 환경관리체계 가동",
-"source": "한국IT산업뉴스",
-"link": "https://www.koreaiin.com/news/1014939"
-}
-],
+"news": [],
 "new": true
 },
 {
