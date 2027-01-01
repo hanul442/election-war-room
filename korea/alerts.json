@@ -1,7 +1,40 @@
 {
-"updated": "2027-01-01T00:44:52.768324+00:00",
+"updated": "2027-01-01T00:47:08.102312+00:00",
 "errors": [],
 "events": [
+{
+"id": "wNISX20270101_00039321640045",
+"first": "2027-01-01T00:45:21+00:00",
+"last": "2027-01-01T00:45:21+00:00",
+"updated": "2027-01-01T00:47:08.102312+00:00",
+"headline": "눈보라에도 제주 해맞이객 '북적'…\"건강하고 무탈하게\"",
+"cat": "기타",
+"regions": [
+"제주"
+],
+"sources": [
+"뉴시스"
+],
+"updates": [
+{
+"title": "눈보라에도 제주 해맞이객 '북적'…\"건강하고 무탈하게\"",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20270101_0003932164",
+"time": "2027-01-01T00:45:21+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "눈보라에도 제주 해맞이객 '북적'…\"건강하고 무탈하게\"",
+"tok": [
+"건강하고",
+"눈보라에",
+"무탈하게",
+"북적",
+"제주",
+"해맞이객"
+]
+},
 {
 "id": "XZlR6YlJVZVd3ampYTi1Roc50038",
 "first": "2027-01-01T00:38:00+00:00",
@@ -4207,40 +4240,6 @@
 "짝퉁",
 "표지"
 ]
-},
-{
-"id": "2ZtMU5keVhQRDNGbzhVZwoc52000",
-"first": "2026-12-31T20:00:00+00:00",
-"last": "2026-12-31T20:00:00+00:00",
-"updated": "2026-12-31T20:03:20.515316+00:00",
-"headline": "李대통령 \"호황 누리는 업종부터 자발적 맞춤형 상생 모델 마련\"",
-"cat": "정치",
-"regions": [],
-"sources": [
-"머니투데이"
-],
-"updates": [
-{
-"title": "[속보]李대통령 \"호황 누리는 업종부터 자발적 맞춤형 상생 모델 마련\"",
-"source": "머니투데이",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wdEEyc2dwS0VyS0NNbnB3bWJVaUV6d3lfdGp6MXF5MnV2SkJmZXFqQWRqUTR4SzVkTXhQVFY3T2ltenJpaEFITlFRal9adXI4eTRoWGMwaGxIa195NFVrdldORW4zWTRtMDFTadIBckFVX3lxTE9VWFM5c3hOb1U4SWFHOVNtQXNQQTVXQUF3dmF4NXd5UkJVcklHSEpMdHVJUGdiYVcwaUJKUjBDN2YxLVFLMWdxREVYWUZQSTl4UnlVSVREMnQ1YkxwTkZrOTU0Z2ZtMU5keVhQRDNGbzhVZw?oc=5",
-"time": "2026-12-31T20:00:00+00:00",
-"stage": "얼럿"
-}
-],
-"level": "URGENT",
-"latest": "李대통령 \"호황 누리는 업종부터 자발적 맞춤형 상생 모델 마련\"",
-"tok": [
-"李대통령",
-"누리",
-"마련",
-"맞춤형",
-"모델",
-"상생",
-"업종부터",
-"자발적",
-"호황"
-]
 }
 ],
 "sns": {
@@ -4261,12 +4260,12 @@
 "spike": false
 },
 "정전": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "폭발": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -4286,9 +4285,9 @@
 "spike": false
 },
 "속보": {
-"n30": 8,
+"n30": 3,
 "base": 0.3,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 1,
@@ -4297,7 +4296,7 @@
 },
 "사고": {
 "n30": 1,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "실종": {
@@ -4499,27 +4498,19 @@
 "url": "https://www.youtube.com/watch?v=hlyov3hbsa4"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 8,
-"base": 0.3,
-"spike": true,
-"since": "2027-01-01T00:44:52.768324+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.13,
+"폭발": 0.12,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.3,
+"속보": 0.27,
 "지하철": 0.05,
-"사고": 0.44,
+"사고": 0.4,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
