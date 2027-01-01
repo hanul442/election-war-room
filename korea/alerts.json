@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T09:49:09.963608+00:00",
+"updated": "2027-01-01T09:51:25.592750+00:00",
 "errors": [],
 "events": [
 {
@@ -3783,39 +3783,6 @@
 "해킹",
 "확인"
 ]
-},
-{
-"id": "lmazgxNmpETVRPMmZESTgoc50350",
-"first": "2027-01-01T03:50:41+00:00",
-"last": "2027-01-01T03:50:41+00:00",
-"updated": "2027-01-01T03:55:42.084953+00:00",
-"headline": "연말 이별 다툼 끝 끔찍한 참극...연인 살해한 30대",
-"cat": "기타",
-"regions": [],
-"sources": [
-"경기일보"
-],
-"updates": [
-{
-"title": "[속보] 연말 이별 다툼 끝 끔찍한 참극...연인 살해한 30대",
-"source": "경기일보",
-"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93VndMN0NaR21IeTY0TVU4N1lLZEVYRk1jMWl5V2JLQk9sSm5vaHl0UTZKV3ZBbDB1cmF3REZmT0dSWHJ4Q3ZTdUZPdmlmazgxNmpETVRPMmZESTg?oc=5",
-"time": "2027-01-01T03:50:41+00:00",
-"stage": "얼럿"
-}
-],
-"level": "URGENT",
-"latest": "연말 이별 다툼 끝 끔찍한 참극...연인 살해한 30대",
-"tok": [
-"30대",
-"끔찍한",
-"다툼",
-"살해한",
-"연말",
-"연인",
-"이별",
-"참극"
-]
 }
 ],
 "sns": {
@@ -3826,7 +3793,7 @@
 "spike": false
 },
 "화재": {
-"n30": 0,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
@@ -3841,8 +3808,8 @@
 "spike": false
 },
 "폭발": {
-"n30": 0,
-"base": 1.0,
+"n30": 2,
+"base": 0.9,
 "spike": false
 },
 "붕괴": {
@@ -3851,7 +3818,7 @@
 "spike": false
 },
 "대피": {
-"n30": 1,
+"n30": 2,
 "base": 0.6,
 "spike": false
 },
@@ -3861,23 +3828,23 @@
 "spike": false
 },
 "속보": {
-"n30": 4,
+"n30": 6,
 "base": 0.1,
-"spike": false
+"spike": true
 },
 "지하철": {
-"n30": 3,
-"base": 0.7,
+"n30": 2,
+"base": 0.6,
 "spike": false
 },
 "사고": {
 "n30": 6,
-"base": 2.6,
+"base": 3.0,
 "spike": false
 },
 "실종": {
 "n30": 1,
-"base": 0.3,
+"base": 0.4,
 "spike": false
 },
 "단수": {
@@ -3902,6 +3869,36 @@
 }
 },
 "posts": [
+{
+"text": "📰 [재난 속보 · 화재·폭발]\n\n군산시 오식도동 상가에서 화재 발생, 3명 고립 후 2명 자력 탈출, 1명 구조됨.\n📍 전북 군산시\n\n(AI 요약 · 원문은 아래 기사)",
+"handle": "bsky.korea-alert.co.kr",
+"name": "bsky.korea-alert.co.kr",
+"time": "2027-01-01T09:49:09.652Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/bsky.korea-alert.co.kr/post/3n5zwalrtmbsl",
+"term": "화재"
+},
+{
+"text": "📰 [재난 속보 · 화재·폭발]\n\n전주시 완산구 효자동 음식점에서 화재 발생, 100여명 대피 및 3명 병원 이송됨.\n📍 전북 전주시\n\n(AI 요약 · 원문은 아래 기사)",
+"handle": "bsky.korea-alert.co.kr",
+"name": "bsky.korea-alert.co.kr",
+"time": "2027-01-01T09:49:09.647Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/bsky.korea-alert.co.kr/post/3n5zwalrtkfsl",
+"term": "화재"
+},
+{
+"text": "속보: 🇨🇳 중국은 최소 2042년까지 중국산 자동차를 금지하는 미국 법률에 대해 '단호한 대응 조치'를 시행하겠다고 밝혔습니다.",
+"handle": "spectatorindexko.bsky.social",
+"name": "The Spectator Index 한국어",
+"time": "2027-01-01T09:48:53.542Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n5zwa5rnrs2x",
+"term": "속보"
+},
 {
 "text": "금요일 오전 나하리야 소콜로프 해변에서 익수 사고를 당한 50대 남성이 유나이티드 하찰라 구급대원들의 소생 노력에도 불구하고 숨졌다.\n\n#나하리야",
 "handle": "ko.israel.fm",
@@ -4125,20 +4122,28 @@
 "url": "https://www.youtube.com/watch?v=7qAUGc2jjKM"
 }
 ],
-"spikes": [],
+"spikes": [
+{
+"term": "속보",
+"n30": 6,
+"base": 0.1,
+"spike": true,
+"since": "2027-01-01T09:51:25.592750+00:00"
+}
+],
 "baseline": {
 "지진": 0.05,
-"화재": 0.05,
+"화재": 0.25,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.89,
+"폭발": 1.0,
 "붕괴": 0.05,
-"대피": 0.64,
+"대피": 0.78,
 "미사일": 0.05,
-"속보": 0.05,
-"지하철": 0.63,
-"사고": 2.97,
-"실종": 0.42,
+"속보": 0.35,
+"지하철": 0.57,
+"사고": 3.27,
+"실종": 0.48,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
