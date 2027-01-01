@@ -1,7 +1,41 @@
 {
-"updated": "2027-01-01T22:22:50.022532+00:00",
+"updated": "2027-01-01T22:25:02.543146+00:00",
 "errors": [],
 "events": [
+{
+"id": "wNISX20270102_00039324982223",
+"first": "2027-01-01T22:23:05+00:00",
+"last": "2027-01-01T22:23:05+00:00",
+"updated": "2027-01-01T22:25:02.543146+00:00",
+"headline": "강원 새해 첫 주말 '냉동고 한파'…3일 밤부터 눈",
+"cat": "재난",
+"regions": [
+"강원"
+],
+"sources": [
+"뉴시스"
+],
+"updates": [
+{
+"title": "강원 새해 첫 주말 '냉동고 한파'…3일 밤부터 눈",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20270102_0003932498",
+"time": "2027-01-01T22:23:05+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "강원 새해 첫 주말 '냉동고 한파'…3일 밤부터 눈",
+"tok": [
+"3일",
+"강원",
+"냉동고",
+"밤부터",
+"새해",
+"주말",
+"한파"
+]
+},
 {
 "id": "viewAKR202701020096000722214",
 "first": "2027-01-01T22:14:31+00:00",
@@ -1611,7 +1645,7 @@
 },
 "사고": {
 "n30": 2,
-"base": 0.9,
+"base": 1.0,
 "spike": false
 },
 "실종": {
@@ -1839,7 +1873,7 @@
 "n30": 5,
 "base": 0.4,
 "spike": true,
-"since": "2027-01-01T22:22:50.022532+00:00"
+"since": "2027-01-01T22:25:02.543146+00:00"
 }
 ],
 "baseline": {
@@ -1847,13 +1881,13 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.07,
-"붕괴": 0.56,
+"폭발": 0.06,
+"붕괴": 0.5,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.39,
+"속보": 0.35,
 "지하철": 0.05,
-"사고": 1.04,
+"사고": 1.14,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -2038,8 +2072,26 @@
 },
 "trends": [
 {
-"term": "중국",
+"term": "사관학교",
 "traffic": "100+",
+"time": "2027-01-01T21:20:00+00:00",
+"news": [
+{
+"title": "육군3사관학교 모집홍보로 지난해 지원율 2배 증가…정시 지원자 수 7년 만에 증가세로",
+"source": "문화일보",
+"link": "https://www.munhwa.com/article/11642713"
+},
+{
+"title": "서울 중장년취업사관학교에 3만3000여명 참여…6300여명에 일자리",
+"source": "헤럴드경제 미주판",
+"link": "https://www.heraldk.com/article/2026123114470343841"
+}
+],
+"new": true
+},
+{
+"term": "중국",
+"traffic": "200+",
 "time": "2027-01-01T21:00:00+00:00",
 "news": [
 {
@@ -2128,6 +2180,24 @@
 "new": true
 },
 {
+"term": "김장훈",
+"traffic": "200+",
+"time": "2027-01-01T16:20:00+00:00",
+"news": [
+{
+"title": "가수 김장훈, 기름 덮친 제주로…\"함께 기름 닦으러 오세요\"",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20270101053300056"
+},
+{
+"title": "진도 충돌 선박의 국적을 언론이 숨기고 있다?…SNS에 퍼진 음모론",
+"source": "주간경향",
+"link": "https://weekly.khan.co.kr/article/202701011537001"
+}
+],
+"new": true
+},
+{
 "term": "엄지성",
 "traffic": "2000+",
 "time": "2027-01-01T16:10:00+00:00",
@@ -2164,24 +2234,6 @@
 "new": true
 },
 {
-"term": "al-nassr vs al-hilal",
-"traffic": "500+",
-"time": "2027-01-01T16:10:00+00:00",
-"news": [
-{
-"title": "Al-Nassr Hosts Al-Hilal in Crucial Riyadh Derby as Saudi Title Race Tightens",
-"source": "재경일보",
-"link": "https://news.jkn.co.kr/editions/english/post/1220745"
-},
-{
-"title": "Postecoglou: We deserved to score, I take full responsibility and we have not lost the league",
-"source": "Goal.com",
-"link": "https://www.goal.com/en-in/news/postecoglou-we-deserved-to-score-i-take-full-responsibility-and-we-have-not-lost-the-league/blt645dbcc0a60bd965"
-}
-],
-"new": true
-},
-{
 "term": "롯데하이마트",
 "traffic": "500+",
 "time": "2027-01-01T16:10:00+00:00",
@@ -2195,24 +2247,6 @@
 "title": "삼성전자, 1월부터 '2027 세일 페스타'...스마트폰 포함",
 "source": "지디넷코리아",
 "link": "https://zdnet.co.kr/view/?no=20261228082143"
-}
-],
-"new": true
-},
-{
-"term": "알나스르 대 알힐랄",
-"traffic": "1000+",
-"time": "2027-01-01T16:00:00+00:00",
-"news": [
-{
-"title": "[사우디 리그] 호날두, 슈팅으로 워밍업",
-"source": "국제뉴스",
-"link": "https://www.gukjenews.com/news/articleView.html?idxno=3798865"
-},
-{
-"title": "인자기: 훈련은 빠졌지만 더비는 뛰었다, 스태프 9명 있어 행운",
-"source": "懂球帝",
-"link": "https://m.dongqiudi.com/ko/article/100115060"
 }
 ],
 "new": true
