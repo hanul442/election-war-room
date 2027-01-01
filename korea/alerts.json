@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T17:42:57.064885+00:00",
+"updated": "2027-01-01T17:45:12.671575+00:00",
 "errors": [],
 "events": [
 {
@@ -1356,12 +1356,12 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 4,
 "base": 0.1,
-"spike": true
+"spike": false
 },
 "붕괴": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -1377,7 +1377,7 @@
 },
 "속보": {
 "n30": 2,
-"base": 0.1,
+"base": 0.2,
 "spike": false
 },
 "지하철": {
@@ -1620,17 +1620,9 @@
 "url": "https://www.youtube.com/watch?v=PYSfYdJN2W0"
 }
 ],
-"spikes": [
-{
-"term": "폭발",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2027-01-01T17:42:57.064885+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.15,
+"지진": 0.24,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
@@ -1638,9 +1630,9 @@
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.23,
+"속보": 0.31,
 "지하철": 0.05,
-"사고": 1.78,
+"사고": 1.8,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -1965,14 +1957,14 @@
 "time": "2027-01-01T14:10:00+00:00",
 "news": [
 {
-"title": "Swansea City 3-1 Charlton Athletic: Freyr Alexandersson claims first Swans home win",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/cm4gg348r84lt"
+"title": "Leonard Williams: Seahawks felt “disrespected” by Rams’ fourth-down QB sneak",
+"source": "NBC Sports",
+"link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/leonard-williams-seahawks-felt-disrespected-by-rams-fourth-down-qb-sneak"
 },
 {
-"title": "Preview: Swansea City vs Charlton Athletic - prediction, team news, lineups",
-"source": "Sports Mole",
-"link": "https://www.sportsmole.co.uk/football/swansea-city/preview/swansea-vs-charlton-prediction-team-news-lineups_612108.html"
+"title": "Smith-Njigba keeps pace for single-season receiving record with 121 yards",
+"source": "ESPN",
+"link": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record"
 }
 ],
 "new": true
