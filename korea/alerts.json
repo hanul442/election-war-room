@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T07:28:00.215295+00:00",
+"updated": "2027-01-01T07:30:19.967207+00:00",
 "errors": [],
 "events": [
 {
@@ -71,7 +71,7 @@
 "id": "ssutm_campaigntotal_news0537",
 "first": "2027-01-01T05:37:00+00:00",
 "last": "2027-01-01T07:17:20+00:00",
-"updated": "2027-01-01T07:21:07.393521+00:00",
+"updated": "2027-01-01T07:30:19.967207+00:00",
 "headline": "인도령 카슈미르 눈사태 사망자 65명 넘어···추가 폭설 예보",
 "cat": "재난",
 "regions": [],
@@ -115,6 +115,13 @@
 "title": "인도령 카슈미르 눈사태로 65명 이상 숨진 것으로 추정",
 "source": "스페셜타임스",
 "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FdThUSjFNVzJDOEltdlJ3bXcxaWg0YTRibWZGbUJMMnM1QVgwcUFFVHVWaWV1elVHUGxSbnh0Q3R0WTRCSnRfNVFjbUhVUkZTR2R5TXlEcDgzemhEUkZsbXJZdkE4dzFMQTJuSGlIWTdoUQ?oc=5",
+"time": "2027-01-01T07:17:20+00:00",
+"stage": "후속"
+},
+{
+"title": "인도령 카슈미르 눈사태로 65명 이상 숨진 것으로 추정",
+"source": "스페셜타임스",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pd0MwbjBLT0ZQT1JUVWUyZEhtd0UwaS04YVVyUHFxSzlQU1FULXpnSXB0cjFvOHJxa0V1bGlfbExrYXFhV1lHNkdxakZrOVhmYnhSZVJhZEtmSTBjbndBWlR5MHBCX3ZmazNVemEyeTRfdXM?oc=5",
 "time": "2027-01-01T07:17:20+00:00",
 "stage": "후속"
 }
@@ -3645,13 +3652,13 @@
 "spike": false
 },
 "미사일": {
-"n30": 1,
+"n30": 0,
 "base": 0.7,
 "spike": false
 },
 "속보": {
 "n30": 7,
-"base": 0.1,
+"base": 0.2,
 "spike": true
 },
 "지하철": {
@@ -3661,7 +3668,7 @@
 },
 "사고": {
 "n30": 2,
-"base": 0.9,
+"base": 1.0,
 "spike": false
 },
 "실종": {
@@ -3882,16 +3889,6 @@
 "time": "2027-01-01T07:02:25Z",
 "term": "화재",
 "url": "https://www.youtube.com/watch?v=MhH7SzPIhyM"
-},
-{
-"text": "북한 탄도미사일 요격 성공 선언, 신형 지대공미사일 공장 공개까지…한반도 안보 방정식 흔들\n\n김정은이 신형 지대공미사일로 탄도미사일 요격에 성공했다고 선언했습니다. 북한이 요격 능력을 공개 주장한 것은 처음으로, 한미 연합방위 전략에 근본적 재검토를 요구하는 사건입니다. 러시아 기술 이전 의혹과 파병 사상자 7,058명의 맥락까지 정리했습니다.\n\nm.blog.naver.com/hampi2/2",
-"handle": "hampi2.bsky.social",
-"name": "hampi2.bsky.social",
-"time": "2027-01-01T07:00:19.349Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/hampi2.bsky.social/post/3n5zmsi2bgk2d",
-"term": "미사일"
 }
 ],
 "spikes": [
@@ -3900,28 +3897,28 @@
 "n30": 7,
 "base": 0.1,
 "spike": true,
-"since": "2027-01-01T07:28:00.215295+00:00"
+"since": "2027-01-01T07:30:19.967207+00:00"
 },
 {
 "term": "속보",
 "n30": 7,
-"base": 0.1,
+"base": 0.2,
 "spike": true,
-"since": "2027-01-01T07:28:00.215295+00:00"
+"since": "2027-01-01T07:30:19.967207+00:00"
 }
 ],
 "baseline": {
-"지진": 0.17,
+"지진": 0.15,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.06,
+"폭발": 0.05,
 "붕괴": 0.05,
 "대피": 0.05,
-"미사일": 0.74,
-"속보": 0.24,
-"지하철": 0.6,
-"사고": 0.98,
+"미사일": 0.67,
+"속보": 0.32,
+"지하철": 0.64,
+"사고": 1.08,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
