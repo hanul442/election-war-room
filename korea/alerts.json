@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T10:18:50.674003+00:00",
+"updated": "2027-01-01T10:21:07.394767+00:00",
 "errors": [],
 "events": [
 {
@@ -3833,8 +3833,8 @@
 "spike": false
 },
 "화재": {
-"n30": 3,
-"base": 1.4,
+"n30": 1,
+"base": 1.5,
 "spike": false
 },
 "불났": {
@@ -3848,7 +3848,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 5,
+"n30": 3,
 "base": 1.7,
 "spike": false
 },
@@ -3858,17 +3858,17 @@
 "spike": false
 },
 "대피": {
-"n30": 1,
+"n30": 0,
 "base": 1.1,
 "spike": false
 },
 "미사일": {
 "n30": 3,
-"base": 0.2,
+"base": 0.3,
 "spike": false
 },
 "속보": {
-"n30": 4,
+"n30": 1,
 "base": 2.2,
 "spike": false
 },
@@ -3879,12 +3879,12 @@
 },
 "사고": {
 "n30": 2,
-"base": 3.9,
+"base": 3.7,
 "spike": false
 },
 "실종": {
 "n30": 0,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "단수": {
@@ -4073,36 +4073,6 @@
 "time": "2027-01-01T09:56:17Z",
 "term": "폭발",
 "url": "https://www.youtube.com/watch?v=KLZg2_0ZLHA"
-},
-{
-"text": "📰 [재난 속보 · 화재·폭발]\n\n군산시 오식도동 상가에서 화재 발생, 3명 고립 후 2명 자력 탈출, 1명 구조됨.\n📍 전북 군산시\n\n(AI 요약 · 원문은 아래 기사)",
-"handle": "bsky.korea-alert.co.kr",
-"name": "bsky.korea-alert.co.kr",
-"time": "2027-01-01T09:49:09.652Z",
-"likes": 0,
-"reposts": 1,
-"url": "https://bsky.app/profile/bsky.korea-alert.co.kr/post/3n5zwalrtmbsl",
-"term": "화재"
-},
-{
-"text": "📰 [재난 속보 · 화재·폭발]\n\n전주시 완산구 효자동 음식점에서 화재 발생, 100여명 대피 및 3명 병원 이송됨.\n📍 전북 전주시\n\n(AI 요약 · 원문은 아래 기사)",
-"handle": "bsky.korea-alert.co.kr",
-"name": "bsky.korea-alert.co.kr",
-"time": "2027-01-01T09:49:09.647Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/bsky.korea-alert.co.kr/post/3n5zwalrtkfsl",
-"term": "화재"
-},
-{
-"text": "속보: 🇨🇳 중국은 최소 2042년까지 중국산 자동차를 금지하는 미국 법률에 대해 '단호한 대응 조치'를 시행하겠다고 밝혔습니다.",
-"handle": "spectatorindexko.bsky.social",
-"name": "The Spectator Index 한국어",
-"time": "2027-01-01T09:48:53.542Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n5zwa5rnrs2x",
-"term": "속보"
 }
 ],
 "spikes": [
@@ -4111,22 +4081,22 @@
 "n30": 6,
 "base": 0.2,
 "spike": true,
-"since": "2027-01-01T10:18:50.674003+00:00"
+"since": "2027-01-01T10:21:07.394767+00:00"
 }
 ],
 "baseline": {
 "지진": 0.05,
-"화재": 1.5,
+"화재": 1.35,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.71,
+"폭발": 1.54,
 "붕괴": 0.05,
-"대피": 1.05,
-"미사일": 0.32,
-"속보": 2.24,
-"지하철": 0.16,
-"사고": 3.69,
-"실종": 0.59,
+"대피": 0.95,
+"미사일": 0.39,
+"속보": 2.02,
+"지하철": 0.14,
+"사고": 3.52,
+"실종": 0.53,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
