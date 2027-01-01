@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T19:42:41.589042+00:00",
+"updated": "2027-01-01T19:44:54.416129+00:00",
 "errors": [],
 "events": [
 {
@@ -1273,7 +1273,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -1293,7 +1293,7 @@
 "spike": false
 },
 "속보": {
-"n30": 11,
+"n30": 10,
 "base": 0.7,
 "spike": true
 },
@@ -1304,7 +1304,7 @@
 },
 "사고": {
 "n30": 1,
-"base": 1.5,
+"base": 1.4,
 "spike": false
 },
 "실종": {
@@ -1566,24 +1566,24 @@
 "spikes": [
 {
 "term": "속보",
-"n30": 11,
+"n30": 10,
 "base": 0.7,
 "spike": true,
-"since": "2027-01-01T19:42:41.589042+00:00"
+"since": "2027-01-01T19:44:54.416129+00:00"
 }
 ],
 "baseline": {
-"지진": 0.14,
+"지진": 0.13,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
 "붕괴": 0.05,
 "대피": 0.05,
-"미사일": 1.07,
-"속보": 0.71,
+"미사일": 1.06,
+"속보": 0.74,
 "지하철": 0.05,
-"사고": 1.43,
+"사고": 1.39,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -1795,6 +1795,24 @@
 },
 "trends": [
 {
+"term": "서울역",
+"traffic": "10000+",
+"time": "2027-01-01T16:40:00+00:00",
+"news": [
+{
+"title": "[속보] 서울역 진입하던 KTX, 선로 무단진입자와 접촉해 정차···1명 병원 이송",
+"source": "경향신문",
+"link": "https://www.khan.co.kr/article/202701012316001"
+},
+{
+"title": "서울역 선로서 KTX열차·20대 충돌...승객 800명 '발동동'",
+"source": "YTN",
+"link": "https://www.ytn.co.kr/_cs/_ln_0103_202701020047313249_005.html"
+}
+],
+"new": true
+},
+{
 "term": "엄지성",
 "traffic": "1000+",
 "time": "2027-01-01T16:10:00+00:00",
@@ -1813,24 +1831,6 @@
 "new": true
 },
 {
-"term": "al-nassr vs al-hilal",
-"traffic": "500+",
-"time": "2027-01-01T16:10:00+00:00",
-"news": [
-{
-"title": "Licensable picture: Saudi Pro League - Al Nassr v Al Hilal",
-"source": "Reuters Connect",
-"link": "https://www.reutersconnect.com/item/saudi-pro-league-al-nassr-v-al-hilal/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX1VQMUVOMTExQlVXMUo"
-},
-{
-"title": "Today's match schedule and broadcast channels: Al Nassr and Al Hilal in the Riyadh derby, and Al Ahly face Suez Petrojet",
-"source": "صوت الإمارات",
-"link": "https://www.voiceofemirates.com/en/sport/2027/01/01/todays-match-schedule-and-broadcast-channels-al-nassr-and-al-hilal-in-the-riyadh-derby-and-al-ahly-face-suez-petrojet/"
-}
-],
-"new": true
-},
-{
 "term": "종합병원",
 "traffic": "200+",
 "time": "2027-01-01T16:10:00+00:00",
@@ -1844,6 +1844,24 @@
 "title": "공공기관·상급종합병원 놓친 강원 동해안…성장·의료 해법 찾을까",
 "source": "뉴스1",
 "link": "https://www.news1.kr/local/kangwon/6404393"
+}
+],
+"new": true
+},
+{
+"term": "al-nassr vs al-hilal",
+"traffic": "500+",
+"time": "2027-01-01T16:10:00+00:00",
+"news": [
+{
+"title": "Licensable picture: Saudi Pro League - Al Nassr v Al Hilal",
+"source": "Reuters Connect",
+"link": "https://www.reutersconnect.com/item/saudi-pro-league-al-nassr-v-al-hilal/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX1VQMUVOMTExQlVXMUo"
+},
+{
+"title": "Today's match schedule and broadcast channels: Al Nassr and Al Hilal in the Riyadh derby, and Al Ahly face Suez Petrojet",
+"source": "صوت الإمارات",
+"link": "https://www.voiceofemirates.com/en/sport/2027/01/01/todays-match-schedule-and-broadcast-channels-al-nassr-and-al-hilal-in-the-riyadh-derby-and-al-ahly-face-suez-petrojet/"
 }
 ],
 "new": true
@@ -1952,24 +1970,6 @@
 "title": "Swansea City 3-1 Charlton Athletic: Zan Vipotnik nets as Swans cruise past Addicks",
 "source": "Sky Sports",
 "link": "https://www.skysports.com/football/news/13628869/swansea-city-3-1-charlton-athletic-zan-vipotnik-nets-as-swans-cruise-past-addicks"
-}
-],
-"new": true
-},
-{
-"term": "박해진",
-"traffic": "100+",
-"time": "2027-01-01T13:50:00+00:00",
-"news": [
-{
-"title": "굿파트너2 13회 다시보기 : 믿음의 대가",
-"source": "programs.sbs.co.kr",
-"link": "https://programs.sbs.co.kr/drama/goodpartner2/vod/88591/22000641870"
-},
-{
-"title": "완전한 가정보다 행복한 가정을 [콘텐츠의 순간들]",
-"source": "시사IN",
-"link": "https://www.sisain.co.kr/news/articleView.html?idxno=59070"
 }
 ],
 "new": true
