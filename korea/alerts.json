@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T16:58:51.066356+00:00",
+"updated": "2027-01-01T17:02:03.653862+00:00",
 "errors": [],
 "events": [
 {
@@ -1443,49 +1443,6 @@
 "정전",
 "첫날"
 ]
-},
-{
-"id": "zWmJwb09YRndOcW45N3BSoc51016",
-"first": "2027-01-01T10:16:52+00:00",
-"last": "2027-01-01T11:01:23+00:00",
-"updated": "2027-01-01T11:27:37.581709+00:00",
-"headline": "길가에서 채무자 마구 폭행한 40대 “빌린 돈 안 갚고 약 올려서”…징역 8개월",
-"cat": "기타",
-"regions": [],
-"sources": [
-"서울신문",
-"스페셜타임스"
-],
-"updates": [
-{
-"title": "[속보] 길가에서 채무자 마구 폭행한 40대 “빌린 돈 안 갚고 약 올려서”…징역 8개월",
-"source": "서울신문",
-"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aNTE5Ykx2V1FhbVdZUWFXb0dXeHdqX0pkUDlQMGp0ajFlS2Z5M09TbENyZ0tyUUNfaTZFUFZxSXB5RnpQUE5VVjV2TURfWUM0bGFEOXhYTDNDRU1WcUhLWnFteUIzWmJwb09YRndOcW45N3BS?oc=5",
-"time": "2027-01-01T10:16:52+00:00",
-"stage": "얼럿"
-},
-{
-"title": "길가에서 채무자 폭행한 40대 징역 8개월",
-"source": "스페셜타임스",
-"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oQ2lZQWpsMGxXRFVSNTJpcWZIQmVnLTdER0N3VzdDWGdPVkhGS2V3cnJXbmJWLWswMGV6ajFVT3MtdjM4Z0hpZ3ZwUzJLX3M2eGN5ZFMxRTFwbkRlR0pwZ1FHaTRRSTZzaUVGZXJ5ajRKQQ?oc=5",
-"time": "2027-01-01T11:01:23+00:00",
-"stage": "후속"
-}
-],
-"level": "URGENT",
-"latest": "길가에서 채무자 폭행한 40대 징역 8개월",
-"tok": [
-"40대",
-"8개월",
-"갚고",
-"길가에서",
-"마구",
-"빌린",
-"올려서",
-"징역",
-"채무자",
-"폭행한"
-]
 }
 ],
 "sns": {
@@ -1511,8 +1468,8 @@
 "spike": false
 },
 "폭발": {
-"n30": 4,
-"base": 0.3,
+"n30": 3,
+"base": 0.2,
 "spike": false
 },
 "붕괴": {
@@ -1531,18 +1488,18 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 4,
 "base": 0.7,
-"spike": true
+"spike": false
 },
 "지하철": {
-"n30": 3,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
 "사고": {
 "n30": 1,
-"base": 1.2,
+"base": 1.1,
 "spike": false
 },
 "실종": {
@@ -1755,27 +1712,19 @@
 "url": "https://www.youtube.com/watch?v=O0Biw26PRBQ"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 0.7,
-"spike": true,
-"since": "2027-01-01T16:58:51.066356+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.24,
+"폭발": 0.22,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.71,
-"지하철": 0.12,
-"사고": 1.14,
+"속보": 0.74,
+"지하철": 0.11,
+"사고": 1.13,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
