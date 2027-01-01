@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T02:49:56.845767+00:00",
+"updated": "2027-01-01T02:52:14.773141+00:00",
 "errors": [],
 "events": [
 {
@@ -269,7 +269,7 @@
 "id": "DFXaXIzQWRsQUhnT0ZOdwoc50120",
 "first": "2027-01-01T01:20:01+00:00",
 "last": "2027-01-01T02:42:35+00:00",
-"updated": "2027-01-01T02:45:24.666710+00:00",
+"updated": "2027-01-01T02:52:14.773141+00:00",
 "headline": "\"함께 성장하는 대한민국\"...李대통령, 현충원 참배로 2027년 첫 행보",
 "cat": "정치",
 "regions": [],
@@ -278,6 +278,7 @@
 "SBS",
 "경향신문",
 "뉴시스",
+"세계일보",
 "연합뉴스",
 "조선일보"
 ],
@@ -346,6 +347,13 @@
 "stage": "종합"
 },
 {
+"title": "[속보] 차기 대통령 적합도…오세훈 20.3%·한동훈 14.2%·장동혁 11.6%·김민석 10.0% [에이스리서치]",
+"source": "세계일보",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kNVNYTXlFSkNFTl9FbTcxU0xMbkNvbVpCUEhENENUc3k2aVlrZWdTM19kUkRfMjE1NjRCT3Y4V3psaVZZaGJTOTVGSkRJRDc0OWsxNXhGVEPSAVdBVV95cUxNWFNkZUItbFBLZzZBQnE5S1k5ZmM4ajZILWRmWGI2QnVLdHRxXzBRQThsbjJ3MTRjUmU5Yy1jdTRaS0w4NmdVRnM5SzZWT1VBeFp0bDlfMTg?oc=5",
+"time": "2027-01-01T01:56:44+00:00",
+"stage": "속보"
+},
+{
 "title": "이 대통령, 새해 첫날 현충원 참배…\"양극화 해결에 총력\"",
 "source": "SBS",
 "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919445&plink=RSSLINK&cooper=RSSREADER",
@@ -400,6 +408,7 @@
 "성장하",
 "시작",
 "양극화",
+"에이스리서치",
 "열겠다",
 "오세훈",
 "의장",
@@ -415,8 +424,7 @@
 "찾은",
 "첫날",
 "총력",
-"함께",
-"해결"
+"한동훈"
 ]
 },
 {
@@ -4126,7 +4134,7 @@
 },
 "정전": {
 "n30": 0,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "폭발": {
@@ -4150,18 +4158,18 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 4,
 "base": 0.2,
-"spike": true
+"spike": false
 },
 "지하철": {
-"n30": 3,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
 "사고": {
 "n30": 1,
-"base": 2.1,
+"base": 2.0,
 "spike": false
 },
 "실종": {
@@ -4391,27 +4399,19 @@
 "url": "https://www.youtube.com/watch?v=rtsgyskoj4I"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 0.2,
-"spike": true,
-"since": "2027-01-01T02:49:56.845767+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.22,
+"화재": 0.2,
 "불났": 0.05,
-"정전": 0.5,
-"폭발": 0.22,
+"정전": 0.45,
+"폭발": 0.2,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.22,
-"지하철": 0.1,
-"사고": 1.97,
+"속보": 0.2,
+"지하철": 0.09,
+"사고": 1.87,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
