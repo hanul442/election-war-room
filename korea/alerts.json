@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T04:50:08.337966+00:00",
+"updated": "2027-01-01T04:52:24.237854+00:00",
 "errors": [],
 "events": [
 {
@@ -4187,12 +4187,12 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 1,
+"n30": 0,
 "base": 0.8,
 "spike": false
 },
 "화재": {
-"n30": 2,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -4227,9 +4227,9 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
-"base": 1.0,
-"spike": true
+"n30": 4,
+"base": 0.9,
+"spike": false
 },
 "지하철": {
 "n30": 1,
@@ -4238,7 +4238,7 @@
 },
 "사고": {
 "n30": 1,
-"base": 1.7,
+"base": 1.6,
 "spike": false
 },
 "실종": {
@@ -4360,16 +4360,6 @@
 "url": "https://www.youtube.com/watch?v=JWH_UBDrUJA"
 },
 {
-"text": "【지진 정보】일본 시간 1월 1일 13:15경\n진원: Amakusa and Ashikita Region, Kumamoto Prefecture (M2.4, 매우 얕음)\n최대 진도: 1\n진도 1: 구마모토현\n이 지진으로 인한 쓰나미 걱정은 없습니다.\n(일본 기상청 발표)\n#일본 #지진 #방재",
-"handle": "ko.soramoyou.yk-planning.jp",
-"name": "Soramoyou 한국어",
-"time": "2027-01-01T04:20:33.147Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/ko.soramoyou.yk-planning.jp/post/3n5zdv244yl2i",
-"term": "지진"
-},
-{
 "platform": "YouTube",
 "text": "🔥 새해 첫날 제주 한림항 어선 화재",
 "handle": "UChmtICPxQjcfJkD8LhY9tLQ",
@@ -4442,17 +4432,9 @@
 "url": "https://www.youtube.com/watch?v=FTKmA1qgIas"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 1.0,
-"spike": true,
-"since": "2027-01-01T04:50:08.337966+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.78,
+"지진": 0.7,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
@@ -4460,9 +4442,9 @@
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.88,
+"속보": 0.79,
 "지하철": 0.05,
-"사고": 1.62,
+"사고": 1.56,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
