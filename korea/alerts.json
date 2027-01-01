@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T17:11:00.875061+00:00",
+"updated": "2027-01-01T17:13:15.469424+00:00",
 "errors": [],
 "events": [
 {
@@ -1469,7 +1469,7 @@
 },
 "폭발": {
 "n30": 1,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "붕괴": {
@@ -1483,12 +1483,12 @@
 "spike": false
 },
 "미사일": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 3,
+"n30": 2,
 "base": 0.6,
 "spike": false
 },
@@ -1718,13 +1718,13 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.14,
+"폭발": 0.13,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.56,
-"지하철": 0.07,
-"사고": 1.43,
+"속보": 0.5,
+"지하철": 0.06,
+"사고": 1.49,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -1900,6 +1900,60 @@
 },
 "trends": [
 {
+"term": "al-nassr vs al-hilal",
+"traffic": "200+",
+"time": "2027-01-01T16:10:00+00:00",
+"news": [
+{
+"title": "Licensable picture: Saudi Pro League - Al Nassr v Al Hilal",
+"source": "Reuters Connect",
+"link": "https://www.reutersconnect.com/item/saudi-pro-league-al-nassr-v-al-hilal/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX1VQMUVOMTExQUpYMTU"
+},
+{
+"title": "Today's match schedule and broadcast channels: Al Nassr and Al Hilal in the Riyadh derby, and Al Ahly face Suez Petrojet",
+"source": "صوت الإمارات",
+"link": "https://www.voiceofemirates.com/en/sport/2027/01/01/todays-match-schedule-and-broadcast-channels-al-nassr-and-al-hilal-in-the-riyadh-derby-and-al-ahly-face-suez-petrojet/"
+}
+],
+"new": true
+},
+{
+"term": "종합병원",
+"traffic": "200+",
+"time": "2027-01-01T16:10:00+00:00",
+"news": [
+{
+"title": "[줌in제주] 제주 첫 상급종합병원…새해부터 병원 이용 어떻게 달라지나",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261230142200056"
+},
+{
+"title": "공공기관·상급종합병원 놓친 강원 동해안…성장·의료 해법 찾을까",
+"source": "뉴스1",
+"link": "https://www.news1.kr/local/kangwon/6404393"
+}
+],
+"new": true
+},
+{
+"term": "롯데하이마트",
+"traffic": "200+",
+"time": "2027-01-01T16:10:00+00:00",
+"news": [
+{
+"title": "삼성스토어 모바일, ‘삼세페’ 맞춰 트레이더스 20개점 동시 오픈",
+"source": "동아일보",
+"link": "https://www.donga.com/news/Culture/article/all/20261231/135297041/1"
+},
+{
+"title": "삼성전자, 1월부터 '2027 세일 페스타'...스마트폰 포함",
+"source": "지디넷코리아",
+"link": "https://zdnet.co.kr/view/?no=20261228082143"
+}
+],
+"new": true
+},
+{
 "term": "알나스르 대 알힐랄",
 "traffic": "500+",
 "time": "2027-01-01T16:00:00+00:00",
@@ -1937,9 +1991,20 @@
 },
 {
 "term": "챔피언십",
-"traffic": "200+",
+"traffic": "500+",
 "time": "2027-01-01T14:50:00+00:00",
-"news": [],
+"news": [
+{
+"title": "[스포츠 영상] 물오른 엄지성‥'돌파도 예술, 슈팅도 예술!'",
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10004320_37004.html"
+},
+{
+"title": "스완지 감독 \"월드클래스처럼 뛰는 엄지성, 팀 떠나지 않을 것\"",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261231055100007"
+}
+],
 "new": true
 },
 {
@@ -1948,7 +2013,7 @@
 "time": "2027-01-01T14:30:00+00:00",
 "news": [
 {
-"title": "Kante scores West Ham's late winner to condemn Ramsey to defeat in first Bristol City game",
+"title": "Bristol City v West Ham United: Championship stats & head-to-head",
 "source": "BBC",
 "link": "https://www.bbc.com/sport/football/live/c8044nvd1nvlt"
 },
@@ -2010,55 +2075,6 @@
 "title": "공개 열애 12주년…이정재·임세령, 장동건·고소영 부부와 '포착'",
 "source": "한국경제",
 "link": "https://www.hankyung.com/article/2027010154277"
-}
-],
-"new": true
-},
-{
-"term": "도심",
-"traffic": "200+",
-"time": "2027-01-01T13:00:00+00:00",
-"news": [
-{
-"title": "Only 221,000 housing units to be built in the metropolitan area…47,000 units short of the target",
-"source": "뉴스웍스",
-"link": "https://www.newsworks.co.kr/en/articleView.html?idxno=908647"
-}
-],
-"new": true
-},
-{
-"term": "현금",
-"traffic": "50000+",
-"time": "2027-01-01T12:50:00+00:00",
-"news": [
-{
-"title": "현금 없으면 기름도 못 넣는다…은행도 관공서도 '올스톱'",
-"source": "한국경제",
-"link": "https://www.hankyung.com/article/2027010152371"
-},
-{
-"title": "여권 신청도, 계좌 개설도 막혔다… AI 해킹에 유럽 일상 마비",
-"source": "조선일보",
-"link": "https://www.chosun.com/international/international_general/2027/01/01/M5EHHCDPA5HSXAHIJIUP2PJZVY/"
-}
-],
-"new": false
-},
-{
-"term": "김신영",
-"traffic": "200+",
-"time": "2027-01-01T12:40:00+00:00",
-"news": [
-{
-"title": "\"한번 별은 영원한 별\"…아이들 소연X이상미, 'MBC 가요대제전' 손편지 감동",
-"source": "SBS 뉴스",
-"link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919448"
-},
-{
-"title": "[스경X이슈] 김신영, ‘짧은 치마’ 소연 배려한 기민한 ‘매너손’…누리꾼 반응 폭발",
-"source": "스포츠경향",
-"link": "https://sports.khan.co.kr/article/202612301620003"
 }
 ],
 "new": true
