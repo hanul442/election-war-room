@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T19:00:10.081629+00:00",
+"updated": "2027-01-01T19:02:26.269942+00:00",
 "errors": [],
 "events": [
 {
@@ -1248,7 +1248,7 @@
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.7,
+"base": 0.8,
 "spike": false
 },
 "화재": {
@@ -1283,6 +1283,11 @@
 },
 "미사일": {
 "n30": 1,
+"base": 0.1,
+"spike": false
+},
+"속보": {
+"n30": 4,
 "base": 0.1,
 "spike": false
 },
@@ -1489,7 +1494,7 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.77,
+"지진": 0.79,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
@@ -1497,18 +1502,16 @@
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.1,
+"속보": 0.09,
 "지하철": 0.05,
-"사고": 0.11,
+"사고": 0.1,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
 },
-"errors": [
-"속보: HTTPError"
-],
+"errors": [],
 "ytPosts": [
 {
 "platform": "YouTube",
@@ -1799,14 +1802,14 @@
 "time": "2027-01-01T14:30:00+00:00",
 "news": [
 {
-"title": "Aaron Ramsey’s Bristol City reign starts with painful late defeat to West Ham",
-"source": "The Guardian",
-"link": "https://www.theguardian.com/football/2027/jan/01/bristol-city-west-ham-championship-match-report"
-},
-{
 "title": "Aaron Ramsey suffers defeat in Bristol City debut as West Ham strike late",
 "source": "ESPN",
 "link": "https://www.espn.com/soccer/story/_/id/50938820/aaron-ramsey-bristol-city-west-ham"
+},
+{
+"title": "Aaron Ramsey’s Bristol City reign starts with painful late defeat to West Ham",
+"source": "The Guardian",
+"link": "https://www.theguardian.com/football/2027/jan/01/bristol-city-west-ham-championship-match-report"
 }
 ],
 "new": true
