@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T10:41:41.614288+00:00",
+"updated": "2027-01-01T10:43:59.449684+00:00",
 "errors": [],
 "events": [
 {
@@ -631,6 +631,41 @@
 "익산",
 "익산서",
 "중상"
+]
+},
+{
+"id": "zWmJwb09YRndOcW45N3BSoc51016",
+"first": "2027-01-01T10:16:52+00:00",
+"last": "2027-01-01T10:16:52+00:00",
+"updated": "2027-01-01T10:43:59.449684+00:00",
+"headline": "길가에서 채무자 마구 폭행한 40대 “빌린 돈 안 갚고 약 올려서”…징역 8개월",
+"cat": "기타",
+"regions": [],
+"sources": [
+"서울신문"
+],
+"updates": [
+{
+"title": "[속보] 길가에서 채무자 마구 폭행한 40대 “빌린 돈 안 갚고 약 올려서”…징역 8개월",
+"source": "서울신문",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aNTE5Ykx2V1FhbVdZUWFXb0dXeHdqX0pkUDlQMGp0ajFlS2Z5M09TbENyZ0tyUUNfaTZFUFZxSXB5RnpQUE5VVjV2TURfWUM0bGFEOXhYTDNDRU1WcUhLWnFteUIzWmJwb09YRndOcW45N3BS?oc=5",
+"time": "2027-01-01T10:16:52+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "길가에서 채무자 마구 폭행한 40대 “빌린 돈 안 갚고 약 올려서”…징역 8개월",
+"tok": [
+"40대",
+"8개월",
+"갚고",
+"길가에서",
+"마구",
+"빌린",
+"올려서",
+"징역",
+"채무자",
+"폭행한"
 ]
 },
 {
@@ -3845,7 +3880,7 @@
 },
 "화재": {
 "n30": 0,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "불났": {
@@ -3859,8 +3894,8 @@
 "spike": false
 },
 "폭발": {
-"n30": 1,
-"base": 0.7,
+"n30": 0,
+"base": 0.6,
 "spike": false
 },
 "붕괴": {
@@ -3874,22 +3909,22 @@
 "spike": false
 },
 "미사일": {
-"n30": 3,
-"base": 0.7,
+"n30": 2,
+"base": 0.8,
 "spike": false
 },
 "속보": {
-"n30": 5,
-"base": 0.9,
-"spike": true
+"n30": 4,
+"base": 0.8,
+"spike": false
 },
 "지하철": {
-"n30": 4,
+"n30": 2,
 "base": 0.1,
 "spike": false
 },
 "사고": {
-"n30": 3,
+"n30": 2,
 "base": 3.2,
 "spike": false
 },
@@ -4022,16 +4057,6 @@
 "url": "https://www.youtube.com/watch?v=C4UZXfyjkYw"
 },
 {
-"text": "이거 진짜 사고팠는데 구했음",
-"handle": "nailycms.bsky.social",
-"name": "유해한치즈볼",
-"time": "2027-01-01T10:13:29.849Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/nailycms.bsky.social/post/3n5zxm2uczc2u",
-"term": "사고"
-},
-{
 "platform": "YouTube",
 "text": "청문회를 이틀 열자는 주장이 나왔습니다하루면 충분할까요, 더 필요할까요? #국회 #국회의원 #속보 #청문회",
 "handle": "UCMne_ss7ZLP342BA0rLReZg",
@@ -4048,16 +4073,6 @@
 "time": "2027-01-01T10:12:46Z",
 "term": "폭발",
 "url": "https://www.youtube.com/watch?v=kI-MVW59H8w"
-},
-{
-"text": "#시녜마천국 『어벤저스: 둠스데이』\n\n'각각의 세계관이 충돌하며 모든 히어로가 총집합한다' 라는 만족이라면 괜찮은 편이다. 사건이 일어났는데 코난과 김전일과 Q와 홈즈가 모이고 범인은 사실 유명한 탐정이라니. 이건 무조건 재미있지.\n\n하지만 너무 많아서 파워밸런스가 무너진다. 눈에서 고출력 레이저가 나가는 초능력자와 애국심이 단단한 남자가 밸런스가 맞을 리가 없잖아. 총칼도끼 그리고 미사일 ",
-"handle": "sourookie.bsky.social",
-"name": "신예",
-"time": "2027-01-01T10:12:43.241Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/sourookie.bsky.social/post/3n5zxkr2fk22g",
-"term": "미사일"
 },
 {
 "platform": "YouTube",
@@ -4087,28 +4102,20 @@
 "url": "https://www.youtube.com/watch?v=P20e-QdajtQ"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 0.9,
-"spike": true,
-"since": "2027-01-01T10:41:41.614288+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.53,
+"화재": 0.48,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.6,
+"폭발": 0.54,
 "붕괴": 0.05,
-"대피": 0.37,
-"미사일": 0.77,
-"속보": 0.78,
+"대피": 0.33,
+"미사일": 0.69,
+"속보": 0.7,
 "지하철": 0.05,
-"사고": 3.16,
-"실종": 0.21,
+"사고": 3.04,
+"실종": 0.19,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
