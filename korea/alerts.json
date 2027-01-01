@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T06:01:11.970575+00:00",
+"updated": "2027-01-01T06:03:28.149138+00:00",
 "errors": [],
 "events": [
 {
@@ -3671,12 +3671,12 @@
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "화재": {
 "n30": 2,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "불났": {
@@ -3690,8 +3690,8 @@
 "spike": false
 },
 "폭발": {
-"n30": 3,
-"base": 0.6,
+"n30": 2,
+"base": 0.7,
 "spike": false
 },
 "붕괴": {
@@ -3710,9 +3710,9 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
+"n30": 4,
 "base": 1.4,
-"spike": true
+"spike": false
 },
 "지하철": {
 "n30": 1,
@@ -3720,7 +3720,7 @@
 "spike": false
 },
 "사고": {
-"n30": 1,
+"n30": 2,
 "base": 1.6,
 "spike": false
 },
@@ -3751,6 +3751,16 @@
 }
 },
 "posts": [
+{
+"text": "틴케 진짜 어따 쓰냐\n(보편적인 사용법은 알고 있으나 그 용도로는 쓸 일이 없는데 예뻐서 사고 싶으니까 쓸모가 필요하다는 뜻)",
+"handle": "ramg.sharlayan.in.ap.brid.gy",
+"name": "람쥐 :blobcat_siwaokitakunai: 잉크마심이",
+"time": "2027-01-01T06:00:41.554Z",
+"likes": 0,
+"reposts": 1,
+"url": "https://bsky.app/profile/ramg.sharlayan.in.ap.brid.gy/post/3n5zjhv2d6rd2",
+"term": "사고"
+},
 {
 "text": "GIFT: 김우빈, 덕천고 전 감독과 폭발적인 대립\n\n#gift #jang-in-seob #kim-woo-bin",
 "handle": "mworago-ko.bsky.social",
@@ -3973,31 +3983,23 @@
 "url": "https://www.youtube.com/watch?v=WjtA5vVOHPU"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 1.4,
-"spike": true,
-"since": "2027-01-01T06:01:11.970575+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.5,
-"화재": 0.74,
+"지진": 0.45,
+"화재": 0.67,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.66,
-"붕괴": 1.41,
+"폭발": 0.69,
+"붕괴": 1.37,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 1.37,
-"지하철": 0.39,
-"사고": 1.58,
-"실종": 0.13,
+"속보": 1.33,
+"지하철": 0.35,
+"사고": 1.62,
+"실종": 0.12,
 "단수": 0.05,
 "통신 장애": 0.05,
-"먹통": 0.6,
+"먹통": 0.64,
 "산불": 0.05
 },
 "errors": [],
@@ -4178,6 +4180,24 @@
 },
 "trends": [
 {
+"term": "김중연",
+"traffic": "500+",
+"time": "2027-01-01T05:00:00+00:00",
+"news": [
+{
+"title": "“죄송합니다”...‘미스터트롯4′ 강재수, 박지현·김용빈 눈물 응원에 고개 숙여",
+"source": "조선일보",
+"link": "https://www.chosun.com/culture-life/culture_general/2027/01/01/WGPTI2ZKTRAV5JTQHCZG6FSX2E/"
+},
+{
+"title": "'미스터트롯4' 권태하 비현역 첫 예심 진…삼인전 '곽태공' 승, 임찬 선·신우혁 미",
+"source": "제민일보",
+"link": "http://www.jemin.com/news/articleView.html?idxno=856662"
+}
+],
+"new": true
+},
+{
 "term": "군인",
 "traffic": "1000+",
 "time": "2027-01-01T04:40:00+00:00",
@@ -4324,24 +4344,6 @@
 "title": "네일·올러·시라카와에 양현종까지…KIA 국내 5선발 경쟁 본격화",
 "source": "전남일보|진일보",
 "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000099417"
-}
-],
-"new": true
-},
-{
-"term": "박정환",
-"traffic": "100+",
-"time": "2027-01-01T03:40:00+00:00",
-"news": [
-{
-"title": "[매경주최 신한은행 세계 기선전] 또 우승하고 싶다",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/sports/12247080"
-},
-{
-"title": "[제49기 SG배 한국일보 명인전] 곤혹스러운 형태",
-"source": "한국일보",
-"link": "https://www.hankookilbo.com/news/article/A2026123106020004115"
 }
 ],
 "new": true
