@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T13:48:54.392538+00:00",
+"updated": "2027-01-01T13:51:10.157045+00:00",
 "errors": [],
 "events": [
 {
@@ -44,7 +44,7 @@
 "id": "viewAKR202701010699000041342",
 "first": "2027-01-01T13:42:52+00:00",
 "last": "2027-01-01T13:42:52+00:00",
-"updated": "2027-01-01T13:48:54.392538+00:00",
+"updated": "2027-01-01T13:51:10.157045+00:00",
 "headline": "서울역 진입하던 KTX에 사상사고로 정차…\"선로 무단진입\"",
 "cat": "교통",
 "regions": [
@@ -60,6 +60,13 @@
 "link": "https://www.yna.co.kr/view/AKR20270101069900004",
 "time": "2027-01-01T13:42:52+00:00",
 "stage": "얼럿"
+},
+{
+"title": "[속보] 서울역 진입하던 KTX에 사상사고로 정차…\"선로 무단진입\"",
+"source": "연합뉴스",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ER09CYm5QS3JlaVlnM25ZeE5NaU1TMFcwelFRck12OGFQOWNYdU1Qck8xS1hQaDRPeDhCRjEtZDFhcHBRdFphNTVob2xRb1hKVnhCMnZyY0FEWWPSAWBBVV95cUxQTHFmanJwa3hXaDFRVXZfVmNTYzBwbDdieWZtd0szWnY4Wi1idFRtWUxod3dWQTdGSDdCZHgyTk9SNUpWUmlyaF8ycFVUenZEN3NnR2RwaVFCeVJlRWtxV0c?oc=5",
+"time": "2027-01-01T13:42:52+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
@@ -3100,7 +3107,7 @@
 "terms": {
 "지진": {
 "n30": 0,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "화재": {
@@ -3125,7 +3132,7 @@
 },
 "붕괴": {
 "n30": 1,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "대피": {
@@ -3139,9 +3146,9 @@
 "spike": false
 },
 "속보": {
-"n30": 4,
+"n30": 5,
 "base": 0.1,
-"spike": false
+"spike": true
 },
 "지하철": {
 "n30": 5,
@@ -3149,8 +3156,8 @@
 "spike": true
 },
 "사고": {
-"n30": 3,
-"base": 1.0,
+"n30": 4,
+"base": 1.2,
 "spike": false
 },
 "실종": {
@@ -3180,6 +3187,16 @@
 }
 },
 "posts": [
+{
+"text": "📰 [재난 속보 · 재난]\n\n서울역 진입하던 KTX에 사상사고 발생으로 열차 운행이 정차했습니다. 선로 무단진입이 원인으로 추정됩니다.\n📍 서울\n\n(AI 요약 · 원문은 아래 기사)",
+"handle": "bsky.korea-alert.co.kr",
+"name": "bsky.korea-alert.co.kr",
+"time": "2027-01-01T13:49:19.448Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/bsky.korea-alert.co.kr/post/3n62do2r7ydsl",
+"term": "속보"
+},
 {
 "text": "아이소 끝나고 하려고\n나 선입금 폼 인용에 통판 사전 조사용 폼 있는데\n사고 싶으면 꼭 참여해줘 통판용 개수 빼놓으려고",
 "handle": "popping-boba.bsky.social",
@@ -3377,25 +3394,32 @@
 ],
 "spikes": [
 {
+"term": "속보",
+"n30": 5,
+"base": 0.1,
+"spike": true,
+"since": "2027-01-01T13:51:10.157045+00:00"
+},
+{
 "term": "지하철",
 "n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2027-01-01T13:48:54.392538+00:00"
+"since": "2027-01-01T13:51:10.157045+00:00"
 }
 ],
 "baseline": {
-"지진": 0.41,
+"지진": 0.37,
 "화재": 1.05,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
-"붕괴": 0.48,
+"붕괴": 0.53,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.12,
-"지하철": 0.07,
-"사고": 1.19,
+"속보": 0.21,
+"지하철": 0.06,
+"사고": 1.47,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
