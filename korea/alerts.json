@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T01:51:50.730273+00:00",
+"updated": "2027-01-02T01:54:05.691393+00:00",
 "errors": [],
 "events": [
 {
@@ -3627,7 +3627,7 @@
 "terms": {
 "지진": {
 "n30": 0,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "화재": {
@@ -3636,8 +3636,8 @@
 "spike": false
 },
 "불났": {
-"n30": 1,
-"base": 0.7,
+"n30": 0,
+"base": 0.8,
 "spike": false
 },
 "정전": {
@@ -3662,12 +3662,12 @@
 },
 "미사일": {
 "n30": 2,
-"base": 0.3,
+"base": 0.4,
 "spike": false
 },
 "속보": {
-"n30": 19,
-"base": 2.7,
+"n30": 20,
+"base": 3.2,
 "spike": true
 },
 "지하철": {
@@ -3677,7 +3677,7 @@
 },
 "사고": {
 "n30": 0,
-"base": 1.0,
+"base": 0.9,
 "spike": false
 },
 "실종": {
@@ -3707,6 +3707,16 @@
 }
 },
 "posts": [
+{
+"text": "속보: 미 하원의원 로 카나는 이란과 쿠바에 대한 공격을 이유로 트럼프 대통령의 탄핵을 추진하고 있다고 밝혔습니다.",
+"handle": "spectatorindexko.bsky.social",
+"name": "The Spectator Index 한국어",
+"time": "2027-01-02T01:52:48.650Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n63m3rmp6j2o",
+"term": "속보"
+},
 {
 "text": "속보: 가디 아이젠코트 이스라엘 총리는 '이스라엘이 미국과 함께 이란의 핵 및 군사 능력을 크게 저하시키기 위한 대규모 표적 합동 작전을 개시했다'고 밝혔습니다.",
 "handle": "spectatorindexko.bsky.social",
@@ -3909,39 +3919,29 @@
 "time": "2027-01-02T01:25:32Z",
 "term": "속보",
 "url": "https://www.youtube.com/watch?v=T3JhvDWZsfI"
-},
-{
-"text": "미친 여기 어디 불났나봐",
-"handle": "orangehallabong.bsky.social",
-"name": "봉봉",
-"time": "2027-01-02T01:22:35.841Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/orangehallabong.bsky.social/post/3n63kfreqq22x",
-"term": "불났"
 }
 ],
 "spikes": [
 {
 "term": "속보",
-"n30": 19,
-"base": 2.7,
+"n30": 20,
+"base": 3.2,
 "spike": true,
-"since": "2027-01-02T01:51:50.730273+00:00"
+"since": "2027-01-02T01:54:05.691393+00:00"
 }
 ],
 "baseline": {
-"지진": 0.44,
+"지진": 0.4,
 "화재": 0.05,
-"불났": 0.77,
+"불났": 0.69,
 "정전": 0.05,
-"폭발": 1.4,
-"붕괴": 0.1,
+"폭발": 1.36,
+"붕괴": 0.09,
 "대피": 0.05,
-"미사일": 0.42,
-"속보": 3.25,
+"미사일": 0.48,
+"속보": 3.83,
 "지하철": 0.05,
-"사고": 0.92,
+"사고": 0.83,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4108,6 +4108,31 @@
 },
 "trends": [
 {
+"term": "의료",
+"traffic": "200+",
+"time": "2027-01-02T00:50:00+00:00",
+"news": [
+{
+"title": "새해 꼭 알아야 할 보건의료 제도…달라지는 혜택과 규제",
+"source": "데일리팜",
+"link": "https://www.dailypharm.com/user/news/346295"
+},
+{
+"title": "2027년 달라지는 보건의료 정책…‘필수의료 강화와 의료비 부담 완화’",
+"source": "e-의료정보",
+"link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99850"
+}
+],
+"new": true
+},
+{
+"term": "한국대학신문",
+"traffic": "100+",
+"time": "2027-01-02T00:40:00+00:00",
+"news": [],
+"new": false
+},
+{
 "term": "위대한",
 "traffic": "200+",
 "time": "2027-01-02T00:30:00+00:00",
@@ -4157,24 +4182,6 @@
 "title": "`차는 발 뭉개주는 바위가 될 거다`…李 11년 전 쓴 `돌멩이` 글 보니",
 "source": "매일신문",
 "link": "https://www.imaeil.com/page/view/2027010112052788874"
-}
-],
-"new": true
-},
-{
-"term": "구해줘! 홈즈",
-"traffic": "500+",
-"time": "2027-01-02T00:00:00+00:00",
-"news": [
-{
-"title": "‘구해줘! 홈즈’ 나왔던 그 집주인, 대구서 52억대 전세사기 의혹",
-"source": "주간조선",
-"link": "https://weekly.chosun.com/news/articleView.html?idxno=61234"
-},
-{
-"title": "예능 출연 임대인, 52억대 전세사기 고소 당해…피해자 90%가 청년",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Society/article/all/20261230/135293611/1"
 }
 ],
 "new": true
@@ -4265,24 +4272,6 @@
 "title": "\"깡통도 최곤데\" 씨라이언6·엘렉트라E7·렉스턴PHEV…기본트림 비교분석",
 "source": "Daum",
 "link": "https://v.daum.net/v/0Q0HhP9UOy"
-}
-],
-"new": true
-},
-{
-"term": "사기",
-"traffic": "1000+",
-"time": "2027-01-01T23:20:00+00:00",
-"news": [
-{
-"title": "캄보디아서 北 25세 남성 구금…12억 달러 비트코인 세탁 혐의",
-"source": "문화일보",
-"link": "https://www.munhwa.com/article/11642743"
-},
-{
-"title": "20대 北남성 ‘동강력’, 1조6천억 자금세탁 혐의…캄보디아서 구속",
-"source": "경기일보",
-"link": "https://www.kyeonggi.com/article/20261231580011"
 }
 ],
 "new": true
