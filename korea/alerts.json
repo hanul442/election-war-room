@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T02:40:53.068540+00:00",
+"updated": "2027-01-02T02:43:08.026521+00:00",
 "errors": [],
 "events": [
 {
@@ -3452,7 +3452,7 @@
 },
 "폭발": {
 "n30": 2,
-"base": 0.6,
+"base": 0.7,
 "spike": false
 },
 "붕괴": {
@@ -3467,12 +3467,12 @@
 },
 "미사일": {
 "n30": 2,
-"base": 1.9,
+"base": 1.8,
 "spike": false
 },
 "속보": {
-"n30": 6,
-"base": 6.2,
+"n30": 5,
+"base": 5.7,
 "spike": false
 },
 "지하철": {
@@ -3482,7 +3482,7 @@
 },
 "사고": {
 "n30": 1,
-"base": 0.2,
+"base": 0.3,
 "spike": false
 },
 "실종": {
@@ -3755,16 +3755,16 @@
 "spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.6,
-"불났": 0.08,
+"화재": 0.64,
+"불났": 0.07,
 "정전": 0.05,
-"폭발": 0.68,
+"폭발": 0.71,
 "붕괴": 0.05,
 "대피": 0.05,
-"미사일": 1.77,
-"속보": 5.65,
+"미사일": 1.69,
+"속보": 5.19,
 "지하철": 0.05,
-"사고": 0.29,
+"사고": 0.36,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -3967,6 +3967,60 @@
 },
 "trends": [
 {
+"term": "추경호",
+"traffic": "200+",
+"time": "2027-01-02T01:40:00+00:00",
+"news": [
+{
+"title": "[동정] 추경호 대구광역시장",
+"source": "국제뉴스",
+"link": "https://www.gukjenews.com/news/articleView.html?idxno=3798920"
+},
+{
+"title": "[신년사] 추경호 \"민생경제 살려 살림살이 나아지게 할 것\"",
+"source": "뉴스1",
+"link": "https://www.news1.kr/local/daegu-gyeongbuk/6402800"
+}
+],
+"new": true
+},
+{
+"term": "송미령",
+"traffic": "200+",
+"time": "2027-01-02T01:40:00+00:00",
+"news": [
+{
+"title": "[신년사] 송미령 농식품부 장관 \"농정 대전환 성과 체감하는 한 해로\"",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20261231082300030"
+},
+{
+"title": "[2027 신년사] 농식품부 장관 “농지 조사 후속 조치, 영농 활동 지장 없도록”",
+"source": "Chosunbiz",
+"link": "https://biz.chosun.com/policy/policy_sub/2027/01/01/EHNYC5HU7VFOTF64BIQDOMC2Z4/"
+}
+],
+"new": true
+},
+{
+"term": "휘발유",
+"traffic": "100+",
+"time": "2027-01-02T01:40:00+00:00",
+"news": [
+{
+"title": "[美 이란공격 재개] 산업부 \"원유 수급·가격 모니터링…비상시 모든 수단\"",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20270102031800003"
+},
+{
+"title": "‘최고가격제’ 해제 하루 만에 ‘대규모 공습’…“기름값 어쩌나” [지금뉴스]",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8754430"
+}
+],
+"new": false
+},
+{
 "term": "강원도민일보",
 "traffic": "1000+",
 "time": "2027-01-02T01:30:00+00:00",
@@ -4088,60 +4142,6 @@
 "title": "이란군 \"美·이스라엘 공격에 압도적·결정적 대응 시작\"",
 "source": "MBC 뉴스",
 "link": "https://imnews.imbc.com/news/2027/world/article/10004798_36925.html"
-}
-],
-"new": false
-},
-{
-"term": "문동주",
-"traffic": "200+",
-"time": "2027-01-02T01:10:00+00:00",
-"news": [
-{
-"title": "[핌 포커스] 문동주·엄상백에 김민우까지…한화가 기다리는 '천군만마' 선발진",
-"source": "뉴스핌",
-"link": "https://www.newspim.com/news/view/20270102000002"
-},
-{
-"title": "부상으로 2026년 아쉬움 남긴 한화 엄상백·문동주, 2027년 부활 도전",
-"source": "스포츠동아",
-"link": "https://sports.donga.com/sports/article/all/20261230/135290984/1"
-}
-],
-"new": true
-},
-{
-"term": "의료",
-"traffic": "200+",
-"time": "2027-01-02T00:50:00+00:00",
-"news": [
-{
-"title": "정읍시, 복지행정 개인정보 보호 우수…보건복지부장관상",
-"source": "중도일보",
-"link": "https://m.joongdo.co.kr/view.php?key=20261231010010494"
-},
-{
-"title": "해운대구, 보건복지부 의료급여 평가 2개 부문 우수기관 선정",
-"source": "국제신문",
-"link": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261230.99099010137"
-}
-],
-"new": true
-},
-{
-"term": "한국대학신문",
-"traffic": "100+",
-"time": "2027-01-02T00:40:00+00:00",
-"news": [
-{
-"title": "김용현 아주대 교수, 한국불어불문학회 회장 취임",
-"source": "한국대학신문",
-"link": "https://news.unn.net/news/articleView.html?idxno=603762"
-},
-{
-"title": "아주대 김용현 교수, 한국불어불문학회 제62대 회장 취임…임기 1년",
-"source": "전자신문",
-"link": "https://www.etnews.com/20270102000015"
 }
 ],
 "new": false
