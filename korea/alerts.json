@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T13:50:19.066860+00:00",
+"updated": "2027-01-02T13:52:33.487616+00:00",
 "errors": [],
 "events": [
 {
@@ -3879,40 +3879,6 @@
 "한파",
 "한파에"
 ]
-},
-{
-"id": "viewAKR202701020597000540752",
-"first": "2027-01-02T07:52:21+00:00",
-"last": "2027-01-02T07:52:21+00:00",
-"updated": "2027-01-02T08:00:56.866872+00:00",
-"headline": "식당서 밥 먹던 소방서장, 화재 발견하고 직접 진화",
-"cat": "재난",
-"regions": [
-"전남"
-],
-"sources": [
-"연합뉴스"
-],
-"updates": [
-{
-"title": "식당서 밥 먹던 소방서장, 화재 발견하고 직접 진화",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20270102059700054",
-"time": "2027-01-02T07:52:21+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "식당서 밥 먹던 소방서장, 화재 발견하고 직접 진화",
-"tok": [
-"먹던",
-"발견하고",
-"소방서장",
-"식당서",
-"직접",
-"진화",
-"화재"
-]
 }
 ],
 "sns": {
@@ -3938,7 +3904,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 1,
+"n30": 3,
 "base": 0.1,
 "spike": false
 },
@@ -3953,22 +3919,22 @@
 "spike": false
 },
 "미사일": {
-"n30": 0,
-"base": 0.1,
-"spike": false
-},
-"속보": {
 "n30": 1,
 "base": 0.1,
 "spike": false
 },
+"속보": {
+"n30": 3,
+"base": 0.2,
+"spike": false
+},
 "지하철": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "사고": {
-"n30": 2,
+"n30": 1,
 "base": 2.2,
 "spike": false
 },
@@ -4010,6 +3976,60 @@
 "term": "화재"
 },
 {
+"platform": "YouTube",
+"text": "[속보] 사우디, 이란 발사 탄도미사일 요격 #Shorts",
+"handle": "UCZG9qxI6LxE5O9EJg4Ltl9w",
+"name": "지금 세계",
+"time": "2027-01-02T13:31:42Z",
+"term": "미사일",
+"url": "https://www.youtube.com/watch?v=b2P9mQU2QQc"
+},
+{
+"platform": "YouTube",
+"text": "속보) 장동혁 눈물 글썽, 이재명 때문에 나라 꼴이 이렇게…! 청년들과 함께 정권 무너뜨린다!!",
+"handle": "UCUNwNXVrWAHQpc8gPp1c6kw",
+"name": "정의구현 박완석",
+"time": "2027-01-02T13:30:23Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=zCj1CSSmCas"
+},
+{
+"platform": "YouTube",
+"text": "인튜이션_비상_ 긴급속보! 이란 공습에 코인 다 얼어붙은 날, 저녁 5시부터 거꾸로 올랐다! 92.2원 넘으면 103원까지? #인튜이션 #trust #코인시황",
+"handle": "UC4gwfB6ke8qi46NLf5UlLUQ",
+"name": "차트해설가 차도현",
+"time": "2027-01-02T13:30:01Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=ptO3p46lXhs"
+},
+{
+"platform": "YouTube",
+"text": "마지막 지하철의복수...?",
+"handle": "UCSi7Y436oZdrpCodHYBquhQ",
+"name": "항덕의세상",
+"time": "2027-01-02T13:29:09Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=SmNesD_VgQk"
+},
+{
+"platform": "YouTube",
+"text": "지하철에서 하이힐에 밟혔더니 지구 폭발 👠💥 #shorts",
+"handle": "UCOwAQMbDlo0mHPKTvUldCxQ",
+"name": "오늘도뿌심",
+"time": "2027-01-02T13:25:38Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=gzoyEZtU65w"
+},
+{
+"platform": "YouTube",
+"text": "테헤란·마슈하드 연쇄 폭발…이란 31개 주 중 27개 주 피격 [Korea Spotted 143] #shorts",
+"handle": "UCfNscM3aOIs-vMncVytWXTA",
+"name": "KoreaSpotted",
+"time": "2027-01-02T13:24:20Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=zZG1C7j0e9o"
+},
+{
 "text": "아 근데 만년필 굿즈 만들기 참 뭐한 게... 난 필기감에 진짜 예민해서... 필기감 구리면 사고 싶은 마음이 좀... 좀 그래...",
 "handle": "om-angdu.bsky.social",
 "name": "😎새복많 뭉옴뭉옴",
@@ -4020,23 +4040,31 @@
 "term": "사고"
 },
 {
-"text": "잠시 실례;\n유조선 사고로 인해 유출된 기름이 제주도로 유입되어 피해가 발생하고 있다는 소식을 확인했습니다\n\n상황이 여의치 않아서 공식 기부를 알아봤는데,\n모금액이 초과/조기 마감 상태 사유로\n그대로 튕겨져 나왔습니다(역시 빠르구나 싶습니다)\n\n다만, 일종의 편법(?)인 지역 사랑 기부제를 활용하여 제주시 도청을 타겟팅해 기부했는데\n1만원이라도 좋으니 재난복구 비용으로 잘 쓰여지면 좋겠습니다",
-"handle": "linnen23.bsky.social",
-"name": "HERMIT",
-"time": "2027-01-02T13:20:52.741Z",
-"likes": 1,
-"reposts": 0,
-"url": "https://bsky.app/profile/linnen23.bsky.social/post/3n64sk3beuk2j",
-"term": "사고"
+"platform": "YouTube",
+"text": "1초 차이로 지고 폭발한 이상호 보는 톰ㅋㅋ",
+"handle": "UCh1Gsw5wsI-cN8g3yfzslgw",
+"name": "따봉혁",
+"time": "2027-01-02T13:21:32Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=2unJxbU7Gek"
 },
 {
 "platform": "YouTube",
-"text": "왜 이제 샀을까! 후기 폭발 제로 칼로리 탄산음료 꿀조합: 무라벨·부르르·제로콜라 총정리",
-"handle": "UCAq9OhUNI4vAOXdTjlEaM_w",
-"name": "쇼핑투데이",
-"time": "2027-01-02T13:16:27Z",
+"text": "[라온시큐어 주가전망] *주말 속보* 설마했던 3만 원 윗꼬리 또 나왔습니다. \"이 자리\" 소화하면 판이 완전히 바뀝니다!",
+"handle": "UCs-VUSOSWP22YuJHoDWTz_w",
+"name": "주식구조대TV",
+"time": "2027-01-02T13:18:34Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=gcZJ6M3u67Y"
+},
+{
+"platform": "YouTube",
+"text": "발해는 백두산 폭발로 멸망했을까?",
+"handle": "UC8mhXKGLPkzNjZrijlVQUgA",
+"name": "로리아스튜디오",
+"time": "2027-01-02T13:12:08Z",
 "term": "폭발",
-"url": "https://www.youtube.com/watch?v=vurlJWwbDBg"
+"url": "https://www.youtube.com/watch?v=ti2jMnv5e28"
 },
 {
 "platform": "YouTube",
@@ -4055,132 +4083,6 @@
 "time": "2027-01-02T13:08:20Z",
 "term": "미사일",
 "url": "https://www.youtube.com/watch?v=ITYDI7nUGY4"
-},
-{
-"platform": "YouTube",
-"text": "[속보] 미 대사관 세 곳이 하루 만에, 이란은 왜? #shorts",
-"handle": "UCXxlh52zNtwfoBSe6csjRXA",
-"name": "정치 알려드림",
-"time": "2027-01-02T13:08:20Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=SWyqjBCrKYY"
-},
-{
-"platform": "YouTube",
-"text": "꼭 알아야 할 오늘의 주요 뉴스 #속보 #주요뉴스 #기름값",
-"handle": "UC52fGJG98eM9b8bCcrlYwxA",
-"name": "행운편집장",
-"time": "2027-01-02T13:07:42Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=WYLZzU0sGOw"
-},
-{
-"platform": "YouTube",
-"text": "밤마다 남편을 이불에 싸서 끌어내는 아내 | 단편영화 「대피」",
-"handle": "UCw9gDi76O5vmKEEeJzjV8Zw",
-"name": "오빗웍스 | ORBITWORKS",
-"time": "2027-01-02T13:05:07Z",
-"term": "대피",
-"url": "https://www.youtube.com/watch?v=GwaRiB5kxLk"
-},
-{
-"platform": "YouTube",
-"text": "[LG씨엔에스 주가전망] 다음주 변동성 터집니다 시세폭발 제대로 나온다",
-"handle": "UCN2ApcWLqDzz-4qTeCuswFw",
-"name": "3D Pulse",
-"time": "2027-01-02T13:03:07Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=oaFYxSKV8z0"
-},
-{
-"platform": "YouTube",
-"text": "미사일 경고! KF-21 플레어 회피 순간 | FS War #Shorts",
-"handle": "UC5PfsIUNzTWWuYJSYwr8QVA",
-"name": "FunnyBuildTV",
-"time": "2027-01-02T13:02:36Z",
-"term": "미사일",
-"url": "https://www.youtube.com/watch?v=Z9xh7xiSYmw"
-},
-{
-"platform": "YouTube",
-"text": "리플 979원, 천 원 붕괴! 롱 청산 96%… 반등할까?",
-"handle": "UCjB34_FU4O6icgICwv-8K_A",
-"name": "코인 김반장",
-"time": "2027-01-02T13:00:37Z",
-"term": "붕괴",
-"url": "https://www.youtube.com/watch?v=Z6iGgxySEjU"
-},
-{
-"platform": "YouTube",
-"text": "[비트코인 5분전 긴급속보] 오늘 오전에 급락했던 진짜 이유, 이 박스 매매방법만 알면 현구간 대응 가능! #비트코인",
-"handle": "UCD0hUFoqR66BgQqiKegGv7g",
-"name": "팀 불리쉬 - 차트분석",
-"time": "2027-01-02T13:00:28Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=MvHMmVpDmUg"
-},
-{
-"platform": "YouTube",
-"text": "튀김 시작하기 전에, 뚜껑은 왜 꺼낼까? | 주방 기름 화재 예방",
-"handle": "UCW8FoqMfJUePeFH0H-MWTMA",
-"name": "살림한입",
-"time": "2027-01-02T13:00:28Z",
-"term": "화재",
-"url": "https://www.youtube.com/watch?v=cOaKFnNb48M"
-},
-{
-"platform": "YouTube",
-"text": "대피하면 죽는 밤 | 전쟁 생존기",
-"handle": "UC-nqSQ_ZlRKvc-xA3Fxk5ig",
-"name": "17층 | FLOOR 17",
-"time": "2027-01-02T13:00:27Z",
-"term": "대피",
-"url": "https://www.youtube.com/watch?v=0QBIL22EWVA"
-},
-{
-"platform": "YouTube",
-"text": "미국 뉴욕, 한국 아파트 분양 경쟁률 폭발의 진실",
-"handle": "UCRYLAZ-kzfB1z4m-SoH6qYQ",
-"name": "낯선 시선",
-"time": "2027-01-02T13:00:25Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=gln57ETKkS0"
-},
-{
-"platform": "YouTube",
-"text": "속보 380억 들여 309명 투입？ 일반 국민도 이렇게 해 주냐는 질문",
-"handle": "UCZHtpS_Ivd8fXthDB50fZbQ",
-"name": "우파잇슈",
-"time": "2027-01-02T13:00:25Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=mRpsKIQ-wg4"
-},
-{
-"platform": "YouTube",
-"text": "정전에 단수까지 겹친 날, 물 한 바가지가 아쉬우셨죠",
-"handle": "UC1ZINowyrierVl6Y57qKIBQ",
-"name": "작업한수",
-"time": "2027-01-02T13:00:19Z",
-"term": "정전",
-"url": "https://www.youtube.com/watch?v=YcoNxv7UGps"
-},
-{
-"platform": "YouTube",
-"text": "다우 5만 붕괴 · 연준 빅스텝? | 2026년 마지막 주 미국증시·경제 5분 총정리",
-"handle": "UCl8YCJAyXfBnBWFSF7LENKQ",
-"name": "머니팁",
-"time": "2027-01-02T13:00:18Z",
-"term": "붕괴",
-"url": "https://www.youtube.com/watch?v=PaE79l1nhrM"
-},
-{
-"platform": "YouTube",
-"text": "\"한국이 필요합니다!\" 태국 지진 붕괴에 싹싹 빌며 도와달라는 태국총리와 외신이 목격한 충격적 진실ㅣ해외감동사연",
-"handle": "UCSftRGIhQ7n1D0EUxRmb-Zw",
-"name": "사소한 발견",
-"time": "2027-01-02T13:00:06Z",
-"term": "지진",
-"url": "https://www.youtube.com/watch?v=P1_ZRb07wpo"
 },
 {
 "platform": "YouTube",
@@ -4195,16 +4097,16 @@
 "spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.15,
+"화재": 0.24,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.15,
+"폭발": 0.24,
 "붕괴": 0.05,
 "대피": 0.05,
-"미사일": 0.11,
-"속보": 0.17,
+"미사일": 0.1,
+"속보": 0.25,
 "지하철": 0.05,
-"사고": 2.22,
+"사고": 2.1,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4215,12 +4117,84 @@
 "ytPosts": [
 {
 "platform": "YouTube",
-"text": "왜 이제 샀을까! 후기 폭발 제로 칼로리 탄산음료 꿀조합: 무라벨·부르르·제로콜라 총정리",
-"handle": "UCAq9OhUNI4vAOXdTjlEaM_w",
-"name": "쇼핑투데이",
-"time": "2027-01-02T13:16:27Z",
+"text": "인튜이션_비상_ 긴급속보! 이란 공습에 코인 다 얼어붙은 날, 저녁 5시부터 거꾸로 올랐다! 92.2원 넘으면 103원까지? #인튜이션 #trust #코인시황",
+"handle": "UC4gwfB6ke8qi46NLf5UlLUQ",
+"name": "차트해설가 차도현",
+"time": "2027-01-02T13:30:01Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=ptO3p46lXhs"
+},
+{
+"platform": "YouTube",
+"text": "속보) 장동혁 눈물 글썽, 이재명 때문에 나라 꼴이 이렇게…! 청년들과 함께 정권 무너뜨린다!!",
+"handle": "UCUNwNXVrWAHQpc8gPp1c6kw",
+"name": "정의구현 박완석",
+"time": "2027-01-02T13:30:23Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=zCj1CSSmCas"
+},
+{
+"platform": "YouTube",
+"text": "[속보] 사우디, 이란 발사 탄도미사일 요격 #Shorts",
+"handle": "UCZG9qxI6LxE5O9EJg4Ltl9w",
+"name": "지금 세계",
+"time": "2027-01-02T13:31:42Z",
+"term": "미사일",
+"url": "https://www.youtube.com/watch?v=b2P9mQU2QQc"
+},
+{
+"platform": "YouTube",
+"text": "마지막 지하철의복수...?",
+"handle": "UCSi7Y436oZdrpCodHYBquhQ",
+"name": "항덕의세상",
+"time": "2027-01-02T13:29:09Z",
+"term": "지하철",
+"url": "https://www.youtube.com/watch?v=SmNesD_VgQk"
+},
+{
+"platform": "YouTube",
+"text": "지하철에서 하이힐에 밟혔더니 지구 폭발 👠💥 #shorts",
+"handle": "UCOwAQMbDlo0mHPKTvUldCxQ",
+"name": "오늘도뿌심",
+"time": "2027-01-02T13:25:38Z",
 "term": "폭발",
-"url": "https://www.youtube.com/watch?v=vurlJWwbDBg"
+"url": "https://www.youtube.com/watch?v=gzoyEZtU65w"
+},
+{
+"platform": "YouTube",
+"text": "테헤란·마슈하드 연쇄 폭발…이란 31개 주 중 27개 주 피격 [Korea Spotted 143] #shorts",
+"handle": "UCfNscM3aOIs-vMncVytWXTA",
+"name": "KoreaSpotted",
+"time": "2027-01-02T13:24:20Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=zZG1C7j0e9o"
+},
+{
+"platform": "YouTube",
+"text": "1초 차이로 지고 폭발한 이상호 보는 톰ㅋㅋ",
+"handle": "UCh1Gsw5wsI-cN8g3yfzslgw",
+"name": "따봉혁",
+"time": "2027-01-02T13:21:32Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=2unJxbU7Gek"
+},
+{
+"platform": "YouTube",
+"text": "[라온시큐어 주가전망] *주말 속보* 설마했던 3만 원 윗꼬리 또 나왔습니다. \"이 자리\" 소화하면 판이 완전히 바뀝니다!",
+"handle": "UCs-VUSOSWP22YuJHoDWTz_w",
+"name": "주식구조대TV",
+"time": "2027-01-02T13:18:34Z",
+"term": "속보",
+"url": "https://www.youtube.com/watch?v=gcZJ6M3u67Y"
+},
+{
+"platform": "YouTube",
+"text": "발해는 백두산 폭발로 멸망했을까?",
+"handle": "UC8mhXKGLPkzNjZrijlVQUgA",
+"name": "로리아스튜디오",
+"time": "2027-01-02T13:12:08Z",
+"term": "폭발",
+"url": "https://www.youtube.com/watch?v=ti2jMnv5e28"
 },
 {
 "platform": "YouTube",
@@ -4242,132 +4216,6 @@
 },
 {
 "platform": "YouTube",
-"text": "[속보] 미 대사관 세 곳이 하루 만에, 이란은 왜? #shorts",
-"handle": "UCXxlh52zNtwfoBSe6csjRXA",
-"name": "정치 알려드림",
-"time": "2027-01-02T13:08:20Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=SWyqjBCrKYY"
-},
-{
-"platform": "YouTube",
-"text": "꼭 알아야 할 오늘의 주요 뉴스 #속보 #주요뉴스 #기름값",
-"handle": "UC52fGJG98eM9b8bCcrlYwxA",
-"name": "행운편집장",
-"time": "2027-01-02T13:07:42Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=WYLZzU0sGOw"
-},
-{
-"platform": "YouTube",
-"text": "밤마다 남편을 이불에 싸서 끌어내는 아내 | 단편영화 「대피」",
-"handle": "UCw9gDi76O5vmKEEeJzjV8Zw",
-"name": "오빗웍스 | ORBITWORKS",
-"time": "2027-01-02T13:05:07Z",
-"term": "대피",
-"url": "https://www.youtube.com/watch?v=GwaRiB5kxLk"
-},
-{
-"platform": "YouTube",
-"text": "[LG씨엔에스 주가전망] 다음주 변동성 터집니다 시세폭발 제대로 나온다",
-"handle": "UCN2ApcWLqDzz-4qTeCuswFw",
-"name": "3D Pulse",
-"time": "2027-01-02T13:03:07Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=oaFYxSKV8z0"
-},
-{
-"platform": "YouTube",
-"text": "미사일 경고! KF-21 플레어 회피 순간 | FS War #Shorts",
-"handle": "UC5PfsIUNzTWWuYJSYwr8QVA",
-"name": "FunnyBuildTV",
-"time": "2027-01-02T13:02:36Z",
-"term": "미사일",
-"url": "https://www.youtube.com/watch?v=Z9xh7xiSYmw"
-},
-{
-"platform": "YouTube",
-"text": "다우 5만 붕괴 · 연준 빅스텝? | 2026년 마지막 주 미국증시·경제 5분 총정리",
-"handle": "UCl8YCJAyXfBnBWFSF7LENKQ",
-"name": "머니팁",
-"time": "2027-01-02T13:00:18Z",
-"term": "붕괴",
-"url": "https://www.youtube.com/watch?v=PaE79l1nhrM"
-},
-{
-"platform": "YouTube",
-"text": "미국 뉴욕, 한국 아파트 분양 경쟁률 폭발의 진실",
-"handle": "UCRYLAZ-kzfB1z4m-SoH6qYQ",
-"name": "낯선 시선",
-"time": "2027-01-02T13:00:25Z",
-"term": "폭발",
-"url": "https://www.youtube.com/watch?v=gln57ETKkS0"
-},
-{
-"platform": "YouTube",
-"text": "\"한국이 필요합니다!\" 태국 지진 붕괴에 싹싹 빌며 도와달라는 태국총리와 외신이 목격한 충격적 진실ㅣ해외감동사연",
-"handle": "UCSftRGIhQ7n1D0EUxRmb-Zw",
-"name": "사소한 발견",
-"time": "2027-01-02T13:00:06Z",
-"term": "지진",
-"url": "https://www.youtube.com/watch?v=P1_ZRb07wpo"
-},
-{
-"platform": "YouTube",
-"text": "정전에 단수까지 겹친 날, 물 한 바가지가 아쉬우셨죠",
-"handle": "UC1ZINowyrierVl6Y57qKIBQ",
-"name": "작업한수",
-"time": "2027-01-02T13:00:19Z",
-"term": "정전",
-"url": "https://www.youtube.com/watch?v=YcoNxv7UGps"
-},
-{
-"platform": "YouTube",
-"text": "[비트코인 5분전 긴급속보] 오늘 오전에 급락했던 진짜 이유, 이 박스 매매방법만 알면 현구간 대응 가능! #비트코인",
-"handle": "UCD0hUFoqR66BgQqiKegGv7g",
-"name": "팀 불리쉬 - 차트분석",
-"time": "2027-01-02T13:00:28Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=MvHMmVpDmUg"
-},
-{
-"platform": "YouTube",
-"text": "리플 979원, 천 원 붕괴! 롱 청산 96%… 반등할까?",
-"handle": "UCjB34_FU4O6icgICwv-8K_A",
-"name": "코인 김반장",
-"time": "2027-01-02T13:00:37Z",
-"term": "붕괴",
-"url": "https://www.youtube.com/watch?v=Z6iGgxySEjU"
-},
-{
-"platform": "YouTube",
-"text": "속보 380억 들여 309명 투입？ 일반 국민도 이렇게 해 주냐는 질문",
-"handle": "UCZHtpS_Ivd8fXthDB50fZbQ",
-"name": "우파잇슈",
-"time": "2027-01-02T13:00:25Z",
-"term": "속보",
-"url": "https://www.youtube.com/watch?v=mRpsKIQ-wg4"
-},
-{
-"platform": "YouTube",
-"text": "대피하면 죽는 밤 | 전쟁 생존기",
-"handle": "UC-nqSQ_ZlRKvc-xA3Fxk5ig",
-"name": "17층 | FLOOR 17",
-"time": "2027-01-02T13:00:27Z",
-"term": "대피",
-"url": "https://www.youtube.com/watch?v=0QBIL22EWVA"
-},
-{
-"platform": "YouTube",
-"text": "튀김 시작하기 전에, 뚜껑은 왜 꺼낼까? | 주방 기름 화재 예방",
-"handle": "UCW8FoqMfJUePeFH0H-MWTMA",
-"name": "살림한입",
-"time": "2027-01-02T13:00:28Z",
-"term": "화재",
-"url": "https://www.youtube.com/watch?v=cOaKFnNb48M"
-},
-{
-"platform": "YouTube",
 "text": "[속보] \"미군 공습, 이란 최고지도자 은신처 추정지 겨냥\" / YTN",
 "handle": "UChlgI3UHCOnwUGzWzbJ3H5w",
 "name": " YTN",
@@ -4376,7 +4224,7 @@
 "url": "https://www.youtube.com/watch?v=iTKL1xO3UO8"
 }
 ],
-"ytAt": "2027-01-02T13:20:54.532222+00:00"
+"ytAt": "2027-01-02T13:52:33.487616+00:00"
 },
 "trends": [
 {
