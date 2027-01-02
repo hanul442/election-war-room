@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T20:38:35.818076+00:00",
+"updated": "2027-01-02T20:40:49.633872+00:00",
 "errors": [],
 "events": [
 {
@@ -3050,7 +3050,7 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
@@ -3071,7 +3071,7 @@
 },
 "폭발": {
 "n30": 1,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "붕괴": {
@@ -3085,13 +3085,13 @@
 "spike": false
 },
 "미사일": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "속보": {
-"n30": 4,
-"base": 4.9,
+"n30": 3,
+"base": 4.8,
 "spike": false
 },
 "지하철": {
@@ -3101,7 +3101,7 @@
 },
 "사고": {
 "n30": 0,
-"base": 1.0,
+"base": 0.9,
 "spike": false
 },
 "실종": {
@@ -3132,6 +3132,16 @@
 },
 "posts": [
 {
+"text": "속보: 이스라엘 중부 지역에 미사일 경보 발령",
+"handle": "spectatorindexko.bsky.social",
+"name": "The Spectator Index 한국어",
+"time": "2027-01-02T20:40:17.248Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n65l3ueo462x",
+"term": "미사일"
+},
+{
 "text": "속보: 사우디아라비아는 이란이 하루 만에 자국의 에너지 및 석유화학 시설 6곳을 공격했다고 밝혔습니다",
 "handle": "spectatorindexko.bsky.social",
 "name": "The Spectator Index 한국어",
@@ -3161,16 +3171,6 @@
 "url": "https://www.youtube.com/watch?v=Gp6ESJwhoMw"
 },
 {
-"text": "속보: 이란은 자국의 종교 도시 중 하나인 쿰을 겨냥한 공격이 있었다고 밝혔습니다.",
-"handle": "spectatorindexko.bsky.social",
-"name": "The Spectator Index 한국어",
-"time": "2027-01-02T20:10:43.950Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n65jgzeel22n",
-"term": "속보"
-},
-{
 "platform": "YouTube",
 "text": "지진이 무너뜨린 벽에서 60년 만에 나온 아버지의 편지, '신혼여행은 가고 싶은 곳을 알려주세요' | 실화한입 #shorts",
 "handle": "UCU6pUDn4ivz6Pgob1dP6utA",
@@ -3178,16 +3178,6 @@
 "time": "2027-01-02T20:09:33Z",
 "term": "지진",
 "url": "https://www.youtube.com/watch?v=dBFsdn_DxgA"
-},
-{
-"text": "속보: 이란, 자국 영토에 대한 공격으로 216명 사망 및 1,029명 부상 발표",
-"handle": "spectatorindexko.bsky.social",
-"name": "The Spectator Index 한국어",
-"time": "2027-01-02T20:09:08.744Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n65je6fkig2i",
-"term": "속보"
 },
 {
 "platform": "YouTube",
@@ -3322,13 +3312,13 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.73,
+"폭발": 0.66,
 "붕괴": 0.05,
 "대피": 0.05,
-"미사일": 0.05,
-"속보": 4.82,
+"미사일": 0.15,
+"속보": 4.64,
 "지하철": 0.05,
-"사고": 0.89,
+"사고": 0.8,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
