@@ -1,12 +1,12 @@
 {
-"updated": "2027-01-02T18:11:43.172916+00:00",
+"updated": "2027-01-02T18:13:57.685110+00:00",
 "errors": [],
 "events": [
 {
 "id": "w1NlZKa0Uxa1JkOU9UY0Moc51540",
 "first": "2027-01-02T15:40:22+00:00",
 "last": "2027-01-02T18:01:02+00:00",
-"updated": "2027-01-02T18:11:43.172916+00:00",
+"updated": "2027-01-02T18:13:57.685110+00:00",
 "headline": "백악관, 이란 문건 추가 공개…\"모즈타바, 트럼프 살해 정권 목표로 선언\"",
 "cat": "국제",
 "regions": [],
@@ -16,6 +16,7 @@
 "뉴스1",
 "뉴스핌",
 "뉴시스",
+"서울경제",
 "아시아경제",
 "연합뉴스",
 "연합뉴스TV",
@@ -35,6 +36,13 @@
 "source": "파이낸셜뉴스",
 "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VUnFFR3VfYlB3N25GQ0tUT19ZTS1HS2syZ3FULXJLN0d6aDlUVmtZOGg4V2lndUNReXR6MkdQSGtPOWVsMEh2ajk1VjFJSUxhVDhhZ0Q0bzVBZw?oc=5",
 "time": "2027-01-02T15:40:51+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보]트럼프 “이란 최고지도자 모즈타바 사망” 공식 확인",
+"source": "서울경제",
+"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03bnRDa3NLTDZ6YWhUTVVfeFRZNlFPVlFuUGd5Ymc3VjBfcTZTUUYwOXJYR0RIcmdYdHJiQ0lwX2R4c0s3QUdnTzRtNkx5R3lyT2fSAVNBVV95cUxQaEJCSXZHRWg0VG5nR1lMTjNVU3A4NU5MNE1MX3FyX3FzUDF3UHdtWE9RSDluLWtHcDNPVXJXWE91Mm5QcUJvZnhMREFPREV1emZoVQ?oc=5",
+"time": "2027-01-02T17:31:42+00:00",
 "stage": "속보"
 },
 {
@@ -121,6 +129,7 @@
 "10개월",
 "3시간",
 "공개",
+"공식",
 "기자회견",
 "모즈타바",
 "목표",
@@ -4246,13 +4255,13 @@
 "spike": false
 },
 "미사일": {
-"n30": 3,
+"n30": 4,
 "base": 0.1,
 "spike": false
 },
 "속보": {
 "n30": 8,
-"base": 0.3,
+"base": 0.2,
 "spike": true
 },
 "지하철": {
@@ -4262,7 +4271,7 @@
 },
 "사고": {
 "n30": 0,
-"base": 1.1,
+"base": 1.0,
 "spike": false
 },
 "실종": {
@@ -4292,6 +4301,16 @@
 }
 },
 "posts": [
+{
+"text": "www.yna.co.kr/view/AKR2027…\n\n결국 트럼프의 노림수는 우리는 악 상대로 싸우고 있고 이길 수 있는데 민주당 방해로 멈추게 되었다, 로 마무리하고 싶다는 거네.\n\n다른 기사를 보면 동원된 무기는 B-1, MOAB, 항모 전단 2개, 장거리 미사일 등인데, 여기서 미군이 더이상 이란과 인접한 공군기지를 공격 기점으로 활용하지 못하고 장거리 폭격기 및 함재기 위주의 공격을 했",
+"handle": "pkgupdt.fedi1.pkgu.net.ap.brid.gy",
+"name": "pkg update",
+"time": "2027-01-02T18:12:03.348Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/pkgupdt.fedi1.pkgu.net.ap.brid.gy/post/3n65csopog6p2",
+"term": "미사일"
+},
 {
 "platform": "YouTube",
 "text": "[속보] 트럼프 “이란 최고지도자 사망” 발표! 원유 선물 $100 돌파 #shorts",
@@ -4461,14 +4480,14 @@
 "n30": 5,
 "base": 0.1,
 "spike": true,
-"since": "2027-01-02T18:11:43.172916+00:00"
+"since": "2027-01-02T18:13:57.685110+00:00"
 },
 {
 "term": "속보",
 "n30": 8,
-"base": 0.3,
+"base": 0.2,
 "spike": true,
-"since": "2027-01-02T18:11:43.172916+00:00"
+"since": "2027-01-02T18:13:57.685110+00:00"
 }
 ],
 "baseline": {
@@ -4479,10 +4498,10 @@
 "폭발": 0.05,
 "붕괴": 0.05,
 "대피": 0.05,
-"미사일": 0.05,
-"속보": 0.23,
+"미사일": 0.15,
+"속보": 0.21,
 "지하철": 0.05,
-"사고": 0.97,
+"사고": 0.87,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
