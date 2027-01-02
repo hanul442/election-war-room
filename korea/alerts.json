@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T01:29:25.402949+00:00",
+"updated": "2027-01-02T01:31:40.285743+00:00",
 "errors": [],
 "events": [
 {
@@ -986,11 +986,12 @@
 "id": "1cVdWcGxiUWtYc1VxVXQzoc52314",
 "first": "2027-01-01T23:14:41+00:00",
 "last": "2027-01-02T01:05:14+00:00",
-"updated": "2027-01-02T01:13:45.915199+00:00",
+"updated": "2027-01-02T01:31:40.285743+00:00",
 "headline": "\"이스라엘, 이란 최고지도자 하메네이 암살 시도\"",
 "cat": "국제",
 "regions": [],
 "sources": [
+"YTN",
 "경향신문",
 "국민일보",
 "뉴시스",
@@ -1081,6 +1082,13 @@
 "stage": "후속"
 },
 {
+"title": "은밀히 칼 뽑아든 이스라엘...\"이란 하메네이 암살 시도\" [Y녹취록]",
+"source": "YTN",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZVUR3QlEtNnN3RFpQbjc2WW1MR1E0OXRJT3ZqZHhoQ056eFdITDBWU0V1Nnh4WWJZaTBQdW1abjc5Mkc4NmM1ejZoSUJEOG1GbFRnNVNwMXNHVXdjbFE?oc=5",
+"time": "2027-01-02T01:05:00+00:00",
+"stage": "후속"
+},
+{
 "title": "[美 이란공격 재개] 이란 \"중대한 결과 초래할것\"…이스라엘에 미사일 반격(종합)",
 "source": "연합뉴스",
 "link": "https://www.yna.co.kr/view/AKR20270102022751099",
@@ -1091,16 +1099,19 @@
 "level": "BULLETIN",
 "latest": "[美 이란공격 재개] 이란 \"중대한 결과 초래할것\"…이스라엘에 미사일 반격",
 "tok": [
+"Y녹취록",
 "공습",
 "모즈타바",
 "미사일",
 "반격",
+"뽑아든",
 "시도",
 "시도했다",
 "악시오스",
 "암살",
 "언론",
 "유례없",
+"은밀히",
 "이란",
 "이란공격",
 "이스라엘",
@@ -3573,27 +3584,27 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 3,
+"n30": 2,
 "base": 0.7,
 "spike": false
 },
 "화재": {
-"n30": 2,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "불났": {
 "n30": 1,
-"base": 0.2,
+"base": 0.3,
 "spike": false
 },
 "정전": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "폭발": {
-"n30": 4,
+"n30": 3,
 "base": 1.4,
 "spike": false
 },
@@ -3608,9 +3619,9 @@
 "spike": false
 },
 "미사일": {
-"n30": 5,
+"n30": 2,
 "base": 0.2,
-"spike": true
+"spike": false
 },
 "속보": {
 "n30": 5,
@@ -3624,7 +3635,7 @@
 },
 "사고": {
 "n30": 1,
-"base": 2.2,
+"base": 2.1,
 "spike": false
 },
 "실종": {
@@ -3654,6 +3665,16 @@
 }
 },
 "posts": [
+{
+"text": "속보: NetBlocks 데이터에 따르면 이란이 인터넷 연결을 차단함",
+"handle": "spectatorindexko.bsky.social",
+"name": "The Spectator Index 한국어",
+"time": "2027-01-02T01:30:45.049Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n63kudhyvc2a",
+"term": "속보"
+},
 {
 "text": "속보: 바그다드서 폭발 발생",
 "handle": "spectatorindexko.bsky.social",
@@ -3698,7 +3719,7 @@
 "name": "12🎗구로구사랑협회장 방국봉🎗12",
 "time": "2027-01-02T01:11:19.350Z",
 "likes": 3,
-"reposts": 0,
+"reposts": 1,
 "url": "https://bsky.app/profile/mymymycroft.bsky.social/post/3n63jrliuns2o",
 "term": "폭발"
 },
@@ -3887,32 +3908,25 @@
 ],
 "spikes": [
 {
-"term": "미사일",
-"n30": 5,
-"base": 0.2,
-"spike": true,
-"since": "2027-01-02T01:29:25.402949+00:00"
-},
-{
 "term": "속보",
 "n30": 5,
 "base": 0.9,
 "spike": true,
-"since": "2027-01-02T01:29:25.402949+00:00"
+"since": "2027-01-02T01:31:40.285743+00:00"
 }
 ],
 "baseline": {
-"지진": 0.72,
+"지진": 0.75,
 "화재": 0.05,
-"불났": 0.32,
+"불났": 0.39,
 "정전": 0.05,
-"폭발": 1.45,
-"붕괴": 0.26,
+"폭발": 1.5,
+"붕괴": 0.23,
 "대피": 0.05,
-"미사일": 0.2,
-"속보": 0.95,
+"미사일": 0.18,
+"속보": 1.05,
 "지하철": 0.05,
-"사고": 2.11,
+"사고": 2.0,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
