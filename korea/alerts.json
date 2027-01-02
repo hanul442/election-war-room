@@ -1,7 +1,42 @@
 {
-"updated": "2027-01-02T00:46:57.397838+00:00",
+"updated": "2027-01-02T00:49:12.454597+00:00",
 "errors": [],
 "events": [
+{
+"id": "wNISX20270102_00039325670047",
+"first": "2027-01-02T00:47:41+00:00",
+"last": "2027-01-02T00:47:41+00:00",
+"updated": "2027-01-02T00:49:12.454597+00:00",
+"headline": "\"美 공습 핵·화학무기 시설 집중, 상황 악화 우려 에너지 인프라 공격 안해\"",
+"cat": "기타",
+"regions": [],
+"sources": [
+"뉴시스"
+],
+"updates": [
+{
+"title": "[속보] \"美 공습 핵·화학무기 시설 집중, 상황 악화 우려 에너지 인프라 공격 안해\"",
+"source": "뉴시스",
+"link": "https://www.newsis.com/view/NISX20270102_0003932567",
+"time": "2027-01-02T00:47:41+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "\"美 공습 핵·화학무기 시설 집중, 상황 악화 우려 에너지 인프라 공격 안해\"",
+"tok": [
+"공격",
+"공습",
+"시설",
+"악화",
+"안해",
+"에너지",
+"우려",
+"인프라",
+"집중",
+"화학무기"
+]
+},
 {
 "id": "wNISX20270102_00039325620045",
 "first": "2027-01-02T00:45:41+00:00",
@@ -145,13 +180,14 @@
 {
 "id": "viewAKR202701020258001080038",
 "first": "2027-01-02T00:38:05+00:00",
-"last": "2027-01-02T00:39:53+00:00",
-"updated": "2027-01-02T00:44:42.195020+00:00",
+"last": "2027-01-02T00:40:04+00:00",
+"updated": "2027-01-02T00:49:12.454597+00:00",
 "headline": "요르단 \"영공 진입 미사일에 대응 중\"",
 "cat": "기타",
 "regions": [],
 "sources": [
 "연합뉴스",
+"중앙일보",
 "한국경제"
 ],
 "updates": [
@@ -168,10 +204,17 @@
 "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IQ2hpdXFYajNHUmN4ZEU3bjRYWGhwMGRpd2dQZkVZNEFzT0l2TFFYaDhNazlQeTZnLTVJWldPVkJxRF9zOUI1X3V6ZXJxTTRmOEtFZmR5S3Vqdw?oc=5",
 "time": "2027-01-02T00:39:53+00:00",
 "stage": "속보"
+},
+{
+"title": "[속보] 요르단 “영공 진입 미사일에 대응 중” 〈요르단 국영TV〉",
+"source": "중앙일보",
+"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mTnBTMDRVdUNuQkxFbXNDR2hKWEZobEZHdUJqMVlrbjlqamg3a25XVEpSWGlFdng2VE5YdnVTb1VHbnkwWkNSOV91UWcyTHFSRk1GS1dn?oc=5",
+"time": "2027-01-02T00:40:04+00:00",
+"stage": "속보"
 }
 ],
 "level": "BULLETIN",
-"latest": "요르단 \"영공 진입 미사일에 대응 중\" [요르단 국영TV]",
+"latest": "요르단 “영공 진입 미사일에 대응 중” 〈요르단 국영TV〉",
 "tok": [
 "국영TV",
 "대응",
@@ -3339,44 +3382,13 @@
 "충남",
 "해제"
 ]
-},
-{
-"id": "viewAKR202701020058005272108",
-"first": "2027-01-01T21:08:12+00:00",
-"last": "2027-01-01T21:08:12+00:00",
-"updated": "2027-01-01T21:12:29.544784+00:00",
-"headline": "울산 앞바다에 풍랑주의보 해제",
-"cat": "재난",
-"regions": [
-"울산"
-],
-"sources": [
-"연합뉴스"
-],
-"updates": [
-{
-"title": "울산 앞바다에 풍랑주의보 해제",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20270102005800527",
-"time": "2027-01-01T21:08:12+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "울산 앞바다에 풍랑주의보 해제",
-"tok": [
-"앞바다",
-"울산",
-"풍랑주의보",
-"해제"
-]
 }
 ],
 "sns": {
 "terms": {
 "지진": {
-"n30": 1,
-"base": 0.7,
+"n30": 0,
+"base": 0.8,
 "spike": false
 },
 "화재": {
@@ -3395,13 +3407,13 @@
 "spike": false
 },
 "폭발": {
-"n30": 4,
-"base": 1.8,
+"n30": 5,
+"base": 1.7,
 "spike": false
 },
 "붕괴": {
 "n30": 0,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "대피": {
@@ -3410,13 +3422,13 @@
 "spike": false
 },
 "미사일": {
-"n30": 5,
-"base": 1.6,
-"spike": true
+"n30": 4,
+"base": 1.5,
+"spike": false
 },
 "속보": {
-"n30": 6,
-"base": 7.1,
+"n30": 5,
+"base": 6.4,
 "spike": false
 },
 "지하철": {
@@ -3425,8 +3437,8 @@
 "spike": false
 },
 "사고": {
-"n30": 2,
-"base": 1.4,
+"n30": 3,
+"base": 1.5,
 "spike": false
 },
 "실종": {
@@ -3456,6 +3468,26 @@
 }
 },
 "posts": [
+{
+"text": "다른 사람들과 만나는데 평생 고통을 받지 않는다면, 마약을 먹은 뒤 도파민과 노에피네프린이 폭발하는 것과 비슷한 상태로 만들어서 그렇다는 것 밖에 설명 안 됌.(...)",
+"handle": "toq-all.bsky.social",
+"name": "(파판14 별빛 축제 ~31일)샙",
+"time": "2027-01-02T00:48:39.746Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/toq-all.bsky.social/post/3n63iixvlos2q",
+"term": "폭발"
+},
+{
+"text": "서울역 KTX 선로 무단진입 충돌 사고, 새해 첫날 밤 승객 800명 1시간 갇혔다\n\n새해 첫날 밤 서울역 KTX 선로에 무단 진입한 20대 남성이 열차와 충돌해 다리 절단 중상을 입었습니다. 승객 800명이 1시간 이상 열차 안에서 대기하는 불편을 겪은 이번 사고의 경위와 철도 안전 과제를 정리했습니다.\n\nm.blog.naver.com/hampi2/22454...",
+"handle": "hampi2.bsky.social",
+"name": "hampi2.bsky.social",
+"time": "2027-01-02T00:46:55.840Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/hampi2.bsky.social/post/3n63ifpgi722r",
+"term": "사고"
+},
 {
 "platform": "YouTube",
 "text": "[속보] [미국] 이란 공습, 전쟁 재점화 조짐…",
@@ -3631,16 +3663,6 @@
 "url": "https://www.youtube.com/watch?v=G2jk1juVRlQ"
 },
 {
-"text": "【지진 정보】일본 시간 1월 2일 09:13경\n진원: Kumamoto Region, Kumamoto Prefecture (M2.7, 깊이 약 10km)\n최대 진도: 1\n진도 1: 구마모토현\n이 지진으로 인한 쓰나미 걱정은 없습니다.\n(일본 기상청 발표)\n#일본 #지진 #방재",
-"handle": "ko.soramoyou.yk-planning.jp",
-"name": "Soramoyou 한국어",
-"time": "2027-01-02T00:17:31.354Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/ko.soramoyou.yk-planning.jp/post/3n63grf4zgu2h",
-"term": "지진"
-},
-{
 "platform": "YouTube",
 "text": "동국대생 \"입맛대로 탄핵 남용\" 찬성 1,703명 97.5% 폭발 #Shorts",
 "handle": "UCXn1JksuTg7jlhvLzZE7Qzw",
@@ -3659,27 +3681,19 @@
 "url": "https://www.youtube.com/watch?v=N35kLw7ZRSs"
 }
 ],
-"spikes": [
-{
-"term": "미사일",
-"n30": 5,
-"base": 1.6,
-"spike": true,
-"since": "2027-01-02T00:46:57.397838+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.77,
+"지진": 0.69,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.68,
-"붕괴": 0.69,
+"폭발": 1.71,
+"붕괴": 0.62,
 "대피": 0.05,
-"미사일": 1.48,
-"속보": 6.37,
-"지하철": 0.27,
-"사고": 1.48,
+"미사일": 1.33,
+"속보": 5.73,
+"지하철": 0.24,
+"사고": 1.63,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
