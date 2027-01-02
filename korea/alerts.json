@@ -1,7 +1,37 @@
 {
-"updated": "2027-01-02T00:40:13.937274+00:00",
+"updated": "2027-01-02T00:42:27.559180+00:00",
 "errors": [],
 "events": [
+{
+"id": "viewAKR202701020258001080038",
+"first": "2027-01-02T00:38:05+00:00",
+"last": "2027-01-02T00:38:05+00:00",
+"updated": "2027-01-02T00:42:27.559180+00:00",
+"headline": "요르단 \"영공 진입 미사일에 대응 중\"",
+"cat": "기타",
+"regions": [],
+"sources": [
+"연합뉴스"
+],
+"updates": [
+{
+"title": "[속보] 요르단 \"영공 진입 미사일에 대응 중\"",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20270102025800108",
+"time": "2027-01-02T00:38:05+00:00",
+"stage": "얼럿"
+}
+],
+"level": "BULLETIN",
+"latest": "요르단 \"영공 진입 미사일에 대응 중\"",
+"tok": [
+"대응",
+"미사일",
+"영공",
+"요르단",
+"진입"
+]
+},
 {
 "id": "1cVdWcGxiUWtYc1VxVXQzoc52314",
 "first": "2027-01-01T23:14:41+00:00",
@@ -3326,46 +3356,13 @@
 "한숨",
 "한파"
 ]
-},
-{
-"id": "ZTKZJVHE4GMY3GMQZTINTEMM2100",
-"first": "2027-01-01T21:00:00+00:00",
-"last": "2027-01-01T21:00:00+00:00",
-"updated": "2027-01-01T21:12:29.544784+00:00",
-"headline": "단독 생존 어려워진 가상 자산 시장, 금융사 ‘합종연횡’ 시동",
-"cat": "기타",
-"regions": [],
-"sources": [
-"조선일보"
-],
-"updates": [
-{
-"title": "단독 생존 어려워진 가상 자산 시장, 금융사 ‘합종연횡’ 시동",
-"source": "조선일보",
-"link": "https://www.chosun.com/economy/stock-finance/2027/01/02/HAZTKZJVHE4GMY3GMQZTINTEMM/",
-"time": "2027-01-01T21:00:00+00:00",
-"stage": "1보"
-}
-],
-"level": "ALERT",
-"latest": "단독 생존 어려워진 가상 자산 시장, 금융사 ‘합종연횡’ 시동",
-"tok": [
-"가상",
-"금융사",
-"생존",
-"시동",
-"시장",
-"어려워진",
-"자산",
-"합종연횡"
-]
 }
 ],
 "sns": {
 "terms": {
 "지진": {
 "n30": 1,
-"base": 0.6,
+"base": 0.7,
 "spike": false
 },
 "화재": {
@@ -3399,13 +3396,13 @@
 "spike": false
 },
 "미사일": {
-"n30": 1,
-"base": 2.1,
+"n30": 0,
+"base": 2.0,
 "spike": false
 },
 "속보": {
-"n30": 4,
-"base": 8.9,
+"n30": 2,
+"base": 8.4,
 "spike": false
 },
 "지하철": {
@@ -3415,7 +3412,7 @@
 },
 "사고": {
 "n30": 2,
-"base": 1.2,
+"base": 1.3,
 "spike": false
 },
 "실종": {
@@ -3514,26 +3511,6 @@
 "reposts": 0,
 "url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n63gk7qdxp2x",
 "term": "폭발"
-},
-{
-"text": "속보: 트럼프는 '오랜 기다림은 끝났다'며 이란의 인프라와 경제를 '완전히 파괴하겠다'고 위협했다.",
-"handle": "spectatorindexko.bsky.social",
-"name": "The Spectator Index 한국어",
-"time": "2027-01-02T00:12:18.051Z",
-"likes": 0,
-"reposts": 1,
-"url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n63gi24gny2p",
-"term": "속보"
-},
-{
-"text": "속보: 이란, 이스라엘 향해 미사일 발사",
-"handle": "spectatorindexko.bsky.social",
-"name": "The Spectator Index 한국어",
-"time": "2027-01-02T00:10:28.843Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n63gescjeq2f",
-"term": "미사일"
 },
 {
 "platform": "YouTube",
@@ -3664,17 +3641,17 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.68,
+"지진": 0.71,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.81,
-"붕괴": 0.71,
+"폭발": 1.83,
+"붕괴": 0.74,
 "대피": 0.05,
-"미사일": 2.03,
-"속보": 8.39,
-"지하철": 0.37,
-"사고": 1.29,
+"미사일": 1.83,
+"속보": 7.75,
+"지하철": 0.33,
+"사고": 1.36,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
