@@ -1,7 +1,41 @@
 {
-"updated": "2027-01-02T07:11:46.406185+00:00",
+"updated": "2027-01-02T07:14:00.255812+00:00",
 "errors": [],
 "events": [
+{
+"id": "viewAKR202701020567000040710",
+"first": "2027-01-02T07:10:12+00:00",
+"last": "2027-01-02T07:10:12+00:00",
+"updated": "2027-01-02T07:14:00.255812+00:00",
+"headline": "영하 한파에도…새해 첫 주말 도심 대법원장 탄핵 찬반 집회",
+"cat": "재난",
+"regions": [],
+"sources": [
+"연합뉴스"
+],
+"updates": [
+{
+"title": "영하 한파에도…새해 첫 주말 도심 대법원장 탄핵 찬반 집회",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20270102056700004",
+"time": "2027-01-02T07:10:12+00:00",
+"stage": "1보"
+}
+],
+"level": "ALERT",
+"latest": "영하 한파에도…새해 첫 주말 도심 대법원장 탄핵 찬반 집회",
+"tok": [
+"대법원장",
+"도심",
+"새해",
+"영하",
+"주말",
+"집회",
+"찬반",
+"탄핵",
+"한파에"
+]
+},
 {
 "id": "viewAKR202701020569005270703",
 "first": "2027-01-02T07:03:17+00:00",
@@ -3727,70 +3761,6 @@
 "폭탄",
 "필요시"
 ]
-},
-{
-"id": "wNISX20270102_00039325460018",
-"first": "2027-01-02T00:18:25+00:00",
-"last": "2027-01-02T02:10:16+00:00",
-"updated": "2027-01-02T02:14:03.790859+00:00",
-"headline": "\"이란 공습 작전, 3~7일 지속될 듯…트럼프 목표달성 선언까지\"",
-"cat": "국제",
-"regions": [],
-"sources": [
-"뉴시스",
-"블록미디어"
-],
-"updates": [
-{
-"title": "[속보]\"이란 공습 작전, 3~7일 지속될 듯…트럼프 목표달성 선언까지\"",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20270102_0003932546",
-"time": "2027-01-02T00:18:25+00:00",
-"stage": "얼럿"
-},
-{
-"title": "\"이란 공습 작전, 3~7일간 지속될 것…트럼프 목표달성 판단까지\"",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20270102_0003932551",
-"time": "2027-01-02T00:34:21+00:00",
-"stage": "후속"
-},
-{
-"title": "[속보] 비트코인 47K 밑으로, CNN \"이란 공습 3~7일 지속될 것\"",
-"source": "블록미디어",
-"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40emwzNFNPdHUtREJnTnc1S2sxMExjRUR0ci13d0pSampYS2NPUmE5aE9TbFI3TFVGWnEycTlrSFJQdjJIYlpMT0tOb3dXYXJic3ZLSDcwR24?oc=5",
-"time": "2027-01-02T01:05:43+00:00",
-"stage": "속보"
-},
-{
-"title": "\"이란 공습에 비트코인 4% 급락\"…국제유가 7% 뛰었다",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20270102_0003932607",
-"time": "2027-01-02T02:10:16+00:00",
-"stage": "후속"
-}
-],
-"level": "URGENT",
-"latest": "\"이란 공습에 비트코인 4% 급락\"…국제유가 7% 뛰었다",
-"tok": [
-"47K",
-"7일",
-"7일간",
-"CNN",
-"공습",
-"국제유",
-"급락",
-"뛰었다",
-"목표달성",
-"밑으",
-"비트코인",
-"선언까지",
-"이란",
-"작전",
-"지속될",
-"트럼프",
-"판단까지"
-]
 }
 ],
 "sns": {
@@ -3842,12 +3812,12 @@
 },
 "지하철": {
 "n30": 2,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "사고": {
 "n30": 2,
-"base": 2.7,
+"base": 2.6,
 "spike": false
 },
 "실종": {
@@ -4049,7 +4019,7 @@
 "n30": 5,
 "base": 0.2,
 "spike": true,
-"since": "2027-01-02T07:11:46.406185+00:00"
+"since": "2027-01-02T07:14:00.255812+00:00"
 }
 ],
 "baseline": {
@@ -4057,13 +4027,13 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.1,
-"붕괴": 0.6,
+"폭발": 0.09,
+"붕괴": 0.64,
 "대피": 0.05,
-"미사일": 0.29,
-"속보": 0.16,
-"지하철": 0.25,
-"사고": 2.62,
+"미사일": 0.26,
+"속보": 0.14,
+"지하철": 0.23,
+"사고": 2.56,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4212,19 +4182,37 @@
 },
 "trends": [
 {
+"term": "포항시",
+"traffic": "500+",
+"time": "2027-01-02T06:10:00+00:00",
+"news": [
+{
+"title": "새해 첫날 제주에 강풍·폭설…항공편 결항·어선 화재도(종합)",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20270101038451056"
+},
+{
+"title": "2027년 첫 일출…이 시각 포항 호미곶",
+"source": "KBS 뉴스",
+"link": "https://news.kbs.co.kr/news/view.do?ncd=8753714"
+}
+],
+"new": true
+},
+{
 "term": "입양",
 "traffic": "200+",
 "time": "2027-01-02T05:20:00+00:00",
 "news": [
 {
-"title": "도경완♥장윤정, 입양한 새가족 근황 공개 \"생후 6개월..책임감 갖고 키워야\"",
-"source": "Chosunbiz",
-"link": "https://biz.chosun.com/entertainment/enter_general/2027/01/02/MVSTGNJQMEZDEYTBGIZWMNRTGU/"
+"title": "보호소 입양견 만남 공간은 통행 많은 곳 피해야",
+"source": "비건뉴스",
+"link": "https://www.vegannews.co.kr/news/article.html?no=435728"
 },
 {
-"title": "장윤정♥도경완, 새 가족 벌써 이렇게 컸네…하영·연우는 부모 판박이로 성장 (도장TV)",
-"source": "엑스포츠뉴스",
-"link": "https://www.xportsnews.com/article/2234536"
+"title": "고양이 두 마리 입양 전 보호소에서 볼 친밀 행동",
+"source": "비건뉴스",
+"link": "https://www.vegannews.co.kr/news/article.html?no=432335"
 }
 ],
 "new": true
@@ -4337,9 +4325,9 @@
 "link": "https://www.yna.co.kr/view/AKR20261231091600052"
 },
 {
-"title": "[인사] 김해시",
-"source": "뉴스타운",
-"link": "https://www.newstown.co.kr/news/articleView.html?idxno=727214"
+"title": "김해시, 청소년 버스 반값·산단 아침밥 지원 확대",
+"source": "메트로신문",
+"link": "https://www.metroseoul.co.kr/article/20261231500286"
 }
 ],
 "new": true
@@ -4361,13 +4349,6 @@
 }
 ],
 "new": true
-},
-{
-"term": "한화솔루션",
-"traffic": "200+",
-"time": "2027-01-02T03:10:00+00:00",
-"news": [],
-"new": false
 }
 ],
 "trendSeen": [
