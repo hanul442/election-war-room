@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T17:58:13.878335+00:00",
+"updated": "2027-01-02T18:00:26.465756+00:00",
 "errors": [],
 "events": [
 {
@@ -56,7 +56,7 @@
 "id": "w1NlZKa0Uxa1JkOU9UY0Moc51540",
 "first": "2027-01-02T15:40:22+00:00",
 "last": "2027-01-02T17:53:00+00:00",
-"updated": "2027-01-02T17:58:13.878335+00:00",
+"updated": "2027-01-02T18:00:26.465756+00:00",
 "headline": "백악관, 이란 문건 추가 공개…\"모즈타바, 트럼프 살해 정권 목표로 선언\"",
 "cat": "국제",
 "regions": [],
@@ -110,6 +110,13 @@
 "source": "뉴시스",
 "link": "https://www.newsis.com/view/NISX20270103_0003932875",
 "time": "2027-01-02T17:45:34+00:00",
+"stage": "속보"
+},
+{
+"title": "[속보]이스라엘 총리도 이란 모즈타바 사망 확인",
+"source": "뉴스1",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpVUdLRU9EcE5NRnB0UWw3UEp3b1VpeGpBeDRYUFEyaEZUNVJRMmdmZWl1S2NqdFF6REZQUnY3bkp6VUprcFVpNEZuckdFbTA4V0gzdWRkcERYRnAwVmw3bUJ3?oc=5",
+"time": "2027-01-02T17:48:41+00:00",
 "stage": "속보"
 },
 {
@@ -4137,82 +4144,6 @@
 "한랭질환자",
 "한파주의보"
 ]
-},
-{
-"id": "viewAKR202701020287005270104",
-"first": "2027-01-02T01:04:33+00:00",
-"last": "2027-01-02T11:58:17+00:00",
-"updated": "2027-01-02T12:06:29.065228+00:00",
-"headline": "공주 등 충남 4곳 한파주의보…천안·계룡에 한파주의보 유지",
-"cat": "재난",
-"regions": [
-"경기",
-"충남"
-],
-"sources": [
-"연합뉴스"
-],
-"updates": [
-{
-"title": "공주 등 충남 4곳 한파주의보…천안·계룡에 한파주의보 유지",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20270102028700527",
-"time": "2027-01-02T01:04:33+00:00",
-"stage": "1보"
-},
-{
-"title": "충남 보령도서에 대설주의보…천안·계룡에 한파주의보 유지",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20270102035900527",
-"time": "2027-01-02T02:13:06+00:00",
-"stage": "후속"
-},
-{
-"title": "충남 태안에 대설주의보…보령도서에 대설주의보 유지",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20270102037700527",
-"time": "2027-01-02T02:33:12+00:00",
-"stage": "후속"
-},
-{
-"title": "충남 서산에 대설주의보…태안·보령도서도 유지",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20270102042000527",
-"time": "2027-01-02T03:48:36+00:00",
-"stage": "후속"
-},
-{
-"title": "충남 서천에 대설주의보…서산·태안에 대설주의보 해제",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20270102057700527",
-"time": "2027-01-02T07:11:42+00:00",
-"stage": "후속"
-},
-{
-"title": "충남 서천·보령도서에 대설주의보 해제",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20270102070400527",
-"time": "2027-01-02T11:58:17+00:00",
-"stage": "후속"
-}
-],
-"level": "ALERT",
-"latest": "충남 서천·보령도서에 대설주의보 해제",
-"tok": [
-"4곳",
-"계룡",
-"공주",
-"대설주의보",
-"보령도서",
-"서산",
-"서천",
-"유지",
-"천안",
-"충남",
-"태안",
-"한파주의보",
-"해제"
-]
 }
 ],
 "sns": {
@@ -4238,7 +4169,7 @@
 "spike": false
 },
 "폭발": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -4259,7 +4190,7 @@
 },
 "속보": {
 "n30": 1,
-"base": 0.5,
+"base": 0.4,
 "spike": false
 },
 "지하철": {
@@ -4269,7 +4200,7 @@
 },
 "사고": {
 "n30": 1,
-"base": 1.5,
+"base": 1.4,
 "spike": false
 },
 "실종": {
@@ -4505,13 +4436,13 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.07,
+"폭발": 0.06,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.43,
+"속보": 0.39,
 "지하철": 0.05,
-"사고": 1.45,
+"사고": 1.41,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4742,9 +4673,9 @@
 "link": "https://news.jkn.co.kr/post/1223712"
 },
 {
-"title": "Adams 결승골 Torino, Venezia 2-1 제압…\"팬들 성원 덕분에 3점 챙겼다\"",
+"title": "토리노 2-1 베네치아: 패터슨 부상 교체, 유벤투스 더비 앞두고 단순 타박상 가능성",
 "source": "懂球帝",
-"link": "https://m.dongqiudi.com/ko/news/578517"
+"link": "https://m.dongqiudi.com/ko/article/100116480"
 }
 ],
 "new": true
@@ -4809,14 +4740,14 @@
 "time": "2027-01-02T14:30:00+00:00",
 "news": [
 {
-"title": "Arsenal vs Ipswich Town: Martin Odegaard double helps Gunners extend lead at top",
-"source": "BBC",
-"link": "https://www.bbc.com/sport/football/live/c9drrxdv3j4zt"
-},
-{
 "title": "Arsenal v Ipswich Town, Liverpool v Coventry City, and more: Premier League – live",
 "source": "The Guardian",
 "link": "https://www.theguardian.com/football/live/2027/jan/02/arsenal-ipswich-town-liverpool-coventry-city-premier-league-live"
+},
+{
+"title": "Declan Rice: England midfielder is Arsenal's 'thermostat', says boss Mikel Arteta",
+"source": "BBC",
+"link": "https://www.bbc.com/sport/football/articles/cm200xdy25yzo"
 }
 ],
 "new": true
