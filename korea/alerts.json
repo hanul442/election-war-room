@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T07:43:00.169155+00:00",
+"updated": "2027-01-02T07:45:14.528484+00:00",
 "errors": [],
 "events": [
 {
@@ -53,7 +53,7 @@
 "id": "ERsa2djdXl1Um1uWGNrZwoc50718",
 "first": "2027-01-02T07:18:38+00:00",
 "last": "2027-01-02T07:39:00+00:00",
-"updated": "2027-01-02T07:40:47.005801+00:00",
+"updated": "2027-01-02T07:45:14.528484+00:00",
 "headline": "정부 \"국제유가 급등시 휘발유 최고가격제 재도입 검토\"",
 "cat": "정치",
 "regions": [],
@@ -130,10 +130,17 @@
 "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNendNRkhHa0hxWlhEbjd2SjA2Y3JiSVFhckg4SGN2Qm02aXdpZFNPMmNZVVdXZmRWOVF1WGFLcGFwNDdiLTBDZ0pRNHhUOG1Xc2I2ZEpyMFRnVWVGdWt5djQ4V1RIRGVQTkdZeXBndF9idVNrWm1BbmdSRjkyWDJ4QWo3eExvOHkxOHhkSXZ5aEV6bTA?oc=5",
 "time": "2027-01-02T07:39:00+00:00",
 "stage": "속보"
+},
+{
+"title": "[속보] 정부, 국제유가 급등하면 휘발유 최고가격제 재도입",
+"source": "국제신문",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdXR4N3VOdDk4WGljRUN1eDZhYXFQQ0tpZjZsYXJSVFd2U0Z3cjRqbWtYcXhUUGZnby1GNVZqYWtuU0lGdFN0MDE1ZzdfZk9Gd1BqeU41X3ZJU0JlWXctcTd5eFNCdmV6N3B5OFFWbHFhSWtJX19oMXFEUjcwUS0tR1NFODVOQkJxQVZvX3hR?oc=5",
+"time": "2027-01-02T07:39:00+00:00",
+"stage": "속보"
 }
 ],
 "level": "URGENT",
-"latest": "정부, 국제유가 급등하면 휘발유 최고가격제 재도입 검토",
+"latest": "정부, 국제유가 급등하면 휘발유 최고가격제 재도입",
 "tok": [
 "검토",
 "공습",
@@ -3855,12 +3862,12 @@
 },
 "폭발": {
 "n30": 3,
-"base": 0.4,
+"base": 0.5,
 "spike": false
 },
 "붕괴": {
 "n30": 1,
-"base": 0.4,
+"base": 0.3,
 "spike": false
 },
 "대피": {
@@ -3869,14 +3876,14 @@
 "spike": false
 },
 "미사일": {
-"n30": 2,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
 "속보": {
 "n30": 12,
-"base": 4.0,
-"spike": true
+"base": 4.3,
+"spike": false
 },
 "지하철": {
 "n30": 2,
@@ -3885,7 +3892,7 @@
 },
 "사고": {
 "n30": 0,
-"base": 0.8,
+"base": 0.7,
 "spike": false
 },
 "실종": {
@@ -4101,27 +4108,19 @@
 "url": "https://www.youtube.com/watch?v=kW9-onZq6yM"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 12,
-"base": 4.0,
-"spike": true,
-"since": "2027-01-02T07:43:00.169155+00:00"
-}
-],
+"spikes": [],
 "baseline": {
 "지진": 0.05,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.45,
-"붕괴": 0.34,
+"폭발": 0.51,
+"붕괴": 0.31,
 "대피": 0.05,
-"미사일": 0.07,
-"속보": 4.29,
-"지하철": 0.06,
-"사고": 0.7,
+"미사일": 0.06,
+"속보": 4.56,
+"지하철": 0.05,
+"사고": 0.63,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
@@ -4306,24 +4305,6 @@
 "new": true
 },
 {
-"term": "천마산",
-"traffic": "100+",
-"time": "2027-01-02T05:20:00+00:00",
-"news": [
-{
-"title": "친구들과 새해 일출 보러 갔다가…천마산서 고교생 추락해 숨져",
-"source": "연합뉴스TV",
-"link": "https://www.yonhapnewstv.co.kr/news/AKR20270102094854hpW"
-},
-{
-"title": "남양주 천마산서 10대 고교생 사망...해맞이 하산 중 사고",
-"source": "경기일보",
-"link": "https://www.kyeonggi.com/article/20270102580005"
-}
-],
-"new": true
-},
-{
 "term": "충남 아산 fc",
 "traffic": "100+",
 "time": "2027-01-02T05:20:00+00:00",
@@ -4337,6 +4318,24 @@
 "title": "[오피셜] 충남아산에 ‘천군만마가 돌아왔다...이은범 군 전역-김정현 임대 복귀",
 "source": "인터풋볼",
 "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701977"
+}
+],
+"new": true
+},
+{
+"term": "천마산",
+"traffic": "100+",
+"time": "2027-01-02T05:20:00+00:00",
+"news": [
+{
+"title": "친구들과 새해 일출 보러 갔다가…천마산서 고교생 추락해 숨져",
+"source": "연합뉴스TV",
+"link": "https://www.yonhapnewstv.co.kr/news/AKR20270102094854hpW"
+},
+{
+"title": "남양주 천마산서 10대 고교생 사망...해맞이 하산 중 사고",
+"source": "경기일보",
+"link": "https://www.kyeonggi.com/article/20270102580005"
 }
 ],
 "new": true
@@ -4379,27 +4378,9 @@
 },
 {
 "term": "대구 한국가스공사 대 수원 kt",
-"traffic": "1000+",
+"traffic": "2000+",
 "time": "2027-01-02T04:50:00+00:00",
 "news": [],
-"new": true
-},
-{
-"term": "고양 소노 대 부산 kcc",
-"traffic": "1000+",
-"time": "2027-01-02T04:40:00+00:00",
-"news": [
-{
-"title": "[BK 프리뷰] ‘가드진 부상’ 소노와 ’허훈 없는’ KCC, 새해 첫 승의 주인공은?",
-"source": "바스켓코리아",
-"link": "https://www.basketkorea.com/news/newsview.php?ncode=1065540455406396"
-},
-{
-"title": "[AI상보] 소노, 만원 관중 앞에서 KCC 20점 차 완파…공동 4위 도약",
-"source": "뉴스핌",
-"link": "https://www.newspim.com/news/view/20270102000123"
-}
-],
 "new": true
 },
 {
@@ -4437,6 +4418,13 @@
 }
 ],
 "new": true
+},
+{
+"term": "한화솔루션",
+"traffic": "200+",
+"time": "2027-01-02T03:10:00+00:00",
+"news": [],
+"new": false
 }
 ],
 "trendSeen": [
