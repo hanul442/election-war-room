@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T00:17:19.943772+00:00",
+"updated": "2027-01-02T00:19:34.735607+00:00",
 "errors": [],
 "events": [
 {
@@ -3225,7 +3225,7 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 0,
+"n30": 1,
 "base": 0.1,
 "spike": false
 },
@@ -3246,7 +3246,7 @@
 },
 "폭발": {
 "n30": 4,
-"base": 1.9,
+"base": 1.8,
 "spike": false
 },
 "붕괴": {
@@ -3260,23 +3260,18 @@
 "spike": false
 },
 "미사일": {
-"n30": 5,
+"n30": 4,
 "base": 2.6,
 "spike": false
 },
 "속보": {
-"n30": 21,
-"base": 10.2,
+"n30": 20,
+"base": 10.7,
 "spike": false
 },
 "지하철": {
 "n30": 1,
-"base": 1.1,
-"spike": false
-},
-"사고": {
-"n30": 1,
-"base": 1.4,
+"base": 1.0,
 "spike": false
 },
 "실종": {
@@ -3306,6 +3301,16 @@
 }
 },
 "posts": [
+{
+"text": "【지진 정보】일본 시간 1월 2일 09:13경\n진원: Kumamoto Region, Kumamoto Prefecture (M2.7, 깊이 약 10km)\n최대 진도: 1\n진도 1: 구마모토현\n이 지진으로 인한 쓰나미 걱정은 없습니다.\n(일본 기상청 발표)\n#일본 #지진 #방재",
+"handle": "ko.soramoyou.yk-planning.jp",
+"name": "Soramoyou 한국어",
+"time": "2027-01-02T00:17:31.354Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/ko.soramoyou.yk-planning.jp/post/3n63grf4zgu2h",
+"term": "지진"
+},
 {
 "text": "이런 기술로 애니메이션으로 '세일러 문'을 오늘날 다시 만든다면, 어떻게 달라질까요? (첨부한 동영상 참조: 동영상 속 part 2와 part 3는 세인트 세이야 시리즈 등장인물들과의 가상대결입니다)\n\n전에 만들어졌던 리메이크 (미소녀 전사 세일러 문 Crystal, 2014~2016) 는, 시청자들 반응도 뜨뜻미지근했고, 방송 초기에는 작화붕괴 논란도 있었죠...",
 "handle": "mediapark.bsky.social",
@@ -3484,26 +3489,6 @@
 "url": "https://www.youtube.com/watch?v=g6hLB7X-h68"
 },
 {
-"text": "어제의불미스러운사고\n마우스떨궈서고장남ㅜㅜ\n새로사긴해야햇지,,",
-"handle": "formchou.bsky.social",
-"name": "무데렐라👸🐧",
-"time": "2027-01-01T23:52:21.752Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/formchou.bsky.social/post/3n63fefmeds2m",
-"term": "사고"
-},
-{
-"text": "이스라엘과 미국이 이란에 '브릿 에멧' 공습을 시작한 가운데, 이란이 이스라엘로 미사일을 발사하면서 전국적인 비상 제한 조치와 영공 폐쇄가 내려졌다.\n\n#미국 #이란",
-"handle": "ko.israel.fm",
-"name": "IsraelFM 한국어",
-"time": "2027-01-01T23:49:00.955Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/ko.israel.fm/post/3n63f6fwae322",
-"term": "미사일"
-},
-{
 "platform": "YouTube",
 "text": "[속보] 미국·이스라엘, 새해 벽두 이란 공격 재개 / YTN",
 "handle": "UChlgI3UHCOnwUGzWzbJ3H5w",
@@ -3515,16 +3500,16 @@
 ],
 "spikes": [],
 "baseline": {
-"지진": 0.05,
+"지진": 0.15,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.84,
-"붕괴": 0.15,
+"폭발": 1.76,
+"붕괴": 0.24,
 "대피": 0.05,
-"미사일": 2.62,
-"속보": 10.72,
-"지하철": 1.03,
+"미사일": 2.56,
+"속보": 11.05,
+"지하철": 0.93,
 "사고": 1.38,
 "실종": 0.05,
 "단수": 0.05,
@@ -3532,7 +3517,9 @@
 "먹통": 0.05,
 "산불": 0.05
 },
-"errors": [],
+"errors": [
+"사고: URLError"
+],
 "ytPosts": [
 {
 "platform": "YouTube",
@@ -3814,14 +3801,14 @@
 "time": "2027-01-01T22:30:00+00:00",
 "news": [
 {
-"title": "“또 광장시장이야?”…화장실 앞 배수구에 식재료 놓고 발로 ‘꾹꾹’",
-"source": "매일경제",
-"link": "https://www.mk.co.kr/news/society/12247649"
-},
-{
 "title": "하수구 앞에서 마늘 자루 발로 꾹꾹?...광장시장, 위생 논란 또",
 "source": "파이낸셜뉴스",
 "link": "https://www.fnnews.com/news/202701011023591460"
+},
+{
+"title": "“또 광장시장이야?”…화장실 앞 배수구에 식재료 놓고 발로 ‘꾹꾹’",
+"source": "매일경제",
+"link": "https://www.mk.co.kr/news/society/12247649"
 }
 ],
 "new": true
