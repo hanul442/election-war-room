@@ -1,7 +1,34 @@
 {
-"updated": "2027-01-02T09:50:47.717069+00:00",
+"updated": "2027-01-02T09:53:02.907652+00:00",
 "errors": [],
 "events": [
+{
+"id": "jMzN0JxU2FXeV9KUU5kQQoc50949",
+"first": "2027-01-02T09:49:33+00:00",
+"last": "2027-01-02T09:49:33+00:00",
+"updated": "2027-01-02T09:53:02.907652+00:00",
+"headline": "경부고속도로 사고처리중",
+"cat": "교통",
+"regions": [],
+"sources": [
+"스페셜타임스"
+],
+"updates": [
+{
+"title": "[속보] 경부고속도로 사고처리중",
+"source": "스페셜타임스",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE96MTJLekFiQnBPQ0ltejFlNXJTb0FSMlVpa1EtNUhZSmVIelB1ODhpQzdmdUFVTDRZdGdCWEVJSWtrdHlEMEdRZ3RnTnBUV0lDZjNuVDlWZ0d1WnhzV0QycWJrNjMzN0JxU2FXeV9KUU5kQQ?oc=5",
+"time": "2027-01-02T09:49:33+00:00",
+"stage": "얼럿"
+}
+],
+"level": "URGENT",
+"latest": "경부고속도로 사고처리중",
+"tok": [
+"경부고속도",
+"사고처리중"
+]
+},
 {
 "id": "wNISX20270102_00039327610900",
 "first": "2027-01-02T09:00:20+00:00",
@@ -3980,58 +4007,6 @@
 "탕진하자",
 "피시방"
 ]
-},
-{
-"id": "wNISX20270102_00039326320237",
-"first": "2027-01-02T02:37:04+00:00",
-"last": "2027-01-02T04:17:55+00:00",
-"updated": "2027-01-02T04:19:13.853767+00:00",
-"headline": "트럼프 \"모즈타바 사망 확률 50~70%…하루이틀 내 알게될것\"",
-"cat": "국제",
-"regions": [],
-"sources": [
-"뉴시스"
-],
-"updates": [
-{
-"title": "[속보]트럼프 \"모즈타바 사망 확률 50~70%…하루이틀 내 알게될것\"",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20270102_0003932632",
-"time": "2027-01-02T02:37:04+00:00",
-"stage": "얼럿"
-},
-{
-"title": "[美 이란 재공격]트럼프 \"모즈타바 사망 50~70%…작전 한참 남았다\"",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20270102_0003932630",
-"time": "2027-01-02T03:00:29+00:00",
-"stage": "후속"
-},
-{
-"title": "[美 이란 재공격]트럼프 \"모즈타바 사망 70%\"…이스라엘도 '유력'(종합)",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20270102_0003932657",
-"time": "2027-01-02T04:17:55+00:00",
-"stage": "종합"
-}
-],
-"level": "BULLETIN",
-"latest": "[美 이란 재공격]트럼프 \"모즈타바 사망 70%\"…이스라엘도 '유력'",
-"tok": [
-"남았다",
-"모즈타바",
-"사망",
-"알게될것",
-"유력",
-"이란",
-"이스라엘",
-"작전",
-"재공격",
-"트럼프",
-"하루이틀",
-"한참",
-"확률"
-]
 }
 ],
 "sns": {
@@ -4057,8 +4032,8 @@
 "spike": false
 },
 "폭발": {
-"n30": 4,
-"base": 0.3,
+"n30": 3,
+"base": 0.4,
 "spike": false
 },
 "붕괴": {
@@ -4077,18 +4052,18 @@
 "spike": false
 },
 "속보": {
-"n30": 3,
-"base": 1.6,
+"n30": 2,
+"base": 1.5,
 "spike": false
 },
 "지하철": {
 "n30": 0,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "사고": {
 "n30": 1,
-"base": 1.6,
+"base": 1.5,
 "spike": false
 },
 "실종": {
@@ -4286,17 +4261,17 @@
 "spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.45,
+"화재": 0.41,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.39,
+"폭발": 0.45,
 "붕괴": 0.05,
 "대피": 0.05,
-"미사일": 0.22,
-"속보": 1.48,
-"지하철": 0.23,
-"사고": 1.5,
-"실종": 0.1,
+"미사일": 0.2,
+"속보": 1.33,
+"지하철": 0.21,
+"사고": 1.45,
+"실종": 0.09,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -4453,6 +4428,24 @@
 },
 "trends": [
 {
+"term": "무역수지",
+"traffic": "100+",
+"time": "2027-01-02T08:50:00+00:00",
+"news": [
+{
+"title": "한국, 일본·영국 다 제쳤다…역대급 성적표 뒤 ‘경고등’",
+"source": "JTBC",
+"link": "https://news.jtbc.co.kr/article/NB12335882"
+},
+{
+"title": "수출 1조 달러 시대‥사상 첫 세계 4위 전망",
+"source": "MBC 뉴스",
+"link": "https://imnews.imbc.com/replay/2027/nwtoday/article/10004775_37012.html"
+}
+],
+"new": true
+},
+{
 "term": "ตรวจหวย",
 "traffic": "1000+",
 "time": "2027-01-02T08:40:00+00:00",
@@ -4599,24 +4592,6 @@
 "title": "남양주 천마산서 10대 고교생 사망...해맞이 하산 중 사고",
 "source": "경기일보",
 "link": "https://www.kyeonggi.com/article/20270102580005"
-}
-],
-"new": true
-},
-{
-"term": "입양",
-"traffic": "200+",
-"time": "2027-01-02T05:20:00+00:00",
-"news": [
-{
-"title": "보호소 입양견 만남 공간은 통행 많은 곳 피해야",
-"source": "비건뉴스",
-"link": "https://www.vegannews.co.kr/news/article.html?no=435728"
-},
-{
-"title": "고양이 두 마리 입양 전 보호소에서 볼 친밀 행동",
-"source": "비건뉴스",
-"link": "https://www.vegannews.co.kr/news/article.html?no=432335"
 }
 ],
 "new": true
