@@ -1,7 +1,58 @@
 {
-"updated": "2027-01-02T15:50:40.453193+00:00",
+"updated": "2027-01-02T15:52:57.474926+00:00",
 "errors": [],
 "events": [
+{
+"id": "viewAKR202701030007000711523",
+"first": "2027-01-02T15:23:55+00:00",
+"last": "2027-01-02T15:47:28+00:00",
+"updated": "2027-01-02T15:52:57.474926+00:00",
+"headline": "美국방 \"협상하는 시대는 끝나…우리는 폭탄으로 협상할 것\"",
+"cat": "정치",
+"regions": [],
+"sources": [
+"아시아경제",
+"연합뉴스"
+],
+"updates": [
+{
+"title": "[속보] 美국방 \"협상하는 시대는 끝나…우리는 폭탄으로 협상할 것\"",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20270103000700071",
+"time": "2027-01-02T15:23:55+00:00",
+"stage": "얼럿"
+},
+{
+"title": "[속보]美 국방 \"협상의 시대 끝…우리는 폭탄으로 협상할 것\"",
+"source": "아시아경제",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0Sk51bzVfVEVrcUIwTDYzajZnXzk2cEU4emxLenBoWGhYUnBvazVpbjRubk1ZRGMzVGY2NFI0Tjh5Yjd0UHlVcVBuSDhlWXhhUGpfOVk3SGJleEQ1bWhEcw?oc=5",
+"time": "2027-01-02T15:27:31+00:00",
+"stage": "속보"
+},
+{
+"title": "[美 이란 공격] 美국방 \"협상하는 시대는 끝나…우리는 폭탄으로 협상할 것\"",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20270103000900071",
+"time": "2027-01-02T15:47:28+00:00",
+"stage": "후속"
+}
+],
+"level": "URGENT",
+"latest": "[美 이란 공격] 美국방 \"협상하는 시대는 끝나…우리는 폭탄으로 협상할 것\"",
+"tok": [
+"美국방",
+"공격",
+"국방",
+"끝나",
+"시대",
+"우리",
+"이란",
+"폭탄으",
+"협상",
+"협상하",
+"협상할"
+]
+},
 {
 "id": "wNISX20270102_00039328471437",
 "first": "2027-01-02T14:37:48+00:00",
@@ -427,48 +478,6 @@
 "이란",
 "재건",
 "핵시설"
-]
-},
-{
-"id": "viewAKR202701030007000711523",
-"first": "2027-01-02T15:23:55+00:00",
-"last": "2027-01-02T15:27:31+00:00",
-"updated": "2027-01-02T15:32:09.109799+00:00",
-"headline": "美국방 \"협상하는 시대는 끝나…우리는 폭탄으로 협상할 것\"",
-"cat": "정치",
-"regions": [],
-"sources": [
-"아시아경제",
-"연합뉴스"
-],
-"updates": [
-{
-"title": "[속보] 美국방 \"협상하는 시대는 끝나…우리는 폭탄으로 협상할 것\"",
-"source": "연합뉴스",
-"link": "https://www.yna.co.kr/view/AKR20270103000700071",
-"time": "2027-01-02T15:23:55+00:00",
-"stage": "얼럿"
-},
-{
-"title": "[속보]美 국방 \"협상의 시대 끝…우리는 폭탄으로 협상할 것\"",
-"source": "아시아경제",
-"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0Sk51bzVfVEVrcUIwTDYzajZnXzk2cEU4emxLenBoWGhYUnBvazVpbjRubk1ZRGMzVGY2NFI0Tjh5Yjd0UHlVcVBuSDhlWXhhUGpfOVk3SGJleEQ1bWhEcw?oc=5",
-"time": "2027-01-02T15:27:31+00:00",
-"stage": "속보"
-}
-],
-"level": "URGENT",
-"latest": "美 국방 \"협상의 시대 끝…우리는 폭탄으로 협상할 것\"",
-"tok": [
-"美국방",
-"국방",
-"끝나",
-"시대",
-"우리",
-"폭탄으",
-"협상",
-"협상하",
-"협상할"
 ]
 },
 {
@@ -4039,7 +4048,7 @@
 },
 "화재": {
 "n30": 1,
-"base": 0.3,
+"base": 0.2,
 "spike": false
 },
 "불났": {
@@ -4049,11 +4058,11 @@
 },
 "정전": {
 "n30": 0,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "폭발": {
-"n30": 2,
+"n30": 1,
 "base": 0.9,
 "spike": false
 },
@@ -4073,18 +4082,18 @@
 "spike": false
 },
 "속보": {
-"n30": 8,
-"base": 2.8,
+"n30": 6,
+"base": 3.0,
 "spike": false
 },
 "지하철": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "사고": {
 "n30": 0,
-"base": 1.1,
+"base": 1.0,
 "spike": false
 },
 "실종": {
@@ -4094,7 +4103,7 @@
 },
 "단수": {
 "n30": 0,
-"base": 0.2,
+"base": 0.1,
 "spike": false
 },
 "통신 장애": {
@@ -4357,18 +4366,18 @@
 "spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.23,
+"화재": 0.21,
 "불났": 0.05,
-"정전": 0.14,
+"정전": 0.13,
 "폭발": 0.95,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 3.02,
+"속보": 3.22,
 "지하철": 0.05,
-"사고": 0.99,
+"사고": 0.89,
 "실종": 0.05,
-"단수": 0.14,
+"단수": 0.13,
 "통신 장애": 0.05,
 "먹통": 0.05,
 "산불": 0.05
@@ -4569,6 +4578,42 @@
 },
 "trends": [
 {
+"term": "brighton & hove albion f.c. vs manchester united f.c. standings",
+"traffic": "5000+",
+"time": "2027-01-02T14:50:00+00:00",
+"news": [
+{
+"title": "Brighton & Hove Albion 4-2 Manchester United: Impressive Seagulls move up to second",
+"source": "BBC",
+"link": "https://www.bbc.com/sport/football/live/cky99djwx4y1t"
+},
+{
+"title": "Brighton 4-2 Manchester United: Premier League – as it happened",
+"source": "The Guardian",
+"link": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-premier-league-live-score-updates"
+}
+],
+"new": true
+},
+{
+"term": "liverpool vs coventry",
+"traffic": "200+",
+"time": "2027-01-02T14:50:00+00:00",
+"news": [
+{
+"title": "Liverpool vs Coventry City: Premier League preview, team news, stats & head-to-head",
+"source": "BBC",
+"link": "https://www.bbc.com/sport/football/live/cm0eegnjp1jyt"
+},
+{
+"title": "Team news: Confirmed Liverpool line-up v Coventry City",
+"source": "Liverpool FC",
+"link": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-coventry-city"
+}
+],
+"new": true
+},
+{
 "term": "가오슝",
 "traffic": "200+",
 "time": "2027-01-02T14:40:00+00:00",
@@ -4708,42 +4753,6 @@
 "title": "K리그1 제주, 국가대표 출신 미드필더 김동현 영입",
 "source": "동아일보",
 "link": "https://www.donga.com/news/Sports/article/all/20270102/135305156/1"
-}
-],
-"new": true
-},
-{
-"term": "대한민국 축구 국가대표팀",
-"traffic": "200+",
-"time": "2027-01-02T13:50:00+00:00",
-"news": [
-{
-"title": "손흥민·오현규 지도한 '친한파' 감독 왔다! 경쟁 밀려→'180도 대반전' 나오나…\"권혁규 잠재력 높게 평가\" 새해 최고의 소식",
-"source": "엑스포츠뉴스",
-"link": "https://www.xportsnews.com/article/2234443"
-},
-{
-"title": "이 정도면 진짜 한국을 좋아하는 게 맞다...손흥민 등 한국 국대 선수들 지도하며 ‘친한파’ 명성 얻은 핑크, 주전 밀린 권혁규에 기회 준다!",
-"source": "포포투",
-"link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103149"
-}
-],
-"new": true
-},
-{
-"term": "노홍철",
-"traffic": "200+",
-"time": "2027-01-02T13:50:00+00:00",
-"news": [
-{
-"title": "자라 손절·강호동 매각한 가로수길…노홍철 152억 베팅, 반등 신호탄 될까",
-"source": "뉴시스",
-"link": "https://www.newsis.com/view/NISX20270101_0003932429"
-},
-{
-"title": "브랜드는 왜 점점 더 작은 모임을 만드는가",
-"source": "브런치",
-"link": "https://brunch.co.kr/@directorbom/78"
 }
 ],
 "new": true
