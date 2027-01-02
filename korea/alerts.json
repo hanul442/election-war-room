@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T05:08:34.023894+00:00",
+"updated": "2027-01-02T05:10:47.963036+00:00",
 "errors": [],
 "events": [
 {
@@ -3516,8 +3516,8 @@
 "spike": false
 },
 "폭발": {
-"n30": 3,
-"base": 1.5,
+"n30": 4,
+"base": 1.7,
 "spike": false
 },
 "붕괴": {
@@ -3531,23 +3531,23 @@
 "spike": false
 },
 "미사일": {
-"n30": 4,
-"base": 1.2,
-"spike": false
+"n30": 5,
+"base": 1.4,
+"spike": true
 },
 "속보": {
-"n30": 19,
-"base": 6.2,
-"spike": true
+"n30": 20,
+"base": 7.4,
+"spike": false
 },
 "지하철": {
 "n30": 1,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "사고": {
-"n30": 2,
-"base": 0.6,
+"n30": 3,
+"base": 0.8,
 "spike": false
 },
 "실종": {
@@ -3578,11 +3578,31 @@
 },
 "posts": [
 {
+"text": "냉동 순대라도 좀 사고 싶은데, 미국에 있는 한인마트에서 살만한 게 있으면 추천 좀 해주세요.",
+"handle": "chattygom.isong.dev",
+"name": "커피마시는곰🌟",
+"time": "2027-01-02T05:09:20.746Z",
+"likes": 2,
+"reposts": 0,
+"url": "https://bsky.app/profile/chattygom.isong.dev/post/3n63x37dbtc2c",
+"term": "사고"
+},
+{
+"text": "속보: 이스라엘 전역에 미사일 경보 발령",
+"handle": "spectatorindexko.bsky.social",
+"name": "The Spectator Index 한국어",
+"time": "2027-01-02T05:09:19.449Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n63x36chqk2m",
+"term": "미사일"
+},
+{
 "text": "어제는 하루종일 현금은 안 쓰기 모드로 지갑을 잘 지키다가(가상 돈을 대신 씀 ㅋㅋㅋㅋ) 저녁에 동네 슈퍼 가서 면봉 같은 자잘한 거 사고 수년 째 야간조 캐셔일 혼자 맡으신 여성분께 신년인사 드림. 성실하고 차분하신 여자분임. 우리는 약간 심정적 동지...",
 "handle": "sangbulkyoung.bsky.social",
 "name": "상불경",
 "time": "2027-01-02T05:08:15.752Z",
-"likes": 0,
+"likes": 1,
 "reposts": 0,
 "url": "https://bsky.app/profile/sangbulkyoung.bsky.social/post/3n63wzampuk2x",
 "term": "사고"
@@ -3595,7 +3615,7 @@
 "likes": 0,
 "reposts": 0,
 "url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n63wz4vvxl2f",
-"term": "속보"
+"term": "폭발"
 },
 {
 "text": "속보: 이란 국회의장 갈리바프는 이란이 '범죄적인 적들과 그 동맹국들에게 치명적인 타격을 입힐 것'이라고 밝혔다.",
@@ -3615,16 +3635,6 @@
 "likes": 0,
 "reposts": 0,
 "url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n63wv322qg2o",
-"term": "속보"
-},
-{
-"text": "속보: 악시오스의 보도에 따르면, 이스라엘은 폭격을 받은 단지 내에 이란의 최고 지도자 하메네이가 있었다는 '강력한 정황'이 있다고 미국에 통보했습니다.",
-"handle": "spectatorindexko.bsky.social",
-"name": "The Spectator Index 한국어",
-"time": "2027-01-02T05:04:46.745Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n63wt26jxi2n",
 "term": "속보"
 },
 {
@@ -3844,11 +3854,11 @@
 ],
 "spikes": [
 {
-"term": "속보",
-"n30": 19,
-"base": 6.2,
+"term": "미사일",
+"n30": 5,
+"base": 1.4,
 "spike": true,
-"since": "2027-01-02T05:08:34.023894+00:00"
+"since": "2027-01-02T05:10:47.963036+00:00"
 }
 ],
 "baseline": {
@@ -3856,13 +3866,13 @@
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 1.66,
-"붕괴": 0.37,
+"폭발": 1.89,
+"붕괴": 0.33,
 "대피": 0.05,
-"미사일": 1.42,
-"속보": 7.42,
-"지하철": 0.62,
-"사고": 0.75,
+"미사일": 1.68,
+"속보": 8.58,
+"지하철": 0.56,
+"사고": 0.98,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
