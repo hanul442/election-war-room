@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T09:32:55.964494+00:00",
+"updated": "2027-01-02T09:35:09.949487+00:00",
 "errors": [],
 "events": [
 {
@@ -4014,13 +4014,13 @@
 "sns": {
 "terms": {
 "지진": {
-"n30": 1,
+"n30": 0,
 "base": 0.1,
 "spike": false
 },
 "화재": {
 "n30": 1,
-"base": 0.6,
+"base": 0.7,
 "spike": false
 },
 "불났": {
@@ -4050,22 +4050,22 @@
 },
 "미사일": {
 "n30": 0,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "속보": {
-"n30": 3,
+"n30": 2,
 "base": 2.2,
 "spike": false
 },
 "지하철": {
-"n30": 2,
-"base": 0.6,
+"n30": 0,
+"base": 0.5,
 "spike": false
 },
 "사고": {
 "n30": 1,
-"base": 2.1,
+"base": 2.0,
 "spike": false
 },
 "실종": {
@@ -4273,17 +4273,17 @@
 "spikes": [],
 "baseline": {
 "지진": 0.05,
-"화재": 0.68,
+"화재": 0.71,
 "불났": 0.05,
 "정전": 0.05,
 "폭발": 0.05,
 "붕괴": 0.05,
 "대피": 0.05,
-"미사일": 0.5,
-"속보": 2.16,
-"지하철": 0.54,
-"사고": 2.02,
-"실종": 0.21,
+"미사일": 0.45,
+"속보": 2.14,
+"지하철": 0.49,
+"사고": 1.92,
+"실종": 0.19,
 "단수": 0.05,
 "통신 장애": 0.05,
 "먹통": 0.05,
@@ -4440,6 +4440,24 @@
 },
 "trends": [
 {
+"term": "영종도",
+"traffic": "200+",
+"time": "2027-01-02T08:30:00+00:00",
+"news": [
+{
+"title": "한밤 영종도 복합리조트서 화재…\"전기적 요인 추정\"",
+"source": "연합뉴스",
+"link": "https://www.yna.co.kr/view/AKR20270102011800065"
+},
+{
+"title": "인천 영종도 복합리조트서 불…전시문화시설 일부 피해",
+"source": "뉴스핌",
+"link": "https://www.newspim.com/news/view/20270102000079"
+}
+],
+"new": true
+},
+{
 "term": "ces",
 "traffic": "1000+",
 "time": "2027-01-02T07:50:00+00:00",
@@ -4537,24 +4555,6 @@
 "new": true
 },
 {
-"term": "충남 아산 fc",
-"traffic": "200+",
-"time": "2027-01-02T05:20:00+00:00",
-"news": [
-{
-"title": "변성환 감독 손 잡고 출항 준비하는 충남아산…코칭·지원스태프 구성 완료 “자부심 느낄 수 있는 팀 만들겠다”",
-"source": "스포츠월드",
-"link": "https://www.sportsworldi.com/newsView/20270101507109"
-},
-{
-"title": "[오피셜] 충남아산에 ‘천군만마가 돌아왔다...이은범 군 전역-김정현 임대 복귀",
-"source": "인터풋볼",
-"link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701977"
-}
-],
-"new": true
-},
-{
 "term": "천마산",
 "traffic": "200+",
 "time": "2027-01-02T05:20:00+00:00",
@@ -4573,6 +4573,24 @@
 "new": true
 },
 {
+"term": "충남 아산 fc",
+"traffic": "200+",
+"time": "2027-01-02T05:20:00+00:00",
+"news": [
+{
+"title": "변성환 감독 손 잡고 출항 준비하는 충남아산…코칭·지원스태프 구성 완료 “자부심 느낄 수 있는 팀 만들겠다”",
+"source": "스포츠월드",
+"link": "https://www.sportsworldi.com/newsView/20270101507109"
+},
+{
+"title": "[오피셜] 충남아산에 ‘천군만마가 돌아왔다...이은범 군 전역-김정현 임대 복귀",
+"source": "인터풋볼",
+"link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701977"
+}
+],
+"new": true
+},
+{
 "term": "입양",
 "traffic": "200+",
 "time": "2027-01-02T05:20:00+00:00",
@@ -4586,24 +4604,6 @@
 "title": "고양이 두 마리 입양 전 보호소에서 볼 친밀 행동",
 "source": "비건뉴스",
 "link": "https://www.vegannews.co.kr/news/article.html?no=432335"
-}
-],
-"new": true
-},
-{
-"term": "나 혼자 산다",
-"traffic": "5000+",
-"time": "2027-01-02T05:10:00+00:00",
-"news": [
-{
-"title": "이엘, 인왕산 3층 하우스 공개…“코드 쿤스트와 똑같다”",
-"source": "동아일보",
-"link": "https://www.donga.com/news/Entertainment/article/all/20270102/135304728/1"
-},
-{
-"title": "이엘, 고등학교 검정고시로 졸업 \"남들이 가지 않는 길을 가봐도 괜찮더라\" (나혼산)",
-"source": "Chosunbiz",
-"link": "https://biz.chosun.com/entertainment/tv/2027/01/02/MY2TIYRTGAYTQNTFMYZGMNDBG4/"
 }
 ],
 "new": true
