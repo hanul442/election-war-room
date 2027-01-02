@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T20:06:45.019372+00:00",
+"updated": "2027-01-02T20:08:59.323370+00:00",
 "errors": [],
 "events": [
 {
@@ -3857,8 +3857,8 @@
 "spike": false
 },
 "폭발": {
-"n30": 0,
-"base": 0.3,
+"n30": 1,
+"base": 0.2,
 "spike": false
 },
 "붕괴": {
@@ -3877,9 +3877,9 @@
 "spike": false
 },
 "속보": {
-"n30": 5,
-"base": 0.1,
-"spike": true
+"n30": 4,
+"base": 0.3,
+"spike": false
 },
 "지하철": {
 "n30": 0,
@@ -3888,7 +3888,7 @@
 },
 "사고": {
 "n30": 2,
-"base": 0.6,
+"base": 0.7,
 "spike": false
 },
 "실종": {
@@ -3918,6 +3918,26 @@
 }
 },
 "posts": [
+{
+"text": "속보: 사우디아라비아 국방부는 이란이 셰브론 필립스 단지를 포함한 산업 도시 주바일의 석유화학 공장 두 곳을 공격했다고 밝혔습니다.",
+"handle": "spectatorindexko.bsky.social",
+"name": "The Spectator Index 한국어",
+"time": "2027-01-02T20:07:56.140Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n65jbzbjdg2i",
+"term": "속보"
+},
+{
+"text": "속보: 테헤란 전역에서 큰 폭발음과 방공망 가동 소리 들려",
+"handle": "spectatorindexko.bsky.social",
+"name": "The Spectator Index 한국어",
+"time": "2027-01-02T20:06:38.753Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n65j7pi3ai2v",
+"term": "폭발"
+},
 {
 "text": "속보: 갈리바프 이란 의회 의장은 유가 130달러가 '새로운 기준선'이 될 것이며 자국은 '160달러 이상'을 목표로 할 것이라고 밝혔습니다",
 "handle": "spectatorindexko.bsky.social",
@@ -4130,27 +4150,19 @@
 "url": "https://www.youtube.com/watch?v=5xsPo1J9760"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 5,
-"base": 0.1,
-"spike": true,
-"since": "2027-01-02T20:06:45.019372+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.22,
+"지진": 0.2,
 "화재": 0.05,
 "불났": 0.05,
 "정전": 0.05,
-"폭발": 0.24,
+"폭발": 0.32,
 "붕괴": 0.05,
 "대피": 0.05,
 "미사일": 0.05,
-"속보": 0.34,
+"속보": 0.71,
 "지하철": 0.05,
-"사고": 0.73,
+"사고": 0.86,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
