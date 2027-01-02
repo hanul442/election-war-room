@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T02:00:45.212663+00:00",
+"updated": "2027-01-02T02:02:58.342091+00:00",
 "errors": [],
 "events": [
 {
@@ -3508,7 +3508,7 @@
 },
 "불났": {
 "n30": 0,
-"base": 0.6,
+"base": 0.5,
 "spike": false
 },
 "정전": {
@@ -3518,7 +3518,7 @@
 },
 "폭발": {
 "n30": 1,
-"base": 1.2,
+"base": 1.1,
 "spike": false
 },
 "붕괴": {
@@ -3537,9 +3537,9 @@
 "spike": false
 },
 "속보": {
-"n30": 16,
-"base": 5.2,
-"spike": true
+"n30": 17,
+"base": 5.8,
+"spike": false
 },
 "지하철": {
 "n30": 0,
@@ -3548,7 +3548,7 @@
 },
 "사고": {
 "n30": 0,
-"base": 0.7,
+"base": 0.6,
 "spike": false
 },
 "실종": {
@@ -3579,6 +3579,16 @@
 },
 "posts": [
 {
+"text": "속보: 요르단이 자국 영공에서 미사일을 요격하고 있습니다",
+"handle": "spectatorindexko.bsky.social",
+"name": "The Spectator Index 한국어",
+"time": "2027-01-02T02:02:29.147Z",
+"likes": 0,
+"reposts": 0,
+"url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n63mn3bdsb2x",
+"term": "미사일"
+},
+{
 "text": "속보: 이란 군 당국, 이란의 적들에게 '국경을 넘는 전쟁을 강요할 것'이라고 밝혀",
 "handle": "spectatorindexko.bsky.social",
 "name": "The Spectator Index 한국어",
@@ -3606,16 +3616,6 @@
 "likes": 0,
 "reposts": 0,
 "url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n63mbac6eb2f",
-"term": "속보"
-},
-{
-"text": "속보: 뉴욕 타임스에 따르면 이란의 모즈타바 하메네이와 혁명수비대 총사령관 아흐마드 와히디가 마슈하드의 벙커에서 피격되었습니다.",
-"handle": "spectatorindexko.bsky.social",
-"name": "The Spectator Index 한국어",
-"time": "2027-01-02T01:54:42.246Z",
-"likes": 0,
-"reposts": 0,
-"url": "https://bsky.app/profile/spectatorindexko.bsky.social/post/3n63m75rzm62l",
 "term": "속보"
 },
 {
@@ -3782,27 +3782,19 @@
 "url": "https://www.youtube.com/watch?v=T3JhvDWZsfI"
 }
 ],
-"spikes": [
-{
-"term": "속보",
-"n30": 16,
-"base": 5.2,
-"spike": true,
-"since": "2027-01-02T02:00:45.212663+00:00"
-}
-],
+"spikes": [],
 "baseline": {
-"지진": 0.29,
+"지진": 0.26,
 "화재": 0.05,
-"불났": 0.5,
+"불났": 0.45,
 "정전": 0.05,
-"폭발": 1.07,
-"붕괴": 0.06,
+"폭발": 0.96,
+"붕괴": 0.05,
 "대피": 0.05,
-"미사일": 0.62,
-"속보": 5.78,
+"미사일": 0.76,
+"속보": 6.4,
 "지하철": 0.05,
-"사고": 0.61,
+"사고": 0.55,
 "실종": 0.05,
 "단수": 0.05,
 "통신 장애": 0.05,
